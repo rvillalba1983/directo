@@ -1,0 +1,229 @@
+/*
+ * repertorio.js — Directo: tus canciones sin límite (nivel 3). Cada una con su tono, tempo, compás, cejilla,
+ * duración, notas para el escenario y el cifrado (acordes encima de la letra o ChordPro). Se guarda sola.
+ */
+(function () {
+  'use strict';
+  const M = window.Musica, D = window.Directo, A = window.Acordes;
+  const esc = D.esc;
+  const ICONO = '<svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>';
+  const COMPASES = ['2/4', '3/4', '4/4', '5/4', '6/8', '7/8', '9/8', '12/8'];
+
+  const EJEMPLOS = [
+    { titulo: 'La Tarara', artista: 'Popular', tonica: 9, menor: true, bpm: 112, compas: '3/4', capo: 0, duracion: 150,
+      notas: 'Empieza la guitarra sola: 2 compases.',
+      cifrado: 'Intro:\nAm   E7   Am\n\nEstrofa:\n[Am]Tiene la Tarara un [E7]vestido blanco\n[E7]que solo se pone en el [Am]Jueves Santo\n\nEstribillo:\n[Am]La Tarara sí, la [G]Tarara no\n[F]la Tarara niña que la [E7]bailo yo' },
+    { titulo: 'Cielito lindo', artista: 'Popular', tonica: 7, menor: false, bpm: 132, compas: '3/4', capo: 2, formas: true, duracion: 180,
+      notas: 'Cejilla 2. Final con calderón.',
+      cifrado: '{c: Estribillo dos veces al final}\n\nEstribillo:\nG                 D7\nAy, ay, ay, ay, canta y no llores\n                          G\nporque cantando se alegran\nG7       C   D7          G\ncielito lindo, los corazones' }
+  ];
+
+  M.registrar({
+    id: 'repertorio', titulo: 'Repertorio', icono: ICONO,
+    resumen: 'Todas tus canciones, sin límite: tono, tempo, compás, cejilla, duración, notas y la letra con acordes.',
+    crear(caja) {
+      caja.innerHTML = `
+        <div class="barra">
+          <button type="button" class="boton primario nueva"><span aria-hidden="true">＋</span> Nueva canción</button>
+          <label class="boton"><input type="file" class="importar" accept=".json,.cho,.chopro,.chordpro,.pro,.crd,.txt,application/json,text/plain" multiple hidden>Importar</label>
+          <button type="button" class="boton copia">Copia de seguridad</button>
+        </div>
+        <div class="filtro">
+          <input type="search" class="buscar" placeholder="Buscar por título, artista o letra" aria-label="Buscar canciones">
+          <select class="orden" aria-label="Ordenar">
+            <option value="titulo">Por título</option><option value="artista">Por artista</option><option value="reciente">Las últimas</option>
+          </select>
+        </div>
+        <p class="nota cuenta"></p>
+        <ul class="canciones"></ul>
+        <div class="vacio" hidden>
+          <p>Aún no hay canciones. Crea la primera, importa tus archivos ChordPro o de texto, o carga dos de ejemplo para ver cómo queda.</p>
+          <button type="button" class="enlace ejemplos">Cargar dos canciones de ejemplo</button>
+        </div>
+        <p class="nota">Importar acepta copias de Directo (.json) y cifrados ChordPro (.cho, .chopro, .pro) o de texto (.txt), varios a la vez.</p>`;
+      const ul = caja.querySelector('.canciones'), buscar = caja.querySelector('.buscar'), orden = caja.querySelector('.orden');
+      orden.value = M.ajustes.get('orden', 'titulo');
+
+      function pintar() {
+        const q = buscar.value.trim().toLowerCase();
+        const todas = D.lista(orden.value);
+        const l = q ? todas.filter(c => (c.titulo + ' ' + c.artista + ' ' + c.cifrado).toLowerCase().includes(q)) : todas;
+        caja.querySelector('.vacio').hidden = todas.length > 0;
+        caja.querySelector('.cuenta').textContent = todas.length ? (q ? `${l.length} de ${todas.length} canciones` : `${todas.length} canciones`) : '';
+        const actual = D.conciertoActual && D.conciertoActual();
+        ul.innerHTML = l.map(c => `
+          <li data-id="${c.id}">
+            <button type="button" class="ir">
+              <span class="t" translate="no">${esc(c.titulo || '—')}</span>
+              <span class="a" translate="no">${esc(c.artista)}</span>
+              <span class="meta">${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${c.bpm} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${c.capo}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
+            </button>
+            ${actual ? `<button type="button" class="mas" title="Añadir al concierto" aria-label="Añadir al concierto">＋</button>` : ''}
+          </li>`).join('');
+      }
+      M.on('canciones', pintar); M.on('conciertos', pintar); M.on('notacion', pintar);
+      buscar.addEventListener('input', pintar);
+      orden.addEventListener('change', () => { M.ajustes.set('orden', orden.value); pintar(); });
+      ul.addEventListener('click', e => {
+        const li = e.target.closest('li'); if (!li) return;
+        if (e.target.closest('.mas')) {
+          const k = D.conciertoActual();
+          if (k) { k.canciones.push(li.dataset.id); D.guardarConciertos(); M.aviso('Añadida al concierto'); }
+          return;
+        }
+        if (e.target.closest('.ir')) abrir(D.canciones.get(li.dataset.id));
+      });
+      caja.querySelector('.nueva').addEventListener('click', () => abrir(D.nueva(), true));
+      caja.querySelector('.ejemplos').addEventListener('click', () => {
+        EJEMPLOS.forEach(e => D.guardar(D.nueva(e)));
+      });
+      caja.querySelector('.importar').addEventListener('change', async e => {
+        const fs = [...e.target.files]; e.target.value = '';
+        if (!fs.length) return;
+        try {
+          const r = await D.importar(fs);
+          M.aviso(`Importadas: ${r.canciones} canciones y ${r.conciertos} conciertos`, 3500);
+        } catch (err) { console.error(err); M.aviso('No se pudo leer el archivo.'); }
+      });
+      caja.querySelector('.copia').addEventListener('click', () => {
+        if (!D.canciones.size) { M.aviso('Aún no hay canciones.'); return; }
+        D.compartir(D.exportar(), 'directo-copia-' + new Date().toISOString().slice(0, 10) + '.json');
+      });
+      D.listo.then(pintar);
+    }
+  });
+
+  // ---------- ficha de la canción ----------
+  let hoja = null;
+  function crearHoja() {
+    hoja = document.createElement('dialog');
+    hoja.className = 'hoja';
+    const notas = Array.from({ length: 12 }, (_, i) => `<option value="${i}" translate="no">${A.nombreNota(i)}</option>`).join('');
+    hoja.innerHTML = `
+      <form method="dialog" class="ficha">
+        <header class="ficha-cab">
+          <h2>Canción</h2>
+          <button type="submit" class="boton primario listo">Listo</button>
+        </header>
+        <div class="campos">
+          <label class="ancho">Título<input name="titulo" autocomplete="off" required></label>
+          <label class="ancho">Artista o grupo<input name="artista" autocomplete="off"></label>
+          <label>Tono<span class="dos"><select name="tonica"><option value="">—</option>${notas}</select>
+            <select name="menor"><option value="0">mayor</option><option value="1">menor</option></select></span></label>
+          <label>Tempo (BPM)<span class="dos"><input name="bpm" type="number" min="20" max="320" inputmode="numeric">
+            <button type="button" class="boton toques" title="Toca al ritmo para sacar el tempo">Toques</button></span></label>
+          <label>Compás<select name="compas">${COMPASES.map(c => `<option translate="no">${c}</option>`).join('')}</select></label>
+          <label>Cejilla<input name="capo" type="number" min="0" max="12" inputmode="numeric"></label>
+          <label>Duración (min:seg)<input name="duracion" placeholder="3:30" inputmode="numeric" autocomplete="off"></label>
+        </div>
+        <label class="bloque-campo">Notas para el escenario<input name="notas" autocomplete="off" placeholder="Empieza la guitarra sola, final con calderón…"></label>
+        <div class="trans">
+          <span class="etiqueta">Transportar</span>
+          <button type="button" class="paso menos" aria-label="Bajar un semitono">−</button>
+          <output class="semi" translate="no">0</output>
+          <button type="button" class="paso mas" aria-label="Subir un semitono">＋</button>
+          <span class="suena"></span>
+          <label class="si formas-l"><input type="checkbox" name="formas"> Ver las formas con cejilla</label>
+        </div>
+        <div class="cifrado-zona">
+          <label class="bloque-campo">Letra y acordes
+            <textarea name="cifrado" rows="12" spellcheck="false" placeholder="Acordes encima de la letra:
+Am          G
+Tiene la Tarara…
+
+o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
+          <div class="previa-zona">
+            <p class="etiqueta">Así se verá (toca un acorde para oírlo)</p>
+            <div class="cifrado previa" translate="no"></div>
+          </div>
+        </div>
+        <footer class="ficha-pie">
+          <button type="button" class="boton escena-1">Probar en escena</button>
+          <a class="boton bordon" href="#" target="_blank" rel="noopener">Bordón en Afina</a>
+          <button type="button" class="boton peligro borrar-c">Borrar canción</button>
+        </footer>
+      </form>`;
+    document.body.appendChild(hoja);
+    hoja.addEventListener('click', e => { if (e.target === hoja) hoja.close(); });
+    hoja.addEventListener('close', () => { if (hoja._c) guardarYa(); });
+    hoja.querySelector('.previa').addEventListener('click', e => { const b = e.target.closest('.ac[data-ac]'); if (b) A.tocar(b.dataset.ac); });
+    return hoja;
+  }
+
+  let tGuardar = 0;
+  function guardarYa() {
+    clearTimeout(tGuardar);
+    const c = hoja._c;
+    if (!c) return;
+    if (!c.titulo.trim() && !c.cifrado.trim()) return;
+    if (!c.titulo.trim()) c.titulo = (c.cifrado.split('\n').find(l => l.trim() && !A.esLineaDeAcordes(l)) || 'Sin título').trim().slice(0, 60);
+    D.guardar(c);
+  }
+
+  function abrir(c, nueva) {
+    if (!c) return;
+    if (!hoja) crearHoja();
+    const f = hoja.querySelector('form');
+    hoja._c = c;
+    const E = f.elements;
+    E.titulo.value = c.titulo; E.artista.value = c.artista;
+    E.tonica.value = c.tonica == null ? '' : String(c.tonica); E.menor.value = c.menor ? '1' : '0';
+    E.bpm.value = c.bpm || ''; E.compas.value = c.compas || '4/4'; E.capo.value = c.capo || 0;
+    E.duracion.value = c.duracion ? D.mmss(c.duracion) : ''; E.notas.value = c.notas || ''; E.cifrado.value = c.cifrado || '';
+    E.formas.checked = !!c.formas;
+    hoja.querySelector('.borrar-c').hidden = !!nueva;
+    hoja.querySelector('.borrar-c').textContent = 'Borrar canción';
+    hoja.querySelector('.borrar-c').dataset.seguro = '';
+    refrescar();
+    if (!hoja.open) { if (hoja.showModal) hoja.showModal(); else hoja.setAttribute('open', ''); }
+    if (nueva) setTimeout(() => E.titulo.focus(), 60);
+
+    f.oninput = f.onchange = () => {
+      c.titulo = E.titulo.value; c.artista = E.artista.value.trim();
+      c.tonica = E.tonica.value === '' ? null : Number(E.tonica.value); c.menor = E.menor.value === '1';
+      const b = parseInt(E.bpm.value, 10); c.bpm = b >= 20 && b <= 320 ? b : null;
+      c.compas = E.compas.value; c.capo = Math.max(0, Math.min(12, parseInt(E.capo.value, 10) || 0));
+      c.duracion = D.leerMmss(E.duracion.value); c.notas = E.notas.value; c.cifrado = E.cifrado.value; c.formas = E.formas.checked;
+      if (c.tonica == null) { const a = A.acordesDe(c.cifrado)[0]; if (a) { c.tonica = a.raiz; c.menor = A.esMenor(a.calidad); E.tonica.value = String(a.raiz); E.menor.value = c.menor ? '1' : '0'; } }
+      refrescar();
+      clearTimeout(tGuardar); tGuardar = setTimeout(guardarYa, 500);
+    };
+    hoja.querySelector('.menos').onclick = () => { c.semitonos = (c.semitonos || 0) - 1; if (c.semitonos < -11) c.semitonos = 0; f.oninput(); };
+    hoja.querySelector('.mas').onclick = () => { c.semitonos = (c.semitonos || 0) + 1; if (c.semitonos > 11) c.semitonos = 0; f.oninput(); };
+    hoja.querySelector('.escena-1').onclick = () => { guardarYa(); hoja.close(); D.escena && D.escena.abrir([c.id], 0, c.titulo); };
+    hoja.querySelector('.borrar-c').onclick = e => {
+      const b = e.currentTarget;
+      if (!b.dataset.seguro) { b.dataset.seguro = '1'; b.textContent = '¿Seguro? Pulsa otra vez para borrar.'; return; }
+      hoja._c = null; D.borrar(c.id); hoja.close(); M.aviso('Canción borrada');
+    };
+    hoja.querySelector('.toques').onclick = (() => {
+      let t = [];
+      return () => {
+        const ahora = performance.now();
+        if (t.length && ahora - t[t.length - 1] > 2000) t = [];
+        t.push(ahora); if (t.length > 8) t.shift();
+        if (t.length >= 3) { const bpm = Math.round(60000 * (t.length - 1) / (t[t.length - 1] - t[0])); E.bpm.value = bpm; f.oninput(); }
+      };
+    })();
+  }
+
+  function refrescar() {
+    const c = hoja._c, E = hoja.querySelector('form').elements;
+    const n = c.semitonos || 0;
+    hoja.querySelector('.semi').textContent = (n > 0 ? '+' : '') + n;
+    const formas = c.formas && c.capo > 0;
+    const ver = n - (formas ? c.capo : 0);
+    let s = '';
+    if (c.tonica != null && n) s += `<span>Suena en</span> ${A.tono(c.tonica, c.menor, n)}`;
+    if (formas && c.tonica != null) s += `${s ? ' · ' : ''}<span>Formas de</span> ${A.tono(c.tonica, c.menor, ver)}`;
+    hoja.querySelector('.suena').innerHTML = s;
+    hoja.querySelector('.formas-l').hidden = !(c.capo > 0);
+    hoja.querySelector('.previa').innerHTML = A.html(c.cifrado, ver, { tonica: c.tonica, menor: c.menor });
+    const bor = hoja.querySelector('.bordon');
+    bor.hidden = c.tonica == null;
+    if (c.tonica != null) bor.href = '/afina/?nota=' + ((c.tonica + n + 120) % 12) + '#h-bordon';
+    E.titulo.setAttribute('translate', 'no');
+  }
+
+  D.abrirCancion = id => abrir(D.canciones.get(id));
+})();
