@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} tanpa panjang",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Naon konci lagu eta sora? Di dieu anjeun ningali capo mana anu ngamungkinkeun anjeun maénkeun éta kalayan bentuk anu gampang.",
 "¿Seguro? Pulsa otra vez para borrar.": "Yakin? Pencét deui pikeun mupus.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagikeun tumbu ngalakukeun hal anu sarua ku tumbu: saha waé anu muka bakal meunang anu sarua."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagikeun tumbu ngalakukeun hal anu sarua ku tumbu: saha waé anu muka bakal meunang anu sarua.",
+"Grabar el ensayo (micrófono y clic)": "Rekam latihan (mikropon jeung klik)",
+"Ensayo": "Latihan"
 });

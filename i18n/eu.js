@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} luzerarik gabe",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Zein giltzarekin jotzen du abestiak? Hemen ikusten duzu zein kapo forma errazekin jolasteko aukera ematen dizun.",
 "¿Seguro? Pulsa otra vez para borrar.": "Ziur? Sakatu berriro ezabatzeko.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Partekatu estekak gauza bera egiten du esteka batekin: irekitzen duenak berdin izango du."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Partekatu estekak gauza bera egiten du esteka batekin: irekitzen duenak berdin izango du.",
+"Grabar el ensayo (micrófono y clic)": "Grabatu entsegua (mikrofonoa eta klika)",
+"Ensayo": "Entsegua"
 });

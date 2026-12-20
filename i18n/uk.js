@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} без довжини",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "В якій тональності звучить пісня? Тут ви бачите, який капо дозволяє грати з легкими формами.",
 "¿Seguro? Pulsa otra vez para borrar.": "Зрозуміло? Натисніть ще раз, щоб видалити.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "«Поділитися посиланням» робить те саме через посилання: у того, хто відкриє, буде те саме."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "«Поділитися посиланням» робить те саме через посилання: у того, хто відкриє, буде те саме.",
+"Grabar el ensayo (micrófono y clic)": "Записати репетицію (мікрофон і клік)",
+"Ensayo": "Репетиція"
 });

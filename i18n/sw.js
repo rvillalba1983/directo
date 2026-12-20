@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} bila urefu",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Wimbo unasikika kwenye ufunguo gani? Hapa unaona ni kapo gani hukuruhusu kuicheza kwa maumbo rahisi.",
 "¿Seguro? Pulsa otra vez para borrar.": "Hakika? Bonyeza tena ili kufuta.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Shiriki kiungo hufanya vivyo hivyo kwa kiungo: atakayekifungua atapata vilevile."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Shiriki kiungo hufanya vivyo hivyo kwa kiungo: atakayekifungua atapata vilevile.",
+"Grabar el ensayo (micrófono y clic)": "Rekodi mazoezi (maikrofoni na mbofyo)",
+"Ensayo": "Mazoezi"
 });

@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} fără lungime",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "În ce cheie sună melodia? Aici vedeți ce capo vă permite să-l jucați cu forme ușoare.",
 "¿Seguro? Pulsa otra vez para borrar.": "Sigur? Apăsați din nou pentru a șterge.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Distribuie linkul face același lucru printr-un link: cine îl deschide va avea la fel."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Distribuie linkul face același lucru printr-un link: cine îl deschide va avea la fel.",
+"Grabar el ensayo (micrófono y clic)": "Înregistrează repetiția (microfon și clic)",
+"Ensayo": "Repetiție"
 });

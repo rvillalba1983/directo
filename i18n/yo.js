@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} laisi ipari",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Kọkọrọ wo ni orin naa dun ninu? Nibi o rii capo wo ni o jẹ ki o mu ṣiṣẹ pẹlu awọn apẹrẹ ti o rọrun.",
 "¿Seguro? Pulsa otra vez para borrar.": "Daju? Tẹ lẹẹkansi lati parẹ.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Pín ìjápọ̀ ń ṣe ohun kan náà pẹ̀lú ìjápọ̀: ẹni tó bá ṣí i yóò ní ohun kan náà."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Pín ìjápọ̀ ń ṣe ohun kan náà pẹ̀lú ìjápọ̀: ẹni tó bá ṣí i yóò ní ohun kan náà.",
+"Grabar el ensayo (micrófono y clic)": "Gba ìdánrawò sílẹ̀ (gbohùngbohùn àti títẹ̀)",
+"Ensayo": "Ìdánrawò"
 });

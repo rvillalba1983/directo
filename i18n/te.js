@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} పొడవు లేకుండా",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "పాట ఏ కీలో ధ్వనిస్తుంది? సులభమైన ఆకృతులతో ఆడటానికి ఏ కాపో మిమ్మల్ని అనుమతిస్తుంది అని ఇక్కడ మీరు చూస్తారు.",
 "¿Seguro? Pulsa otra vez para borrar.": "ఖచ్చితంగా? తొలగించడానికి మళ్లీ నొక్కండి.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "లింక్ షేర్ చేయండి అదే పనిని లింక్‌తో చేస్తుంది: తెరిచిన వారికి అదే వస్తుంది."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "లింక్ షేర్ చేయండి అదే పనిని లింక్‌తో చేస్తుంది: తెరిచిన వారికి అదే వస్తుంది.",
+"Grabar el ensayo (micrófono y clic)": "రిహార్సల్ రికార్డ్ చేయండి (మైక్రోఫోన్ మరియు క్లిక్)",
+"Ensayo": "రిహార్సల్"
 });

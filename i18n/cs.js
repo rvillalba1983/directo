@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} bez délky",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "V jaké tónině píseň zní? Zde vidíte, který kapodastr vám umožní hrát s jednoduchými tvary.",
 "¿Seguro? Pulsa otra vez para borrar.": "Jistě? Dalším stisknutím smažete.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Sdílet odkaz udělá totéž pomocí odkazu: kdo ho otevře, bude to mít stejně."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Sdílet odkaz udělá totéž pomocí odkazu: kdo ho otevře, bude to mít stejně.",
+"Grabar el ensayo (micrófono y clic)": "Nahrát zkoušku (mikrofon a klik)",
+"Ensayo": "Zkouška"
 });

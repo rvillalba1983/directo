@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} ಉದ್ದವಿಲ್ಲದೆ",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "ಹಾಡು ಯಾವ ಕೀಲಿಯಲ್ಲಿ ಧ್ವನಿಸುತ್ತದೆ? ಸುಲಭವಾದ ಆಕಾರಗಳೊಂದಿಗೆ ಅದನ್ನು ಆಡಲು ಯಾವ ಕ್ಯಾಪೊ ನಿಮಗೆ ಅವಕಾಶ ನೀಡುತ್ತದೆ ಎಂಬುದನ್ನು ಇಲ್ಲಿ ನೀವು ನೋಡುತ್ತೀರಿ.",
 "¿Seguro? Pulsa otra vez para borrar.": "ಖಂಡಿತಾ? ಅಳಿಸಲು ಮತ್ತೊಮ್ಮೆ ಒತ್ತಿರಿ.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳಿ ಅದೇ ಕೆಲಸವನ್ನು ಲಿಂಕ್ ಮೂಲಕ ಮಾಡುತ್ತದೆ: ತೆರೆಯುವವರಿಗೆ ಅದೇ ಸಿಗುತ್ತದೆ."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳಿ ಅದೇ ಕೆಲಸವನ್ನು ಲಿಂಕ್ ಮೂಲಕ ಮಾಡುತ್ತದೆ: ತೆರೆಯುವವರಿಗೆ ಅದೇ ಸಿಗುತ್ತದೆ.",
+"Grabar el ensayo (micrófono y clic)": "ಅಭ್ಯಾಸ ರೆಕಾರ್ಡ್ ಮಾಡಿ (ಮೈಕ್ರೋಫೋನ್ ಮತ್ತು ಕ್ಲಿಕ್)",
+"Ensayo": "ಅಭ್ಯಾಸ"
 });

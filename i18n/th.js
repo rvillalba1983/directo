@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} โดยไม่มีความยาว",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "เสียงเพลงอยู่ในคีย์อะไร? ที่นี่คุณจะเห็นว่าคาโปตัวใดที่ให้คุณเล่นด้วยรูปทรงที่ง่ายดาย",
 "¿Seguro? Pulsa otra vez para borrar.": "แน่นอน? กดอีกครั้งเพื่อลบ",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "แชร์ลิงก์ทำแบบเดียวกันด้วยลิงก์ ใครเปิดก็จะได้แบบเดียวกัน"
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "แชร์ลิงก์ทำแบบเดียวกันด้วยลิงก์ ใครเปิดก็จะได้แบบเดียวกัน",
+"Grabar el ensayo (micrófono y clic)": "อัดการซ้อม (ไมโครโฟนและคลิก)",
+"Ensayo": "การซ้อม"
 });

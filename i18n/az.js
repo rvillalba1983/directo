@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "uzunluqsuz {0}",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Mahnı hansı düymədə səslənir? Burada hansı kaponun onu asan formalarla oynamağa imkan verdiyini görürsünüz.",
 "¿Seguro? Pulsa otra vez para borrar.": "Əlbəttə? Silmək üçün yenidən basın.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Linki paylaş eyni şeyi linklə edir: onu açan eynisini alır."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Linki paylaş eyni şeyi linklə edir: onu açan eynisini alır.",
+"Grabar el ensayo (micrófono y clic)": "Məşqi yaz (mikrofon və klik)",
+"Ensayo": "Məşq"
 });

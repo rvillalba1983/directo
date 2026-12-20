@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "길이가 없는 {0}",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "노래는 어떤 키로 들리나요? 여기에서는 어떤 카포를 사용하여 쉬운 형태로 연주할 수 있는지 확인하실 수 있습니다.",
 "¿Seguro? Pulsa otra vez para borrar.": "확신하는? 삭제하려면 다시 누르세요.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "링크 공유는 같은 일을 링크로 합니다. 여는 사람도 똑같이 받아요."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "링크 공유는 같은 일을 링크로 합니다. 여는 사람도 똑같이 받아요.",
+"Grabar el ensayo (micrófono y clic)": "리허설 녹음 (마이크와 클릭)",
+"Ensayo": "리허설"
 });

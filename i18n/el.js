@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} χωρίς μήκος",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Σε ποιο πλήκτρο ακούγεται το τραγούδι; Εδώ βλέπετε ποιο capo σας επιτρέπει να το παίξετε με εύκολα σχήματα.",
 "¿Seguro? Pulsa otra vez para borrar.": "Σίγουρος; Πατήστε ξανά για διαγραφή.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Η κοινοποίηση συνδέσμου κάνει το ίδιο με σύνδεσμο: όποιος τον ανοίξει θα έχει το ίδιο."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Η κοινοποίηση συνδέσμου κάνει το ίδιο με σύνδεσμο: όποιος τον ανοίξει θα έχει το ίδιο.",
+"Grabar el ensayo (micrófono y clic)": "Ηχογράφηση πρόβας (μικρόφωνο και κλικ)",
+"Ensayo": "Πρόβα"
 });

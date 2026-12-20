@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} uzunluksuz",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Şarkı hangi tonda geliyor? Burada hangi capo'nun kolay şekillerle oynamanıza izin verdiğini göreceksiniz.",
 "¿Seguro? Pulsa otra vez para borrar.": "Elbette? Silmek için tekrar basın.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bağlantıyı paylaş aynı şeyi bir bağlantıyla yapar: açan aynısını alır."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bağlantıyı paylaş aynı şeyi bir bağlantıyla yapar: açan aynısını alır.",
+"Grabar el ensayo (micrófono y clic)": "Provayı kaydet (mikrofon ve klik)",
+"Ensayo": "Prova"
 });

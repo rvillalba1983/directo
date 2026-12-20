@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} utan längd",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Vilken tonart låter låten i? Här ser du vilken capo som låter dig spela den med lätta former.",
 "¿Seguro? Pulsa otra vez para borrar.": "Säker? Tryck igen för att radera.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Dela länk gör samma sak med en länk: den som öppnar den får samma sak."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Dela länk gör samma sak med en länk: den som öppnar den får samma sak.",
+"Grabar el ensayo (micrófono y clic)": "Spela in repetitionen (mikrofon och klick)",
+"Ensayo": "Repetition"
 });

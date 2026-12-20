@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} không dài",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Bài hát phát ra ở phím nào? Ở đây bạn sẽ thấy capo nào cho phép bạn chơi nó với những hình dạng dễ dàng.",
 "¿Seguro? Pulsa otra vez para borrar.": "Chắc chắn? Nhấn lại để xóa.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Chia sẻ liên kết làm điều tương tự bằng một liên kết: ai mở ra cũng sẽ có y hệt."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Chia sẻ liên kết làm điều tương tự bằng một liên kết: ai mở ra cũng sẽ có y hệt.",
+"Grabar el ensayo (micrófono y clic)": "Ghi âm buổi tập (micro và tiếng click)",
+"Ensayo": "Buổi tập"
 });

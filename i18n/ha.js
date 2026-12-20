@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} ba tare da tsayi ba",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Wane maɓalli ne waƙar ke sauti a ciki? Anan kun ga wane capo zai ba ku damar kunna shi tare da siffofi masu sauƙi.",
 "¿Seguro? Pulsa otra vez para borrar.": "Tabbas? Latsa sake don sharewa.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Raba hanyar haɗi yana yin haka da hanyar haɗi: duk wanda ya buɗe zai sami iri ɗaya."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Raba hanyar haɗi yana yin haka da hanyar haɗi: duk wanda ya buɗe zai sami iri ɗaya.",
+"Grabar el ensayo (micrófono y clic)": "Nadi atisayen (makirufo da danna)",
+"Ensayo": "Atisaye"
 });
