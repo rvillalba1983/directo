@@ -262,6 +262,7 @@
         gr.datos = { app: 'directo', concierto: st.nombre || null, canciones: st.ids.map(id => (D.canciones.get(id) || {}).titulo).filter(Boolean).slice(0, 40) };
         gr.rec = await G.grabar({ ctx, fuente: M.salida, flujo, maxSeg: G.MAX_SEG || 600,
           alLimite: () => { pararEnsayo(); if (G.aviso) G.aviso(trG('Máximo 10 minutos por grabación')); } });
+        if (G.consejoAuriculares) G.consejoAuriculares();
         gr.reloj = setInterval(pintarGrabar, 250);
       } catch (e) { M.aviso((e && e.message) || String(e), 5000); gr.rec = null; }
       gr.ocupado = false;
