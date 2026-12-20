@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "အရှည်မပါဘဲ {0}",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "သီချင်းက ဘယ်သော့ကို အသံထွက်တာလဲ။ ဤနေရာတွင် မည်သည့် capo က ၎င်းကို လွယ်ကူသောပုံစံများဖြင့် ကစားနိုင်သည်ကို သင်တွေ့နိုင်သည်။",
 "¿Seguro? Pulsa otra vez para borrar.": "သေချာလား? ဖျက်ရန် ထပ်မံနှိပ်ပါ။",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "လင့်ခ် မျှဝေရန်သည် အလားတူကို လင့်ခ်ဖြင့် လုပ်ပေးသည်၊ ဖွင့်သူလည်း အတူတူ ရရှိမည်။"
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "လင့်ခ် မျှဝေရန်သည် အလားတူကို လင့်ခ်ဖြင့် လုပ်ပေးသည်၊ ဖွင့်သူလည်း အတူတူ ရရှိမည်။",
+"Grabar el ensayo (micrófono y clic)": "လေ့ကျင့်မှုကို အသံဖမ်းရန် (မိုက်ခရိုဖုန်းနှင့် ကလစ်)",
+"Ensayo": "လေ့ကျင့်မှု"
 });

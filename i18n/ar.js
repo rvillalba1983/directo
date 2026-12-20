@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} بدون طول",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "ما هو المفتاح الذي تبدو فيه الأغنية؟ هنا ترى أي كابو يتيح لك اللعب بأشكال سهلة.",
 "¿Seguro? Pulsa otra vez para borrar.": "بالتأكيد؟ اضغط مرة أخرى للحذف.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "مشاركة الرابط تفعل الشيء نفسه برابط: من يفتحه يحصل على الشيء نفسه."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "مشاركة الرابط تفعل الشيء نفسه برابط: من يفتحه يحصل على الشيء نفسه.",
+"Grabar el ensayo (micrófono y clic)": "سجّل البروفة (الميكروفون والنقرة)",
+"Ensayo": "بروفة"
 });

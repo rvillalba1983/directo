@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} tanpa panjang",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Apakah kunci bunyi lagu itu? Di sini anda melihat capo yang membolehkan anda memainkannya dengan bentuk yang mudah.",
 "¿Seguro? Pulsa otra vez para borrar.": "pasti? Tekan sekali lagi untuk memadam.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Kongsi pautan melakukan perkara yang sama dengan pautan: sesiapa yang membukanya akan dapat yang sama."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Kongsi pautan melakukan perkara yang sama dengan pautan: sesiapa yang membukanya akan dapat yang sama.",
+"Grabar el ensayo (micrófono y clic)": "Rakam latihan (mikrofon dan klik)",
+"Ensayo": "Latihan"
 });

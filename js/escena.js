@@ -118,6 +118,7 @@
         <button type="button" class="e-b ant" aria-label="Canción anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
         <button type="button" class="e-b cuenta" title="Cuenta de entrada"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg><span>Cuenta</span></button>
         <button type="button" class="e-b clic" aria-pressed="false" title="Clic durante la canción"><span>Clic</span></button>
+        <button type="button" class="e-b grabar" aria-pressed="false" title="Grabar el ensayo (micrófono y clic)" hidden><i class="punto" aria-hidden="true"></i><span class="grabar-txt">Grabar</span></button>
         <button type="button" class="e-b desplazar" aria-pressed="false" title="Desplazar la letra sola"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></button>
         <span class="e-vel" hidden><button type="button" class="e-b mini lento" aria-label="Más despacio">−</button><button type="button" class="e-b mini rapido" aria-label="Más deprisa">＋</button></span>
         <button type="button" class="e-b mini letra-menos" aria-label="Letra más pequeña">A−</button>
@@ -239,6 +240,43 @@
       pintarBotones();
     };
     $('.desplazar').onclick = () => desplazar(!st.despl);
+
+    // ---------- grabar el ensayo (Lito, 20-dic): micrófono + clic a Mis grabaciones ----------
+    const G = window.Grabacion;
+    const gr = { rec: null, reloj: 0, ocupado: false, nombre: '', datos: null };
+    const trG = t => (window.I18N ? I18N.t(t) : t);
+    function pintarGrabar() {
+      const b = $('.grabar');
+      b.setAttribute('aria-pressed', gr.rec ? 'true' : 'false');
+      $('.grabar-txt').textContent = gr.rec ? '■ ' + G.mmss(gr.rec.segundos()) + ' / ' + G.mmss(G.MAX_SEG || 600) : trG('Grabar');
+    }
+    async function grabarEnsayo() {
+      if (gr.ocupado) return;
+      if (gr.rec) { pararEnsayo(); return; }
+      gr.ocupado = true;
+      try {
+        const ctx = M.ctx();
+        const flujo = await G.microfono();
+        const c = cancion();
+        gr.nombre = trG('Ensayo') + ' · ' + (st.ids.length > 1 && st.nombre ? st.nombre : (c && c.titulo) || 'Directo');
+        gr.datos = { app: 'directo', concierto: st.nombre || null, canciones: st.ids.map(id => (D.canciones.get(id) || {}).titulo).filter(Boolean).slice(0, 40) };
+        gr.rec = await G.grabar({ ctx, fuente: M.salida, flujo, maxSeg: G.MAX_SEG || 600,
+          alLimite: () => { pararEnsayo(); if (G.aviso) G.aviso(trG('Máximo 10 minutos por grabación')); } });
+        gr.reloj = setInterval(pintarGrabar, 250);
+      } catch (e) { M.aviso((e && e.message) || String(e), 5000); gr.rec = null; }
+      gr.ocupado = false;
+      pintarGrabar();
+    }
+    async function pararEnsayo() {
+      const r = gr.rec; if (!r || gr.ocupado) return;
+      gr.ocupado = true; gr.rec = null; clearInterval(gr.reloj); pintarGrabar();
+      const ctx = M.ctx();
+      const toma = await r.parar((ctx.outputLatency || 0) + (ctx.baseLatency || 0));
+      gr.ocupado = false;
+      G.panel(toma, { nombre: gr.nombre, datos: gr.datos, fuenteNombre: 'Clic', clave: M.APP.prefijo || 'musica-directo',
+        texto: 'Directo · ' + location.origin + location.pathname });
+    }
+    if (G && G.grabar && G.panel) { $('.grabar').hidden = false; $('.grabar').onclick = grabarEnsayo; }
     $('.lento').onclick = () => { st.vel = Math.max(0.3, st.vel / 1.2); };
     $('.rapido').onclick = () => { st.vel = Math.min(4, st.vel * 1.2); };
     $('.letra-menos').onclick = () => { AJ.letra = Math.max(0.6, +(AJ.letra / 1.12).toFixed(2)); guardarAj(); el.style.setProperty('--letra', AJ.letra); };
@@ -266,6 +304,7 @@
       if (el.hidden) return;
       Clic.parar(); desplazar(false);
       clearInterval(st.reloj);
+      if (gr.rec) pararEnsayo();
       el.hidden = true;
       document.documentElement.classList.remove('en-escena');
       M.despierto(false);

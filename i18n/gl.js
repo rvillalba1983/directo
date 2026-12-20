@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} sen lonxitude",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "En que tonalidade soa a canción? Aquí ves que capo che permite xogar con formas sinxelas.",
 "¿Seguro? Pulsa otra vez para borrar.": "Seguro? Preme de novo para eliminar.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Compartir ligazón fai o mesmo cunha ligazón: quen a abra terá o mesmo."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Compartir ligazón fai o mesmo cunha ligazón: quen a abra terá o mesmo.",
+"Grabar el ensayo (micrófono y clic)": "Gravar o ensaio (micrófono e clic)",
+"Ensayo": "Ensaio"
 });

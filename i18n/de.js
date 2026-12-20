@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} ohne Länge",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "In welcher Tonart erklingt das Lied? Hier sehen Sie, mit welchem ​​Kapodaster Sie es mit einfachen Formen spielen können.",
 "¿Seguro? Pulsa otra vez para borrar.": "Sicher? Zum Löschen erneut drücken.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Link teilen macht dasselbe per Link: Wer ihn öffnet, hat genau dasselbe."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Link teilen macht dasselbe per Link: Wer ihn öffnet, hat genau dasselbe.",
+"Grabar el ensayo (micrófono y clic)": "Probe aufnehmen (Mikrofon und Klick)",
+"Ensayo": "Probe"
 });

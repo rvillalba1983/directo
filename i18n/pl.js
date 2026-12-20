@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} bez długości",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "W jakiej tonacji brzmi piosenka? Tutaj zobaczysz, który capo pozwala na grę łatwymi kształtami.",
 "¿Seguro? Pulsa otra vez para borrar.": "Jasne? Naciśnij ponownie, aby usunąć.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Udostępnij link robi to samo za pomocą linku: kto go otworzy, będzie miał to samo."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Udostępnij link robi to samo za pomocą linku: kto go otworzy, będzie miał to samo.",
+"Grabar el ensayo (micrófono y clic)": "Nagraj próbę (mikrofon i klik)",
+"Ensayo": "Próba"
 });

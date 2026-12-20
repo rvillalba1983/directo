@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} بدون طول",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "آهنگ با چه کلیدی به صدا در می آید؟ در اینجا می بینید که کدام کاپو به شما امکان می دهد آن را با اشکال آسان بازی کنید.",
 "¿Seguro? Pulsa otra vez para borrar.": "مطمئنی؟ برای حذف دوباره فشار دهید.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "اشتراک‌گذاری پیوند همین کار را با یک پیوند می‌کند: هر کس بازش کند همان را خواهد داشت."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "اشتراک‌گذاری پیوند همین کار را با یک پیوند می‌کند: هر کس بازش کند همان را خواهد داشت.",
+"Grabar el ensayo (micrófono y clic)": "ضبط تمرین (میکروفون و کلیک)",
+"Ensayo": "تمرین"
 });

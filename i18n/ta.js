@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} நீளம் இல்லாமல்",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "பாடல் எந்த விசையில் ஒலிக்கிறது? எளிதான வடிவங்களுடன் விளையாடுவதற்கு எந்த கேபோ உங்களை அனுமதிக்கிறது என்பதை இங்கே பார்க்கலாம்.",
 "¿Seguro? Pulsa otra vez para borrar.": "நிச்சயமாக? நீக்க மீண்டும் அழுத்தவும்.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "இணைப்பைப் பகிர் அதையே இணைப்பின் மூலம் செய்கிறது: திறப்பவருக்கு அதுவே கிடைக்கும்."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "இணைப்பைப் பகிர் அதையே இணைப்பின் மூலம் செய்கிறது: திறப்பவருக்கு அதுவே கிடைக்கும்.",
+"Grabar el ensayo (micrófono y clic)": "ஒத்திகையைப் பதிவுசெய் (மைக்ரோஃபோன் மற்றும் கிளிக்)",
+"Ensayo": "ஒத்திகை"
 });

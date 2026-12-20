@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} ilman pituutta",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Millä sävelsävyllä kappale soi? Täältä näet, minkä capon avulla voit pelata sitä helpoilla muodoilla.",
 "¿Seguro? Pulsa otra vez para borrar.": "Varma? Poista painamalla uudelleen.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Jaa linkki tekee saman linkillä: avaaja saa täsmälleen saman."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Jaa linkki tekee saman linkillä: avaaja saa täsmälleen saman.",
+"Grabar el ensayo (micrófono y clic)": "Tallenna harjoitus (mikrofoni ja klikki)",
+"Ensayo": "Harjoitus"
 });

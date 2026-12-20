@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} tanpa dawa",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Apa kunci swarane tembang kasebut? Ing kene sampeyan bisa ndeleng capo sing ngidini sampeyan muter kanthi bentuk sing gampang.",
 "¿Seguro? Pulsa otra vez para borrar.": "Mesthi? Pencet maneh kanggo mbusak.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagekna pranala nindakake sing padha nganggo pranala: sapa wae sing mbukak bakal entuk sing padha."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagekna pranala nindakake sing padha nganggo pranala: sapa wae sing mbukak bakal entuk sing padha.",
+"Grabar el ensayo (micrófono y clic)": "Rekam gladhen (mikropon lan klik)",
+"Ensayo": "Gladhen"
 });

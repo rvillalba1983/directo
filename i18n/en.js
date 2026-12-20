@@ -161,5 +161,7 @@ I18N.add({
 "{0} sin duración": "{0} without length",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "What key does the song sound in? Here you see which capo lets you play it with easy shapes.",
 "¿Seguro? Pulsa otra vez para borrar.": "Sure? Press again to delete.",
-"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Share link does the same with a link: whoever opens it gets the same."
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Share link does the same with a link: whoever opens it gets the same.",
+"Grabar el ensayo (micrófono y clic)": "Record the rehearsal (microphone and click)",
+"Ensayo": "Rehearsal"
 });
