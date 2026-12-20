@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Σίγουρος; Πατήστε ξανά για διαγραφή.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Η κοινοποίηση συνδέσμου κάνει το ίδιο με σύνδεσμο: όποιος τον ανοίξει θα έχει το ίδιο.",
 "Grabar el ensayo (micrófono y clic)": "Ηχογράφηση πρόβας (μικρόφωνο και κλικ)",
-"Ensayo": "Πρόβα"
+"Ensayo": "Πρόβα",
+"¿Por qué suena así?": "Γιατί ακούγεται έτσι;"
 });

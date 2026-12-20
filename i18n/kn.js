@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "ಖಂಡಿತಾ? ಅಳಿಸಲು ಮತ್ತೊಮ್ಮೆ ಒತ್ತಿರಿ.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳಿ ಅದೇ ಕೆಲಸವನ್ನು ಲಿಂಕ್ ಮೂಲಕ ಮಾಡುತ್ತದೆ: ತೆರೆಯುವವರಿಗೆ ಅದೇ ಸಿಗುತ್ತದೆ.",
 "Grabar el ensayo (micrófono y clic)": "ಅಭ್ಯಾಸ ರೆಕಾರ್ಡ್ ಮಾಡಿ (ಮೈಕ್ರೋಫೋನ್ ಮತ್ತು ಕ್ಲಿಕ್)",
-"Ensayo": "ಅಭ್ಯಾಸ"
+"Ensayo": "ಅಭ್ಯಾಸ",
+"¿Por qué suena así?": "ಇದು ಹೀಗೆ ಏಕೆ ಕೇಳಿಸುತ್ತದೆ?"
 });

@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Uqinisekile? Cindezela futhi ukuze ususe.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Yabelana ngesixhumanisi kwenza into efanayo ngesixhumanisi: noma ubani osivulayo uzothola okufanayo.",
 "Grabar el ensayo (micrófono y clic)": "Qopha ukuzilolonga (imakrofoni nokuchofoza)",
-"Ensayo": "Ukuzilolonga"
+"Ensayo": "Ukuzilolonga",
+"¿Por qué suena así?": "Kungani isondeka kanje?"
 });

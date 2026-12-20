@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Əlbəttə? Silmək üçün yenidən basın.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Linki paylaş eyni şeyi linklə edir: onu açan eynisini alır.",
 "Grabar el ensayo (micrófono y clic)": "Məşqi yaz (mikrofon və klik)",
-"Ensayo": "Məşq"
+"Ensayo": "Məşq",
+"¿Por qué suena así?": "Niyə belə səslənir?"
 });

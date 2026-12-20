@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "بالتأكيد؟ اضغط مرة أخرى للحذف.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "مشاركة الرابط تفعل الشيء نفسه برابط: من يفتحه يحصل على الشيء نفسه.",
 "Grabar el ensayo (micrófono y clic)": "سجّل البروفة (الميكروفون والنقرة)",
-"Ensayo": "بروفة"
+"Ensayo": "بروفة",
+"¿Por qué suena así?": "لماذا يبدو هكذا؟"
 });

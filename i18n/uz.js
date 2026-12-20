@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Albatta? Oʻchirish uchun yana bosing.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Havolani ulashish xuddi shu ishni havola orqali qiladi: uni ochgan kishi xuddi shuni oladi.",
 "Grabar el ensayo (micrófono y clic)": "Mashqni yozib olish (mikrofon va klik)",
-"Ensayo": "Mashq"
+"Ensayo": "Mashq",
+"¿Por qué suena así?": "Nega bunday eshitiladi?"
 });

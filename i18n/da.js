@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Sikker? Tryk igen for at slette.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Del link gør det samme med et link: den, der åbner det, får det samme.",
 "Grabar el ensayo (micrófono y clic)": "Optag øvningen (mikrofon og klik)",
-"Ensayo": "Øvning"
+"Ensayo": "Øvning",
+"¿Por qué suena así?": "Hvorfor lyder det sådan?"
 });

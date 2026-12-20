@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Daju? Tẹ lẹẹkansi lati parẹ.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Pín ìjápọ̀ ń ṣe ohun kan náà pẹ̀lú ìjápọ̀: ẹni tó bá ṣí i yóò ní ohun kan náà.",
 "Grabar el ensayo (micrófono y clic)": "Gba ìdánrawò sílẹ̀ (gbohùngbohùn àti títẹ̀)",
-"Ensayo": "Ìdánrawò"
+"Ensayo": "Ìdánrawò",
+"¿Por qué suena así?": "Kí ló jẹ́ kó dún báyìí?"
 });

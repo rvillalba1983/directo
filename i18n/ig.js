@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "O doro anya? Pịa ọzọ ka ihichapụ.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Kesaa njikọ na-eme otu ihe ahụ site na njikọ: onye mepere ya ga-enweta otu ihe ahụ.",
 "Grabar el ensayo (micrófono y clic)": "Dekọọ mmega ahụ (igwe okwu na click)",
-"Ensayo": "Mmega"
+"Ensayo": "Mmega",
+"¿Por qué suena así?": "Gịnị mere o ji dị otu a?"
 });

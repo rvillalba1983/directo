@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "مطمئنی؟ برای حذف دوباره فشار دهید.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "اشتراک‌گذاری پیوند همین کار را با یک پیوند می‌کند: هر کس بازش کند همان را خواهد داشت.",
 "Grabar el ensayo (micrófono y clic)": "ضبط تمرین (میکروفون و کلیک)",
-"Ensayo": "تمرین"
+"Ensayo": "تمرین",
+"¿Por qué suena así?": "چرا این‌طور شنیده می‌شود؟"
 });

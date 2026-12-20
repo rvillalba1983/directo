@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "ఖచ్చితంగా? తొలగించడానికి మళ్లీ నొక్కండి.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "లింక్ షేర్ చేయండి అదే పనిని లింక్‌తో చేస్తుంది: తెరిచిన వారికి అదే వస్తుంది.",
 "Grabar el ensayo (micrófono y clic)": "రిహార్సల్ రికార్డ్ చేయండి (మైక్రోఫోన్ మరియు క్లిక్)",
-"Ensayo": "రిహార్సల్"
+"Ensayo": "రిహార్సల్",
+"¿Por qué suena así?": "ఇది ఇలా ఎందుకు వినిపిస్తుంది?"
 });

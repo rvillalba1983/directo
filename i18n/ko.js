@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "확신하는? 삭제하려면 다시 누르세요.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "링크 공유는 같은 일을 링크로 합니다. 여는 사람도 똑같이 받아요.",
 "Grabar el ensayo (micrófono y clic)": "리허설 녹음 (마이크와 클릭)",
-"Ensayo": "리허설"
+"Ensayo": "리허설",
+"¿Por qué suena así?": "왜 이렇게 들릴까요?"
 });

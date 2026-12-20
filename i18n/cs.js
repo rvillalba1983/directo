@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Jistě? Dalším stisknutím smažete.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Sdílet odkaz udělá totéž pomocí odkazu: kdo ho otevře, bude to mít stejně.",
 "Grabar el ensayo (micrófono y clic)": "Nahrát zkoušku (mikrofon a klik)",
-"Ensayo": "Zkouška"
+"Ensayo": "Zkouška",
+"¿Por qué suena así?": "Proč to tak zní?"
 });

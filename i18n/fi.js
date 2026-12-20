@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Varma? Poista painamalla uudelleen.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Jaa linkki tekee saman linkillä: avaaja saa täsmälleen saman.",
 "Grabar el ensayo (micrófono y clic)": "Tallenna harjoitus (mikrofoni ja klikki)",
-"Ensayo": "Harjoitus"
+"Ensayo": "Harjoitus",
+"¿Por qué suena así?": "Miksi se kuulostaa tältä?"
 });

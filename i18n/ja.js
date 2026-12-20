@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "もちろん？もう一度押すと削除されます。",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "「リンクを共有」は同じことをリンクで行います。開いた人も同じになります。",
 "Grabar el ensayo (micrófono y clic)": "リハーサルを録音（マイクとクリック）",
-"Ensayo": "リハーサル"
+"Ensayo": "リハーサル",
+"¿Por qué suena así?": "なぜこう聞こえるの？"
 });

@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Sigur? Apăsați din nou pentru a șterge.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Distribuie linkul face același lucru printr-un link: cine îl deschide va avea la fel.",
 "Grabar el ensayo (micrófono y clic)": "Înregistrează repetiția (microfon și clic)",
-"Ensayo": "Repetiție"
+"Ensayo": "Repetiție",
+"¿Por qué suena así?": "De ce sună așa?"
 });

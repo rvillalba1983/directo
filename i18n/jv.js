@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Mesthi? Pencet maneh kanggo mbusak.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagekna pranala nindakake sing padha nganggo pranala: sapa wae sing mbukak bakal entuk sing padha.",
 "Grabar el ensayo (micrófono y clic)": "Rekam gladhen (mikropon lan klik)",
-"Ensayo": "Gladhen"
+"Ensayo": "Gladhen",
+"¿Por qué suena así?": "Kok swarane ngene?"
 });

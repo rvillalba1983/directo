@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "သေချာလား? ဖျက်ရန် ထပ်မံနှိပ်ပါ။",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "လင့်ခ် မျှဝေရန်သည် အလားတူကို လင့်ခ်ဖြင့် လုပ်ပေးသည်၊ ဖွင့်သူလည်း အတူတူ ရရှိမည်။",
 "Grabar el ensayo (micrófono y clic)": "လေ့ကျင့်မှုကို အသံဖမ်းရန် (မိုက်ခရိုဖုန်းနှင့် ကလစ်)",
-"Ensayo": "လေ့ကျင့်မှု"
+"Ensayo": "လေ့ကျင့်မှု",
+"¿Por qué suena así?": "ဘာကြောင့် ဒီလိုကြားရတာလဲ။"
 });

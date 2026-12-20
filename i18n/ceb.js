@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Sigurado? Pindota pag-usab aron mapapas.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Ang Ipaambit ang link mohimo sa pareho gamit ang link: bisan kinsa nga moabli makakuha sa pareho.",
 "Grabar el ensayo (micrófono y clic)": "I-rekord ang ensayo (mikropono ug click)",
-"Ensayo": "Ensayo"
+"Ensayo": "Ensayo",
+"¿Por qué suena así?": "Nganong ingon niini ang tunog?"
 });

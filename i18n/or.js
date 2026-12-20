@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "ନିଶ୍ଚିତ କି? ବିଲୋପ କରିବାକୁ ପୁନର୍ବାର ଦବାନ୍ତୁ |",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ଲିଙ୍କ ସେୟାର କରନ୍ତୁ ସେଇ କାମ ଲିଙ୍କ ଦ୍ୱାରା କରେ: ଯିଏ ଖୋଲିବ ସେ ସେଇଆ ପାଇବ।",
 "Grabar el ensayo (micrófono y clic)": "ରିହର୍ସାଲ ରେକର୍ଡ କରନ୍ତୁ (ମାଇକ୍ରୋଫୋନ ଓ କ୍ଲିକ୍)",
-"Ensayo": "ରିହର୍ସାଲ"
+"Ensayo": "ରିହର୍ସାଲ",
+"¿Por qué suena así?": "ଏହା ଏପରି କାହିଁକି ଶୁଭେ?"
 });

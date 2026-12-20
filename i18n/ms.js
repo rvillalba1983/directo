@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "pasti? Tekan sekali lagi untuk memadam.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Kongsi pautan melakukan perkara yang sama dengan pautan: sesiapa yang membukanya akan dapat yang sama.",
 "Grabar el ensayo (micrófono y clic)": "Rakam latihan (mikrofon dan klik)",
-"Ensayo": "Latihan"
+"Ensayo": "Latihan",
+"¿Por qué suena así?": "Kenapa bunyinya begini?"
 });

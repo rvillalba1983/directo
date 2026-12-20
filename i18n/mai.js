@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "निश्चित? मेटाबय लेल फेर दबाउ।",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "लिंक साझा करू यैह काज लिंक सँ करैत अछि: जे खोलत ओकरा सैह भेटत।",
 "Grabar el ensayo (micrófono y clic)": "रिहर्सल रिकॉर्ड करू (माइक्रोफोन आ क्लिक)",
-"Ensayo": "रिहर्सल"
+"Ensayo": "रिहर्सल",
+"¿Por qué suena así?": "ई एहन किएक सुनाइ दैत अछि?"
 });
