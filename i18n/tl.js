@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Ganoon din ang ginagawa ng Ibahagi ang link gamit ang link: kung sino ang magbukas ay makakakuha ng pareho.",
 "Grabar el ensayo (micrófono y clic)": "I-record ang ensayo (mikropono at click)",
 "Ensayo": "Ensayo",
-"¿Por qué suena así?": "Bakit ganito ang tunog?"
+"¿Por qué suena así?": "Bakit ganito ang tunog?",
+"Vincular audio de Practica": "I-link ang audio mula sa Practica",
+"Abrir en Practica": "Buksan sa Practica",
+"Quitar el audio": "Alisin ang audio",
+"Elige el audio de esta canción": "Piliin ang audio ng kantang ito",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Wala pang kanta sa Practica: buksan muna ang mga ito doon.",
+"Audio vinculado": "Na-link ang audio",
+"Cambiar audio": "Palitan ang audio"
 });

@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Raba hanyar haɗi yana yin haka da hanyar haɗi: duk wanda ya buɗe zai sami iri ɗaya.",
 "Grabar el ensayo (micrófono y clic)": "Nadi atisayen (makirufo da danna)",
 "Ensayo": "Atisaye",
-"¿Por qué suena así?": "Me ya sa yake kama haka?"
+"¿Por qué suena así?": "Me ya sa yake kama haka?",
+"Vincular audio de Practica": "Haɗa sauti daga Practica",
+"Abrir en Practica": "Buɗe a Practica",
+"Quitar el audio": "Cire sautin",
+"Elige el audio de esta canción": "Zaɓi sautin wannan waƙar",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Babu waƙoƙi a Practica tukuna: fara buɗe su a can.",
+"Audio vinculado": "An haɗa sauti",
+"Cambiar audio": "Canja sauti"
 });

@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "لنڪ شيئر ڪريو ساڳيو ڪم لنڪ سان ڪري ٿو: جيڪو کوليندو ان کي ساڳيو ملندو.",
 "Grabar el ensayo (micrófono y clic)": "مشق رڪارڊ ڪريو (مائڪروفون ۽ ڪلڪ)",
 "Ensayo": "مشق",
-"¿Por qué suena así?": "هي اهڙو ڇو ٿو ٻُڌجي؟"
+"¿Por qué suena así?": "هي اهڙو ڇو ٿو ٻُڌجي؟",
+"Vincular audio de Practica": "Practica مان آڊيو ڳنڍيو",
+"Abrir en Practica": "Practica ۾ کوليو",
+"Quitar el audio": "آڊيو هٽايو",
+"Elige el audio de esta canción": "هن گيت جو آڊيو چونڊيو",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica ۾ اڃا ڪي گيت ناهن: پهرين اتي کوليو.",
+"Audio vinculado": "آڊيو ڳنڍجي ويو",
+"Cambiar audio": "آڊيو بدلايو"
 });

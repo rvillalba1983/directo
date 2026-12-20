@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "«Поділитися посиланням» робить те саме через посилання: у того, хто відкриє, буде те саме.",
 "Grabar el ensayo (micrófono y clic)": "Записати репетицію (мікрофон і клік)",
 "Ensayo": "Репетиція",
-"¿Por qué suena así?": "Чому це так звучить?"
+"¿Por qué suena así?": "Чому це так звучить?",
+"Vincular audio de Practica": "Прив’язати аудіо з Practica",
+"Abrir en Practica": "Відкрити в Practica",
+"Quitar el audio": "Прибрати аудіо",
+"Elige el audio de esta canción": "Виберіть аудіо для цієї пісні",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "У Practica ще немає пісень: спершу відкрийте їх там.",
+"Audio vinculado": "Аудіо прив’язано",
+"Cambiar audio": "Змінити аудіо"
 });

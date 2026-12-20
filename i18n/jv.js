@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagekna pranala nindakake sing padha nganggo pranala: sapa wae sing mbukak bakal entuk sing padha.",
 "Grabar el ensayo (micrófono y clic)": "Rekam gladhen (mikropon lan klik)",
 "Ensayo": "Gladhen",
-"¿Por qué suena así?": "Kok swarane ngene?"
+"¿Por qué suena así?": "Kok swarane ngene?",
+"Vincular audio de Practica": "Tautake audio saka Practica",
+"Abrir en Practica": "Bukak ing Practica",
+"Quitar el audio": "Busak audio",
+"Elige el audio de esta canción": "Pilih audio kanggo lagu iki",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Durung ana lagu ing Practica: bukak dhisik ing kana.",
+"Audio vinculado": "Audio wis ditautake",
+"Cambiar audio": "Ganti audio"
 });

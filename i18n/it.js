@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Condividi link fa lo stesso con un link: chi lo apre avrà lo stesso.",
 "Grabar el ensayo (micrófono y clic)": "Registra la prova (microfono e clic)",
 "Ensayo": "Prova",
-"¿Por qué suena así?": "Perché suona così?"
+"¿Por qué suena así?": "Perché suona così?",
+"Vincular audio de Practica": "Collega l’audio di Practica",
+"Abrir en Practica": "Apri in Practica",
+"Quitar el audio": "Rimuovi l’audio",
+"Elige el audio de esta canción": "Scegli l’audio di questo brano",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Non ci sono ancora brani in Practica: aprili prima lì.",
+"Audio vinculado": "Audio collegato",
+"Cambiar audio": "Cambia audio"
 });

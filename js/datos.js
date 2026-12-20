@@ -70,7 +70,14 @@ window.Directo = (function () {
 
   // ---------- copia de seguridad / compartir ----------
   // Lo que viaja en un archivo o en un enlace: un concierto con sus canciones, una canción o todo
+  // el audio vinculado de Practica es de este aparato: no viaja en archivos ni enlaces
+  const sinAudio = c => { const o = Object.assign({}, c); delete o.practica; delete o.practicaNombre; return o; };
   D.paquete = function (concierto, cancion) {
+    const d = D.paquete1(concierto, cancion);
+    d.canciones = (d.canciones || []).map(sinAudio);
+    return d;
+  };
+  D.paquete1 = function (concierto, cancion) {
     const datos = { app: 'directo', version: 1, fecha: new Date().toISOString() };
     if (cancion) { datos.canciones = [cancion]; return datos; }
     if (concierto) {
@@ -150,6 +157,30 @@ window.Directo = (function () {
       try { await navigator.share({ files: [f], title: nombre }); return; } catch (e) { if (e && e.name === 'AbortError') return; }
     }
     M.descargar(blob, nombre);
+  };
+
+  // ---------- audio de Practica (20-dic): la lista de canciones que Practica guarda en este aparato ----------
+  // Se lee su IndexedDB sin crearla (si Practica nunca se abrió, no hay nada) y solo los datos ligeros, no el audio.
+  D.practicaDisponible = !!(window.indexedDB && indexedDB.databases);
+  D.audiosPractica = async function () {
+    try {
+      if (!D.practicaDisponible) return [];
+      const dbs = await indexedDB.databases();
+      if (!dbs.some(d => d.name === 'musica-practica')) return [];
+      const db = await new Promise((ok, mal) => {
+        const r = indexedDB.open('musica-practica');
+        r.onupgradeneeded = () => { try { r.transaction.abort(); } catch (e) {} };
+        r.onsuccess = () => ok(r.result); r.onerror = () => mal(r.error); r.onblocked = () => mal(new Error('bloqueada'));
+      });
+      if (!db.objectStoreNames.contains('canciones')) { db.close(); return []; }
+      const lista = await new Promise((ok, mal) => {
+        const out = [], cur = db.transaction('canciones', 'readonly').objectStore('canciones').openCursor();
+        cur.onsuccess = () => { const c = cur.result; if (!c) return ok(out); const v = c.value; out.push({ id: v.id, nombre: v.nombre, dur: v.dur, bpm: v.bpm, tonica: v.tonica, usada: v.usada || 0 }); c.continue(); };
+        cur.onerror = () => mal(cur.error);
+      });
+      db.close();
+      return lista.sort((a, b) => b.usada - a.usada);
+    } catch (e) { return []; }
   };
 
   // ---------- enlaces (20-dic): #d= con un concierto o una canción, empaquetado por Enlaces ----------

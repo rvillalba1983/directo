@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "လင့်ခ် မျှဝေရန်သည် အလားတူကို လင့်ခ်ဖြင့် လုပ်ပေးသည်၊ ဖွင့်သူလည်း အတူတူ ရရှိမည်။",
 "Grabar el ensayo (micrófono y clic)": "လေ့ကျင့်မှုကို အသံဖမ်းရန် (မိုက်ခရိုဖုန်းနှင့် ကလစ်)",
 "Ensayo": "လေ့ကျင့်မှု",
-"¿Por qué suena así?": "ဘာကြောင့် ဒီလိုကြားရတာလဲ။"
+"¿Por qué suena así?": "ဘာကြောင့် ဒီလိုကြားရတာလဲ။",
+"Vincular audio de Practica": "Practica မှ အသံချိတ်ဆက်ပါ",
+"Abrir en Practica": "Practica တွင် ဖွင့်ပါ",
+"Quitar el audio": "အသံကို ဖယ်ရှားပါ",
+"Elige el audio de esta canción": "ဤသီချင်း၏ အသံကို ရွေးပါ",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica တွင် သီချင်း မရှိသေးပါ၊ ဦးစွာ ထိုနေရာတွင် ဖွင့်ပါ။",
+"Audio vinculado": "အသံ ချိတ်ဆက်ပြီးပါပြီ",
+"Cambiar audio": "အသံ ပြောင်းပါ"
 });

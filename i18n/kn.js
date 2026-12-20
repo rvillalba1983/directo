@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ಲಿಂಕ್ ಹಂಚಿಕೊಳ್ಳಿ ಅದೇ ಕೆಲಸವನ್ನು ಲಿಂಕ್ ಮೂಲಕ ಮಾಡುತ್ತದೆ: ತೆರೆಯುವವರಿಗೆ ಅದೇ ಸಿಗುತ್ತದೆ.",
 "Grabar el ensayo (micrófono y clic)": "ಅಭ್ಯಾಸ ರೆಕಾರ್ಡ್ ಮಾಡಿ (ಮೈಕ್ರೋಫೋನ್ ಮತ್ತು ಕ್ಲಿಕ್)",
 "Ensayo": "ಅಭ್ಯಾಸ",
-"¿Por qué suena así?": "ಇದು ಹೀಗೆ ಏಕೆ ಕೇಳಿಸುತ್ತದೆ?"
+"¿Por qué suena así?": "ಇದು ಹೀಗೆ ಏಕೆ ಕೇಳಿಸುತ್ತದೆ?",
+"Vincular audio de Practica": "Practica ನಿಂದ ಆಡಿಯೋ ಜೋಡಿಸಿ",
+"Abrir en Practica": "Practica ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+"Quitar el audio": "ಆಡಿಯೋ ತೆಗೆದುಹಾಕಿ",
+"Elige el audio de esta canción": "ಈ ಹಾಡಿನ ಆಡಿಯೋ ಆಯ್ಕೆಮಾಡಿ",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica ನಲ್ಲಿ ಇನ್ನೂ ಹಾಡುಗಳಿಲ್ಲ: ಮೊದಲು ಅಲ್ಲಿ ತೆರೆಯಿರಿ.",
+"Audio vinculado": "ಆಡಿಯೋ ಜೋಡಿಸಲಾಗಿದೆ",
+"Cambiar audio": "ಆಡಿಯೋ ಬದಲಿಸಿ"
 });

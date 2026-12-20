@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Del lenke gjør det samme med en lenke: den som åpner den, får det samme.",
 "Grabar el ensayo (micrófono y clic)": "Ta opp øvingen (mikrofon og klikk)",
 "Ensayo": "Øving",
-"¿Por qué suena así?": "Hvorfor høres det slik ut?"
+"¿Por qué suena así?": "Hvorfor høres det slik ut?",
+"Vincular audio de Practica": "Koble lyd fra Practica",
+"Abrir en Practica": "Åpne i Practica",
+"Quitar el audio": "Fjern lyden",
+"Elige el audio de esta canción": "Velg lyden til denne sangen",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Det er ingen sanger i Practica ennå: åpne dem der først.",
+"Audio vinculado": "Lyd koblet",
+"Cambiar audio": "Bytt lyd"
 });

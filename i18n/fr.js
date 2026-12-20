@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Partager le lien fait la même chose avec un lien : qui l’ouvre aura la même chose.",
 "Grabar el ensayo (micrófono y clic)": "Enregistrer la répétition (micro et clic)",
 "Ensayo": "Répétition",
-"¿Por qué suena así?": "Pourquoi ça sonne comme ça ?"
+"¿Por qué suena así?": "Pourquoi ça sonne comme ça ?",
+"Vincular audio de Practica": "Lier l’audio de Practica",
+"Abrir en Practica": "Ouvrir dans Practica",
+"Quitar el audio": "Retirer l’audio",
+"Elige el audio de esta canción": "Choisissez l’audio de ce morceau",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Il n’y a pas encore de morceaux dans Practica : ouvrez-les d’abord là-bas.",
+"Audio vinculado": "Audio lié",
+"Cambiar audio": "Changer l’audio"
 });

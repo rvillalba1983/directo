@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Sdílet odkaz udělá totéž pomocí odkazu: kdo ho otevře, bude to mít stejně.",
 "Grabar el ensayo (micrófono y clic)": "Nahrát zkoušku (mikrofon a klik)",
 "Ensayo": "Zkouška",
-"¿Por qué suena así?": "Proč to tak zní?"
+"¿Por qué suena así?": "Proč to tak zní?",
+"Vincular audio de Practica": "Propojit zvuk z Practica",
+"Abrir en Practica": "Otevřít v Practica",
+"Quitar el audio": "Odebrat zvuk",
+"Elige el audio de esta canción": "Vyber zvuk pro tuto skladbu",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "V Practica zatím nejsou žádné skladby: nejdřív je tam otevři.",
+"Audio vinculado": "Zvuk propojen",
+"Cambiar audio": "Změnit zvuk"
 });

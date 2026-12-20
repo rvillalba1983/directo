@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "링크 공유는 같은 일을 링크로 합니다. 여는 사람도 똑같이 받아요.",
 "Grabar el ensayo (micrófono y clic)": "리허설 녹음 (마이크와 클릭)",
 "Ensayo": "리허설",
-"¿Por qué suena así?": "왜 이렇게 들릴까요?"
+"¿Por qué suena así?": "왜 이렇게 들릴까요?",
+"Vincular audio de Practica": "Practica 오디오 연결",
+"Abrir en Practica": "Practica에서 열기",
+"Quitar el audio": "오디오 제거",
+"Elige el audio de esta canción": "이 곡의 오디오를 고르세요",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica에 아직 곡이 없습니다. 먼저 그곳에서 여세요.",
+"Audio vinculado": "오디오가 연결되었습니다",
+"Cambiar audio": "오디오 변경"
 });

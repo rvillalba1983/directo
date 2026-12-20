@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "لینک شریک کړئ همدا کار د لینک په واسطه کوي: هر څوک یې پرانیزي همغه به ترلاسه کړي.",
 "Grabar el ensayo (micrófono y clic)": "تمرین ثبت کړئ (مایکروفون او کلیک)",
 "Ensayo": "تمرین",
-"¿Por qué suena así?": "دا ولې همداسې اوریدل کیږي؟"
+"¿Por qué suena así?": "دا ولې همداسې اوریدل کیږي؟",
+"Vincular audio de Practica": "له Practica څخه آډیو وصل کړئ",
+"Abrir en Practica": "په Practica کې پرانیزئ",
+"Quitar el audio": "آډیو لرې کړئ",
+"Elige el audio de esta canción": "د دې سندرې آډیو وټاکئ",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "په Practica کې لا سندرې نشته: لومړی یې هلته پرانیزئ.",
+"Audio vinculado": "آډیو وصل شو",
+"Cambiar audio": "آډیو بدل کړئ"
 });

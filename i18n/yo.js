@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Pín ìjápọ̀ ń ṣe ohun kan náà pẹ̀lú ìjápọ̀: ẹni tó bá ṣí i yóò ní ohun kan náà.",
 "Grabar el ensayo (micrófono y clic)": "Gba ìdánrawò sílẹ̀ (gbohùngbohùn àti títẹ̀)",
 "Ensayo": "Ìdánrawò",
-"¿Por qué suena así?": "Kí ló jẹ́ kó dún báyìí?"
+"¿Por qué suena así?": "Kí ló jẹ́ kó dún báyìí?",
+"Vincular audio de Practica": "So ohùn láti Practica",
+"Abrir en Practica": "Ṣí i ní Practica",
+"Quitar el audio": "Yọ ohùn kúrò",
+"Elige el audio de esta canción": "Yan ohùn fún orin yìí",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Kò tíì sí orin kankan ní Practica: kọ́kọ́ ṣí wọn níbẹ̀.",
+"Audio vinculado": "A ti so ohùn",
+"Cambiar audio": "Yí ohùn padà"
 });

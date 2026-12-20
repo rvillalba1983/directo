@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Kongsi pautan melakukan perkara yang sama dengan pautan: sesiapa yang membukanya akan dapat yang sama.",
 "Grabar el ensayo (micrófono y clic)": "Rakam latihan (mikrofon dan klik)",
 "Ensayo": "Latihan",
-"¿Por qué suena así?": "Kenapa bunyinya begini?"
+"¿Por qué suena así?": "Kenapa bunyinya begini?",
+"Vincular audio de Practica": "Pautkan audio dari Practica",
+"Abrir en Practica": "Buka dalam Practica",
+"Quitar el audio": "Alih keluar audio",
+"Elige el audio de esta canción": "Pilih audio untuk lagu ini",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Belum ada lagu dalam Practica: buka dahulu di sana.",
+"Audio vinculado": "Audio dipautkan",
+"Cambiar audio": "Tukar audio"
 });

@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Havolani ulashish xuddi shu ishni havola orqali qiladi: uni ochgan kishi xuddi shuni oladi.",
 "Grabar el ensayo (micrófono y clic)": "Mashqni yozib olish (mikrofon va klik)",
 "Ensayo": "Mashq",
-"¿Por qué suena así?": "Nega bunday eshitiladi?"
+"¿Por qué suena así?": "Nega bunday eshitiladi?",
+"Vincular audio de Practica": "Practica’dan audioni bog‘lash",
+"Abrir en Practica": "Practica’da ochish",
+"Quitar el audio": "Audioni olib tashlash",
+"Elige el audio de esta canción": "Bu qo‘shiq uchun audioni tanlang",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica’da hali qo‘shiq yo‘q: avval ularni u yerda oching.",
+"Audio vinculado": "Audio bog‘landi",
+"Cambiar audio": "Audioni almashtirish"
 });

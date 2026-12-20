@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "שיתוף קישור עושה את אותו הדבר בקישור: מי שיפתח יקבל בדיוק את אותו הדבר.",
 "Grabar el ensayo (micrófono y clic)": "הקלטת החזרה (מיקרופון וקליק)",
 "Ensayo": "חזרה",
-"¿Por qué suena así?": "למה זה נשמע ככה?"
+"¿Por qué suena así?": "למה זה נשמע ככה?",
+"Vincular audio de Practica": "קישור אודיו מ-Practica",
+"Abrir en Practica": "פתיחה ב-Practica",
+"Quitar el audio": "הסרת האודיו",
+"Elige el audio de esta canción": "בחרו את האודיו של השיר הזה",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "עדיין אין שירים ב-Practica: פתחו אותם שם קודם.",
+"Audio vinculado": "האודיו קושר",
+"Cambiar audio": "החלפת אודיו"
 });

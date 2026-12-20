@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Linki paylaş eyni şeyi linklə edir: onu açan eynisini alır.",
 "Grabar el ensayo (micrófono y clic)": "Məşqi yaz (mikrofon və klik)",
 "Ensayo": "Məşq",
-"¿Por qué suena así?": "Niyə belə səslənir?"
+"¿Por qué suena así?": "Niyə belə səslənir?",
+"Vincular audio de Practica": "Practica-dan səs bağla",
+"Abrir en Practica": "Practica-da aç",
+"Quitar el audio": "Səsi sil",
+"Elige el audio de esta canción": "Bu mahnı üçün səsi seçin",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-da hələ mahnı yoxdur: əvvəlcə orada açın.",
+"Audio vinculado": "Səs bağlandı",
+"Cambiar audio": "Səsi dəyiş"
 });

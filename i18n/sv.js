@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Dela länk gör samma sak med en länk: den som öppnar den får samma sak.",
 "Grabar el ensayo (micrófono y clic)": "Spela in repetitionen (mikrofon och klick)",
 "Ensayo": "Repetition",
-"¿Por qué suena así?": "Varför låter det så här?"
+"¿Por qué suena así?": "Varför låter det så här?",
+"Vincular audio de Practica": "Koppla ljud från Practica",
+"Abrir en Practica": "Öppna i Practica",
+"Quitar el audio": "Ta bort ljudet",
+"Elige el audio de esta canción": "Välj ljud för den här låten",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Det finns inga låtar i Practica ännu: öppna dem där först.",
+"Audio vinculado": "Ljud kopplat",
+"Cambiar audio": "Byt ljud"
 });

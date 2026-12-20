@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Share link does the same with a link: whoever opens it gets the same.",
 "Grabar el ensayo (micrófono y clic)": "Record the rehearsal (microphone and click)",
 "Ensayo": "Rehearsal",
-"¿Por qué suena así?": "Why does it sound like this?"
+"¿Por qué suena así?": "Why does it sound like this?",
+"Vincular audio de Practica": "Link audio from Practica",
+"Abrir en Practica": "Open in Practica",
+"Quitar el audio": "Remove the audio",
+"Elige el audio de esta canción": "Choose the audio for this song",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "There are no songs in Practica yet: open them there first.",
+"Audio vinculado": "Audio linked",
+"Cambiar audio": "Change audio"
 });

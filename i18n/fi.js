@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Jaa linkki tekee saman linkillä: avaaja saa täsmälleen saman.",
 "Grabar el ensayo (micrófono y clic)": "Tallenna harjoitus (mikrofoni ja klikki)",
 "Ensayo": "Harjoitus",
-"¿Por qué suena así?": "Miksi se kuulostaa tältä?"
+"¿Por qué suena así?": "Miksi se kuulostaa tältä?",
+"Vincular audio de Practica": "Liitä ääni Practicasta",
+"Abrir en Practica": "Avaa Practicassa",
+"Quitar el audio": "Poista ääni",
+"Elige el audio de esta canción": "Valitse tämän kappaleen ääni",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practicassa ei ole vielä kappaleita: avaa ne ensin siellä.",
+"Audio vinculado": "Ääni liitetty",
+"Cambiar audio": "Vaihda ääni"
 });

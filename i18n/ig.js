@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Kesaa njikọ na-eme otu ihe ahụ site na njikọ: onye mepere ya ga-enweta otu ihe ahụ.",
 "Grabar el ensayo (micrófono y clic)": "Dekọọ mmega ahụ (igwe okwu na click)",
 "Ensayo": "Mmega",
-"¿Por qué suena así?": "Gịnị mere o ji dị otu a?"
+"¿Por qué suena así?": "Gịnị mere o ji dị otu a?",
+"Vincular audio de Practica": "Jikọọ ọdịyo si Practica",
+"Abrir en Practica": "Meghee na Practica",
+"Quitar el audio": "Wepụ ọdịyo",
+"Elige el audio de esta canción": "Họrọ ọdịyo maka egwu a",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Enweghị egwu na Practica ma: buru ụzọ mepee ha n’ebe ahụ.",
+"Audio vinculado": "Ejikọtara ọdịyo",
+"Cambiar audio": "Gbanwee ọdịyo"
 });

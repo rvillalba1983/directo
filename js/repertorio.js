@@ -137,6 +137,10 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
             <div class="cifrado previa" translate="no"></div>
           </div>
         </div>
+        <div class="ap-lista" hidden>
+          <p class="etiqueta">Elige el audio de esta canción</p>
+          <ul class="lista-ap"></ul>
+        </div>
         <footer class="ficha-pie">
           <button type="button" class="boton escena-1">Probar en escena</button>
           <a class="boton bordon" href="#" target="_blank" rel="noopener">Bordón en Afina</a>
@@ -144,6 +148,9 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
           <button type="button" class="boton enlace-c">Compartir enlace</button>
           <button type="button" class="boton qr-c">Código QR</button>
           <a class="boton por-que" href="#" target="_blank" rel="noopener">¿Por qué suena así?</a>
+          <button type="button" class="boton ap-elegir">Vincular audio de Practica</button>
+          <a class="boton ap-abrir" href="#" target="_blank" rel="noopener" hidden>Abrir en Practica</a>
+          <button type="button" class="boton ap-quitar" hidden>Quitar el audio</button>
           <button type="button" class="boton peligro borrar-c">Borrar canción</button>
         </footer>
       </form>`;
@@ -197,6 +204,30 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.metro').onclick = e => { if (window.Enlaces) Enlaces.menuMetronomos(e.currentTarget, () => c.bpm); };
     hoja.querySelector('.enlace-c').onclick = () => { guardarYa(); D.enlace(null, c); };
     hoja.querySelector('.qr-c').onclick = () => { guardarYa(); D.enlace(null, c, true); };
+    const apL = hoja.querySelector('.ap-lista');
+    apL.hidden = true;
+    hoja.querySelector('.ap-elegir').hidden = !D.practicaDisponible;
+    hoja.querySelector('.ap-elegir').onclick = async () => {
+      if (!apL.hidden) { apL.hidden = true; return; }
+      const ul = apL.querySelector('ul'); ul.textContent = '';
+      const l = await D.audiosPractica();
+      if (!l.length) { M.aviso('Todavía no hay canciones en Practica: ábrelas allí primero.', 6000); return; }
+      l.forEach(a => {
+        const li = document.createElement('li'), b = document.createElement('button');
+        b.type = 'button'; b.className = 'boton'; b.setAttribute('translate', 'no');
+        b.textContent = a.nombre + (a.dur ? ' · ' + D.mmss(a.dur) : '') + (a.bpm ? ' · ' + Math.round(a.bpm) + ' BPM' : '');
+        b.onclick = () => {
+          c.practica = a.id; c.practicaNombre = a.nombre;
+          if (!E.bpm.value && a.bpm >= 20 && a.bpm <= 320) E.bpm.value = Math.round(a.bpm);
+          if (!E.duracion.value && a.dur) E.duracion.value = D.mmss(a.dur);
+          if (E.tonica.value === '' && a.tonica != null) E.tonica.value = String(a.tonica);
+          apL.hidden = true; f.oninput(); M.aviso('Audio vinculado');
+        };
+        li.appendChild(b); ul.appendChild(li);
+      });
+      apL.hidden = false;
+    };
+    hoja.querySelector('.ap-quitar').onclick = () => { delete c.practica; delete c.practicaNombre; f.oninput(); };
     hoja.querySelector('.escena-1').onclick = () => { guardarYa(); hoja.close(); D.escena && D.escena.abrir([c.id], 0, c.titulo); };
     hoja.querySelector('.borrar-c').onclick = e => {
       const b = e.currentTarget;
@@ -231,6 +262,10 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     const pq = hoja.querySelector('.por-que');
     pq.hidden = c.tonica == null;
     if (c.tonica != null) pq.href = '/aprende/?tono=' + ((c.tonica + n + 120) % 12) + '#h-figura';
+    const ap = hoja.querySelector('.ap-abrir');
+    ap.hidden = !c.practica; hoja.querySelector('.ap-quitar').hidden = !c.practica;
+    hoja.querySelector('.ap-elegir').textContent = c.practica ? 'Cambiar audio' : 'Vincular audio de Practica';
+    if (c.practica) { ap.href = '/practica/?cancion=' + encodeURIComponent(c.practica); ap.title = c.practicaNombre || ''; }
     const bor = hoja.querySelector('.bordon');
     bor.hidden = c.tonica == null;
     if (c.tonica != null) bor.href = '/afina/?nota=' + ((c.tonica + n + 120) % 12) + '#h-bordon';

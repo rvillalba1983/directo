@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "இணைப்பைப் பகிர் அதையே இணைப்பின் மூலம் செய்கிறது: திறப்பவருக்கு அதுவே கிடைக்கும்.",
 "Grabar el ensayo (micrófono y clic)": "ஒத்திகையைப் பதிவுசெய் (மைக்ரோஃபோன் மற்றும் கிளிக்)",
 "Ensayo": "ஒத்திகை",
-"¿Por qué suena así?": "இது ஏன் இப்படி ஒலிக்கிறது?"
+"¿Por qué suena así?": "இது ஏன் இப்படி ஒலிக்கிறது?",
+"Vincular audio de Practica": "Practica-வில் இருந்து ஆடியோவை இணைக்கவும்",
+"Abrir en Practica": "Practica-வில் திறக்கவும்",
+"Quitar el audio": "ஆடியோவை நீக்கவும்",
+"Elige el audio de esta canción": "இந்தப் பாடலுக்கான ஆடியோவைத் தேர்ந்தெடுக்கவும்",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-வில் இன்னும் பாடல்கள் இல்லை: முதலில் அங்கே திறக்கவும்.",
+"Audio vinculado": "ஆடியோ இணைக்கப்பட்டது",
+"Cambiar audio": "ஆடியோவை மாற்றவும்"
 });

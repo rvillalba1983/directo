@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Udostępnij link robi to samo za pomocą linku: kto go otworzy, będzie miał to samo.",
 "Grabar el ensayo (micrófono y clic)": "Nagraj próbę (mikrofon i klik)",
 "Ensayo": "Próba",
-"¿Por qué suena así?": "Dlaczego to tak brzmi?"
+"¿Por qué suena así?": "Dlaczego to tak brzmi?",
+"Vincular audio de Practica": "Powiąż dźwięk z Practica",
+"Abrir en Practica": "Otwórz w Practica",
+"Quitar el audio": "Usuń dźwięk",
+"Elige el audio de esta canción": "Wybierz dźwięk dla tego utworu",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "W Practica nie ma jeszcze utworów: najpierw otwórz je tam.",
+"Audio vinculado": "Dźwięk powiązany",
+"Cambiar audio": "Zmień dźwięk"
 });

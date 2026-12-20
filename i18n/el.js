@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Η κοινοποίηση συνδέσμου κάνει το ίδιο με σύνδεσμο: όποιος τον ανοίξει θα έχει το ίδιο.",
 "Grabar el ensayo (micrófono y clic)": "Ηχογράφηση πρόβας (μικρόφωνο και κλικ)",
 "Ensayo": "Πρόβα",
-"¿Por qué suena así?": "Γιατί ακούγεται έτσι;"
+"¿Por qué suena así?": "Γιατί ακούγεται έτσι;",
+"Vincular audio de Practica": "Σύνδεση ήχου από το Practica",
+"Abrir en Practica": "Άνοιγμα στο Practica",
+"Quitar el audio": "Αφαίρεση ήχου",
+"Elige el audio de esta canción": "Επιλέξτε τον ήχο αυτού του τραγουδιού",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Δεν υπάρχουν ακόμη τραγούδια στο Practica: ανοίξτε τα πρώτα εκεί.",
+"Audio vinculado": "Ο ήχος συνδέθηκε",
+"Cambiar audio": "Αλλαγή ήχου"
 });

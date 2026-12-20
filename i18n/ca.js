@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Comparteix l’enllaç fa el mateix amb un enllaç: qui l’obri ho tindrà igual.",
 "Grabar el ensayo (micrófono y clic)": "Grava l’assaig (micròfon i clic)",
 "Ensayo": "Assaig",
-"¿Por qué suena así?": "Per què sona així?"
+"¿Por qué suena así?": "Per què sona així?",
+"Vincular audio de Practica": "Vincula l’àudio de Practica",
+"Abrir en Practica": "Obre a Practica",
+"Quitar el audio": "Treu l’àudio",
+"Elige el audio de esta canción": "Tria l’àudio d’aquesta cançó",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Encara no hi ha cançons a Practica: obre-les allà primer.",
+"Audio vinculado": "Àudio vinculat",
+"Cambiar audio": "Canvia l’àudio"
 });

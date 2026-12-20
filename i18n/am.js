@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ሊንክ አጋራ በሊንክ ተመሳሳዩን ያደርጋል፤ የሚከፍተው ሰው ያንኑ ያገኛል።",
 "Grabar el ensayo (micrófono y clic)": "ልምምዱን ቅዳ (ማይክሮፎን እና ጠቅታ)",
 "Ensayo": "ልምምድ",
-"¿Por qué suena así?": "ለምን እንዲህ ይሰማል?"
+"¿Por qué suena así?": "ለምን እንዲህ ይሰማል?",
+"Vincular audio de Practica": "ከPractica ድምጽ አገናኝ",
+"Abrir en Practica": "በPractica ክፈት",
+"Quitar el audio": "ድምጹን አስወግድ",
+"Elige el audio de esta canción": "ለዚህ ዘፈን ድምጽ ይምረጡ",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "በPractica ውስጥ ገና ዘፈኖች የሉም፤ መጀመሪያ እዚያ ይክፈቷቸው።",
+"Audio vinculado": "ድምጽ ተገናኝቷል",
+"Cambiar audio": "ድምጽ ቀይር"
 });

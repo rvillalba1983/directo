@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "اشتراک‌گذاری پیوند همین کار را با یک پیوند می‌کند: هر کس بازش کند همان را خواهد داشت.",
 "Grabar el ensayo (micrófono y clic)": "ضبط تمرین (میکروفون و کلیک)",
 "Ensayo": "تمرین",
-"¿Por qué suena así?": "چرا این‌طور شنیده می‌شود؟"
+"¿Por qué suena así?": "چرا این‌طور شنیده می‌شود؟",
+"Vincular audio de Practica": "اتصال صدا از Practica",
+"Abrir en Practica": "باز کردن در Practica",
+"Quitar el audio": "حذف صدا",
+"Elige el audio de esta canción": "صدای این آهنگ را انتخاب کنید",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "هنوز آهنگی در Practica نیست: اول آن‌ها را آنجا باز کنید.",
+"Audio vinculado": "صدا متصل شد",
+"Cambiar audio": "تغییر صدا"
 });

@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "लिंक शेअर करा हेच काम लिंकने करते: जो उघडेल त्याला तेच मिळेल.",
 "Grabar el ensayo (micrófono y clic)": "सराव रेकॉर्ड करा (मायक्रोफोन आणि क्लिक)",
 "Ensayo": "सराव",
-"¿Por qué suena así?": "हे असे का वाजते?"
+"¿Por qué suena así?": "हे असे का वाजते?",
+"Vincular audio de Practica": "Practica मधील ऑडिओ जोडा",
+"Abrir en Practica": "Practica मध्ये उघडा",
+"Quitar el audio": "ऑडिओ काढा",
+"Elige el audio de esta canción": "या गाण्याचा ऑडिओ निवडा",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica मध्ये अजून गाणी नाहीत: आधी तिथे उघडा.",
+"Audio vinculado": "ऑडिओ जोडला",
+"Cambiar audio": "ऑडिओ बदला"
 });

@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "「分享連結」用連結做同樣的事：打開的人會得到完全一樣的內容。",
 "Grabar el ensayo (micrófono y clic)": "錄下排練（麥克風和節拍聲）",
 "Ensayo": "排練",
-"¿Por qué suena así?": "為什麼聽起來是這樣？"
+"¿Por qué suena así?": "為什麼聽起來是這樣？",
+"Vincular audio de Practica": "連結 Practica 的音訊",
+"Abrir en Practica": "在 Practica 中開啟",
+"Quitar el audio": "移除音訊",
+"Elige el audio de esta canción": "選擇這首歌的音訊",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica 裡還沒有歌曲：請先在那裡開啟。",
+"Audio vinculado": "音訊已連結",
+"Cambiar audio": "更換音訊"
 });

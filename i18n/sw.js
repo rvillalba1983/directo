@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Shiriki kiungo hufanya vivyo hivyo kwa kiungo: atakayekifungua atapata vilevile.",
 "Grabar el ensayo (micrófono y clic)": "Rekodi mazoezi (maikrofoni na mbofyo)",
 "Ensayo": "Mazoezi",
-"¿Por qué suena así?": "Kwa nini inasikika hivi?"
+"¿Por qué suena así?": "Kwa nini inasikika hivi?",
+"Vincular audio de Practica": "Unganisha sauti kutoka Practica",
+"Abrir en Practica": "Fungua katika Practica",
+"Quitar el audio": "Ondoa sauti",
+"Elige el audio de esta canción": "Chagua sauti ya wimbo huu",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Bado hakuna nyimbo katika Practica: zifungue huko kwanza.",
+"Audio vinculado": "Sauti imeunganishwa",
+"Cambiar audio": "Badilisha sauti"
 });
