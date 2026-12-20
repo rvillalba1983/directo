@@ -16,3 +16,7 @@ clave = texto en español; inglés a mano, el resto traducción automática desd
 
 Probar en local: servir la carpeta que contiene este repo y `musica-comun` (`python3 -m http.server 8765`)
 y abrir `http://localhost:8765/directo/`.
+
+## Configuración
+
+Pages y lo demás que se configura fuera del código: [docs/CONFIGURACION.md](docs/CONFIGURACION.md).
