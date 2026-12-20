@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "مشاركة الرابط تفعل الشيء نفسه برابط: من يفتحه يحصل على الشيء نفسه.",
 "Grabar el ensayo (micrófono y clic)": "سجّل البروفة (الميكروفون والنقرة)",
 "Ensayo": "بروفة",
-"¿Por qué suena así?": "لماذا يبدو هكذا؟"
+"¿Por qué suena así?": "لماذا يبدو هكذا؟",
+"Vincular audio de Practica": "ربط صوت من Practica",
+"Abrir en Practica": "فتح في Practica",
+"Quitar el audio": "إزالة الصوت",
+"Elige el audio de esta canción": "اختر صوت هذه الأغنية",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "لا توجد أغانٍ في Practica بعد: افتحها هناك أولًا.",
+"Audio vinculado": "تم ربط الصوت",
+"Cambiar audio": "تغيير الصوت"
 });

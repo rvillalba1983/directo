@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Compartir ligazón fai o mesmo cunha ligazón: quen a abra terá o mesmo.",
 "Grabar el ensayo (micrófono y clic)": "Gravar o ensaio (micrófono e clic)",
 "Ensayo": "Ensaio",
-"¿Por qué suena así?": "Por que soa así?"
+"¿Por qué suena así?": "Por que soa así?",
+"Vincular audio de Practica": "Vincular o audio de Practica",
+"Abrir en Practica": "Abrir en Practica",
+"Quitar el audio": "Quitar o audio",
+"Elige el audio de esta canción": "Escolle o audio desta canción",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Aínda non hai cancións en Practica: ábreas alí primeiro.",
+"Audio vinculado": "Audio vinculado",
+"Cambiar audio": "Cambiar o audio"
 });

@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "「リンクを共有」は同じことをリンクで行います。開いた人も同じになります。",
 "Grabar el ensayo (micrófono y clic)": "リハーサルを録音（マイクとクリック）",
 "Ensayo": "リハーサル",
-"¿Por qué suena así?": "なぜこう聞こえるの？"
+"¿Por qué suena así?": "なぜこう聞こえるの？",
+"Vincular audio de Practica": "Practicaの音声を関連付ける",
+"Abrir en Practica": "Practicaで開く",
+"Quitar el audio": "音声を外す",
+"Elige el audio de esta canción": "この曲の音声を選んでください",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practicaにはまだ曲がありません。先にそこで開いてください。",
+"Audio vinculado": "音声を関連付けました",
+"Cambiar audio": "音声を変更"
 });

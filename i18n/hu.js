@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "A Link megosztása ugyanezt teszi egy linkkel: aki megnyitja, ugyanezt kapja.",
 "Grabar el ensayo (micrófono y clic)": "Próba felvétele (mikrofon és klikk)",
 "Ensayo": "Próba",
-"¿Por qué suena así?": "Miért szól így?"
+"¿Por qué suena así?": "Miért szól így?",
+"Vincular audio de Practica": "Hang csatolása a Practicából",
+"Abrir en Practica": "Megnyitás a Practicában",
+"Quitar el audio": "Hang eltávolítása",
+"Elige el audio de esta canción": "Válaszd ki ennek a dalnak a hangját",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "A Practicában még nincs dal: nyisd meg őket először ott.",
+"Audio vinculado": "Hang csatolva",
+"Cambiar audio": "Hang cseréje"
 });

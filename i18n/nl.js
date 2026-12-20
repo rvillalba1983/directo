@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Link delen doet hetzelfde met een link: wie hem opent, krijgt precies hetzelfde.",
 "Grabar el ensayo (micrófono y clic)": "Repetitie opnemen (microfoon en klik)",
 "Ensayo": "Repetitie",
-"¿Por qué suena así?": "Waarom klinkt dit zo?"
+"¿Por qué suena así?": "Waarom klinkt dit zo?",
+"Vincular audio de Practica": "Audio uit Practica koppelen",
+"Abrir en Practica": "Openen in Practica",
+"Quitar el audio": "Audio verwijderen",
+"Elige el audio de esta canción": "Kies de audio voor dit nummer",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Er staan nog geen nummers in Practica: open ze eerst daar.",
+"Audio vinculado": "Audio gekoppeld",
+"Cambiar audio": "Audio wijzigen"
 });

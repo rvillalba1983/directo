@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Distribuie linkul face același lucru printr-un link: cine îl deschide va avea la fel.",
 "Grabar el ensayo (micrófono y clic)": "Înregistrează repetiția (microfon și clic)",
 "Ensayo": "Repetiție",
-"¿Por qué suena así?": "De ce sună așa?"
+"¿Por qué suena así?": "De ce sună așa?",
+"Vincular audio de Practica": "Leagă audio din Practica",
+"Abrir en Practica": "Deschide în Practica",
+"Quitar el audio": "Elimină audio",
+"Elige el audio de esta canción": "Alege audio pentru această melodie",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Nu există încă melodii în Practica: deschide-le mai întâi acolo.",
+"Audio vinculado": "Audio legat",
+"Cambiar audio": "Schimbă audio"
 });

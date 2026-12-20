@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "แชร์ลิงก์ทำแบบเดียวกันด้วยลิงก์ ใครเปิดก็จะได้แบบเดียวกัน",
 "Grabar el ensayo (micrófono y clic)": "อัดการซ้อม (ไมโครโฟนและคลิก)",
 "Ensayo": "การซ้อม",
-"¿Por qué suena así?": "ทำไมถึงฟังเป็นแบบนี้"
+"¿Por qué suena así?": "ทำไมถึงฟังเป็นแบบนี้",
+"Vincular audio de Practica": "ผูกเสียงจาก Practica",
+"Abrir en Practica": "เปิดใน Practica",
+"Quitar el audio": "เอาเสียงออก",
+"Elige el audio de esta canción": "เลือกเสียงของเพลงนี้",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "ยังไม่มีเพลงใน Practica: เปิดที่นั่นก่อน",
+"Audio vinculado": "ผูกเสียงแล้ว",
+"Cambiar audio": "เปลี่ยนเสียง"
 });

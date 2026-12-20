@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ലിങ്ക് പങ്കിടുക അതേ കാര്യം ലിങ്കിലൂടെ ചെയ്യുന്നു: തുറക്കുന്നവർക്ക് അതുതന്നെ ലഭിക്കും.",
 "Grabar el ensayo (micrófono y clic)": "റിഹേഴ്സൽ റെക്കോർഡ് ചെയ്യുക (മൈക്രോഫോണും ക്ലിക്കും)",
 "Ensayo": "റിഹേഴ്സൽ",
-"¿Por qué suena así?": "ഇത് ഇങ്ങനെ കേൾക്കുന്നത് എന്തുകൊണ്ട്?"
+"¿Por qué suena así?": "ഇത് ഇങ്ങനെ കേൾക്കുന്നത് എന്തുകൊണ്ട്?",
+"Vincular audio de Practica": "Practica-യിൽ നിന്ന് ഓഡിയോ ബന്ധിപ്പിക്കുക",
+"Abrir en Practica": "Practica-യിൽ തുറക്കുക",
+"Quitar el audio": "ഓഡിയോ നീക്കം ചെയ്യുക",
+"Elige el audio de esta canción": "ഈ പാട്ടിന്റെ ഓഡിയോ തിരഞ്ഞെടുക്കുക",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-യിൽ ഇതുവരെ പാട്ടുകളില്ല: ആദ്യം അവിടെ തുറക്കുക.",
+"Audio vinculado": "ഓഡിയോ ബന്ധിപ്പിച്ചു",
+"Cambiar audio": "ഓഡിയോ മാറ്റുക"
 });

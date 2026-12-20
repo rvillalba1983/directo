@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "লিংক শেয়ার করুন একই কাজ লিংক দিয়ে করে: যে খুলবে সে একই জিনিস পাবে।",
 "Grabar el ensayo (micrófono y clic)": "মহড়া রেকর্ড করুন (মাইক্রোফোন ও ক্লিক)",
 "Ensayo": "মহড়া",
-"¿Por qué suena así?": "এটা এমন শোনায় কেন?"
+"¿Por qué suena así?": "এটা এমন শোনায় কেন?",
+"Vincular audio de Practica": "Practica থেকে অডিও যুক্ত করুন",
+"Abrir en Practica": "Practica-এ খুলুন",
+"Quitar el audio": "অডিও সরান",
+"Elige el audio de esta canción": "এই গানের অডিও বেছে নিন",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-এ এখনও কোনো গান নেই: আগে সেখানে খুলুন।",
+"Audio vinculado": "অডিও যুক্ত হয়েছে",
+"Cambiar audio": "অডিও বদলান"
 });

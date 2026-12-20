@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "లింక్ షేర్ చేయండి అదే పనిని లింక్‌తో చేస్తుంది: తెరిచిన వారికి అదే వస్తుంది.",
 "Grabar el ensayo (micrófono y clic)": "రిహార్సల్ రికార్డ్ చేయండి (మైక్రోఫోన్ మరియు క్లిక్)",
 "Ensayo": "రిహార్సల్",
-"¿Por qué suena así?": "ఇది ఇలా ఎందుకు వినిపిస్తుంది?"
+"¿Por qué suena así?": "ఇది ఇలా ఎందుకు వినిపిస్తుంది?",
+"Vincular audio de Practica": "Practica నుండి ఆడియోను జోడించండి",
+"Abrir en Practica": "Practica లో తెరవండి",
+"Quitar el audio": "ఆడియోను తొలగించండి",
+"Elige el audio de esta canción": "ఈ పాట ఆడియోను ఎంచుకోండి",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica లో ఇంకా పాటలు లేవు: ముందు అక్కడ తెరవండి.",
+"Audio vinculado": "ఆడియో జోడించబడింది",
+"Cambiar audio": "ఆడియోను మార్చండి"
 });

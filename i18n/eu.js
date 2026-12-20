@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Partekatu estekak gauza bera egiten du esteka batekin: irekitzen duenak berdin izango du.",
 "Grabar el ensayo (micrófono y clic)": "Grabatu entsegua (mikrofonoa eta klika)",
 "Ensayo": "Entsegua",
-"¿Por qué suena así?": "Zergatik dago horrela?"
+"¿Por qué suena así?": "Zergatik dago horrela?",
+"Vincular audio de Practica": "Lotu Practica-ko audioa",
+"Abrir en Practica": "Ireki Practica-n",
+"Quitar el audio": "Kendu audioa",
+"Elige el audio de esta canción": "Aukeratu abesti honen audioa",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-n oraindik ez dago abestirik: ireki han lehenik.",
+"Audio vinculado": "Audioa lotuta",
+"Cambiar audio": "Aldatu audioa"
 });

@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Chia sẻ liên kết làm điều tương tự bằng một liên kết: ai mở ra cũng sẽ có y hệt.",
 "Grabar el ensayo (micrófono y clic)": "Ghi âm buổi tập (micro và tiếng click)",
 "Ensayo": "Buổi tập",
-"¿Por qué suena así?": "Vì sao nghe như vậy?"
+"¿Por qué suena así?": "Vì sao nghe như vậy?",
+"Vincular audio de Practica": "Liên kết âm thanh từ Practica",
+"Abrir en Practica": "Mở trong Practica",
+"Quitar el audio": "Gỡ âm thanh",
+"Elige el audio de esta canción": "Chọn âm thanh cho bài hát này",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica chưa có bài hát nào: hãy mở chúng ở đó trước.",
+"Audio vinculado": "Đã liên kết âm thanh",
+"Cambiar audio": "Đổi âm thanh"
 });

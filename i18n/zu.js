@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Yabelana ngesixhumanisi kwenza into efanayo ngesixhumanisi: noma ubani osivulayo uzothola okufanayo.",
 "Grabar el ensayo (micrófono y clic)": "Qopha ukuzilolonga (imakrofoni nokuchofoza)",
 "Ensayo": "Ukuzilolonga",
-"¿Por qué suena así?": "Kungani isondeka kanje?"
+"¿Por qué suena así?": "Kungani isondeka kanje?",
+"Vincular audio de Practica": "Xhumanisa umsindo ovela ku-Practica",
+"Abrir en Practica": "Vula ku-Practica",
+"Quitar el audio": "Susa umsindo",
+"Elige el audio de esta canción": "Khetha umsindo walengoma",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Ayikho ingoma ku-Practica okwamanje: kuqala yivule lapho.",
+"Audio vinculado": "Umsindo uxhunyiwe",
+"Cambiar audio": "Shintsha umsindo"
 });

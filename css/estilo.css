@@ -336,3 +336,8 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .e-b.grabar[aria-pressed="true"] { background: #e0362c; border-color: #e0362c; color: #fff; }
 .e-b.grabar[aria-pressed="true"] .punto { display: none; }
 .e-b.grabar .grabar-txt { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* audio de Practica vinculado a la canción */
+.ap-lista { margin: .6rem 0; padding: .6rem .8rem; border: 1px solid var(--borde); border-radius: 12px; }
+.lista-ap { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; gap: .4rem; }
+.lista-ap .boton { width: 100%; text-align: left; }

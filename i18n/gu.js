@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "લિંક શેર કરો એ જ કામ લિંકથી કરે છે: જે ખોલશે તેને એ જ મળશે.",
 "Grabar el ensayo (micrófono y clic)": "રિહર્સલ રેકોર્ડ કરો (માઇક્રોફોન અને ક્લિક)",
 "Ensayo": "રિહર્સલ",
-"¿Por qué suena así?": "આ આવું કેમ સંભળાય છે?"
+"¿Por qué suena así?": "આ આવું કેમ સંભળાય છે?",
+"Vincular audio de Practica": "Practica માંથી ઓડિયો જોડો",
+"Abrir en Practica": "Practica માં ખોલો",
+"Quitar el audio": "ઓડિયો દૂર કરો",
+"Elige el audio de esta canción": "આ ગીત માટે ઓડિયો પસંદ કરો",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica માં હજી કોઈ ગીત નથી: પહેલા ત્યાં ખોલો.",
+"Audio vinculado": "ઓડિયો જોડાયો",
+"Cambiar audio": "ઓડિયો બદલો"
 });

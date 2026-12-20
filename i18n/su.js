@@ -164,5 +164,12 @@ I18N.add({
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagikeun tumbu ngalakukeun hal anu sarua ku tumbu: saha waé anu muka bakal meunang anu sarua.",
 "Grabar el ensayo (micrófono y clic)": "Rekam latihan (mikropon jeung klik)",
 "Ensayo": "Latihan",
-"¿Por qué suena así?": "Naha disada kieu?"
+"¿Por qué suena así?": "Naha disada kieu?",
+"Vincular audio de Practica": "Tautkeun audio ti Practica",
+"Abrir en Practica": "Buka di Practica",
+"Quitar el audio": "Cabut audio",
+"Elige el audio de esta canción": "Pilih audio keur lagu ieu",
+"Todavía no hay canciones en Practica: ábrelas allí primero.": "Can aya lagu di Practica: buka heula di dinya.",
+"Audio vinculado": "Audio geus ditautkeun",
+"Cambiar audio": "Ganti audio"
 });
