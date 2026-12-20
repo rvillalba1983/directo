@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Bu qo‘shiq uchun audioni tanlang",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica’da hali qo‘shiq yo‘q: avval ularni u yerda oching.",
 "Audio vinculado": "Audio bog‘landi",
-"Cambiar audio": "Audioni almashtirish"
+"Cambiar audio": "Audioni almashtirish",
+"Importar concierto": "Konsertni import qilish",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Guruhga yuborish konsert va uning qo‘shiqlari bor faylni yuboradi: uni olgan kishi Directo’da Konsertni import qilish bilan ochadi va xuddi shunday oladi.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Sizga konsert yuborishdimi? Uni Konsertni import qilish bilan oching.",
+"Este archivo no trae ningún concierto.": "Bu faylda konsert yo‘q.",
+"Canción del repertorio": "Repertuardagi qo‘shiq",
+"Guardar este tono en la canción": "Bu tonallikni qo‘shiqqa saqlash",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Qo‘shiqlaringizdan birini tanlang, akkordlari Transpoze, Kapo, Gammalar va Akkordlarni tinglash bo‘limlariga o‘tadi.",
+"Ninguna: escribo yo los acordes": "Hech biri: akkordlarni o‘zim yozaman",
+"Tono guardado en la canción": "Tonallik qo‘shiqqa saqlandi",
+"Bajar sola": "O‘zi aylansin",
+"Más lenta": "Sekinroq",
+"Más rápida": "Tezroq",
+"Letra": "Matn",
+"Anterior": "Oldingi"
 });

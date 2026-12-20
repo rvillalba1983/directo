@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "هن گيت جو آڊيو چونڊيو",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica ۾ اڃا ڪي گيت ناهن: پهرين اتي کوليو.",
 "Audio vinculado": "آڊيو ڳنڍجي ويو",
-"Cambiar audio": "آڊيو بدلايو"
+"Cambiar audio": "آڊيو بدلايو",
+"Importar concierto": "ڪنسرٽ درآمد ڪريو",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«بينڊ ڏانهن موڪليو» ڪنسرٽ ۽ ان جي گيتن واري فائل موڪلي ٿو: جنهن کي ملي اهو Directo ۾ «ڪنسرٽ درآمد ڪريو» سان کولي ۽ ساڳيو ئي حاصل ڪري.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "ڪنهن توهان کي ڪنسرٽ موڪليو؟ ان کي «ڪنسرٽ درآمد ڪريو» سان کوليو.",
+"Este archivo no trae ningún concierto.": "هن فائل ۾ ڪو ڪنسرٽ ناهي.",
+"Canción del repertorio": "ريپرٽويئر مان گيت",
+"Guardar este tono en la canción": "هي سُر گيت ۾ محفوظ ڪريو",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "پنهنجو ڪو گيت چونڊيو ۽ ان جا ڪورڊ منتقلي، ڪيپو، اسڪيل ۽ ڪورڊ ٻڌو ۾ هليا ويندا.",
+"Ninguna: escribo yo los acordes": "ڪوبه نه: ڪورڊ مان پاڻ لکندس",
+"Tono guardado en la canción": "سُر گيت ۾ محفوظ ٿيو",
+"Bajar sola": "پاڻمرادو هيٺ",
+"Más lenta": "آهستي",
+"Más rápida": "تيز",
+"Letra": "متن",
+"Anterior": "پويون"
 });

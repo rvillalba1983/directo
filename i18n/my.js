@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "ဤသီချင်း၏ အသံကို ရွေးပါ",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica တွင် သီချင်း မရှိသေးပါ၊ ဦးစွာ ထိုနေရာတွင် ဖွင့်ပါ။",
 "Audio vinculado": "အသံ ချိတ်ဆက်ပြီးပါပြီ",
-"Cambiar audio": "အသံ ပြောင်းပါ"
+"Cambiar audio": "အသံ ပြောင်းပါ",
+"Importar concierto": "ဖျော်ဖြေပွဲ တင်သွင်းရန်",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "တီးဝိုင်းသို့ပို့ရန် သည် ဖျော်ဖြေပွဲနှင့် ၎င်း၏သီချင်းများပါသော ဖိုင်ကို ပို့သည်- လက်ခံသူသည် Directo တွင် ဖျော်ဖြေပွဲ တင်သွင်းရန် ဖြင့် ဖွင့်ပြီး အတူတူပင် ရရှိမည်။",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "တစ်ယောက်ယောက်က ဖျော်ဖြေပွဲ ပို့လာသလား။ ဖျော်ဖြေပွဲ တင်သွင်းရန် ဖြင့် ဖွင့်ပါ။",
+"Este archivo no trae ningún concierto.": "ဤဖိုင်တွင် ဖျော်ဖြေပွဲ မပါပါ။",
+"Canción del repertorio": "စုစည်းမှုထဲမှ သီချင်း",
+"Guardar este tono en la canción": "ဤကီးကို သီချင်းတွင် သိမ်းရန်",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "သင့်သီချင်းတစ်ပုဒ်ကို ရွေးပါ၊ ၎င်း၏ကော့ဒ်များသည် Transpose၊ Capo၊ စကေးများနှင့် ကော့ဒ်များနားထောင်ရန် သို့ ရောက်မည်။",
+"Ninguna: escribo yo los acordes": "မရှိ- ကော့ဒ်များကို ကိုယ်တိုင်ရိုက်မည်",
+"Tono guardado en la canción": "ကီးကို သီချင်းတွင် သိမ်းပြီး",
+"Bajar sola": "အလိုအလျောက် ရွှေ့",
+"Más lenta": "ပိုနှေး",
+"Más rápida": "ပိုမြန်",
+"Letra": "စာသား",
+"Anterior": "ယခင်"
 });

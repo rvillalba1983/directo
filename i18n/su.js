@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Pilih audio keur lagu ieu",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Can aya lagu di Practica: buka heula di dinya.",
 "Audio vinculado": "Audio geus ditautkeun",
-"Cambiar audio": "Ganti audio"
+"Cambiar audio": "Ganti audio",
+"Importar concierto": "Impor konsér",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Kirimkeun ka band ngirim file eusi konsér jeung lagu-laguna: anu narima mukana di Directo ku Impor konsér sarta meunang anu sarua.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Aya nu ngirim konsér ka anjeun? Buka ku Impor konsér.",
+"Este archivo no trae ningún concierto.": "File ieu teu aya konsérna.",
+"Canción del repertorio": "Lagu tina repertoar",
+"Guardar este tono en la canción": "Simpen nada ieu dina lagu",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Pilih salah sahiji lagu anjeun sarta chord-na asup ka Transpose, Capo, Skala jeung Ngadangu chord.",
+"Ninguna: escribo yo los acordes": "Euweuh: chord ku kuring diketik sorangan",
+"Tono guardado en la canción": "Nada disimpen dina lagu",
+"Bajar sola": "Ngagulung sorangan",
+"Más lenta": "Leuwih laun",
+"Más rápida": "Leuwih gancang",
+"Letra": "Téks",
+"Anterior": "Saméméhna"
 });

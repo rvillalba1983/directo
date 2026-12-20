@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Vyber zvuk pro tuto skladbu",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "V Practica zatím nejsou žádné skladby: nejdřív je tam otevři.",
 "Audio vinculado": "Zvuk propojen",
-"Cambiar audio": "Změnit zvuk"
+"Cambiar audio": "Změnit zvuk",
+"Importar concierto": "Importovat koncert",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Poslat do kapely odešle soubor s koncertem a jeho písněmi: kdo ho dostane, otevře ho v Directo tlačítkem Importovat koncert a bude ho mít stejně.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Poslal vám někdo koncert? Otevřete ho tlačítkem Importovat koncert.",
+"Este archivo no trae ningún concierto.": "Tento soubor neobsahuje žádný koncert.",
+"Canción del repertorio": "Píseň z repertoáru",
+"Guardar este tono en la canción": "Uložit tuto tóninu do písně",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Vyberte jednu ze svých písní a její akordy přejdou do Transponovat, Capo, Stupnice a Slyšet akordy.",
+"Ninguna: escribo yo los acordes": "Žádná: akordy napíšu sám",
+"Tono guardado en la canción": "Tónina uložena do písně",
+"Bajar sola": "Posouvat samo",
+"Más lenta": "Pomaleji",
+"Más rápida": "Rychleji",
+"Letra": "Text",
+"Anterior": "Předchozí"
 });

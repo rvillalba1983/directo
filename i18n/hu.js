@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Válaszd ki ennek a dalnak a hangját",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "A Practicában még nincs dal: nyisd meg őket először ott.",
 "Audio vinculado": "Hang csatolva",
-"Cambiar audio": "Hang cseréje"
+"Cambiar audio": "Hang cseréje",
+"Importar concierto": "Koncert importálása",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "A Küldd el a zenekarnak egy fájlt küld a koncerttel és a dalaival: aki megkapja, a Directóban a Koncert importálása gombbal nyitja meg, és pontosan ugyanaz lesz neki is.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Küldtek neked egy koncertet? Nyisd meg a Koncert importálása gombbal.",
+"Este archivo no trae ningún concierto.": "Ebben a fájlban nincs koncert.",
+"Canción del repertorio": "Dal a repertoárból",
+"Guardar este tono en la canción": "Hangnem mentése a dalba",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Válassz egy dalodat, és az akkordjai átkerülnek a Transzponálás, Capo, Skálák és Akkordok meghallgatása részekbe.",
+"Ninguna: escribo yo los acordes": "Egyik sem: magam írom be az akkordokat",
+"Tono guardado en la canción": "Hangnem elmentve a dalba",
+"Bajar sola": "Görgetés magától",
+"Más lenta": "Lassabban",
+"Más rápida": "Gyorsabban",
+"Letra": "Szöveg",
+"Anterior": "Előző"
 });

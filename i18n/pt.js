@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Escolha o áudio desta música",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Ainda não há músicas no Practica: abra-as lá primeiro.",
 "Audio vinculado": "Áudio vinculado",
-"Cambiar audio": "Trocar áudio"
+"Cambiar audio": "Trocar áudio",
+"Importar concierto": "Importar concerto",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Enviar para a banda manda um ficheiro com o concerto e as suas canções: quem o receber abre-o no Directo com Importar concerto e fica com tudo igual.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Enviaram-lhe um concerto? Abra-o com Importar concerto.",
+"Este archivo no trae ningún concierto.": "Este ficheiro não traz nenhum concerto.",
+"Canción del repertorio": "Canção do repertório",
+"Guardar este tono en la canción": "Guardar este tom na canção",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Escolha uma das suas canções e os acordes passam para Transpor, Capo, Escalas e Ouvir acordes.",
+"Ninguna: escribo yo los acordes": "Nenhuma: escrevo eu os acordes",
+"Tono guardado en la canción": "Tom guardado na canção",
+"Bajar sola": "Rolar sozinha",
+"Más lenta": "Mais lenta",
+"Más rápida": "Mais rápida",
+"Letra": "Letra",
+"Anterior": "Anterior"
 });

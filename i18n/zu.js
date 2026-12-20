@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Khetha umsindo walengoma",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Ayikho ingoma ku-Practica okwamanje: kuqala yivule lapho.",
 "Audio vinculado": "Umsindo uxhunyiwe",
-"Cambiar audio": "Shintsha umsindo"
+"Cambiar audio": "Shintsha umsindo",
+"Importar concierto": "Ngenisa ikhonsathi",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Thumela ebhendini ithumela ifayela elinekhonsathi nezingoma zayo: olitholayo ulivula ku-Directo nge-Ngenisa ikhonsathi futhi athole okufanayo ncamashi.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Ukhona okuthumelele ikhonsathi? Yivule nge-Ngenisa ikhonsathi.",
+"Este archivo no trae ningún concierto.": "Leli fayela alinayo ikhonsathi.",
+"Canción del repertorio": "Ingoma evela ohlwini lwezingoma",
+"Guardar este tono en la canción": "Londoloza lesi sihluthulelo engomeni",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Khetha enye yezingoma zakho futhi amakhodi ayo azoya ku-Transpose, Capo, Izikali naku-Yizwa amakhodi.",
+"Ninguna: escribo yo los acordes": "Lutho: amakhodi ngizowabhala mina",
+"Tono guardado en la canción": "Isihluthulelo silondoloziwe engomeni",
+"Bajar sola": "Iziskrolele",
+"Más lenta": "Kancane",
+"Más rápida": "Ngokushesha",
+"Letra": "Umbhalo",
+"Anterior": "Edlule"
 });

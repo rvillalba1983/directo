@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "एहि गीतक ऑडियो चुनू",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica मे एखन कोनो गीत नहि अछि: पहिने ओतय खोलू।",
 "Audio vinculado": "ऑडियो जुड़ि गेल",
-"Cambiar audio": "ऑडियो बदलू"
+"Cambiar audio": "ऑडियो बदलू",
+"Importar concierto": "कॉन्सर्ट आयात करू",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«बैंड मे पठाउ» कॉन्सर्ट आ ओकर गीत सभक फाइल पठबैत अछि: जिनका भेटतनि ओ ओकरा Directo मे «कॉन्सर्ट आयात करू» सँ खोलताह आ हुनका ठीक ओहिना भेटतनि।",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "केओ अहाँकेँ कॉन्सर्ट पठेलनि? ओकरा «कॉन्सर्ट आयात करू» सँ खोलू।",
+"Este archivo no trae ningún concierto.": "एहि फाइल मे कोनो कॉन्सर्ट नहि अछि।",
+"Canción del repertorio": "रेपर्टरीक गीत",
+"Guardar este tono en la canción": "ई स्केल गीत मे सहेजू",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "अपन कोनो गीत चुनू आ ओकर कॉर्ड ट्रांसपोज, कैपो, स्केल आ कॉर्ड सुनू मे चलि जायत।",
+"Ninguna: escribo yo los acordes": "कोनो नहि: कॉर्ड हम स्वयं लिखब",
+"Tono guardado en la canción": "स्केल गीत मे सहेजल गेल",
+"Bajar sola": "अपने स्क्रॉल",
+"Más lenta": "धीमा",
+"Más rápida": "तेज",
+"Letra": "पाठ",
+"Anterior": "पछिला"
 });

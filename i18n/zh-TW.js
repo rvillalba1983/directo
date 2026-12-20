@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "選擇這首歌的音訊",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica 裡還沒有歌曲：請先在那裡開啟。",
 "Audio vinculado": "音訊已連結",
-"Cambiar audio": "更換音訊"
+"Cambiar audio": "更換音訊",
+"Importar concierto": "匯入演出",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "「寄至樂隊」會寄出一個包含演出及其歌曲的檔案：收到的人在 Directo 中用「匯入演出」開啟，就能得到完全一樣的內容。",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "有人寄給你演出？用「匯入演出」開啟它。",
+"Este archivo no trae ningún concierto.": "此檔案中沒有演出。",
+"Canción del repertorio": "曲庫中的歌曲",
+"Guardar este tono en la canción": "將此調儲存到歌曲",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "選擇一首你的歌，它的和弦會進入轉調、變調夾、音階和聽和弦。",
+"Ninguna: escribo yo los acordes": "無：我自己輸入和弦",
+"Tono guardado en la canción": "調已儲存到歌曲",
+"Bajar sola": "自動捲動",
+"Más lenta": "更慢",
+"Más rápida": "更快",
+"Letra": "文字",
+"Anterior": "上一首"
 });

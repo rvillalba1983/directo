@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Piliin ang audio ng kantang ito",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Wala pang kanta sa Practica: buksan muna ang mga ito doon.",
 "Audio vinculado": "Na-link ang audio",
-"Cambiar audio": "Palitan ang audio"
+"Cambiar audio": "Palitan ang audio",
+"Importar concierto": "I-import ang konsyerto",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Ang Ipadala sa banda ay nagpapadala ng file na may konsyerto at mga kanta nito: ang tatanggap ay bubuksan ito sa Directo gamit ang I-import ang konsyerto at magkakaroon ng kaparehong-kapareho.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "May nagpadala ba sa iyo ng konsyerto? Buksan ito gamit ang I-import ang konsyerto.",
+"Este archivo no trae ningún concierto.": "Walang konsyerto ang file na ito.",
+"Canción del repertorio": "Kanta mula sa repertoire",
+"Guardar este tono en la canción": "I-save ang key na ito sa kanta",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Pumili ng isa sa iyong mga kanta at mapupunta ang mga chord nito sa Transpose, Capo, Mga iskala at Pakinggan ang mga chord.",
+"Ninguna: escribo yo los acordes": "Wala: ako ang magta-type ng mga chord",
+"Tono guardado en la canción": "Na-save ang key sa kanta",
+"Bajar sola": "Kusang mag-scroll",
+"Más lenta": "Mas mabagal",
+"Más rápida": "Mas mabilis",
+"Letra": "Teksto",
+"Anterior": "Nakaraan"
 });

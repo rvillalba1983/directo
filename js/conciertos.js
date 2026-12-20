@@ -23,8 +23,9 @@
         <div class="barra">
           <select class="elegir" aria-label="Concierto"></select>
           <button type="button" class="boton nuevo"><span aria-hidden="true">＋</span> Nuevo concierto</button>
+          <label class="boton importar-k"><input type="file" class="importar-k-archivo" accept=".json,application/json" multiple hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Importar concierto</label>
         </div>
-        <div class="vacio-k" hidden><p>Crea un concierto y añade canciones desde el repertorio con el botón ＋ o desde aquí.</p></div>
+        <div class="vacio-k" hidden><p>Crea un concierto y añade canciones desde el repertorio con el botón ＋ o desde aquí.</p><p class="nota">¿Te han mandado un concierto? Ábrelo con Importar concierto.</p></div>
         <div class="concierto" hidden>
           <div class="k-cab">
             <label>Nombre<input class="k-nombre" autocomplete="off" translate="no"></label>
@@ -45,7 +46,7 @@
             <button type="button" class="boton duplicar">Duplicar</button>
             <button type="button" class="boton peligro borrar-k">Borrar concierto</button>
           </div>
-          <p class="nota">Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo abra en Directo con Importar lo tendrá igual.</p>
+          <p class="nota">Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.</p>
           <p class="nota">Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.</p>
         </div>`;
       const sel = caja.querySelector('.elegir'), ol = caja.querySelector('.setlist');
@@ -96,6 +97,17 @@
         const k = { id: D.id(), nombre: (window.I18N ? I18N.t('Concierto') : 'Concierto') + ' ' + (D.conciertos.length + 1), fecha: new Date().toISOString().slice(0, 10), canciones: [] };
         D.conciertos.push(k); actualId = k.id; M.ajustes.set('concierto', actualId); D.guardarConciertos();
         setTimeout(() => { nombre.focus(); nombre.select(); }, 50);
+      });
+      // importar el archivo de «Enviar a la banda» (Lito, 20-dic): queda elegido y listo para salir a escena
+      caja.querySelector('.importar-k-archivo').addEventListener('change', async e => {
+        const fs = [...e.target.files]; e.target.value = '';
+        if (!fs.length) return;
+        try {
+          const r = await D.importar(fs);
+          if (!r.conciertos) { M.aviso('Este archivo no trae ningún concierto.', 3500); return; }
+          M.aviso(`Importadas: ${r.canciones} canciones y ${r.conciertos} conciertos`, 3500);
+          actualId = r.idsConciertos[r.idsConciertos.length - 1]; M.ajustes.set('concierto', actualId); M.emitir('conciertos');
+        } catch (err) { console.error(err); M.aviso('No se pudo leer el archivo.'); }
       });
       nombre.addEventListener('input', () => { const k = D.conciertoActual(); if (k) { k.nombre = nombre.value; D.guardarConciertos(); } });
       fecha.addEventListener('change', () => { const k = D.conciertoActual(); if (k) { k.fecha = fecha.value; D.guardarConciertos(); } });

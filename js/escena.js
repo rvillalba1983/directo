@@ -115,15 +115,19 @@
       <div class="e-cuerpo"><div class="cifrado grande" translate="no"></div><div class="e-fin"></div></div>
       <div class="e-cuenta" aria-hidden="true" translate="no"></div>
       <footer class="e-pie">
-        <button type="button" class="e-b ant" aria-label="Canción anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button type="button" class="e-b cuenta" title="Cuenta de entrada"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg><span>Cuenta</span></button>
-        <button type="button" class="e-b clic" aria-pressed="false" title="Clic durante la canción"><span>Clic</span></button>
-        <button type="button" class="e-b grabar" aria-pressed="false" title="Grabar el ensayo (micrófono y clic)" hidden><i class="punto" aria-hidden="true"></i><span class="grabar-txt">Grabar</span></button>
-        <button type="button" class="e-b desplazar" aria-pressed="false" title="Desplazar la letra sola"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></svg></button>
-        <span class="e-vel" hidden><button type="button" class="e-b mini lento" aria-label="Más despacio">−</button><button type="button" class="e-b mini rapido" aria-label="Más deprisa">＋</button></span>
-        <button type="button" class="e-b mini letra-menos" aria-label="Letra más pequeña">A−</button>
-        <button type="button" class="e-b mini letra-mas" aria-label="Letra más grande">A＋</button>
-        <button type="button" class="e-b sig"><span class="sig-txt"><small>Siguiente</small><b translate="no"></b></span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        <div class="e-herr">
+          <button type="button" class="e-t clic" aria-pressed="false" title="Clic durante la canción"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8l-2.6-15h-2.8z"/><path d="M12 15l5-9"/></svg><span>Clic</span></button>
+          <button type="button" class="e-t grabar" aria-pressed="false" title="Grabar el ensayo (micrófono y clic)" hidden><i class="punto" aria-hidden="true"></i><span class="grabar-txt">Grabar</span></button>
+          <button type="button" class="e-t desplazar" aria-pressed="false" title="Desplazar la letra sola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg><span>Bajar sola</span></button>
+          <span class="e-vel" hidden><button type="button" class="e-t lento" aria-label="Más despacio"><b aria-hidden="true">−</b><span>Más lenta</span></button><button type="button" class="e-t rapido" aria-label="Más deprisa"><b aria-hidden="true">＋</b><span>Más rápida</span></button></span>
+          <button type="button" class="e-t letra-menos" aria-label="Letra más pequeña"><b aria-hidden="true" translate="no">A−</b><span>Letra</span></button>
+          <button type="button" class="e-t letra-mas" aria-label="Letra más grande"><b aria-hidden="true" translate="no">A＋</b><span>Letra</span></button>
+        </div>
+        <div class="e-nav">
+          <button type="button" class="e-b ant" aria-label="Canción anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="ant-txt">Anterior</span></button>
+          <button type="button" class="e-b cuenta" title="Cuenta de entrada"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg><span>Cuenta</span></button>
+          <button type="button" class="e-b sig"><span class="sig-txt"><small>Siguiente</small><b translate="no"></b></span><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
       </footer>`;
     document.body.appendChild(el);
     const $ = s => el.querySelector(s);
@@ -248,7 +252,7 @@
     function pintarGrabar() {
       const b = $('.grabar');
       b.setAttribute('aria-pressed', gr.rec ? 'true' : 'false');
-      $('.grabar-txt').textContent = gr.rec ? '■ ' + G.mmss(gr.rec.segundos()) + ' / ' + G.mmss(G.MAX_SEG || 600) : trG('Grabar');
+      $('.grabar-txt').textContent = gr.rec ? G.mmss(gr.rec.segundos()) + ' / ' + G.mmss(G.MAX_SEG || 600) : trG('Grabar');
     }
     async function grabarEnsayo() {
       if (gr.ocupado) return;

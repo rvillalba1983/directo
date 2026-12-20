@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "આ ગીત માટે ઓડિયો પસંદ કરો",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica માં હજી કોઈ ગીત નથી: પહેલા ત્યાં ખોલો.",
 "Audio vinculado": "ઓડિયો જોડાયો",
-"Cambiar audio": "ઓડિયો બદલો"
+"Cambiar audio": "ઓડિયો બદલો",
+"Importar concierto": "કોન્સર્ટ આયાત કરો",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«બેન્ડ પર મોકલો» કોન્સર્ટ અને તેના ગીતો સાથેની ફાઇલ મોકલે છે: જેને મળે તે તેને Directo માં «કોન્સર્ટ આયાત કરો» થી ખોલે અને તેને બરાબર એવું જ મળે.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "કોઈએ તમને કોન્સર્ટ મોકલ્યો? તેને «કોન્સર્ટ આયાત કરો» થી ખોલો.",
+"Este archivo no trae ningún concierto.": "આ ફાઇલમાં કોઈ કોન્સર્ટ નથી.",
+"Canción del repertorio": "ભંડારનું ગીત",
+"Guardar este tono en la canción": "આ સ્કેલ ગીતમાં સાચવો",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "તમારું કોઈ ગીત પસંદ કરો અને તેના કોર્ડ્સ ટ્રાન્સપોઝ, કેપો, સ્કેલ અને કોર્ડ્સ સાંભળો માં જશે.",
+"Ninguna: escribo yo los acordes": "કોઈ નહીં: કોર્ડ્સ હું જાતે લખીશ",
+"Tono guardado en la canción": "સ્કેલ ગીતમાં સાચવ્યો",
+"Bajar sola": "આપમેળે સ્ક્રોલ",
+"Más lenta": "ધીમું",
+"Más rápida": "ઝડપી",
+"Letra": "લખાણ",
+"Anterior": "પાછલું"
 });

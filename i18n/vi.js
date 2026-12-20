@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Chọn âm thanh cho bài hát này",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica chưa có bài hát nào: hãy mở chúng ở đó trước.",
 "Audio vinculado": "Đã liên kết âm thanh",
-"Cambiar audio": "Đổi âm thanh"
+"Cambiar audio": "Đổi âm thanh",
+"Importar concierto": "Nhập buổi diễn",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Gửi tới ban nhạc gửi một tệp có buổi diễn và các bài hát: người nhận mở nó trong Directo bằng Nhập buổi diễn và có y hệt.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Có người gửi cho bạn một buổi diễn? Mở nó bằng Nhập buổi diễn.",
+"Este archivo no trae ningún concierto.": "Tệp này không có buổi diễn nào.",
+"Canción del repertorio": "Bài hát trong tiết mục",
+"Guardar este tono en la canción": "Lưu giọng này vào bài hát",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Chọn một bài hát của bạn và hợp âm của nó sẽ sang Chuyển giọng, Capo, Thang âm và Nghe hợp âm.",
+"Ninguna: escribo yo los acordes": "Không: tôi tự gõ hợp âm",
+"Tono guardado en la canción": "Đã lưu giọng vào bài hát",
+"Bajar sola": "Tự cuộn",
+"Más lenta": "Chậm hơn",
+"Más rápida": "Nhanh hơn",
+"Letra": "Chữ",
+"Anterior": "Trước"
 });

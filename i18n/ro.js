@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Alege audio pentru această melodie",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Nu există încă melodii în Practica: deschide-le mai întâi acolo.",
 "Audio vinculado": "Audio legat",
-"Cambiar audio": "Schimbă audio"
+"Cambiar audio": "Schimbă audio",
+"Importar concierto": "Importă concert",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Trimite trupei trimite un fișier cu concertul și piesele lui: cine îl primește îl deschide în Directo cu Importă concert și îl are la fel.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Ți-a trimis cineva un concert? Deschide-l cu Importă concert.",
+"Este archivo no trae ningún concierto.": "Acest fișier nu conține niciun concert.",
+"Canción del repertorio": "Piesă din repertoriu",
+"Guardar este tono en la canción": "Salvează această tonalitate în piesă",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Alege una dintre piesele tale și acordurile ei trec în Transpune, Capo, Game și Auzi acordurile.",
+"Ninguna: escribo yo los acordes": "Niciuna: scriu eu acordurile",
+"Tono guardado en la canción": "Tonalitate salvată în piesă",
+"Bajar sola": "Derulare automată",
+"Más lenta": "Mai încet",
+"Más rápida": "Mai repede",
+"Letra": "Text",
+"Anterior": "Anterioara"
 });

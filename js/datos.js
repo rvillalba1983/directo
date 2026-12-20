@@ -8,7 +8,7 @@
  *   conciertos                [{id, nombre, fecha, canciones:[ids]}] (ajustes 'conciertos')
  *   guardarConciertos()
  *   exportar(soloConcierto?)  -> Blob JSON (copia de seguridad o un concierto con sus canciones)
- *   importar(files)           -> {canciones, conciertos} añadidos (JSON de Directo, ChordPro .cho/.chopro/.pro, .txt)
+ *   importar(files)           -> {canciones, conciertos, idsConciertos} añadidos (JSON de Directo, ChordPro .cho/.chopro/.pro, .txt)
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, creada, cambiada}
@@ -125,6 +125,7 @@ window.Directo = (function () {
 
   D.importar = async function (files) {
     let nc = 0, nk = 0;
+    const idsK = [];
     for (const f of files) {
       const txt = await f.text();
       let j = null;
@@ -139,7 +140,7 @@ window.Directo = (function () {
           if (!k || !k.id) return;
           const i = D.conciertos.findIndex(x => x.id === k.id);
           if (i >= 0) D.conciertos[i] = k; else D.conciertos.push(k);
-          nk++;
+          idsK.push(k.id); nk++;
         });
       } else {
         const c = deChordPro(txt, f.name);
@@ -148,7 +149,7 @@ window.Directo = (function () {
     }
     if (nk) D.guardarConciertos();
     M.emitir('canciones');
-    return { canciones: nc, conciertos: nk };
+    return { canciones: nc, conciertos: nk, idsConciertos: idsK };
   };
 
   D.compartir = async function (blob, nombre) {

@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Chagua sauti ya wimbo huu",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Bado hakuna nyimbo katika Practica: zifungue huko kwanza.",
 "Audio vinculado": "Sauti imeunganishwa",
-"Cambiar audio": "Badilisha sauti"
+"Cambiar audio": "Badilisha sauti",
+"Importar concierto": "Ingiza tamasha",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Tuma kwa bendi hutuma faili lenye tamasha na nyimbo zake: anayelipokea hulifungua kwenye Directo kwa Ingiza tamasha na kupata sawasawa kabisa.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Umetumiwa tamasha? Lifungue kwa Ingiza tamasha.",
+"Este archivo no trae ningún concierto.": "Faili hili halina tamasha lolote.",
+"Canción del repertorio": "Wimbo kutoka kwenye repertoire",
+"Guardar este tono en la canción": "Hifadhi ufunguo huu kwenye wimbo",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Chagua mojawapo ya nyimbo zako na kodi zake zitaenda kwenye Transpose, Kapo, Mizani na Sikia kodi.",
+"Ninguna: escribo yo los acordes": "Hakuna: nitaandika kodi mwenyewe",
+"Tono guardado en la canción": "Ufunguo umehifadhiwa kwenye wimbo",
+"Bajar sola": "Sogeza yenyewe",
+"Más lenta": "Polepole zaidi",
+"Más rápida": "Haraka zaidi",
+"Letra": "Maandishi",
+"Anterior": "Iliyotangulia"
 });

@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "ਇਸ ਗੀਤ ਦਾ ਆਡੀਓ ਚੁਣੋ",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica ਵਿੱਚ ਹਾਲੇ ਕੋਈ ਗੀਤ ਨਹੀਂ: ਪਹਿਲਾਂ ਉੱਥੇ ਖੋਲ੍ਹੋ।",
 "Audio vinculado": "ਆਡੀਓ ਜੋੜਿਆ ਗਿਆ",
-"Cambiar audio": "ਆਡੀਓ ਬਦਲੋ"
+"Cambiar audio": "ਆਡੀਓ ਬਦਲੋ",
+"Importar concierto": "ਕੰਸਰਟ ਆਯਾਤ ਕਰੋ",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«ਬੈਂਡ ਨੂੰ ਭੇਜੋ» ਕੰਸਰਟ ਅਤੇ ਉਸਦੇ ਗੀਤਾਂ ਵਾਲੀ ਫਾਈਲ ਭੇਜਦਾ ਹੈ: ਜਿਸਨੂੰ ਮਿਲੇ ਉਹ ਇਸਨੂੰ Directo ਵਿੱਚ «ਕੰਸਰਟ ਆਯਾਤ ਕਰੋ» ਨਾਲ ਖੋਲ੍ਹੇ ਅਤੇ ਉਸਨੂੰ ਬਿਲਕੁਲ ਉਹੀ ਮਿਲੇਗਾ।",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "ਕਿਸੇ ਨੇ ਤੁਹਾਨੂੰ ਕੰਸਰਟ ਭੇਜਿਆ? ਇਸਨੂੰ «ਕੰਸਰਟ ਆਯਾਤ ਕਰੋ» ਨਾਲ ਖੋਲ੍ਹੋ।",
+"Este archivo no trae ningún concierto.": "ਇਸ ਫਾਈਲ ਵਿੱਚ ਕੋਈ ਕੰਸਰਟ ਨਹੀਂ ਹੈ।",
+"Canción del repertorio": "ਰਿਪਰਟਰੀ ਦਾ ਗੀਤ",
+"Guardar este tono en la canción": "ਇਹ ਸਕੇਲ ਗੀਤ ਵਿੱਚ ਸੰਭਾਲੋ",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "ਆਪਣਾ ਕੋਈ ਗੀਤ ਚੁਣੋ ਅਤੇ ਉਸਦੇ ਕੋਰਡ ਟ੍ਰਾਂਸਪੋਜ਼, ਕਾਪੋ, ਸਕੇਲ ਅਤੇ ਕੋਰਡ ਸੁਣੋ ਵਿੱਚ ਚਲੇ ਜਾਣਗੇ।",
+"Ninguna: escribo yo los acordes": "ਕੋਈ ਨਹੀਂ: ਕੋਰਡ ਮੈਂ ਆਪ ਲਿਖਾਂਗਾ",
+"Tono guardado en la canción": "ਸਕੇਲ ਗੀਤ ਵਿੱਚ ਸੰਭਾਲਿਆ",
+"Bajar sola": "ਆਪੇ ਸਕ੍ਰੋਲ",
+"Más lenta": "ਹੌਲੀ",
+"Más rápida": "ਤੇਜ਼",
+"Letra": "ਲਿਖਤ",
+"Anterior": "ਪਿਛਲਾ"
 });

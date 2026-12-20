@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "ഈ പാട്ടിന്റെ ഓഡിയോ തിരഞ്ഞെടുക്കുക",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-യിൽ ഇതുവരെ പാട്ടുകളില്ല: ആദ്യം അവിടെ തുറക്കുക.",
 "Audio vinculado": "ഓഡിയോ ബന്ധിപ്പിച്ചു",
-"Cambiar audio": "ഓഡിയോ മാറ്റുക"
+"Cambiar audio": "ഓഡിയോ മാറ്റുക",
+"Importar concierto": "കച്ചേരി ഇറക്കുമതി ചെയ്യുക",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«ബാൻഡിലേക്ക് അയയ്ക്കുക» കച്ചേരിയും അതിലെ പാട്ടുകളും ഉള്ള ഫയൽ അയയ്ക്കുന്നു: ലഭിക്കുന്നയാൾ അത് Directo-യിൽ «കച്ചേരി ഇറക്കുമതി ചെയ്യുക» വഴി തുറന്ന് അതേപടി നേടും.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "ആരെങ്കിലും നിങ്ങൾക്ക് കച്ചേരി അയച്ചോ? അത് «കച്ചേരി ഇറക്കുമതി ചെയ്യുക» വഴി തുറക്കുക.",
+"Este archivo no trae ningún concierto.": "ഈ ഫയലിൽ കച്ചേരി ഒന്നുമില്ല.",
+"Canción del repertorio": "റെപ്പർട്ടറിയിലെ പാട്ട്",
+"Guardar este tono en la canción": "ഈ ശ്രുതി പാട്ടിൽ സേവ് ചെയ്യുക",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "നിങ്ങളുടെ ഒരു പാട്ട് തിരഞ്ഞെടുക്കുക, അതിന്റെ കോർഡുകൾ ട്രാൻസ്പോസ്, കാപ്പോ, സ്കെയിലുകൾ, കോർഡുകൾ കേൾക്കുക എന്നിവയിലേക്ക് പോകും.",
+"Ninguna: escribo yo los acordes": "ഒന്നുമില്ല: കോർഡുകൾ ഞാൻ തന്നെ എഴുതാം",
+"Tono guardado en la canción": "ശ്രുതി പാട്ടിൽ സേവ് ചെയ്തു",
+"Bajar sola": "സ്വയം സ്ക്രോൾ",
+"Más lenta": "പതുക്കെ",
+"Más rápida": "വേഗം",
+"Letra": "വാചകം",
+"Anterior": "മുമ്പത്തേത്"
 });

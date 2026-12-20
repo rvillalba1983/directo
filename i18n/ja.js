@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "この曲の音声を選んでください",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practicaにはまだ曲がありません。先にそこで開いてください。",
 "Audio vinculado": "音声を関連付けました",
-"Cambiar audio": "音声を変更"
+"Cambiar audio": "音声を変更",
+"Importar concierto": "ライブを読み込む",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "「バンドに送る」はライブとその曲を入れたファイルを送ります。受け取った人は Directo の「ライブを読み込む」で開くと、まったく同じものが手に入ります。",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "ライブが送られてきましたか？「ライブを読み込む」で開いてください。",
+"Este archivo no trae ningún concierto.": "このファイルにはライブが入っていません。",
+"Canción del repertorio": "レパートリーの曲",
+"Guardar este tono en la canción": "このキーを曲に保存",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "曲を選ぶと、そのコードがトランスポーズ、カポ、スケール、コードを聞くに入ります。",
+"Ninguna: escribo yo los acordes": "なし：コードを自分で入力",
+"Tono guardado en la canción": "キーを曲に保存しました",
+"Bajar sola": "自動スクロール",
+"Más lenta": "遅く",
+"Más rápida": "速く",
+"Letra": "文字",
+"Anterior": "前へ"
 });

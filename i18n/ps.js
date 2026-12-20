@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "د دې سندرې آډیو وټاکئ",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "په Practica کې لا سندرې نشته: لومړی یې هلته پرانیزئ.",
 "Audio vinculado": "آډیو وصل شو",
-"Cambiar audio": "آډیو بدل کړئ"
+"Cambiar audio": "آډیو بدل کړئ",
+"Importar concierto": "کنسرټ راوړل",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«بانډ ته ولېږئ» د کنسرټ او سندرو سره یوه فایل لېږي: څوک چې یې ترلاسه کړي، په Directo کې یې د «کنسرټ راوړل» په مرسته پرانیزي او همغه به ولري.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "چا درته کنسرټ لېږلی؟ د «کنسرټ راوړل» په مرسته یې پرانیزئ.",
+"Este archivo no trae ningún concierto.": "په دې فایل کې هېڅ کنسرټ نشته.",
+"Canción del repertorio": "له ریپرټویر څخه سندره",
+"Guardar este tono en la canción": "دا سُر په سندره کې خوندي کړئ",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "خپله یوه سندره وټاکئ، کورډونه به یې انتقال، کاپو، سکیلونو او غږونو اورېدو ته ولاړ شي.",
+"Ninguna: escribo yo los acordes": "هېڅ: کورډونه زه پخپله لیکم",
+"Tono guardado en la canción": "سُر په سندره کې خوندي شو",
+"Bajar sola": "پخپله ښکته شي",
+"Más lenta": "ورو",
+"Más rápida": "چټک",
+"Letra": "متن",
+"Anterior": "مخکینۍ"
 });

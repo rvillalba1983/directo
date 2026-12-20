@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Выберите аудио для этой песни",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "В Practica пока нет песен: сначала откройте их там.",
 "Audio vinculado": "Аудио привязано",
-"Cambiar audio": "Сменить аудио"
+"Cambiar audio": "Сменить аудио",
+"Importar concierto": "Импортировать концерт",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«Отправить в группу» отправляет файл с концертом и его песнями: получатель открывает его в Directo кнопкой «Импортировать концерт» и получает всё так же.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Вам прислали концерт? Откройте его кнопкой «Импортировать концерт».",
+"Este archivo no trae ningún concierto.": "В этом файле нет концерта.",
+"Canción del repertorio": "Песня из репертуара",
+"Guardar este tono en la canción": "Сохранить эту тональность в песне",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Выберите одну из своих песен, и её аккорды перейдут в Транспонировать, Капо, Гаммы и Слушать аккорды.",
+"Ninguna: escribo yo los acordes": "Нет: введу аккорды сам",
+"Tono guardado en la canción": "Тональность сохранена в песне",
+"Bajar sola": "Прокрутка сама",
+"Más lenta": "Медленнее",
+"Más rápida": "Быстрее",
+"Letra": "Текст",
+"Anterior": "Назад"
 });

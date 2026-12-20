@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "ಈ ಹಾಡಿನ ಆಡಿಯೋ ಆಯ್ಕೆಮಾಡಿ",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica ನಲ್ಲಿ ಇನ್ನೂ ಹಾಡುಗಳಿಲ್ಲ: ಮೊದಲು ಅಲ್ಲಿ ತೆರೆಯಿರಿ.",
 "Audio vinculado": "ಆಡಿಯೋ ಜೋಡಿಸಲಾಗಿದೆ",
-"Cambiar audio": "ಆಡಿಯೋ ಬದಲಿಸಿ"
+"Cambiar audio": "ಆಡಿಯೋ ಬದಲಿಸಿ",
+"Importar concierto": "ಕಚೇರಿ ಆಮದು ಮಾಡಿ",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«ಬ್ಯಾಂಡ್‌ಗೆ ಕಳುಹಿಸಿ» ಕಚೇರಿ ಮತ್ತು ಅದರ ಹಾಡುಗಳಿರುವ ಫೈಲ್ ಕಳುಹಿಸುತ್ತದೆ: ಪಡೆದವರು ಅದನ್ನು Directo ನಲ್ಲಿ «ಕಚೇರಿ ಆಮದು ಮಾಡಿ» ಮೂಲಕ ತೆರೆದು ಅದೇ ರೀತಿ ಪಡೆಯುತ್ತಾರೆ.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "ಯಾರಾದರೂ ನಿಮಗೆ ಕಚೇರಿ ಕಳುಹಿಸಿದರೆ? ಅದನ್ನು «ಕಚೇರಿ ಆಮದು ಮಾಡಿ» ಮೂಲಕ ತೆರೆಯಿರಿ.",
+"Este archivo no trae ningún concierto.": "ಈ ಫೈಲ್‌ನಲ್ಲಿ ಯಾವುದೇ ಕಚೇರಿ ಇಲ್ಲ.",
+"Canción del repertorio": "ರೆಪರ್ಟರಿಯ ಹಾಡು",
+"Guardar este tono en la canción": "ಈ ಶ್ರುತಿಯನ್ನು ಹಾಡಿನಲ್ಲಿ ಉಳಿಸಿ",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "ನಿಮ್ಮ ಒಂದು ಹಾಡನ್ನು ಆರಿಸಿ, ಅದರ ಸ್ವರಮೇಳಗಳು ವರ್ಗಾಯಿಸು, ಕಾಪೋ, ಮಾಪಕಗಳು ಮತ್ತು ಸ್ವರಮೇಳ ಕೇಳಿ ಗೆ ಹೋಗುತ್ತವೆ.",
+"Ninguna: escribo yo los acordes": "ಯಾವುದೂ ಇಲ್ಲ: ಸ್ವರಮೇಳಗಳನ್ನು ನಾನೇ ಬರೆಯುತ್ತೇನೆ",
+"Tono guardado en la canción": "ಶ್ರುತಿ ಹಾಡಿನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ",
+"Bajar sola": "ತಾನಾಗಿ ಸ್ಕ್ರಾಲ್",
+"Más lenta": "ನಿಧಾನ",
+"Más rápida": "ವೇಗ",
+"Letra": "ಪಠ್ಯ",
+"Anterior": "ಹಿಂದಿನದು"
 });

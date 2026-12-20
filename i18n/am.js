@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "ለዚህ ዘፈን ድምጽ ይምረጡ",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "በPractica ውስጥ ገና ዘፈኖች የሉም፤ መጀመሪያ እዚያ ይክፈቷቸው።",
 "Audio vinculado": "ድምጽ ተገናኝቷል",
-"Cambiar audio": "ድምጽ ቀይር"
+"Cambiar audio": "ድምጽ ቀይር",
+"Importar concierto": "ኮንሰርት አስመጣ",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "ወደ ባንድ ላክ ኮንሰርቱን እና ዘፈኖቹን የያዘ ፋይል ይልካል፤ የተቀበለው በ Directo ውስጥ በኮንሰርት አስመጣ ይከፍተዋል እና ልክ እንደዚያው ያገኛል።",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "ኮንሰርት ተልኮልዎታል? በኮንሰርት አስመጣ ይክፈቱት።",
+"Este archivo no trae ningún concierto.": "ይህ ፋይል ምንም ኮንሰርት የለውም።",
+"Canción del repertorio": "ከሪፐርቶር ዘፈን",
+"Guardar este tono en la canción": "ይህን ቁልፍ በዘፈኑ ውስጥ አስቀምጥ",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "ከዘፈኖችዎ አንዱን ይምረጡ፤ ኮርዶቹ ወደ ማስተላለፍ፣ ካፖ፣ ሚዛኖች እና ኮርዶችን ስማ ይሄዳሉ።",
+"Ninguna: escribo yo los acordes": "ምንም፦ ኮርዶቹን እኔ እጽፋለሁ",
+"Tono guardado en la canción": "ቁልፉ በዘፈኑ ውስጥ ተቀምጧል",
+"Bajar sola": "በራሱ ይውረድ",
+"Más lenta": "ቀስ ብሎ",
+"Más rápida": "በፍጥነት",
+"Letra": "ጽሑፍ",
+"Anterior": "ቀዳሚ"
 });

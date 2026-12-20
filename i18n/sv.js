@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Välj ljud för den här låten",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Det finns inga låtar i Practica ännu: öppna dem där först.",
 "Audio vinculado": "Ljud kopplat",
-"Cambiar audio": "Byt ljud"
+"Cambiar audio": "Byt ljud",
+"Importar concierto": "Importera konsert",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Skicka till bandet skickar en fil med konserten och dess låtar: den som får den öppnar den i Directo med Importera konsert och får exakt samma.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Har någon skickat en konsert till dig? Öppna den med Importera konsert.",
+"Este archivo no trae ningún concierto.": "Den här filen innehåller ingen konsert.",
+"Canción del repertorio": "Låt från repertoaren",
+"Guardar este tono en la canción": "Spara den här tonarten i låten",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Välj en av dina låtar så går ackorden till Transponera, Capo, Skalor och Hör ackord.",
+"Ninguna: escribo yo los acordes": "Ingen: jag skriver ackorden själv",
+"Tono guardado en la canción": "Tonarten sparad i låten",
+"Bajar sola": "Rulla själv",
+"Más lenta": "Långsammare",
+"Más rápida": "Snabbare",
+"Letra": "Text",
+"Anterior": "Föregående"
 });
