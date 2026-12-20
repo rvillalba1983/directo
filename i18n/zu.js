@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} kwezingu-{1} izingoma",
 "{0} sin duración": "{0} ngaphandle kobude",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Iculo lizwakala kumuphi ukhiye? Lapha ubona ukuthi iyiphi i-capo ekuvumela ukuthi uyidlale ngemimo elula.",
-"¿Seguro? Pulsa otra vez para borrar.": "Uqinisekile? Cindezela futhi ukuze ususe."
+"¿Seguro? Pulsa otra vez para borrar.": "Uqinisekile? Cindezela futhi ukuze ususe.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Yabelana ngesixhumanisi kwenza into efanayo ngesixhumanisi: noma ubani osivulayo uzothola okufanayo."
 });

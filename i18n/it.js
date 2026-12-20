@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} di {1} brani",
 "{0} sin duración": "{0} senza lunghezza",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "In che tonalità suona la canzone? Qui vedi quale capotasto ti consente di suonarlo con forme semplici.",
-"¿Seguro? Pulsa otra vez para borrar.": "Sicuro? Premere di nuovo per eliminare."
+"¿Seguro? Pulsa otra vez para borrar.": "Sicuro? Premere di nuovo per eliminare.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Condividi link fa lo stesso con un link: chi lo apre avrà lo stesso."
 });

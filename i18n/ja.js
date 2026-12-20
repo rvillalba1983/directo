@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{1} 曲中 {0}",
 "{0} sin duración": "長さなしの {0}",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "その曲はどのキーで聞こえますか?ここでは、簡単な形状で演奏できるカポを確認します。",
-"¿Seguro? Pulsa otra vez para borrar.": "もちろん？もう一度押すと削除されます。"
+"¿Seguro? Pulsa otra vez para borrar.": "もちろん？もう一度押すと削除されます。",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "「リンクを共有」は同じことをリンクで行います。開いた人も同じになります。"
 });

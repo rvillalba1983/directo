@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} د {1} سندرې",
 "{0} sin duración": "{0} بې اوږدوالی",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "سندره په کوم کلیمه کې غږیږي؟ دلته تاسو ګورئ چې کوم کیپو تاسو ته اجازه درکوي دا د اسانه شکلونو سره لوبې وکړئ.",
-"¿Seguro? Pulsa otra vez para borrar.": "ډاډه؟ د حذف کولو لپاره بیا فشار ورکړئ."
+"¿Seguro? Pulsa otra vez para borrar.": "ډاډه؟ د حذف کولو لپاره بیا فشار ورکړئ.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "لینک شریک کړئ همدا کار د لینک په واسطه کوي: هر څوک یې پرانیزي همغه به ترلاسه کړي."
 });

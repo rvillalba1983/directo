@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} ng {1} (na) kanta",
 "{0} sin duración": "{0} na walang haba",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Anong susi ang tunog ng kanta? Dito makikita mo kung aling capo ang nagbibigay-daan sa iyong laruin ito nang may mga madaling hugis.",
-"¿Seguro? Pulsa otra vez para borrar.": "Oo naman? Pindutin muli para tanggalin."
+"¿Seguro? Pulsa otra vez para borrar.": "Oo naman? Pindutin muli para tanggalin.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Ganoon din ang ginagawa ng Ibahagi ang link gamit ang link: kung sino ang magbukas ay makakakuha ng pareho."
 });

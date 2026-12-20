@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} מתוך {1} שירים",
 "{0} sin duración": "{0} ללא אורך",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "באיזה מפתח השיר נשמע? כאן אתה רואה איזה קאפו מאפשר לך לשחק בו עם צורות קלות.",
-"¿Seguro? Pulsa otra vez para borrar.": "בַּטוּחַ? לחץ שוב כדי למחוק."
+"¿Seguro? Pulsa otra vez para borrar.": "בַּטוּחַ? לחץ שוב כדי למחוק.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "שיתוף קישור עושה את אותו הדבר בקישור: מי שיפתח יקבל בדיוק את אותו הדבר."
 });

@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} dari {1} lagu",
 "{0} sin duración": "{0} tanpa panjang",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Lagunya dibunyikan di kunci apa? Di sini Anda melihat capo mana yang memungkinkan Anda memainkannya dengan bentuk yang mudah.",
-"¿Seguro? Pulsa otra vez para borrar.": "Tentu? Tekan lagi untuk menghapus."
+"¿Seguro? Pulsa otra vez para borrar.": "Tentu? Tekan lagi untuk menghapus.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagikan tautan melakukan hal yang sama dengan tautan: siapa pun yang membukanya akan mendapat hal yang sama."
 });

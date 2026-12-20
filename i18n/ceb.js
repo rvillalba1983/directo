@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} sa {1} ka kanta",
 "{0} sin duración": "{0} walay gitas-on",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Unsa nga yawe ang tingog sa kanta? Dinhi imong makita kung unsang capo ang nagtugot kanimo sa pagdula niini nga adunay dali nga mga porma.",
-"¿Seguro? Pulsa otra vez para borrar.": "Sigurado? Pindota pag-usab aron mapapas."
+"¿Seguro? Pulsa otra vez para borrar.": "Sigurado? Pindota pag-usab aron mapapas.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Ang Ipaambit ang link mohimo sa pareho gamit ang link: bisan kinsa nga moabli makakuha sa pareho."
 });

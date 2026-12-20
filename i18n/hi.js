@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{1} में से {0} गाने",
 "{0} sin duración": "{0} बिना लंबाई के",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "गाना किस कुंजी में बजता है? यहां आप देखें कि कौन सा कैपो आपको इसे आसान आकृतियों के साथ खेलने की सुविधा देता है।",
-"¿Seguro? Pulsa otra vez para borrar.": "ज़रूर? हटाने के लिए पुनः दबाएँ."
+"¿Seguro? Pulsa otra vez para borrar.": "ज़रूर? हटाने के लिए पुनः दबाएँ.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "लिंक साझा करें यही काम लिंक से करता है: जो खोलेगा उसे वही मिलेगा।"
 });

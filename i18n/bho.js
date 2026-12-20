@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{1} गीतन में से {0} के बा",
 "{0} sin duración": "{0} बिना लंबाई के बा",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "गीत कवना की में बाजत बा? इहाँ रउआ देखब कि कवन कैपो रउआ एकरा के आसान आकृति के साथ खेले देला।",
-"¿Seguro? Pulsa otra vez para borrar.": "पक्का? हटावे खातिर फेर से दबाईं."
+"¿Seguro? Pulsa otra vez para borrar.": "पक्का? हटावे खातिर फेर से दबाईं.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "लिंक साझा करीं इहे काम लिंक से करेला: जे खोली ओकरा उहे मिली।"
 });

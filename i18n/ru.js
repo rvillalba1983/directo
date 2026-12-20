@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} из {1} песен",
 "{0} sin duración": "{0} без длины",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "В какой тональности звучит песня? Здесь вы видите, какой каподастр позволяет играть с простыми формами.",
-"¿Seguro? Pulsa otra vez para borrar.": "Конечно? Нажмите еще раз, чтобы удалить."
+"¿Seguro? Pulsa otra vez para borrar.": "Конечно? Нажмите еще раз, чтобы удалить.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "«Поделиться ссылкой» делает то же самое через ссылку: у открывшего будет то же самое."
 });

@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} nke {1} egwu",
 "{0} sin duración": "{0} na-enweghị ogologo",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Kedu igodo na-ada ụda na egwu? N'ebe a, ị ga-ahụ capo nke na-enye gị ohere iji ụdị dị mfe kpọọ ya.",
-"¿Seguro? Pulsa otra vez para borrar.": "O doro anya? Pịa ọzọ ka ihichapụ."
+"¿Seguro? Pulsa otra vez para borrar.": "O doro anya? Pịa ọzọ ka ihichapụ.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Kesaa njikọ na-eme otu ihe ahụ site na njikọ: onye mepere ya ga-enweta otu ihe ahụ."
 });

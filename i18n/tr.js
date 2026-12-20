@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} / {1} şarkı",
 "{0} sin duración": "{0} uzunluksuz",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Şarkı hangi tonda geliyor? Burada hangi capo'nun kolay şekillerle oynamanıza izin verdiğini göreceksiniz.",
-"¿Seguro? Pulsa otra vez para borrar.": "Elbette? Silmek için tekrar basın."
+"¿Seguro? Pulsa otra vez para borrar.": "Elbette? Silmek için tekrar basın.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bağlantıyı paylaş aynı şeyi bir bağlantıyla yapar: açan aynısını alır."
 });
