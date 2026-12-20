@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{1} ഗാനങ്ങളിൽ {0}",
 "{0} sin duración": "നീളമില്ലാതെ {0}",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "ഏത് കീയിലാണ് ഗാനം മുഴങ്ങുന്നത്? എളുപ്പമുള്ള രൂപങ്ങൾ ഉപയോഗിച്ച് കളിക്കാൻ നിങ്ങളെ അനുവദിക്കുന്ന കാപ്പോ ഏതെന്ന് ഇവിടെ നിങ്ങൾ കാണുന്നു.",
-"¿Seguro? Pulsa otra vez para borrar.": "ഉറപ്പാണോ? ഇല്ലാതാക്കാൻ വീണ്ടും അമർത്തുക."
+"¿Seguro? Pulsa otra vez para borrar.": "ഉറപ്പാണോ? ഇല്ലാതാക്കാൻ വീണ്ടും അമർത്തുക.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ലിങ്ക് പങ്കിടുക അതേ കാര്യം ലിങ്കിലൂടെ ചെയ്യുന്നു: തുറക്കുന്നവർക്ക് അതുതന്നെ ലഭിക്കും."
 });

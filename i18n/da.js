@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} af {1} sange",
 "{0} sin duración": "{0} uden længde",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Hvilken toneart lyder sangen i? Her kan du se, hvilken capo der lader dig spille den med nemme former.",
-"¿Seguro? Pulsa otra vez para borrar.": "Sikker? Tryk igen for at slette."
+"¿Seguro? Pulsa otra vez para borrar.": "Sikker? Tryk igen for at slette.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Del link gør det samme med et link: den, der åbner det, får det samme."
 });

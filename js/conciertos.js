@@ -9,6 +9,11 @@
   const ICONO = '<svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>';
   let actualId = M.ajustes.get('concierto', null);
   D.conciertoActual = () => D.conciertos.find(k => k.id === actualId) || null;
+  // al abrir un enlace con un concierto: queda elegido y se va a Conciertos
+  D.verConcierto = id => {
+    actualId = id; M.ajustes.set('concierto', id); M.emitir('conciertos');
+    const s = document.getElementById('h-conciertos'); if (s) s.scrollIntoView({ behavior: 'smooth' });
+  };
 
   M.registrar({
     id: 'conciertos', titulo: 'Conciertos', icono: ICONO,
@@ -35,10 +40,12 @@
           <div class="k-botones">
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
             <button type="button" class="boton enviar">Enviar a la banda</button>
+            <button type="button" class="boton enlace-k">Compartir enlace</button>
             <button type="button" class="boton duplicar">Duplicar</button>
             <button type="button" class="boton peligro borrar-k">Borrar concierto</button>
           </div>
           <p class="nota">Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo abra en Directo con Importar lo tendrá igual.</p>
+          <p class="nota">Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.</p>
         </div>`;
       const sel = caja.querySelector('.elegir'), ol = caja.querySelector('.setlist');
       const nombre = caja.querySelector('.k-nombre'), fecha = caja.querySelector('.k-fecha');
@@ -141,6 +148,11 @@
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);
         D.compartir(D.exportar(k), 'directo-' + (k.nombre || 'concierto').toLowerCase().replace(/[^a-z0-9áéíóúñü]+/gi, '-').replace(/^-|-$/g, '') + '.json');
+      });
+      caja.querySelector('.enlace-k').addEventListener('click', () => {
+        const k = D.conciertoActual(); if (!k) return;
+        limpiar(k);
+        D.enlace(k);
       });
       caja.querySelector('.duplicar').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;

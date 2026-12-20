@@ -69,8 +69,10 @@ window.Directo = (function () {
   };
 
   // ---------- copia de seguridad / compartir ----------
-  D.exportar = function (concierto) {
+  // Lo que viaja en un archivo o en un enlace: un concierto con sus canciones, una canción o todo
+  D.paquete = function (concierto, cancion) {
     const datos = { app: 'directo', version: 1, fecha: new Date().toISOString() };
+    if (cancion) { datos.canciones = [cancion]; return datos; }
     if (concierto) {
       datos.conciertos = [concierto];
       datos.canciones = concierto.canciones.map(id => D.canciones.get(id)).filter(Boolean);
@@ -78,6 +80,10 @@ window.Directo = (function () {
       datos.conciertos = D.conciertos;
       datos.canciones = [...D.canciones.values()];
     }
+    return datos;
+  };
+  D.exportar = function (concierto) {
+    const datos = D.paquete(concierto);
     return new Blob([JSON.stringify(datos, null, 1)], { type: 'application/json' });
   };
 
@@ -145,6 +151,27 @@ window.Directo = (function () {
     }
     M.descargar(blob, nombre);
   };
+
+  // ---------- enlaces (20-dic): #d= con un concierto o una canción, empaquetado por Enlaces ----------
+  D.enlace = async function (concierto, cancion) {
+    const E = window.Enlaces;
+    if (!E || !E.empaquetar) return;
+    const nombre = cancion ? cancion.titulo : concierto && concierto.nombre;
+    E.compartirEnlace(E.url('directo', {}, 'd=' + await E.empaquetar(D.paquete(concierto, cancion))), nombre ? nombre + ' · Directo' : 'Directo');
+  };
+  D.listo.then(async () => {
+    const E = window.Enlaces;
+    const t = E && E.leerAncla ? E.leerAncla('d') : null;
+    if (!t) return;
+    let j = null;
+    try { j = await E.desempaquetar(t); } catch (e) {}
+    if (!j || j.app !== 'directo' || !(j.canciones || j.conciertos)) { M.aviso('Este enlace está incompleto o roto.'); return; }
+    const r = await D.importar([new File([JSON.stringify(j)], 'enlace.json', { type: 'application/json' })]);
+    M.aviso(`Importadas: ${r.canciones} canciones y ${r.conciertos} conciertos`, 4000);
+    const k = (j.conciertos || [])[0], c = (j.canciones || [])[0];
+    if (k && D.verConcierto) D.verConcierto(k.id);
+    else if (c && D.abrirCancion) D.abrirCancion(c.id);
+  });
 
   D.esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   return D;

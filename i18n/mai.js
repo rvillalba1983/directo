@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{1} गीत के {0}",
 "{0} sin duración": "{0} बिना लंबाई के",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "गीत कोन की मे बजैत अछि ? एतय अहां देखब जे कोन कैपो अहां के एकरा आसान आकृति सं बजाबय दैत अछि.",
-"¿Seguro? Pulsa otra vez para borrar.": "निश्चित? मेटाबय लेल फेर दबाउ।"
+"¿Seguro? Pulsa otra vez para borrar.": "निश्चित? मेटाबय लेल फेर दबाउ।",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "लिंक साझा करू यैह काज लिंक सँ करैत अछि: जे खोलत ओकरा सैह भेटत।"
 });

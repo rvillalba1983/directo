@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0}/{1} dal",
 "{0} sin duración": "{0} hossz nélkül",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Milyen hangnemben szól a dal? Itt láthatja, hogy melyik capo segítségével játszhat egyszerű formákkal.",
-"¿Seguro? Pulsa otra vez para borrar.": "Persze? Nyomja meg újra a törléshez."
+"¿Seguro? Pulsa otra vez para borrar.": "Persze? Nyomja meg újra a törléshez.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "A Link megosztása ugyanezt teszi egy linkkel: aki megnyitja, ugyanezt kapja."
 });

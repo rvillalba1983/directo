@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} 首歌曲（共 {1} 首）",
 "{0} sin duración": "{0} 無長度",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "這首歌按什麼調發音？在這裡您可以看到哪個變調夾可以讓您以簡單的形狀進行演奏。",
-"¿Seguro? Pulsa otra vez para borrar.": "當然？再按一次即可刪除。"
+"¿Seguro? Pulsa otra vez para borrar.": "當然？再按一次即可刪除。",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "「分享連結」用連結做同樣的事：打開的人會得到完全一樣的內容。"
 });

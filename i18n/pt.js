@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} de {1} músicas",
 "{0} sin duración": "{0} sem comprimento",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Em que tom a música soa? Aqui você vê qual capo permite tocá-lo com formas fáceis.",
-"¿Seguro? Pulsa otra vez para borrar.": "Claro? Pressione novamente para excluir."
+"¿Seguro? Pulsa otra vez para borrar.": "Claro? Pressione novamente para excluir.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Partilhar link faz o mesmo com um link: quem o abrir terá o mesmo."
 });

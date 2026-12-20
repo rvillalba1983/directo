@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} από {1} τραγούδια",
 "{0} sin duración": "{0} χωρίς μήκος",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "Σε ποιο πλήκτρο ακούγεται το τραγούδι; Εδώ βλέπετε ποιο capo σας επιτρέπει να το παίξετε με εύκολα σχήματα.",
-"¿Seguro? Pulsa otra vez para borrar.": "Σίγουρος; Πατήστε ξανά για διαγραφή."
+"¿Seguro? Pulsa otra vez para borrar.": "Σίγουρος; Πατήστε ξανά για διαγραφή.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Η κοινοποίηση συνδέσμου κάνει το ίδιο με σύνδεσμο: όποιος τον ανοίξει θα έχει το ίδιο."
 });

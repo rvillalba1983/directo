@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} de {1} cançons",
 "{0} sin duración": "{0} sense longitud",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "En quina tecla sona la cançó? Aquí veus quin capo et permet jugar-hi amb formes fàcils.",
-"¿Seguro? Pulsa otra vez para borrar.": "Segur? Premeu de nou per suprimir."
+"¿Seguro? Pulsa otra vez para borrar.": "Segur? Premeu de nou per suprimir.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Comparteix l’enllaç fa el mateix amb un enllaç: qui l’obri ho tindrà igual."
 });

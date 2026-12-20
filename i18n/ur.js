@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} از {1} گانے",
 "{0} sin duración": "{0} بغیر لمبائی کے",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "گانا کس کلید میں لگتا ہے؟ یہاں آپ دیکھتے ہیں کہ کون سا کیپو آپ کو اسے آسان شکلوں کے ساتھ کھیلنے دیتا ہے۔",
-"¿Seguro? Pulsa otra vez para borrar.": "ضرور؟ حذف کرنے کے لیے دوبارہ دبائیں۔"
+"¿Seguro? Pulsa otra vez para borrar.": "ضرور؟ حذف کرنے کے لیے دوبارہ دبائیں۔",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "لنک شیئر کریں یہی کام لنک سے کرتا ہے: جو کھولے گا اسے وہی ملے گا۔"
 });

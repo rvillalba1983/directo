@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} van {1} nummers",
 "{0} sin duración": "{0} zonder lengte",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "In welke toonsoort klinkt het nummer? Hier zie je met welke capo je deze kunt bespelen met eenvoudige vormen.",
-"¿Seguro? Pulsa otra vez para borrar.": "Zeker? Druk nogmaals om te verwijderen."
+"¿Seguro? Pulsa otra vez para borrar.": "Zeker? Druk nogmaals om te verwijderen.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Link delen doet hetzelfde met een link: wie hem opent, krijgt precies hetzelfde."
 });

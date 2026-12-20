@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} من {1} أغنية",
 "{0} sin duración": "{0} بدون طول",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "ما هو المفتاح الذي تبدو فيه الأغنية؟ هنا ترى أي كابو يتيح لك اللعب بأشكال سهلة.",
-"¿Seguro? Pulsa otra vez para borrar.": "بالتأكيد؟ اضغط مرة أخرى للحذف."
+"¿Seguro? Pulsa otra vez para borrar.": "بالتأكيد؟ اضغط مرة أخرى للحذف.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "مشاركة الرابط تفعل الشيء نفسه برابط: من يفتحه يحصل على الشيء نفسه."
 });

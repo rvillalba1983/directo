@@ -140,6 +140,8 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
         <footer class="ficha-pie">
           <button type="button" class="boton escena-1">Probar en escena</button>
           <a class="boton bordon" href="#" target="_blank" rel="noopener">Bordón en Afina</a>
+          <button type="button" class="boton metro" aria-haspopup="menu">Practicar con metrónomo</button>
+          <button type="button" class="boton enlace-c">Compartir enlace</button>
           <button type="button" class="boton peligro borrar-c">Borrar canción</button>
         </footer>
       </form>`;
@@ -190,6 +192,8 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     };
     hoja.querySelector('.menos').onclick = () => { c.semitonos = (c.semitonos || 0) - 1; if (c.semitonos < -11) c.semitonos = 0; f.oninput(); };
     hoja.querySelector('.mas').onclick = () => { c.semitonos = (c.semitonos || 0) + 1; if (c.semitonos > 11) c.semitonos = 0; f.oninput(); };
+    hoja.querySelector('.metro').onclick = e => { if (window.Enlaces) Enlaces.menuMetronomos(e.currentTarget, () => c.bpm); };
+    hoja.querySelector('.enlace-c').onclick = () => { guardarYa(); D.enlace(null, c); };
     hoja.querySelector('.escena-1').onclick = () => { guardarYa(); hoja.close(); D.escena && D.escena.abrir([c.id], 0, c.titulo); };
     hoja.querySelector('.borrar-c').onclick = e => {
       const b = e.currentTarget;
@@ -219,6 +223,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.suena').innerHTML = s;
     hoja.querySelector('.formas-l').hidden = !(c.capo > 0);
     hoja.querySelector('.previa').innerHTML = A.html(c.cifrado, ver, { tonica: c.tonica, menor: c.menor });
+    hoja.querySelector('.metro').hidden = !(c.bpm > 0) || !window.Enlaces;
     const bor = hoja.querySelector('.bordon');
     bor.hidden = c.tonica == null;
     if (c.tonica != null) bor.href = '/afina/?nota=' + ((c.tonica + n + 120) % 12) + '#h-bordon';

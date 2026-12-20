@@ -160,5 +160,6 @@ I18N.add({
 "{0} de {1} canciones": "{0} مان {1} گيت",
 "{0} sin duración": "{0} بغير ڊگھائي",
 "¿En qué tono suena la canción? Aquí ves con qué cejilla puedes tocarla con formas fáciles.": "گيت ڪهڙي ڪنجي ۾ آواز ڪندو آهي؟ هتي توهان ڏسو ته ڪهڙو ڪيپو توهان کي آسان شڪلن سان راند ڪرڻ جي اجازت ڏئي ٿو.",
-"¿Seguro? Pulsa otra vez para borrar.": "پڪ آهي؟ حذف ڪرڻ لاء ٻيهر پريس ڪريو."
+"¿Seguro? Pulsa otra vez para borrar.": "پڪ آهي؟ حذف ڪرڻ لاء ٻيهر پريس ڪريو.",
+"Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "لنڪ شيئر ڪريو ساڳيو ڪم لنڪ سان ڪري ٿو: جيڪو کوليندو ان کي ساڳيو ملندو."
 });
