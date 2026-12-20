@@ -9,8 +9,8 @@ aparato (IndexedDB): no se sube nada. PWA: funciona sin conexión en ordenador y
 Web: https://rvillalba1983.github.io/directo/
 
 Usa el código común de [musica-comun](https://github.com/rvillalba1983/musica-comun)
-(`/musica-comun/v1/base/` y `/musica-comun/v1/utilidades/`). Lo propio de Directo:
-`js/config.js` (window.MusicaApp), `js/datos.js` (window.Directo), `js/acordes.js`, `js/conciertos.js`,
+(`/musica-comun/v1/base/` y `/musica-comun/v1/utilidades/`, incluido `acordes.js`). Lo propio de Directo:
+`js/config.js` (window.MusicaApp), `js/datos.js` (window.Directo), `js/conciertos.js`,
 `js/repertorio.js`, `js/escena.js`, `js/armonia.js`, `css/estilo.css`, `img/` e `i18n/` (diccionarios:
 clave = texto en español; inglés a mano, el resto traducción automática desde el inglés).
 
