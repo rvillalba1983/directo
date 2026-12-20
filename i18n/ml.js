@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "ഉറപ്പാണോ? ഇല്ലാതാക്കാൻ വീണ്ടും അമർത്തുക.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ലിങ്ക് പങ്കിടുക അതേ കാര്യം ലിങ്കിലൂടെ ചെയ്യുന്നു: തുറക്കുന്നവർക്ക് അതുതന്നെ ലഭിക്കും.",
 "Grabar el ensayo (micrófono y clic)": "റിഹേഴ്സൽ റെക്കോർഡ് ചെയ്യുക (മൈക്രോഫോണും ക്ലിക്കും)",
-"Ensayo": "റിഹേഴ്സൽ"
+"Ensayo": "റിഹേഴ്സൽ",
+"¿Por qué suena así?": "ഇത് ഇങ്ങനെ കേൾക്കുന്നത് എന്തുകൊണ്ട്?"
 });

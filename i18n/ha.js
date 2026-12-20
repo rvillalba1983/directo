@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Tabbas? Latsa sake don sharewa.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Raba hanyar haɗi yana yin haka da hanyar haɗi: duk wanda ya buɗe zai sami iri ɗaya.",
 "Grabar el ensayo (micrófono y clic)": "Nadi atisayen (makirufo da danna)",
-"Ensayo": "Atisaye"
+"Ensayo": "Atisaye",
+"¿Por qué suena así?": "Me ya sa yake kama haka?"
 });

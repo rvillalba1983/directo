@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Persze? Nyomja meg újra a törléshez.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "A Link megosztása ugyanezt teszi egy linkkel: aki megnyitja, ugyanezt kapja.",
 "Grabar el ensayo (micrófono y clic)": "Próba felvétele (mikrofon és klikk)",
-"Ensayo": "Próba"
+"Ensayo": "Próba",
+"¿Por qué suena así?": "Miért szól így?"
 });

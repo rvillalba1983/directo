@@ -142,6 +142,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
           <a class="boton bordon" href="#" target="_blank" rel="noopener">Bordón en Afina</a>
           <button type="button" class="boton metro" aria-haspopup="menu">Practicar con metrónomo</button>
           <button type="button" class="boton enlace-c">Compartir enlace</button>
+          <a class="boton por-que" href="#" target="_blank" rel="noopener">¿Por qué suena así?</a>
           <button type="button" class="boton peligro borrar-c">Borrar canción</button>
         </footer>
       </form>`;
@@ -224,6 +225,10 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.formas-l').hidden = !(c.capo > 0);
     hoja.querySelector('.previa').innerHTML = A.html(c.cifrado, ver, { tonica: c.tonica, menor: c.menor });
     hoja.querySelector('.metro').hidden = !(c.bpm > 0) || !window.Enlaces;
+    // Aprende: la lección de la figura (grados y cejilla) abierta en el tono de esta canción
+    const pq = hoja.querySelector('.por-que');
+    pq.hidden = c.tonica == null;
+    if (c.tonica != null) pq.href = '/aprende/?tono=' + ((c.tonica + n + 120) % 12) + '#h-figura';
     const bor = hoja.querySelector('.bordon');
     bor.hidden = c.tonica == null;
     if (c.tonica != null) bor.href = '/afina/?nota=' + ((c.tonica + n + 120) % 12) + '#h-bordon';

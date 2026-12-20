@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Зрозуміло? Натисніть ще раз, щоб видалити.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "«Поділитися посиланням» робить те саме через посилання: у того, хто відкриє, буде те саме.",
 "Grabar el ensayo (micrófono y clic)": "Записати репетицію (мікрофон і клік)",
-"Ensayo": "Репетиція"
+"Ensayo": "Репетиція",
+"¿Por qué suena así?": "Чому це так звучить?"
 });

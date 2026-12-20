@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Chắc chắn? Nhấn lại để xóa.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Chia sẻ liên kết làm điều tương tự bằng một liên kết: ai mở ra cũng sẽ có y hệt.",
 "Grabar el ensayo (micrófono y clic)": "Ghi âm buổi tập (micro và tiếng click)",
-"Ensayo": "Buổi tập"
+"Ensayo": "Buổi tập",
+"¿Por qué suena así?": "Vì sao nghe như vậy?"
 });

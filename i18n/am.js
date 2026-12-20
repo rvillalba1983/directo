@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "በእርግጥ? ለመሰረዝ እንደገና ይጫኑ።",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "ሊንክ አጋራ በሊንክ ተመሳሳዩን ያደርጋል፤ የሚከፍተው ሰው ያንኑ ያገኛል።",
 "Grabar el ensayo (micrófono y clic)": "ልምምዱን ቅዳ (ማይክሮፎን እና ጠቅታ)",
-"Ensayo": "ልምምድ"
+"Ensayo": "ልምምድ",
+"¿Por qué suena así?": "ለምን እንዲህ ይሰማል?"
 });

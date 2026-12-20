@@ -109,6 +109,9 @@
         $('.t-tono').innerHTML = a && n ? `<span>De</span> ${A.tono(a.raiz, A.esMenor(a.calidad))} <span>a</span> ${A.tono(a.raiz, A.esMenor(a.calidad), n)}` : '';
       }
       $('.t-entrada').addEventListener('input', transp);
+      // ?acordes=Am G F E (desde Aprende, «Llévalo al resto del kit»): llegan puestos en el transportador
+      const pedido = window.Enlaces && Enlaces.recibir ? Enlaces.recibir('acordes') : null;
+      if (pedido) { $('.t-entrada').value = pedido.slice(0, 2000); transp(); }
       $('.t-menos').onclick = () => { n = n <= -11 ? 0 : n - 1; transp(); };
       $('.t-mas').onclick = () => { n = n >= 11 ? 0 : n + 1; transp(); };
       $('.t-copiar').onclick = async () => {

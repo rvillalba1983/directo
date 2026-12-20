@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "नक्की? हटवण्यासाठी पुन्हा दाबा.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "लिंक शेअर करा हेच काम लिंकने करते: जो उघडेल त्याला तेच मिळेल.",
 "Grabar el ensayo (micrófono y clic)": "सराव रेकॉर्ड करा (मायक्रोफोन आणि क्लिक)",
-"Ensayo": "सराव"
+"Ensayo": "सराव",
+"¿Por qué suena así?": "हे असे का वाजते?"
 });

@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Ziur? Sakatu berriro ezabatzeko.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Partekatu estekak gauza bera egiten du esteka batekin: irekitzen duenak berdin izango du.",
 "Grabar el ensayo (micrófono y clic)": "Grabatu entsegua (mikrofonoa eta klika)",
-"Ensayo": "Entsegua"
+"Ensayo": "Entsegua",
+"¿Por qué suena así?": "Zergatik dago horrela?"
 });

@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "پڪ آهي؟ حذف ڪرڻ لاء ٻيهر پريس ڪريو.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "لنڪ شيئر ڪريو ساڳيو ڪم لنڪ سان ڪري ٿو: جيڪو کوليندو ان کي ساڳيو ملندو.",
 "Grabar el ensayo (micrófono y clic)": "مشق رڪارڊ ڪريو (مائڪروفون ۽ ڪلڪ)",
-"Ensayo": "مشق"
+"Ensayo": "مشق",
+"¿Por qué suena así?": "هي اهڙو ڇو ٿو ٻُڌجي؟"
 });

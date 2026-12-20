@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Hakika? Bonyeza tena ili kufuta.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Shiriki kiungo hufanya vivyo hivyo kwa kiungo: atakayekifungua atapata vilevile.",
 "Grabar el ensayo (micrófono y clic)": "Rekodi mazoezi (maikrofoni na mbofyo)",
-"Ensayo": "Mazoezi"
+"Ensayo": "Mazoezi",
+"¿Por qué suena así?": "Kwa nini inasikika hivi?"
 });

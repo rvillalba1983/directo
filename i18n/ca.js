@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Segur? Premeu de nou per suprimir.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Comparteix l’enllaç fa el mateix amb un enllaç: qui l’obri ho tindrà igual.",
 "Grabar el ensayo (micrófono y clic)": "Grava l’assaig (micròfon i clic)",
-"Ensayo": "Assaig"
+"Ensayo": "Assaig",
+"¿Por qué suena así?": "Per què sona així?"
 });

@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "ډاډه؟ د حذف کولو لپاره بیا فشار ورکړئ.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "لینک شریک کړئ همدا کار د لینک په واسطه کوي: هر څوک یې پرانیزي همغه به ترلاسه کړي.",
 "Grabar el ensayo (micrófono y clic)": "تمرین ثبت کړئ (مایکروفون او کلیک)",
-"Ensayo": "تمرین"
+"Ensayo": "تمرین",
+"¿Por qué suena así?": "دا ولې همداسې اوریدل کیږي؟"
 });

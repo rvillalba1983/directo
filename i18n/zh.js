@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "当然？再按一次即可删除。",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "“分享链接”用链接做同样的事：打开的人会得到完全一样的内容。",
 "Grabar el ensayo (micrófono y clic)": "录下排练（麦克风和节拍声）",
-"Ensayo": "排练"
+"Ensayo": "排练",
+"¿Por qué suena así?": "为什么听起来是这样？"
 });

@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "Yakin? Pencét deui pikeun mupus.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "Bagikeun tumbu ngalakukeun hal anu sarua ku tumbu: saha waé anu muka bakal meunang anu sarua.",
 "Grabar el ensayo (micrófono y clic)": "Rekam latihan (mikropon jeung klik)",
-"Ensayo": "Latihan"
+"Ensayo": "Latihan",
+"¿Por qué suena así?": "Naha disada kieu?"
 });

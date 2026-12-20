@@ -163,5 +163,6 @@ I18N.add({
 "¿Seguro? Pulsa otra vez para borrar.": "בַּטוּחַ? לחץ שוב כדי למחוק.",
 "Compartir enlace hace lo mismo con un enlace: quien lo abra lo tendrá igual.": "שיתוף קישור עושה את אותו הדבר בקישור: מי שיפתח יקבל בדיוק את אותו הדבר.",
 "Grabar el ensayo (micrófono y clic)": "הקלטת החזרה (מיקרופון וקליק)",
-"Ensayo": "חזרה"
+"Ensayo": "חזרה",
+"¿Por qué suena así?": "למה זה נשמע ככה?"
 });
