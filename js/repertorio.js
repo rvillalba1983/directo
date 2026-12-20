@@ -142,6 +142,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
           <a class="boton bordon" href="#" target="_blank" rel="noopener">Bordón en Afina</a>
           <button type="button" class="boton metro" aria-haspopup="menu">Practicar con metrónomo</button>
           <button type="button" class="boton enlace-c">Compartir enlace</button>
+          <button type="button" class="boton qr-c">Código QR</button>
           <a class="boton por-que" href="#" target="_blank" rel="noopener">¿Por qué suena así?</a>
           <button type="button" class="boton peligro borrar-c">Borrar canción</button>
         </footer>
@@ -195,6 +196,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.mas').onclick = () => { c.semitonos = (c.semitonos || 0) + 1; if (c.semitonos > 11) c.semitonos = 0; f.oninput(); };
     hoja.querySelector('.metro').onclick = e => { if (window.Enlaces) Enlaces.menuMetronomos(e.currentTarget, () => c.bpm); };
     hoja.querySelector('.enlace-c').onclick = () => { guardarYa(); D.enlace(null, c); };
+    hoja.querySelector('.qr-c').onclick = () => { guardarYa(); D.enlace(null, c, true); };
     hoja.querySelector('.escena-1').onclick = () => { guardarYa(); hoja.close(); D.escena && D.escena.abrir([c.id], 0, c.titulo); };
     hoja.querySelector('.borrar-c').onclick = e => {
       const b = e.currentTarget;

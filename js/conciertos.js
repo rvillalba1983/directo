@@ -41,6 +41,7 @@
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
             <button type="button" class="boton enviar">Enviar a la banda</button>
             <button type="button" class="boton enlace-k">Compartir enlace</button>
+            <button type="button" class="boton qr-k">Código QR</button>
             <button type="button" class="boton duplicar">Duplicar</button>
             <button type="button" class="boton peligro borrar-k">Borrar concierto</button>
           </div>
@@ -153,6 +154,11 @@
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);
         D.enlace(k);
+      });
+      caja.querySelector('.qr-k').addEventListener('click', () => {
+        const k = D.conciertoActual(); if (!k) return;
+        limpiar(k);
+        D.enlace(k, null, true);
       });
       caja.querySelector('.duplicar').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
