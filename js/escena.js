@@ -148,6 +148,7 @@
       $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor }) : '<p class="sin-letra">Sin letra ni acordes</p>';
       const s = D.canciones.get(st.ids[st.i + 1]);
       $('.sig').classList.toggle('ultima', !s);
+      $('.sig').style.visibility = st.ids.length < 2 ? 'hidden' : '';
       $('.sig-txt b').textContent = s ? s.titulo : '';
       $('.sig-txt small').textContent = s ? 'Siguiente' : (st.ids.length > 1 ? 'Fin del concierto' : '');
       $('.ant').disabled = st.i === 0;
@@ -399,7 +400,7 @@
         if (!caja.isConnected) return;
         ultima.textContent = codigo;
         const a = accionDe(codigo);
-        hace.textContent = a ? '→ ' + (ACCIONES.find(x => x[0] === a) || [a, a])[1] : '';
+        hace.textContent = a ? '→ ' + (window.I18N ? I18N.t((ACCIONES.find(x => x[0] === a) || [a, a])[1]) : (ACCIONES.find(x => x[0] === a) || [a, a])[1]) : '';
         ultima.classList.remove('pisa'); void ultima.offsetWidth; ultima.classList.add('pisa');
         clearTimeout(tHace);
       };

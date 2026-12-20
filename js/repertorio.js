@@ -49,7 +49,7 @@
         const todas = D.lista(orden.value);
         const l = q ? todas.filter(c => (c.titulo + ' ' + c.artista + ' ' + c.cifrado).toLowerCase().includes(q)) : todas;
         caja.querySelector('.vacio').hidden = todas.length > 0;
-        caja.querySelector('.cuenta').textContent = todas.length ? (q ? `${l.length} de ${todas.length} canciones` : `${todas.length} canciones`) : '';
+        caja.querySelector('.cuenta').textContent = todas.length ? (q ? `${l.length} de ${todas.length} canciones` : (todas.length === 1 ? '1 canción' : `${todas.length} canciones`)) : '';
         const actual = D.conciertoActual && D.conciertoActual();
         ul.innerHTML = l.map(c => `
           <li data-id="${c.id}">
@@ -100,7 +100,7 @@
     hoja.className = 'hoja';
     const notas = Array.from({ length: 12 }, (_, i) => `<option value="${i}" translate="no">${A.nombreNota(i)}</option>`).join('');
     hoja.innerHTML = `
-      <form method="dialog" class="ficha">
+      <form method="dialog" class="ficha-c">
         <header class="ficha-cab">
           <h2>Canción</h2>
           <button type="submit" class="boton primario listo">Listo</button>

@@ -57,7 +57,7 @@
         const ids = k.canciones.filter(id => D.canciones.has(id));
         const total = D.duracion(ids), sin = ids.filter(id => !D.canciones.get(id).duracion).length;
         caja.querySelector('.k-resumen').innerHTML = ids.length
-          ? `<b>${ids.length} canciones</b>${total ? ` · <span translate="no">${D.mmss(total)}</span>` : ''}${sin && total ? ` · <span>${sin} sin duración</span>` : ''}`
+          ? `<b>${ids.length} ${ids.length === 1 ? 'canción' : 'canciones'}</b>${total ? ` · <span translate="no">${D.mmss(total)}</span>` : ''}${sin && total ? ` · <span>${sin} sin duración</span>` : ''}`
           : '<span>Aún no tiene canciones.</span>';
         ol.innerHTML = ids.map((id, i) => {
           const c = D.canciones.get(id);
@@ -85,7 +85,7 @@
       caja.querySelector('.k-buscar').addEventListener('input', pintarRepertorio);
       sel.addEventListener('change', () => { actualId = sel.value; M.ajustes.set('concierto', actualId); M.emitir('conciertos'); });
       caja.querySelector('.nuevo').addEventListener('click', () => {
-        const k = { id: D.id(), nombre: 'Concierto ' + (D.conciertos.length + 1), fecha: new Date().toISOString().slice(0, 10), canciones: [] };
+        const k = { id: D.id(), nombre: (window.I18N ? I18N.t('Concierto') : 'Concierto') + ' ' + (D.conciertos.length + 1), fecha: new Date().toISOString().slice(0, 10), canciones: [] };
         D.conciertos.push(k); actualId = k.id; M.ajustes.set('concierto', actualId); D.guardarConciertos();
         setTimeout(() => { nombre.focus(); nombre.select(); }, 50);
       });

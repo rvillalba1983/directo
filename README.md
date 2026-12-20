@@ -1,3 +1,18 @@
 # Directo
 
-Repertorio y modo escenario para músicos. Web: https://rvillalba1983.github.io/directo/
+Repertorio y modo escenario para músicos: tus canciones sin límite (tono, tempo, compás, cejilla, duración,
+notas y letra con acordes), la lista de cada concierto con su duración total, el modo escenario (letra en
+grande, cuenta de entrada, clic, luz al tempo, letra que baja sola) con pedal Bluetooth o MIDI, y armonía
+rápida (transportar, cejilla, escalas con sus acordes, oír acordes y progresiones). Todo se queda en el
+aparato (IndexedDB): no se sube nada. PWA: funciona sin conexión en ordenador y móvil. 62 idiomas.
+
+Web: https://rvillalba1983.github.io/directo/
+
+Usa el código común de [musica-comun](https://github.com/rvillalba1983/musica-comun)
+(`/musica-comun/v1/base/` y `/musica-comun/v1/utilidades/`). Lo propio de Directo:
+`js/config.js` (window.MusicaApp), `js/datos.js` (window.Directo), `js/acordes.js`, `js/conciertos.js`,
+`js/repertorio.js`, `js/escena.js`, `js/armonia.js`, `css/estilo.css`, `img/` e `i18n/` (diccionarios:
+clave = texto en español; inglés a mano, el resto traducción automática desde el inglés).
+
+Probar en local: servir la carpeta que contiene este repo y `musica-comun` (`python3 -m http.server 8765`)
+y abrir `http://localhost:8765/directo/`.
