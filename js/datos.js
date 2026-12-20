@@ -153,10 +153,11 @@ window.Directo = (function () {
   };
 
   // ---------- enlaces (20-dic): #d= con un concierto o una canción, empaquetado por Enlaces ----------
-  D.enlace = async function (concierto, cancion) {
+  D.enlace = async function (concierto, cancion, qr) {
     const E = window.Enlaces;
     if (!E || !E.empaquetar) return;
     const nombre = cancion ? cancion.titulo : concierto && concierto.nombre;
+    if (qr && E.mostrarQR) return E.mostrarQR(E.url('directo', {}, 'd=' + await E.empaquetar(D.paquete(concierto, cancion))), nombre ? nombre + ' · Directo' : 'Directo');
     E.compartirEnlace(E.url('directo', {}, 'd=' + await E.empaquetar(D.paquete(concierto, cancion))), nombre ? nombre + ' · Directo' : 'Directo');
   };
   D.listo.then(async () => {
