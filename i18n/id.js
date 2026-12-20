@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Pilih audio untuk lagu ini",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Belum ada lagu di Practica: buka dulu di sana.",
 "Audio vinculado": "Audio ditautkan",
-"Cambiar audio": "Ganti audio"
+"Cambiar audio": "Ganti audio",
+"Importar concierto": "Impor konser",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Kirim ke band mengirim file berisi konser dan lagunya: penerima membukanya di Directo dengan Impor konser dan mendapatkan yang persis sama.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Ada yang mengirimimu konser? Buka dengan Impor konser.",
+"Este archivo no trae ningún concierto.": "File ini tidak berisi konser.",
+"Canción del repertorio": "Lagu dari repertoar",
+"Guardar este tono en la canción": "Simpan nada dasar ini di lagu",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Pilih salah satu lagumu dan akordnya masuk ke Transpose, Capo, Tangga nada, dan Dengarkan akord.",
+"Ninguna: escribo yo los acordes": "Tidak ada: saya ketik akordnya sendiri",
+"Tono guardado en la canción": "Nada dasar disimpan di lagu",
+"Bajar sola": "Gulir otomatis",
+"Más lenta": "Lebih lambat",
+"Más rápida": "Lebih cepat",
+"Letra": "Teks",
+"Anterior": "Sebelumnya"
 });

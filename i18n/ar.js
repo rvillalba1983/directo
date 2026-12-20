@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "اختر صوت هذه الأغنية",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "لا توجد أغانٍ في Practica بعد: افتحها هناك أولًا.",
 "Audio vinculado": "تم ربط الصوت",
-"Cambiar audio": "تغيير الصوت"
+"Cambiar audio": "تغيير الصوت",
+"Importar concierto": "استيراد حفلة",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«إرسال إلى الفرقة» يرسل ملفًا بالحفلة وأغانيها: من يستلمه يفتحه في Directo عبر «استيراد حفلة» فتصبح لديه كما هي.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "هل أرسل لك أحدهم حفلة؟ افتحها عبر «استيراد حفلة».",
+"Este archivo no trae ningún concierto.": "هذا الملف لا يحتوي على أي حفلة.",
+"Canción del repertorio": "أغنية من الذخيرة",
+"Guardar este tono en la canción": "احفظ هذا المقام في الأغنية",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "اختر إحدى أغانيك فتنتقل أوتارها إلى التبديل والكابو والسلالم وسماع الأوتار.",
+"Ninguna: escribo yo los acordes": "لا شيء: أكتب الأوتار بنفسي",
+"Tono guardado en la canción": "تم حفظ المقام في الأغنية",
+"Bajar sola": "تمرير تلقائي",
+"Más lenta": "أبطأ",
+"Más rápida": "أسرع",
+"Letra": "النص",
+"Anterior": "السابقة"
 });

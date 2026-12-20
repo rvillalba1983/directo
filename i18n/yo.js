@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Yan ohùn fún orin yìí",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Kò tíì sí orin kankan ní Practica: kọ́kọ́ ṣí wọn níbẹ̀.",
 "Audio vinculado": "A ti so ohùn",
-"Cambiar audio": "Yí ohùn padà"
+"Cambiar audio": "Yí ohùn padà",
+"Importar concierto": "Gbe ere orin wọle",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Firanṣẹ si ẹgbẹ fi faili ranṣẹ pẹlu ere orin ati awọn orin rẹ: ẹni ti o ba gba a yoo ṣi i ni Directo pẹlu Gbe ere orin wọle yoo si ni gẹgẹ bi o ti ri.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Ṣe ẹnikan fi ere orin ranṣẹ si ọ? Ṣi i pẹlu Gbe ere orin wọle.",
+"Este archivo no trae ningún concierto.": "Faili yii ko ni ere orin kankan.",
+"Canción del repertorio": "Orin lati inu akojọ orin",
+"Guardar este tono en la canción": "Fi ohùn yii pamọ sinu orin",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Yan ọkan ninu awọn orin rẹ, awọn kọọdu rẹ yoo lọ si Transpose, Capo, Awọn iwọn ati Gbọ awọn kọọdu.",
+"Ninguna: escribo yo los acordes": "Ko si: Emi yoo kọ awọn kọọdu funrarami",
+"Tono guardado en la canción": "A ti fi ohùn pamọ sinu orin",
+"Bajar sola": "Yi lọ funrarẹ",
+"Más lenta": "Lọra si",
+"Más rápida": "Yara si",
+"Letra": "Ọrọ",
+"Anterior": "Ti tẹlẹ"
 });

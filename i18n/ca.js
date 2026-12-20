@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Tria l’àudio d’aquesta cançó",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Encara no hi ha cançons a Practica: obre-les allà primer.",
 "Audio vinculado": "Àudio vinculat",
-"Cambiar audio": "Canvia l’àudio"
+"Cambiar audio": "Canvia l’àudio",
+"Importar concierto": "Importar concert",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Enviar a la banda envia un fitxer amb el concert i les seves cançons: qui el rebi l’obre a Directo amb Importar concert i el tindrà igual.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "T’han enviat un concert? Obre’l amb Importar concert.",
+"Este archivo no trae ningún concierto.": "Aquest fitxer no porta cap concert.",
+"Canción del repertorio": "Cançó del repertori",
+"Guardar este tono en la canción": "Desar aquest to a la cançó",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Tria una de les teves cançons i els seus acords passen a Transposar, Capo, Escales i Escoltar acords.",
+"Ninguna: escribo yo los acordes": "Cap: escric jo els acords",
+"Tono guardado en la canción": "To desat a la cançó",
+"Bajar sola": "Baixar sola",
+"Más lenta": "Més lenta",
+"Más rápida": "Més ràpida",
+"Letra": "Lletra",
+"Anterior": "Anterior"
 });

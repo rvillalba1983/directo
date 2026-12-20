@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Zaɓi sautin wannan waƙar",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Babu waƙoƙi a Practica tukuna: fara buɗe su a can.",
 "Audio vinculado": "An haɗa sauti",
-"Cambiar audio": "Canja sauti"
+"Cambiar audio": "Canja sauti",
+"Importar concierto": "Shigo da kide-kide",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Aika zuwa ga band yana aika fayil mai kide-kiden da wakokinsa: wanda ya karba zai bude shi a Directo da Shigo da kide-kide kuma ya samu daidai iri daya.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Wani ya aiko maka kide-kide? Bude shi da Shigo da kide-kide.",
+"Este archivo no trae ningún concierto.": "Babu kide-kide a wannan fayil.",
+"Canción del repertorio": "Waka daga jerin wakoki",
+"Guardar este tono en la canción": "Ajiye wannan sauti a cikin waka",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Zabi daya daga cikin wakokinka kuma kodinsa za su tafi zuwa Juyawa, Capo, Ma'auni da Ji kodi.",
+"Ninguna: escribo yo los acordes": "Babu: zan rubuta kodi da kaina",
+"Tono guardado en la canción": "An ajiye sauti a cikin waka",
+"Bajar sola": "Gungura da kanta",
+"Más lenta": "A hankali",
+"Más rápida": "Da sauri",
+"Letra": "Rubutu",
+"Anterior": "Na baya"
 });

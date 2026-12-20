@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "اس گانے کا آڈیو چنیں",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica میں ابھی کوئی گانا نہیں: پہلے انہیں وہاں کھولیں۔",
 "Audio vinculado": "آڈیو جڑ گیا",
-"Cambiar audio": "آڈیو بدلیں"
+"Cambiar audio": "آڈیو بدلیں",
+"Importar concierto": "کنسرٹ درآمد کریں",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«بینڈ کو بھیجیں» کنسرٹ اور اس کے گانوں والی فائل بھیجتا ہے: جسے ملے وہ اسے Directo میں «کنسرٹ درآمد کریں» سے کھولے اور بالکل وہی پائے۔",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "کسی نے آپ کو کنسرٹ بھیجا؟ اسے «کنسرٹ درآمد کریں» سے کھولیں۔",
+"Este archivo no trae ningún concierto.": "اس فائل میں کوئی کنسرٹ نہیں۔",
+"Canción del repertorio": "ذخیرے کا گانا",
+"Guardar este tono en la canción": "یہ سُر گانے میں محفوظ کریں",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "اپنا کوئی گانا چنیں اور اس کے کورڈز ٹرانسپوز، کیپو، اسکیلز اور کورڈز سنیں میں چلے جائیں گے۔",
+"Ninguna: escribo yo los acordes": "کوئی نہیں: کورڈز میں خود لکھوں گا",
+"Tono guardado en la canción": "سُر گانے میں محفوظ ہو گیا",
+"Bajar sola": "خود اسکرول",
+"Más lenta": "آہستہ",
+"Más rápida": "تیز",
+"Letra": "متن",
+"Anterior": "پچھلا"
 });

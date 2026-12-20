@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "ଏହି ଗୀତର ଅଡିଓ ବାଛନ୍ତୁ",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica ରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଗୀତ ନାହିଁ: ପ୍ରଥମେ ସେଠାରେ ଖୋଲନ୍ତୁ।",
 "Audio vinculado": "ଅଡିଓ ଯୋଡ଼ାଗଲା",
-"Cambiar audio": "ଅଡିଓ ବଦଳାନ୍ତୁ"
+"Cambiar audio": "ଅଡିଓ ବଦଳାନ୍ତୁ",
+"Importar concierto": "କନ୍ସର୍ଟ ଆମଦାନୀ କରନ୍ତୁ",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«ବ୍ୟାଣ୍ଡକୁ ପଠାନ୍ତୁ» କନ୍ସର୍ଟ ଓ ଏହାର ଗୀତ ସହ ଏକ ଫାଇଲ ପଠାଏ: ଯିଏ ପାଇବ ସେ ଏହାକୁ Directo ରେ «କନ୍ସର୍ଟ ଆମଦାନୀ କରନ୍ତୁ» ଦ୍ୱାରା ଖୋଲିବ ଏବଂ ଠିକ୍ ସେହିପରି ପାଇବ।",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "କେହି ଆପଣଙ୍କୁ କନ୍ସର୍ଟ ପଠାଇଛନ୍ତି? ଏହାକୁ «କନ୍ସର୍ଟ ଆମଦାନୀ କରନ୍ତୁ» ଦ୍ୱାରା ଖୋଲନ୍ତୁ।",
+"Este archivo no trae ningún concierto.": "ଏହି ଫାଇଲରେ କୌଣସି କନ୍ସର୍ଟ ନାହିଁ।",
+"Canción del repertorio": "ସଂଗ୍ରହର ଗୀତ",
+"Guardar este tono en la canción": "ଏହି ସ୍କେଲ ଗୀତରେ ସେଭ କରନ୍ତୁ",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "ଆପଣଙ୍କ ଗୋଟିଏ ଗୀତ ବାଛନ୍ତୁ, ଏହାର କର୍ଡ ଟ୍ରାନ୍ସପୋଜ, କାପୋ, ସ୍କେଲ ଓ କର୍ଡ ଶୁଣନ୍ତୁ କୁ ଯିବ।",
+"Ninguna: escribo yo los acordes": "କିଛି ନୁହେଁ: କର୍ଡ ମୁଁ ନିଜେ ଲେଖିବି",
+"Tono guardado en la canción": "ସ୍କେଲ ଗୀତରେ ସେଭ ହେଲା",
+"Bajar sola": "ନିଜେ ସ୍କ୍ରୋଲ",
+"Más lenta": "ଧୀରେ",
+"Más rápida": "ଶୀଘ୍ର",
+"Letra": "ଲେଖା",
+"Anterior": "ପୂର୍ବ"
 });

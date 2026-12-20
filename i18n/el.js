@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Επιλέξτε τον ήχο αυτού του τραγουδιού",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Δεν υπάρχουν ακόμη τραγούδια στο Practica: ανοίξτε τα πρώτα εκεί.",
 "Audio vinculado": "Ο ήχος συνδέθηκε",
-"Cambiar audio": "Αλλαγή ήχου"
+"Cambiar audio": "Αλλαγή ήχου",
+"Importar concierto": "Εισαγωγή συναυλίας",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Η Αποστολή στο συγκρότημα στέλνει ένα αρχείο με τη συναυλία και τα τραγούδια της: όποιος το λάβει το ανοίγει στο Directo με Εισαγωγή συναυλίας και την έχει ακριβώς ίδια.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Σας έστειλαν μια συναυλία; Ανοίξτε τη με Εισαγωγή συναυλίας.",
+"Este archivo no trae ningún concierto.": "Αυτό το αρχείο δεν περιέχει καμία συναυλία.",
+"Canción del repertorio": "Τραγούδι από το ρεπερτόριο",
+"Guardar este tono en la canción": "Αποθήκευση αυτού του τόνου στο τραγούδι",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Διαλέξτε ένα από τα τραγούδια σας και οι συγχορδίες του περνούν στη Μεταφορά, Capo, Κλίμακες και Ακούστε συγχορδίες.",
+"Ninguna: escribo yo los acordes": "Κανένα: γράφω εγώ τις συγχορδίες",
+"Tono guardado en la canción": "Ο τόνος αποθηκεύτηκε στο τραγούδι",
+"Bajar sola": "Αυτόματη κύλιση",
+"Más lenta": "Πιο αργά",
+"Más rápida": "Πιο γρήγορα",
+"Letra": "Κείμενο",
+"Anterior": "Προηγούμενο"
 });

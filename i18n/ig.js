@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Họrọ ọdịyo maka egwu a",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Enweghị egwu na Practica ma: buru ụzọ mepee ha n’ebe ahụ.",
 "Audio vinculado": "Ejikọtara ọdịyo",
-"Cambiar audio": "Gbanwee ọdịyo"
+"Cambiar audio": "Gbanwee ọdịyo",
+"Importar concierto": "Bubata egwu",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Ziga na band na-eziga faịlụ nwere egwu na abụ ya: onye natara ya ga-emeghe ya na Directo site na Bubata egwu ma nweta otu ihe ahụ.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Onye zitere gị egwu? Mepee ya site na Bubata egwu.",
+"Este archivo no trae ningún concierto.": "Faịlụ a enweghị egwu ọ bụla.",
+"Canción del repertorio": "Abụ si na ndepụta abụ",
+"Guardar este tono en la canción": "Chekwaa olu a n'ime abụ",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Họrọ otu n'ime abụ gị, kọọdụ ya ga-aga na Transpose, Capo, Ọkwa na Nụrụ kọọdụ.",
+"Ninguna: escribo yo los acordes": "Ọ dịghị: m ga-ede kọọdụ n'onwe m",
+"Tono guardado en la canción": "Echekwara olu n'ime abụ",
+"Bajar sola": "Pịgharịa n'onwe ya",
+"Más lenta": "Nwayọọ",
+"Más rápida": "Ngwa ngwa",
+"Letra": "Ederede",
+"Anterior": "Nke gara aga"
 });

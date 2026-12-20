@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "เลือกเสียงของเพลงนี้",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "ยังไม่มีเพลงใน Practica: เปิดที่นั่นก่อน",
 "Audio vinculado": "ผูกเสียงแล้ว",
-"Cambiar audio": "เปลี่ยนเสียง"
+"Cambiar audio": "เปลี่ยนเสียง",
+"Importar concierto": "นำเข้าคอนเสิร์ต",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "ส่งเข้าวงจะส่งไฟล์ที่มีคอนเสิร์ตและเพลงของมัน: ผู้รับเปิดใน Directo ด้วยนำเข้าคอนเสิร์ตแล้วจะได้เหมือนกันทุกอย่าง",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "มีคนส่งคอนเสิร์ตมาให้หรือ? เปิดด้วยนำเข้าคอนเสิร์ต",
+"Este archivo no trae ningún concierto.": "ไฟล์นี้ไม่มีคอนเสิร์ต",
+"Canción del repertorio": "เพลงจากรายการเพลง",
+"Guardar este tono en la canción": "บันทึกคีย์นี้ลงในเพลง",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "เลือกเพลงของคุณหนึ่งเพลง แล้วคอร์ดจะไปที่ย้ายคีย์ คาโป้ สเกล และฟังคอร์ด",
+"Ninguna: escribo yo los acordes": "ไม่มี: ฉันพิมพ์คอร์ดเอง",
+"Tono guardado en la canción": "บันทึกคีย์ลงในเพลงแล้ว",
+"Bajar sola": "เลื่อนเอง",
+"Más lenta": "ช้าลง",
+"Más rápida": "เร็วขึ้น",
+"Letra": "ตัวอักษร",
+"Anterior": "ก่อนหน้า"
 });

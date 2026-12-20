@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "이 곡의 오디오를 고르세요",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica에 아직 곡이 없습니다. 먼저 그곳에서 여세요.",
 "Audio vinculado": "오디오가 연결되었습니다",
-"Cambiar audio": "오디오 변경"
+"Cambiar audio": "오디오 변경",
+"Importar concierto": "공연 가져오기",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "‘밴드로 보내기’는 공연과 곡이 담긴 파일을 보냅니다. 받은 사람은 Directo에서 ‘공연 가져오기’로 열면 똑같이 갖게 됩니다.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "누가 공연을 보냈나요? ‘공연 가져오기’로 여세요.",
+"Este archivo no trae ningún concierto.": "이 파일에는 공연이 없습니다.",
+"Canción del repertorio": "레퍼토리의 곡",
+"Guardar este tono en la canción": "이 키를 곡에 저장",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "곡 하나를 고르면 코드가 조옮김, 카포, 스케일, 코드 듣기로 들어갑니다.",
+"Ninguna: escribo yo los acordes": "없음: 코드를 직접 입력",
+"Tono guardado en la canción": "키를 곡에 저장했습니다",
+"Bajar sola": "자동 스크롤",
+"Más lenta": "느리게",
+"Más rápida": "빠르게",
+"Letra": "글자",
+"Anterior": "이전"
 });

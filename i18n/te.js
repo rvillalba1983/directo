@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "ఈ పాట ఆడియోను ఎంచుకోండి",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica లో ఇంకా పాటలు లేవు: ముందు అక్కడ తెరవండి.",
 "Audio vinculado": "ఆడియో జోడించబడింది",
-"Cambiar audio": "ఆడియోను మార్చండి"
+"Cambiar audio": "ఆడియోను మార్చండి",
+"Importar concierto": "కచేరీని దిగుమతి చేయండి",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«బ్యాండ్‌కి పంపండి» కచేరీ మరియు దాని పాటలతో ఒక ఫైల్ పంపుతుంది: అందుకున్నవారు దాన్ని Directo లో «కచేరీని దిగుమతి చేయండి» తో తెరిచి అదే విధంగా పొందుతారు.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "ఎవరైనా మీకు కచేరీ పంపారా? దాన్ని «కచేరీని దిగుమతి చేయండి» తో తెరవండి.",
+"Este archivo no trae ningún concierto.": "ఈ ఫైల్‌లో ఏ కచేరీ లేదు.",
+"Canción del repertorio": "సంగ్రహంలోని పాట",
+"Guardar este tono en la canción": "ఈ శ్రుతిని పాటలో సేవ్ చేయండి",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "మీ పాటల్లో ఒకదాన్ని ఎంచుకోండి, దాని తీగలు ట్రాన్స్‌పోజ్, కాపో, స్కేల్స్, తీగలు వినండి లోకి వెళ్తాయి.",
+"Ninguna: escribo yo los acordes": "ఏదీ కాదు: తీగలు నేనే రాస్తాను",
+"Tono guardado en la canción": "శ్రుతి పాటలో సేవ్ అయింది",
+"Bajar sola": "స్వయంగా స్క్రోల్",
+"Más lenta": "నెమ్మదిగా",
+"Más rápida": "వేగంగా",
+"Letra": "వచనం",
+"Anterior": "మునుపటి"
 });

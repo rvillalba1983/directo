@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Wybierz dźwięk dla tego utworu",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "W Practica nie ma jeszcze utworów: najpierw otwórz je tam.",
 "Audio vinculado": "Dźwięk powiązany",
-"Cambiar audio": "Zmień dźwięk"
+"Cambiar audio": "Zmień dźwięk",
+"Importar concierto": "Importuj koncert",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Wyślij do zespołu wysyła plik z koncertem i jego piosenkami: kto go dostanie, otwiera go w Directo przyciskiem Importuj koncert i ma wszystko tak samo.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Ktoś przysłał ci koncert? Otwórz go przyciskiem Importuj koncert.",
+"Este archivo no trae ningún concierto.": "Ten plik nie zawiera żadnego koncertu.",
+"Canción del repertorio": "Piosenka z repertuaru",
+"Guardar este tono en la canción": "Zapisz tę tonację w piosence",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Wybierz jedną ze swoich piosenek, a jej akordy trafią do Transponuj, Capo, Skale i Posłuchaj akordów.",
+"Ninguna: escribo yo los acordes": "Żadna: sam wpiszę akordy",
+"Tono guardado en la canción": "Tonacja zapisana w piosence",
+"Bajar sola": "Przewijaj sam",
+"Más lenta": "Wolniej",
+"Más rápida": "Szybciej",
+"Letra": "Tekst",
+"Anterior": "Poprzednia"
 });

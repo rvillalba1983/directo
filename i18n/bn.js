@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "এই গানের অডিও বেছে নিন",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-এ এখনও কোনো গান নেই: আগে সেখানে খুলুন।",
 "Audio vinculado": "অডিও যুক্ত হয়েছে",
-"Cambiar audio": "অডিও বদলান"
+"Cambiar audio": "অডিও বদলান",
+"Importar concierto": "কনসার্ট আমদানি",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«ব্যান্ডে পাঠান» কনসার্ট ও তার গানসহ একটি ফাইল পাঠায়: যে পাবে সে Directo-তে «কনসার্ট আমদানি» দিয়ে খুলবে এবং হুবহু একই পাবে।",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "কেউ আপনাকে কনসার্ট পাঠিয়েছে? «কনসার্ট আমদানি» দিয়ে খুলুন।",
+"Este archivo no trae ningún concierto.": "এই ফাইলে কোনো কনসার্ট নেই।",
+"Canción del repertorio": "সংগ্রহের গান",
+"Guardar este tono en la canción": "এই স্কেল গানে সংরক্ষণ করুন",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "আপনার একটি গান বেছে নিন, তার কর্ডগুলো ট্রান্সপোজ, কাপো, স্কেল এবং কর্ড শুনুন-এ চলে যাবে।",
+"Ninguna: escribo yo los acordes": "কোনোটি নয়: কর্ড আমি নিজে লিখব",
+"Tono guardado en la canción": "স্কেল গানে সংরক্ষিত",
+"Bajar sola": "নিজে থেকে স্ক্রোল",
+"Más lenta": "ধীরে",
+"Más rápida": "দ্রুত",
+"Letra": "লেখা",
+"Anterior": "আগের"
 });

@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "இந்தப் பாடலுக்கான ஆடியோவைத் தேர்ந்தெடுக்கவும்",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-வில் இன்னும் பாடல்கள் இல்லை: முதலில் அங்கே திறக்கவும்.",
 "Audio vinculado": "ஆடியோ இணைக்கப்பட்டது",
-"Cambiar audio": "ஆடியோவை மாற்றவும்"
+"Cambiar audio": "ஆடியோவை மாற்றவும்",
+"Importar concierto": "கச்சேரியை இறக்குமதி செய்",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«இசைக்குழுவிற்கு அனுப்பு» கச்சேரியும் அதன் பாடல்களும் உள்ள கோப்பை அனுப்பும்: பெறுபவர் அதை Directo-வில் «கச்சேரியை இறக்குமதி செய்» மூலம் திறந்து அப்படியே பெறுவார்.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "யாராவது உங்களுக்கு கச்சேரி அனுப்பினார்களா? அதை «கச்சேரியை இறக்குமதி செய்» மூலம் திறக்கவும்.",
+"Este archivo no trae ningún concierto.": "இந்தக் கோப்பில் கச்சேரி எதுவும் இல்லை.",
+"Canción del repertorio": "தொகுப்பிலிருந்து பாடல்",
+"Guardar este tono en la canción": "இந்த சுருதியைப் பாடலில் சேமி",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "உங்கள் பாடல்களில் ஒன்றைத் தேர்ந்தெடுங்கள், அதன் நாண்கள் இடமாற்றம், கேபோ, அளவுகள், நாண்களைக் கேள் ஆகியவற்றுக்குச் செல்லும்.",
+"Ninguna: escribo yo los acordes": "எதுவுமில்லை: நாண்களை நானே எழுதுகிறேன்",
+"Tono guardado en la canción": "சுருதி பாடலில் சேமிக்கப்பட்டது",
+"Bajar sola": "தானாக உருட்டு",
+"Más lenta": "மெதுவாக",
+"Más rápida": "வேகமாக",
+"Letra": "உரை",
+"Anterior": "முந்தையது"
 });

@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Choose the audio for this song",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "There are no songs in Practica yet: open them there first.",
 "Audio vinculado": "Audio linked",
-"Cambiar audio": "Change audio"
+"Cambiar audio": "Change audio",
+"Importar concierto": "Import gig",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Send to the band sends a file with the gig and its songs: whoever receives it opens it in Directo with Import gig and gets exactly the same.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Did someone send you a gig? Open it with Import gig.",
+"Este archivo no trae ningún concierto.": "This file has no gig in it.",
+"Canción del repertorio": "Song from your repertoire",
+"Guardar este tono en la canción": "Save this key in the song",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Pick one of your songs and its chords go to Transpose, Capo, Scales and Hear chords.",
+"Ninguna: escribo yo los acordes": "None: I'll type the chords",
+"Tono guardado en la canción": "Key saved in the song",
+"Bajar sola": "Auto-scroll",
+"Más lenta": "Slower",
+"Más rápida": "Faster",
+"Letra": "Text",
+"Anterior": "Previous"
 });

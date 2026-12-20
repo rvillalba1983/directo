@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Bu şarkının sesini seçin",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica’da henüz şarkı yok: önce orada açın.",
 "Audio vinculado": "Ses bağlandı",
-"Cambiar audio": "Sesi değiştir"
+"Cambiar audio": "Sesi değiştir",
+"Importar concierto": "Konser içe aktar",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Gruba gönder, konseri ve şarkılarını içeren bir dosya gönderir: alan kişi onu Directo'da Konser içe aktar ile açar ve aynısına sahip olur.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Biri sana konser mi gönderdi? Konser içe aktar ile aç.",
+"Este archivo no trae ningún concierto.": "Bu dosyada konser yok.",
+"Canción del repertorio": "Repertuvardan şarkı",
+"Guardar este tono en la canción": "Bu tonu şarkıya kaydet",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Şarkılarından birini seç; akorları Transpoze, Kapo, Gamlar ve Akorları duy bölümlerine geçer.",
+"Ninguna: escribo yo los acordes": "Hiçbiri: akorları ben yazarım",
+"Tono guardado en la canción": "Ton şarkıya kaydedildi",
+"Bajar sola": "Kendi kaysın",
+"Más lenta": "Daha yavaş",
+"Más rápida": "Daha hızlı",
+"Letra": "Metin",
+"Anterior": "Önceki"
 });

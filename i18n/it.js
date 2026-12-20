@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Scegli l’audio di questo brano",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Non ci sono ancora brani in Practica: aprili prima lì.",
 "Audio vinculado": "Audio collegato",
-"Cambiar audio": "Cambia audio"
+"Cambiar audio": "Cambia audio",
+"Importar concierto": "Importa concerto",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Invia alla band manda un file con il concerto e le sue canzoni: chi lo riceve lo apre in Directo con Importa concerto e lo avrà identico.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Ti hanno mandato un concerto? Aprilo con Importa concerto.",
+"Este archivo no trae ningún concierto.": "Questo file non contiene nessun concerto.",
+"Canción del repertorio": "Canzone del repertorio",
+"Guardar este tono en la canción": "Salva questa tonalità nella canzone",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Scegli una delle tue canzoni e i suoi accordi passano a Trasporre, Capo, Scale e Ascolta gli accordi.",
+"Ninguna: escribo yo los acordes": "Nessuna: scrivo io gli accordi",
+"Tono guardado en la canción": "Tonalità salvata nella canzone",
+"Bajar sola": "Scorri da sola",
+"Más lenta": "Più lenta",
+"Más rápida": "Più veloce",
+"Letra": "Testo",
+"Anterior": "Precedente"
 });

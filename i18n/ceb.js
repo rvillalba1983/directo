@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Pilia ang audio niini nga kanta",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Wala pay mga kanta sa Practica: ablihi una didto.",
 "Audio vinculado": "Na-link ang audio",
-"Cambiar audio": "Usba ang audio"
+"Cambiar audio": "Usba ang audio",
+"Importar concierto": "I-import ang konsyerto",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Ang Ipadala sa banda magpadala og file nga adunay konsyerto ug mga kanta niini: ang makadawat moabli niini sa Directo gamit ang I-import ang konsyerto ug makabaton og parehas gyud.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Naay nagpadala nimo og konsyerto? Ablihi kini gamit ang I-import ang konsyerto.",
+"Este archivo no trae ningún concierto.": "Walay konsyerto kini nga file.",
+"Canción del repertorio": "Kanta gikan sa repertoire",
+"Guardar este tono en la canción": "I-save kini nga key sa kanta",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Pagpili og usa sa imong mga kanta ug ang mga chord niini moadto sa Pagbalhin, Capo, Mga timbangan ug Paminaw sa mga chord.",
+"Ninguna: escribo yo los acordes": "Wala: ako ang mag-type sa mga chord",
+"Tono guardado en la canción": "Na-save ang key sa kanta",
+"Bajar sola": "Kusang mo-scroll",
+"Más lenta": "Mas hinay",
+"Más rápida": "Mas paspas",
+"Letra": "Teksto",
+"Anterior": "Miaging"
 });

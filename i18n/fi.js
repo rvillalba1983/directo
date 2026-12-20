@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Valitse tämän kappaleen ääni",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practicassa ei ole vielä kappaleita: avaa ne ensin siellä.",
 "Audio vinculado": "Ääni liitetty",
-"Cambiar audio": "Vaihda ääni"
+"Cambiar audio": "Vaihda ääni",
+"Importar concierto": "Tuo konsertti",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Lähetä bändille lähettää tiedoston, jossa on konsertti ja sen kappaleet: vastaanottaja avaa sen Directossa painikkeella Tuo konsertti ja saa täsmälleen saman.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Lähettikö joku sinulle konsertin? Avaa se painikkeella Tuo konsertti.",
+"Este archivo no trae ningún concierto.": "Tässä tiedostossa ei ole konserttia.",
+"Canción del repertorio": "Kappale ohjelmistosta",
+"Guardar este tono en la canción": "Tallenna tämä sävellaji kappaleeseen",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Valitse yksi kappaleistasi, niin sen soinnut siirtyvät kohtiin Transponoi, Capo, Asteikot ja Kuuntele sointuja.",
+"Ninguna: escribo yo los acordes": "Ei mitään: kirjoitan soinnut itse",
+"Tono guardado en la canción": "Sävellaji tallennettu kappaleeseen",
+"Bajar sola": "Vieritä itse",
+"Más lenta": "Hitaammin",
+"Más rápida": "Nopeammin",
+"Letra": "Teksti",
+"Anterior": "Edellinen"
 });

@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Velg lyden til denne sangen",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Det er ingen sanger i Practica ennå: åpne dem der først.",
 "Audio vinculado": "Lyd koblet",
-"Cambiar audio": "Bytt lyd"
+"Cambiar audio": "Bytt lyd",
+"Importar concierto": "Importer konsert",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Send til bandet sender en fil med konserten og sangene: den som får den, åpner den i Directo med Importer konsert og får akkurat det samme.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Har noen sendt deg en konsert? Åpne den med Importer konsert.",
+"Este archivo no trae ningún concierto.": "Denne filen inneholder ingen konsert.",
+"Canción del repertorio": "Sang fra repertoaret",
+"Guardar este tono en la canción": "Lagre denne tonearten i sangen",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Velg en av sangene dine, så går akkordene til Transponer, Capo, Skalaer og Hør akkorder.",
+"Ninguna: escribo yo los acordes": "Ingen: jeg skriver akkordene selv",
+"Tono guardado en la canción": "Tonearten er lagret i sangen",
+"Bajar sola": "Rull selv",
+"Más lenta": "Saktere",
+"Más rápida": "Raskere",
+"Letra": "Tekst",
+"Anterior": "Forrige"
 });

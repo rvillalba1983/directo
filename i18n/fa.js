@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "صدای این آهنگ را انتخاب کنید",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "هنوز آهنگی در Practica نیست: اول آن‌ها را آنجا باز کنید.",
 "Audio vinculado": "صدا متصل شد",
-"Cambiar audio": "تغییر صدا"
+"Cambiar audio": "تغییر صدا",
+"Importar concierto": "وارد کردن کنسرت",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«برای گروه بفرستید» فایلی با کنسرت و آهنگ‌هایش می‌فرستد: هرکس آن را بگیرد، در Directo با «وارد کردن کنسرت» بازش می‌کند و همان را خواهد داشت.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "برایتان کنسرت فرستاده‌اند؟ آن را با «وارد کردن کنسرت» باز کنید.",
+"Este archivo no trae ningún concierto.": "این فایل هیچ کنسرتی ندارد.",
+"Canción del repertorio": "آهنگ از رپرتوار",
+"Guardar este tono en la canción": "ذخیره این گام در آهنگ",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "یکی از آهنگ‌هایتان را انتخاب کنید تا آکوردهایش به جابجایی، کاپو، گام‌ها و شنیدن آکورد بروند.",
+"Ninguna: escribo yo los acordes": "هیچ‌کدام: آکوردها را خودم می‌نویسم",
+"Tono guardado en la canción": "گام در آهنگ ذخیره شد",
+"Bajar sola": "پیمایش خودکار",
+"Más lenta": "آهسته‌تر",
+"Más rápida": "تندتر",
+"Letra": "متن",
+"Anterior": "قبلی"
 });

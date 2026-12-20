@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Виберіть аудіо для цієї пісні",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "У Practica ще немає пісень: спершу відкрийте їх там.",
 "Audio vinculado": "Аудіо прив’язано",
-"Cambiar audio": "Змінити аудіо"
+"Cambiar audio": "Змінити аудіо",
+"Importar concierto": "Імпортувати концерт",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«Надіслати групі» надсилає файл із концертом і його піснями: хто його отримає, відкриває в Directo кнопкою «Імпортувати концерт» і має все так само.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Вам надіслали концерт? Відкрийте його кнопкою «Імпортувати концерт».",
+"Este archivo no trae ningún concierto.": "У цьому файлі немає концерту.",
+"Canción del repertorio": "Пісня з репертуару",
+"Guardar este tono en la canción": "Зберегти цю тональність у пісні",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Виберіть одну зі своїх пісень, і її акорди перейдуть до Транспонувати, Капо, Гами та Почути акорди.",
+"Ninguna: escribo yo los acordes": "Жодна: введу акорди сам",
+"Tono guardado en la canción": "Тональність збережено в пісні",
+"Bajar sola": "Прокрутка сама",
+"Más lenta": "Повільніше",
+"Más rápida": "Швидше",
+"Letra": "Текст",
+"Anterior": "Назад"
 });

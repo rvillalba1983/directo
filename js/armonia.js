@@ -51,6 +51,11 @@
     resumen: 'Transporta un cifrado, encuentra la cejilla, mira las escalas con sus acordes y oye cualquier acorde.',
     crear(caja) {
       caja.innerHTML = `
+        <div class="a-cancion">
+          <label>Canción del repertorio <select class="a-elegir"></select></label>
+          <button type="button" class="boton a-guardar" hidden>Guardar este tono en la canción</button>
+          <p class="nota">Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.</p>
+        </div>
         <div class="rejilla-a">
           <section class="tarjeta transportar">
             <h3>Transportar</h3>
@@ -155,7 +160,9 @@
       $('.e-tocar').onclick = () => {
         const pc = Number($('.e-nota').value), iv = ESCALAS.find(e => e[0] === $('.e-tipo').value)[2];
         const ctx = M.ctx(), t0 = ctx.currentTime + 0.05, base = 57 + ((pc - 9 + 12) % 12);
-        iv.concat([12]).forEach((x, i) => Sintes.pulsar(M.notas.frec(base + x, 440), { t: t0 + i * 0.32, vol: 0.45, dur: 1.4 }));
+        iv.concat([12]).forEach((x, i) => window.Nylon
+          ? Nylon.pulsar(base + x, { t: t0 + i * 0.32, vol: 0.5, dur: 1.4 })
+          : Sintes.pulsar(M.notas.frec(base + x, 440), { t: t0 + i * 0.32, vol: 0.45, dur: 1.4 }));
       };
 
       // --- oír acordes
@@ -173,6 +180,57 @@
         if (!l.length) { M.aviso('Escribe algún acorde'); return; }
         progresion(l, Math.max(40, Math.min(240, Number($('.o-bpm').value) || 90)));
       };
+
+      // --- canción del repertorio (Lito, 20-dic): sus acordes rellenan las cuatro tarjetas
+      let elegida = null;
+      function opcionesCanciones() {
+        const l = D.lista('titulo').filter(c => c.cifrado || c.tonica != null);
+        const sel = $('.a-elegir'), v = elegida ? elegida.id : '';
+        sel.innerHTML = `<option value="">${esc(trA('Ninguna: escribo yo los acordes'))}</option>` +
+          l.map(c => `<option value="${c.id}" translate="no">${esc(c.titulo || '—')}${c.artista ? ' · ' + esc(c.artista) : ''}</option>`).join('');
+        sel.value = l.some(c => c.id === v) ? v : '';
+        if (!sel.value) elegida = null;
+        $('.a-cancion').hidden = !l.length;
+        pintarGuardar();
+      }
+      function pintarGuardar() { $('.a-guardar').hidden = !elegida || (elegida.semitonos || 0) === n; }
+      function usarCancion(c) {
+        elegida = c || null;
+        if (!c) { pintarGuardar(); return; }
+        n = c.semitonos || 0;
+        $('.t-entrada').value = c.cifrado || '';
+        transp();
+        rellenar();
+        if (c.bpm) $('.o-bpm').value = c.bpm;
+      }
+      // cejilla, escalas y oír acordes en el tono en que suena ahora (cambia con ＋/− de Transportar)
+      function rellenar() {
+        const c = elegida; if (!c) return;
+        const ac = A.acordesDe(c.cifrado || '');
+        const ton = c.tonica != null ? c.tonica : ac[0] ? ac[0].raiz : null;
+        const menor = c.tonica != null ? !!c.menor : ac[0] ? A.esMenor(ac[0].calidad) : false;
+        if (ton != null) {
+          const suena = (ton + n + 120) % 12;
+          $('.c-nota').value = String(suena); $('.c-modo').value = menor ? '1' : '0';
+          $('.e-nota').value = String(suena); $('.e-tipo').value = menor ? 'menor' : 'mayor';
+          cejilla(); escalas();
+        }
+        const bm = ton != null ? A.bemolDe(ton + n, menor) : undefined;
+        const nombres = [];
+        ac.forEach(a => { const t = A.escribir(a, n, bm); if (nombres.indexOf(t) < 0) nombres.push(t); });
+        if (nombres.length) { $('.o-entrada').value = nombres.slice(0, 16).join(' '); fichas(); }
+        pintarGuardar();
+      }
+      const trA = t => (window.I18N ? I18N.t(t) : t);
+      $('.a-elegir').addEventListener('change', e => usarCancion(D.canciones.get(e.target.value)));
+      $('.a-guardar').onclick = () => {
+        if (!elegida) return;
+        elegida.semitonos = n; D.guardar(elegida);
+        M.aviso('Tono guardado en la canción'); pintarGuardar();
+      };
+      [$('.t-menos'), $('.t-mas')].forEach(b => b.addEventListener('click', () => { rellenar(); pintarGuardar(); }));
+      M.on('canciones', opcionesCanciones);
+      D.listo.then(opcionesCanciones);
 
       // valores de partida: La menor (cejilla), Mi flamenco (escalas)
       $('.c-nota').value = '9'; $('.c-modo').value = '1';

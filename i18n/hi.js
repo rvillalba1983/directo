@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "इस गाने का ऑडियो चुनें",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica में अभी कोई गाना नहीं है: पहले उन्हें वहाँ खोलें।",
 "Audio vinculado": "ऑडियो जुड़ गया",
-"Cambiar audio": "ऑडियो बदलें"
+"Cambiar audio": "ऑडियो बदलें",
+"Importar concierto": "कॉन्सर्ट आयात करें",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "«बैंड को भेजें» कॉन्सर्ट और उसके गानों वाली एक फ़ाइल भेजता है: जिसे मिले वह उसे Directo में «कॉन्सर्ट आयात करें» से खोले और उसे बिल्कुल वैसा ही मिलेगा।",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "किसी ने आपको कॉन्सर्ट भेजा? उसे «कॉन्सर्ट आयात करें» से खोलें।",
+"Este archivo no trae ningún concierto.": "इस फ़ाइल में कोई कॉन्सर्ट नहीं है।",
+"Canción del repertorio": "रिपर्टरी का गाना",
+"Guardar este tono en la canción": "यह स्केल गाने में सहेजें",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "अपना कोई गाना चुनें और उसके कॉर्ड ट्रांसपोज़, कैपो, स्केल और कॉर्ड सुनें में चले जाएँगे।",
+"Ninguna: escribo yo los acordes": "कोई नहीं: कॉर्ड मैं खुद लिखूँगा",
+"Tono guardado en la canción": "स्केल गाने में सहेजा गया",
+"Bajar sola": "अपने आप स्क्रॉल",
+"Más lenta": "धीमा",
+"Más rápida": "तेज़",
+"Letra": "पाठ",
+"Anterior": "पिछला"
 });

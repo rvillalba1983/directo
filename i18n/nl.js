@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Kies de audio voor dit nummer",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Er staan nog geen nummers in Practica: open ze eerst daar.",
 "Audio vinculado": "Audio gekoppeld",
-"Cambiar audio": "Audio wijzigen"
+"Cambiar audio": "Audio wijzigen",
+"Importar concierto": "Concert importeren",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Stuur naar de band verstuurt een bestand met het concert en de nummers: wie het ontvangt, opent het in Directo met Concert importeren en heeft precies hetzelfde.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Heeft iemand je een concert gestuurd? Open het met Concert importeren.",
+"Este archivo no trae ningún concierto.": "Dit bestand bevat geen concert.",
+"Canción del repertorio": "Nummer uit het repertoire",
+"Guardar este tono en la canción": "Deze toonsoort in het nummer opslaan",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Kies een van je nummers en de akkoorden gaan naar Transponeren, Kapo, Toonladders en Luister naar akkoorden.",
+"Ninguna: escribo yo los acordes": "Geen: ik typ de akkoorden zelf",
+"Tono guardado en la canción": "Toonsoort opgeslagen in het nummer",
+"Bajar sola": "Automatisch scrollen",
+"Más lenta": "Langzamer",
+"Más rápida": "Sneller",
+"Letra": "Tekst",
+"Anterior": "Vorige"
 });

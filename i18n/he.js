@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "בחרו את האודיו של השיר הזה",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "עדיין אין שירים ב-Practica: פתחו אותם שם קודם.",
 "Audio vinculado": "האודיו קושר",
-"Cambiar audio": "החלפת אודיו"
+"Cambiar audio": "החלפת אודיו",
+"Importar concierto": "ייבוא הופעה",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "״שלח ללהקה״ שולח קובץ עם ההופעה והשירים שלה: מי שמקבל אותו פותח אותו ב-Directo עם ״ייבוא הופעה״ ומקבל בדיוק אותו דבר.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "שלחו לך הופעה? פתח אותה עם ״ייבוא הופעה״.",
+"Este archivo no trae ningún concierto.": "בקובץ הזה אין הופעה.",
+"Canción del repertorio": "שיר מהרפרטואר",
+"Guardar este tono en la canción": "שמור את הסולם הזה בשיר",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "בחר אחד מהשירים שלך והאקורדים שלו עוברים להעברה, קאפו, סולמות ולשמוע אקורדים.",
+"Ninguna: escribo yo los acordes": "אף אחד: אני כותב את האקורדים",
+"Tono guardado en la canción": "הסולם נשמר בשיר",
+"Bajar sola": "גלילה אוטומטית",
+"Más lenta": "לאט יותר",
+"Más rápida": "מהר יותר",
+"Letra": "טקסט",
+"Anterior": "הקודם"
 });

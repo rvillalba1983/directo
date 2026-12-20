@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Aukeratu abesti honen audioa",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Practica-n oraindik ez dago abestirik: ireki han lehenik.",
 "Audio vinculado": "Audioa lotuta",
-"Cambiar audio": "Aldatu audioa"
+"Cambiar audio": "Aldatu audioa",
+"Importar concierto": "Kontzertua inportatu",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Bidali taldeari aukerak kontzertua eta bere abestiak dituen fitxategi bat bidaltzen du: jasotzen duenak Directo-n irekitzen du Kontzertua inportatu botoiarekin, eta berdin-berdin izango du.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Kontzertu bat bidali dizute? Ireki Kontzertua inportatu botoiarekin.",
+"Este archivo no trae ningún concierto.": "Fitxategi honek ez dakar kontzerturik.",
+"Canción del repertorio": "Errepertorioko abestia",
+"Guardar este tono en la canción": "Gorde tonu hau abestian",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Aukeratu zure abestietako bat eta bere akordeak Transposatu, Kapoa, Eskalak eta Entzun akordeak ataletara pasatzen dira.",
+"Ninguna: escribo yo los acordes": "Bat ere ez: nik idatziko ditut akordeak",
+"Tono guardado en la canción": "Tonua abestian gordeta",
+"Bajar sola": "Bakarrik jaitsi",
+"Más lenta": "Motelago",
+"Más rápida": "Azkarrago",
+"Letra": "Letra",
+"Anterior": "Aurrekoa"
 });

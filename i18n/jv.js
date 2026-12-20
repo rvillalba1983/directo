@@ -171,5 +171,19 @@ I18N.add({
 "Elige el audio de esta canción": "Pilih audio kanggo lagu iki",
 "Todavía no hay canciones en Practica: ábrelas allí primero.": "Durung ana lagu ing Practica: bukak dhisik ing kana.",
 "Audio vinculado": "Audio wis ditautake",
-"Cambiar audio": "Ganti audio"
+"Cambiar audio": "Ganti audio",
+"Importar concierto": "Impor konser",
+"Enviar a la banda manda un archivo con el concierto y sus canciones: quien lo reciba lo abre en Directo con Importar concierto y lo tendrá igual.": "Kirim menyang band ngirim berkas isi konser lan lagu-lagune: sing nampa mbukak ing Directo nganggo Impor konser lan oleh sing padha.",
+"¿Te han mandado un concierto? Ábrelo con Importar concierto.": "Ana sing ngirim konser marang sampeyan? Bukak nganggo Impor konser.",
+"Este archivo no trae ningún concierto.": "Berkas iki ora ana konsere.",
+"Canción del repertorio": "Lagu saka repertoar",
+"Guardar este tono en la canción": "Simpen nada iki ing lagu",
+"Elige una de tus canciones y sus acordes pasan a Transportar, Cejilla, Escalas y Oír acordes.": "Pilih salah siji lagumu lan kord-korde mlebu ing Transpose, Capo, Skala lan Krungu kord.",
+"Ninguna: escribo yo los acordes": "Ora ana: kord taketik dhewe",
+"Tono guardado en la canción": "Nada disimpen ing lagu",
+"Bajar sola": "Gulung dhewe",
+"Más lenta": "Luwih alon",
+"Más rápida": "Luwih cepet",
+"Letra": "Teks",
+"Anterior": "Sadurunge"
 });
