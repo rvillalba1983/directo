@@ -451,3 +451,17 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .sg-lista li { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; padding: 10px 0; border-top: 1px solid var(--borde); }
 .sg-lista .sg-v { flex-direction: row; align-items: center; justify-content: flex-end; }
 .sg-lista .sg-v input { width: 4em; }
+
+/* ficha del bolo y avisos sobre el orden (21-dic) */
+input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); border-radius: 10px; padding: 9px 11px; min-height: 44px; width: 100%; }
+.bolo[open] { padding-bottom: 6px; }
+.bolo .campos { margin-top: 6px; align-items: end; }
+.bolo .b-mapa { text-transform: none; }
+.bolo .b-priv { padding-bottom: 14px; }
+.bolo textarea { font-family: inherit; }
+.k-avisos { margin-top: 14px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--borde); background: var(--panel2); }
+.k-avisos ul { margin: 0; padding: 0; list-style: none; }
+.k-avisos li { padding: 4px 0; }
+.k-avisos li span { color: var(--suave); }
+.k-avisos .enlace { text-align: start; margin-inline-end: 18px; min-height: 40px; }
+.e-afin { font-weight: 700; }

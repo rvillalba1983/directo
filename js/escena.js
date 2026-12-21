@@ -109,7 +109,7 @@
         <span class="e-reloj" translate="no"><b class="hora"></b><small class="lleva"></small></span>
       </header>
       <div class="e-datos">
-        <button type="button" class="e-tono" title="Dar el tono" aria-label="Dar el tono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg><span></span></button><span class="e-capo"></span>
+        <button type="button" class="e-tono" title="Dar el tono" aria-label="Dar el tono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg><span></span></button><span class="e-capo"></span><span class="e-afin"></span>
         <span class="e-tempo"><i class="luz" aria-hidden="true"></i><b translate="no"></b></span>
         <span class="e-compas" translate="no"></span>
       </div>
@@ -187,6 +187,7 @@
       $('.e-tono').hidden = c.tonica == null;
       $('.e-tono span').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
       $('.e-capo').innerHTML = c.capo ? `<span>Cejilla</span> <b translate="no">${c.capo}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
+      $('.e-afin').textContent = c.afinacion ? D.afinacion(c.afinacion)[1] : '';
       $('.e-tempo').hidden = !c.bpm;
       $('.e-tempo b').textContent = c.bpm ? c.bpm + ' BPM' : '';
       $('.e-compas').textContent = c.compas && c.bpm ? c.compas : '';

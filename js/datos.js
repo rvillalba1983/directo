@@ -5,7 +5,8 @@
  *   canciones                 Map id → canción (IndexedDB 'musica-directo', almacén 'canciones')
  *   lista(orden)              canciones ordenadas ('titulo' | 'artista' | 'reciente')
  *   guardar(c), borrar(id), nueva(datos)
- *   conciertos                [{id, nombre, fecha, canciones:[ids], bises:[ids], reservas:[ids], pausas:{'p:…': {texto, seg}}}]
+ *   conciertos                [{id, nombre, fecha, canciones:[ids], bises:[ids], reservas:[ids], pausas:{'p:…': {texto, seg}},
+ *                             sala, ciudad, direccion, prueba, salida, tiempo (min), material, privado:{contacto, pago}}]
  *                             (ajustes 'conciertos'). En las listas de ids, 'p:…' es una pausa o un aviso, no una canción.
  *   plano(k) / ponerPlano(k, l)  las tres listas en una sola, con '#bises' y '#reservas' de separadores
  *   guardarConciertos()
@@ -13,7 +14,7 @@
  *   importar(files)           -> {canciones, conciertos, idsConciertos} añadidos (JSON de Directo, ChordPro .cho/.chopro/.pro, .txt)
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
- *           duracion (s), notas, cifrado, compositor, arreglador, creada, cambiada}
+ *           duracion (s), notas, cifrado, compositor, arreglador, afinacion, creada, cambiada}
  *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos} (lo propio de cada músico),
  *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó), practica…
  *   ver(c)                    la canción tal como la toca este músico: con su cejilla y su transporte encima
@@ -27,12 +28,17 @@ window.Directo = (function () {
   D.id = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   D.nueva = function (o) {
     return Object.assign({ id: D.id(), titulo: '', artista: '', tonica: null, menor: false, bpm: null, compas: '4/4',
-      capo: 0, semitonos: 0, formas: false, duracion: null, notas: '', cifrado: '', compositor: '', arreglador: '', creada: Date.now(), cambiada: Date.now() }, o || {});
+      capo: 0, semitonos: 0, formas: false, duracion: null, notas: '', cifrado: '', compositor: '', arreglador: '', afinacion: '', creada: Date.now(), cambiada: Date.now() }, o || {});
   };
 
   // Lo común a toda la banda. «cambiada» solo sube si cambia algo de esto: tocar lo propio, o abrir y cerrar la
   // ficha, no hace que tu copia pase por más nueva que la de los demás.
-  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado', 'compositor', 'arreglador'];
+  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado', 'compositor', 'arreglador', 'afinacion'];
+  // cuerdas al aire, de grave a aguda (MIDI). '' = la normal
+  D.AFINACIONES = [['', 'Normal', [40, 45, 50, 55, 59, 64]], ['dropd', 'Drop D', [38, 45, 50, 55, 59, 64]], ['medio', 'Medio tono abajo', [39, 44, 49, 54, 58, 63]],
+    ['tono', 'Un tono abajo', [38, 43, 48, 53, 57, 62]], ['dadgad', 'DADGAD', [38, 45, 50, 55, 57, 62]], ['opend', 'Open D', [38, 45, 50, 54, 57, 62]],
+    ['openg', 'Open G', [38, 43, 50, 55, 59, 62]], ['opene', 'Open E', [40, 47, 52, 56, 59, 64]]];
+  D.afinacion = id => D.AFINACIONES.find(a => a[0] === (id || '')) || D.AFINACIONES[0];
   const valor = (c, f) => (c[f] == null || c[f] === '' ? null : c[f]);
   const comunes = c => { const o = {}; COMUNES.forEach(f => { o[f] = valor(c, f); }); return o; };
   const huella = c => JSON.stringify(comunes(c));
@@ -127,7 +133,9 @@ window.Directo = (function () {
     const datos = { app: 'directo', version: 1, fecha: new Date().toISOString() };
     if (cancion) { datos.canciones = [cancion]; return datos; }
     if (concierto) {
-      datos.conciertos = [concierto];
+      const k = Object.assign({}, concierto);
+      delete k.privado;                                // contacto y pago no salen de este aparato al compartir
+      datos.conciertos = [k];
       datos.canciones = [...new Set(LISTAS.flatMap(g => concierto[g] || []))].map(id => D.canciones.get(id)).filter(Boolean);
     } else {
       datos.conciertos = D.conciertos;
@@ -227,7 +235,7 @@ window.Directo = (function () {
         (j.conciertos || []).forEach(k => {
           if (!k || !k.id || !Array.isArray(k.canciones)) return;
           const i = D.conciertos.findIndex(x => x.id === k.id);
-          if (i >= 0) D.conciertos[i] = k; else D.conciertos.push(k);
+          if (i >= 0) { const p = D.conciertos[i].privado; D.conciertos[i] = p ? Object.assign({}, k, { privado: p }) : k; } else D.conciertos.push(k);
           idsK.push(k.id); nk++;
         });
       } else {

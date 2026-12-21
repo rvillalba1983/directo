@@ -46,6 +46,8 @@
             <input type="search" class="k-buscar" placeholder="Buscar en el repertorio" aria-label="Buscar en el repertorio">
             <ul class="k-repertorio"></ul>
           </details>
+          <div class="k-avisos" hidden></div>
+          ${D.bolo.html}
           <div class="k-botones">
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
             <button type="button" class="boton imprimir-k">Lista en papel</button>
@@ -82,6 +84,8 @@
         const dias = D.sgaeDias(k), avisoS = caja.querySelector('.k-sgae');
         avisoS.hidden = dias == null;
         if (dias != null) avisoS.textContent = dias === 1 ? '¿Has notificado este concierto a SGAE? Queda 1 día.' : `¿Has notificado este concierto a SGAE? Quedan ${dias} días.`;
+        D.bolo.pintar(caja, k);
+        pintarAvisos(k);
         let num = 0;
         ol.innerHTML = vacio ? '' : plano.map((id, i) => {
           if (id[0] === '#') {
@@ -111,6 +115,22 @@
         }).join('');
         pintarRepertorio();
       }
+      let deshacer = null;      // {id, antes, despues}: la lista antes de agrupar, mientras no se toque
+      function pintarAvisos(k) {
+        const av = D.avisosOrden(k), z = caja.querySelector('.k-avisos'), l = D.items(k, 'canciones');
+        if (deshacer && (deshacer.id !== k.id || String(deshacer.despues) !== String(l))) deshacer = null;
+        const puede = String(D.agrupar(k)) !== String(l) && av.some(a => /^Cambios/.test(a.texto));
+        z.hidden = !av.length && !deshacer;
+        z.innerHTML = (av.length ? `<p class="etiqueta">Avisos sobre el orden</p><ul>${av.map(a => `<li><b>${a.texto}</b> <span translate="no">${esc(a.detalle)}</span></li>`).join('')}</ul>` : '')
+          + (puede ? '<button type="button" class="enlace k-agrupar">Agrupar por afinación y cejilla</button>' : '')
+          + (deshacer ? '<button type="button" class="enlace k-deshacer">Deshacer</button>' : '');
+      }
+      caja.querySelector('.k-avisos').addEventListener('click', e => {
+        const k = D.conciertoActual(); if (!k) return;
+        if (e.target.closest('.k-agrupar')) { const antes = D.items(k, 'canciones'); k.canciones = D.agrupar(k); deshacer = { id: k.id, antes, despues: k.canciones.slice() }; D.guardarConciertos(); }
+        else if (e.target.closest('.k-deshacer') && deshacer) { k.canciones = deshacer.antes; deshacer = null; D.guardarConciertos(); }
+      });
+      D.bolo.enlazar(caja);
       function pintarRepertorio() {
         const k = D.conciertoActual(); if (!k) return;
         const q = caja.querySelector('.k-buscar').value.trim().toLowerCase();
