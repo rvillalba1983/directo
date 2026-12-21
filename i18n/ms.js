@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Pemberitahuan disenyapkan",
 "Cargador a mano": "Pengecas sedia",
 "Instrumento afinado": "Alat muzik sudah ditala",
-"Mirar otra vez": "Semak semula"
+"Mirar otra vez": "Semak semula",
+"Reloj del concierto": "Jam konsert",
+"Llevas": "Berlalu",
+"Tiempo pasado": "Terlebih masa",
+"Quedan": "Baki",
+"Acabarás a las": "Anda tamat pada",
+"Te vas a pasar": "Akan terlebih",
+"Te van a sobrar": "Akan berbaki",
+"Vas en hora": "Anda tepat masa",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Isi tempoh dipersetujui dalam “Maklumat konsert” untuk melihat bakinya.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Isi tempoh lagu untuk melihat bila tamat.",
+"Empezar de cero": "Mula dari sifar",
+"Afinador": "Penala",
+"Afinar": "Tala"
 });

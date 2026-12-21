@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Benachrichtigungen stumm",
 "Cargador a mano": "Ladegerät griffbereit",
 "Instrumento afinado": "Instrument gestimmt",
-"Mirar otra vez": "Noch einmal prüfen"
+"Mirar otra vez": "Noch einmal prüfen",
+"Reloj del concierto": "Konzertuhr",
+"Llevas": "Vergangen",
+"Tiempo pasado": "Überzogen",
+"Quedan": "Übrig",
+"Acabarás a las": "Du bist fertig um",
+"Te vas a pasar": "Du überziehst um",
+"Te van a sobrar": "Es bleiben übrig",
+"Vas en hora": "Du liegst in der Zeit",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Trag die vereinbarte Zeit unter „Konzertdaten“ ein, dann siehst du, wie viel übrig ist.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Trag die Dauer der Songs ein, dann siehst du, wann du fertig bist.",
+"Empezar de cero": "Bei null anfangen",
+"Afinador": "Stimmgerät",
+"Afinar": "Stimmen"
 });

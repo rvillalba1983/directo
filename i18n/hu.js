@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Értesítések némítva",
 "Cargador a mano": "Töltő kéznél",
 "Instrumento afinado": "Hangszer behangolva",
-"Mirar otra vez": "Ellenőrzés újra"
+"Mirar otra vez": "Ellenőrzés újra",
+"Reloj del concierto": "Koncertóra",
+"Llevas": "Eltelt",
+"Tiempo pasado": "Időn túl",
+"Quedan": "Hátravan",
+"Acabarás a las": "Befejezés",
+"Te vas a pasar": "Túllépés várható",
+"Te van a sobrar": "Marad időd",
+"Vas en hora": "Időben vagy",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Írd be a megbeszélt időt itt: „A koncert adatai”, és látod, mennyi van hátra.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Írd be a dalok hosszát, és látod, mikor végzel.",
+"Empezar de cero": "Kezdés nulláról",
+"Afinador": "Hangoló",
+"Afinar": "Hangolás"
 });

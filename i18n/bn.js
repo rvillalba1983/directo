@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "বিজ্ঞপ্তি নীরব",
 "Cargador a mano": "চার্জার হাতের কাছে",
 "Instrumento afinado": "বাদ্যযন্ত্র সুরে বাঁধা",
-"Mirar otra vez": "আবার দেখো"
+"Mirar otra vez": "আবার দেখো",
+"Reloj del concierto": "অনুষ্ঠানের ঘড়ি",
+"Llevas": "কেটেছে",
+"Tiempo pasado": "সময় পেরিয়েছে",
+"Quedan": "বাকি",
+"Acabarás a las": "শেষ হবে",
+"Te vas a pasar": "বেশি লাগবে",
+"Te van a sobrar": "বাঁচবে",
+"Vas en hora": "সময়মতো চলছ",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "কত বাকি দেখতে «অনুষ্ঠানের তথ্য»-এ ঠিক করা সময় লেখো।",
+"Pon la duración de las canciones y verás a qué hora acabas.": "কখন শেষ হবে দেখতে গানের দৈর্ঘ্য লেখো।",
+"Empezar de cero": "শূন্য থেকে শুরু",
+"Afinador": "টিউনার",
+"Afinar": "সুর মেলাও"
 });

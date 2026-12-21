@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "அறிவிப்புகள் அமைதியில்",
 "Cargador a mano": "சார்ஜர் அருகில்",
 "Instrumento afinado": "கருவி சுருதி சேர்க்கப்பட்டது",
-"Mirar otra vez": "மீண்டும் பார்"
+"Mirar otra vez": "மீண்டும் பார்",
+"Reloj del concierto": "கச்சேரி கடிகாரம்",
+"Llevas": "கடந்தது",
+"Tiempo pasado": "நேரம் தாண்டியது",
+"Quedan": "மீதம்",
+"Acabarás a las": "முடியும் நேரம்",
+"Te vas a pasar": "கூடுதலாகும்",
+"Te van a sobrar": "மிச்சமாகும்",
+"Vas en hora": "சரியான நேரத்தில்",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«நிகழ்ச்சி விவரம்» பகுதியில் ஒப்புக்கொண்ட நேரத்தை எழுதினால் மீதம் தெரியும்.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "பாடல்களின் நீளத்தை எழுதினால் முடியும் நேரம் தெரியும்.",
+"Empezar de cero": "பூஜ்யத்திலிருந்து தொடங்கு",
+"Afinador": "சுருதி கருவி",
+"Afinar": "சுருதி சேர்"
 });

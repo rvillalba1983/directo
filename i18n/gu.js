@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "સૂચનાઓ શાંત",
 "Cargador a mano": "ચાર્જર પાસે",
 "Instrumento afinado": "વાદ્ય સૂરમાં",
-"Mirar otra vez": "ફરી જુઓ"
+"Mirar otra vez": "ફરી જુઓ",
+"Reloj del concierto": "કાર્યક્રમની ઘડિયાળ",
+"Llevas": "વીત્યું",
+"Tiempo pasado": "સમયથી વધુ",
+"Quedan": "બાકી",
+"Acabarás a las": "પૂરું થશે",
+"Te vas a pasar": "વધારે લાગશે",
+"Te van a sobrar": "બચશે",
+"Vas en hora": "તમે સમયસર છો",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«કોન્સર્ટની વિગતો»માં નક્કી થયેલો સમય લખો અને જુઓ કેટલો બાકી છે.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "ગીતોની લંબાઈ લખો અને જુઓ ક્યારે પૂરું થશે.",
+"Empezar de cero": "શૂન્યથી શરૂ કરો",
+"Afinador": "ટ્યુનર",
+"Afinar": "સૂર મેળવો"
 });

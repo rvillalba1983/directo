@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "ಅಧಿಸೂಚನೆಗಳು ಮೌನ",
 "Cargador a mano": "ಚಾರ್ಜರ್ ಹತ್ತಿರದಲ್ಲಿದೆ",
 "Instrumento afinado": "ವಾದ್ಯ ಶ್ರುತಿಯಲ್ಲಿದೆ",
-"Mirar otra vez": "ಮತ್ತೆ ನೋಡಿ"
+"Mirar otra vez": "ಮತ್ತೆ ನೋಡಿ",
+"Reloj del concierto": "ಕಛೇರಿ ಗಡಿಯಾರ",
+"Llevas": "ಕಳೆದಿದೆ",
+"Tiempo pasado": "ಸಮಯ ಮೀರಿದೆ",
+"Quedan": "ಉಳಿದಿದೆ",
+"Acabarás a las": "ಮುಗಿಯುವ ಸಮಯ",
+"Te vas a pasar": "ಹೆಚ್ಚಾಗಲಿದೆ",
+"Te van a sobrar": "ಉಳಿಯಲಿದೆ",
+"Vas en hora": "ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿದ್ದೀರಿ",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«ಗೋಷ್ಠಿಯ ವಿವರ» ನಲ್ಲಿ ಒಪ್ಪಿದ ಸಮಯ ಬರೆದರೆ ಎಷ್ಟು ಉಳಿದಿದೆ ಕಾಣುತ್ತದೆ.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "ಹಾಡುಗಳ ಅವಧಿ ಬರೆದರೆ ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ ಕಾಣುತ್ತದೆ.",
+"Empezar de cero": "ಸೊನ್ನೆಯಿಂದ ಪ್ರಾರಂಭಿಸಿ",
+"Afinador": "ಟ್ಯೂನರ್",
+"Afinar": "ಶ್ರುತಿ ಮಾಡಿ"
 });

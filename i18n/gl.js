@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notificacións en silencio",
 "Cargador a mano": "Cargador á man",
 "Instrumento afinado": "Instrumento afinado",
-"Mirar otra vez": "Mirar outra vez"
+"Mirar otra vez": "Mirar outra vez",
+"Reloj del concierto": "Reloxo do concerto",
+"Llevas": "Levas",
+"Tiempo pasado": "Tempo pasado",
+"Quedan": "Quedan",
+"Acabarás a las": "Acabarás ás",
+"Te vas a pasar": "Vaste pasar",
+"Te van a sobrar": "Vanche sobrar",
+"Vas en hora": "Vas en hora",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Pon o tempo pactado en «Ficha do bolo» e verás canto queda.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Pon a duración das cancións e verás a que hora acabas.",
+"Empezar de cero": "Empezar de cero",
+"Afinador": "Afinador",
+"Afinar": "Afinar"
 });

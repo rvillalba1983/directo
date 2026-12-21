@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "ማሳወቂያዎች ጸጥ ብለዋል",
 "Cargador a mano": "ቻርጀር በቅርብ",
 "Instrumento afinado": "መሣሪያው ተቃኝቷል",
-"Mirar otra vez": "እንደገና ተመልከት"
+"Mirar otra vez": "እንደገና ተመልከት",
+"Reloj del concierto": "የኮንሰርት ሰዓት",
+"Llevas": "ያለፈ",
+"Tiempo pasado": "ከሰዓት ያለፈ",
+"Quedan": "የቀረ",
+"Acabarás a las": "የምትጨርሰው በ",
+"Te vas a pasar": "የምታልፈው",
+"Te van a sobrar": "የሚተርፍህ",
+"Vas en hora": "በሰዓቱ ነህ",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "የተስማማችሁትን ጊዜ በ«የኮንሰርቱ መረጃ» ውስጥ ጻፍና ስንት እንደቀረ ታያለህ።",
+"Pon la duración de las canciones y verás a qué hora acabas.": "የዘፈኖቹን ርዝመት ጻፍና መቼ እንደምትጨርስ ታያለህ።",
+"Empezar de cero": "ከዜሮ ጀምር",
+"Afinador": "መቃኛ",
+"Afinar": "ቃኝ"
 });

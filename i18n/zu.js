@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Izaziso zithulisiwe",
 "Cargador a mano": "Ishaja iseduze",
 "Instrumento afinado": "Insimbi ishuniwe",
-"Mirar otra vez": "Hlola futhi"
+"Mirar otra vez": "Hlola futhi",
+"Reloj del concierto": "Iwashi lekhonsathi",
+"Llevas": "Sekudlulile",
+"Tiempo pasado": "Sekweqe isikhathi",
+"Quedan": "Kusele",
+"Acabarás a las": "Uzoqeda ngo",
+"Te vas a pasar": "Uzokweqa ngo",
+"Te van a sobrar": "Uzosalelwa",
+"Vas en hora": "Usesikhathini",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Faka isikhathi okuvunyelwene ngaso ku-“Imininingwane yekhonsathi” ubone okusele.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Faka ubude bezingoma ubone ukuthi uzoqeda nini.",
+"Empezar de cero": "Qala kuziro",
+"Afinador": "Isishuni",
+"Afinar": "Shuna"
 });

@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Bildirishnomalar ovozsiz",
 "Cargador a mano": "Quvvatlagich yonda",
 "Instrumento afinado": "Cholg‘u sozlangan",
-"Mirar otra vez": "Qayta tekshirish"
+"Mirar otra vez": "Qayta tekshirish",
+"Reloj del concierto": "Konsert soati",
+"Llevas": "O‘tdi",
+"Tiempo pasado": "Vaqtdan oshdi",
+"Quedan": "Qoldi",
+"Acabarás a las": "Tugash vaqti",
+"Te vas a pasar": "Oshib ketadi",
+"Te van a sobrar": "Ortib qoladi",
+"Vas en hora": "Vaqtida ketyapsiz",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Kelishilgan vaqtni “Konsert maʼlumotlari” bo‘limiga yozing, qancha qolganini ko‘rasiz.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Qo‘shiqlar davomiyligini yozing, qachon tugashini ko‘rasiz.",
+"Empezar de cero": "Noldan boshlash",
+"Afinador": "Tyuner",
+"Afinar": "Sozlash"
 });

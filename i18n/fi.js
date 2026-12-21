@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Ilmoitukset äänettömällä",
 "Cargador a mano": "Laturi lähellä",
 "Instrumento afinado": "Soitin vireessä",
-"Mirar otra vez": "Tarkista uudelleen"
+"Mirar otra vez": "Tarkista uudelleen",
+"Reloj del concierto": "Keikkakello",
+"Llevas": "Kulunut",
+"Tiempo pasado": "Yliaikaa",
+"Quedan": "Jäljellä",
+"Acabarás a las": "Lopetat klo",
+"Te vas a pasar": "Menet yli",
+"Te van a sobrar": "Aikaa jää",
+"Vas en hora": "Olet aikataulussa",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Kirjoita sovittu aika kohtaan ”Keikan tiedot”, niin näet, paljonko on jäljellä.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Kirjoita kappaleiden kestot, niin näet, milloin lopetat.",
+"Empezar de cero": "Aloita nollasta",
+"Afinador": "Viritysmittari",
+"Afinar": "Viritä"
 });

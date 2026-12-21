@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "အသိပေးချက်များ အသံပိတ်ပြီး",
 "Cargador a mano": "အားသွင်းကြိုး အနီးတွင်",
 "Instrumento afinado": "တူရိယာ အသံညှိပြီး",
-"Mirar otra vez": "ပြန်စစ်ပါ"
+"Mirar otra vez": "ပြန်စစ်ပါ",
+"Reloj del concierto": "ဖျော်ဖြေပွဲ နာရီ",
+"Llevas": "ကုန်ပြီး",
+"Tiempo pasado": "အချိန်ကျော်",
+"Quedan": "ကျန်",
+"Acabarás a las": "ပြီးမည့်အချိန်",
+"Te vas a pasar": "ကျော်မည်",
+"Te van a sobrar": "ပိုမည်",
+"Vas en hora": "အချိန်မှန်ပါသည်",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "“ဖျော်ဖြေပွဲအချက်အလက်” တွင် သဘောတူထားသောအချိန်ကို ရေးပါက ဘယ်လောက်ကျန်သည်ကို မြင်ရမည်။",
+"Pon la duración de las canciones y verás a qué hora acabas.": "သီချင်းအရှည်များ ရေးပါက ဘယ်အချိန်ပြီးမည်ကို မြင်ရမည်။",
+"Empezar de cero": "သုညမှ စပါ",
+"Afinador": "အသံညှိကိရိယာ",
+"Afinar": "အသံညှိ"
 });

@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "ବିଜ୍ଞପ୍ତି ନୀରବ",
 "Cargador a mano": "ଚାର୍ଜର ପାଖରେ",
 "Instrumento afinado": "ବାଦ୍ୟଯନ୍ତ୍ର ସୁରରେ",
-"Mirar otra vez": "ପୁଣି ଦେଖନ୍ତୁ"
+"Mirar otra vez": "ପୁଣି ଦେଖନ୍ତୁ",
+"Reloj del concierto": "କାର୍ଯ୍ୟକ୍ରମ ଘଣ୍ଟା",
+"Llevas": "ବିତିଲା",
+"Tiempo pasado": "ସମୟରୁ ଅଧିକ",
+"Quedan": "ବାକି",
+"Acabarás a las": "ଶେଷ ହେବ",
+"Te vas a pasar": "ଅଧିକ ଲାଗିବ",
+"Te van a sobrar": "ବଳିବ",
+"Vas en hora": "ଆପଣ ସମୟରେ ଅଛନ୍ତି",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«କନ୍ସର୍ଟ ବିବରଣୀ»ରେ ସ୍ଥିର ସମୟ ଲେଖନ୍ତୁ ଓ ଦେଖନ୍ତୁ କେତେ ବାକି।",
+"Pon la duración de las canciones y verás a qué hora acabas.": "ଗୀତର ଅବଧି ଲେଖନ୍ତୁ ଓ ଦେଖନ୍ତୁ କେବେ ଶେଷ ହେବ।",
+"Empezar de cero": "ଶୂନ୍ୟରୁ ଆରମ୍ଭ",
+"Afinador": "ଟ୍ୟୁନର",
+"Afinar": "ସୁର ମିଳାନ୍ତୁ"
 });

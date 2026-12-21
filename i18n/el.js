@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Ειδοποιήσεις στο αθόρυβο",
 "Cargador a mano": "Φορτιστής πρόχειρος",
 "Instrumento afinado": "Όργανο κουρδισμένο",
-"Mirar otra vez": "Έλεγχος ξανά"
+"Mirar otra vez": "Έλεγχος ξανά",
+"Reloj del concierto": "Ρολόι συναυλίας",
+"Llevas": "Πέρασαν",
+"Tiempo pasado": "Εκτός χρόνου",
+"Quedan": "Απομένουν",
+"Acabarás a las": "Θα τελειώσεις στις",
+"Te vas a pasar": "Θα ξεπεράσεις κατά",
+"Te van a sobrar": "Θα σου περισσέψουν",
+"Vas en hora": "Είσαι στην ώρα σου",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Βάλε τον συμφωνημένο χρόνο στο «Στοιχεία συναυλίας» για να δεις πόσος απομένει.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Βάλε τη διάρκεια των τραγουδιών για να δεις πότε θα τελειώσεις.",
+"Empezar de cero": "Από το μηδέν",
+"Afinador": "Κουρδιστήρι",
+"Afinar": "Κούρδισμα"
 });

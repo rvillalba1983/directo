@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Oznámení ztlumena",
 "Cargador a mano": "Nabíječka po ruce",
 "Instrumento afinado": "Nástroj naladěný",
-"Mirar otra vez": "Zkontrolovat znovu"
+"Mirar otra vez": "Zkontrolovat znovu",
+"Reloj del concierto": "Hodiny koncertu",
+"Llevas": "Uběhlo",
+"Tiempo pasado": "Přes čas",
+"Quedan": "Zbývá",
+"Acabarás a las": "Skončíš v",
+"Te vas a pasar": "Přetáhneš o",
+"Te van a sobrar": "Zbude ti",
+"Vas en hora": "Jsi v čase",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Zadej domluvený čas v části „Údaje o koncertu“ a uvidíš, kolik zbývá.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Zadej délku písní a uvidíš, v kolik skončíš.",
+"Empezar de cero": "Začít od nuly",
+"Afinador": "Ladička",
+"Afinar": "Ladit"
 });

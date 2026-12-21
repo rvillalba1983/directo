@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Уведомления без звука",
 "Cargador a mano": "Зарядка под рукой",
 "Instrumento afinado": "Инструмент настроен",
-"Mirar otra vez": "Проверить снова"
+"Mirar otra vez": "Проверить снова",
+"Reloj del concierto": "Часы концерта",
+"Llevas": "Прошло",
+"Tiempo pasado": "Сверх времени",
+"Quedan": "Осталось",
+"Acabarás a las": "Закончите в",
+"Te vas a pasar": "Превысите на",
+"Te van a sobrar": "Останется",
+"Vas en hora": "Вы укладываетесь",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Укажите оговорённое время в разделе «Карточка концерта», и увидите, сколько осталось.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Укажите длительность песен, и увидите, когда закончите.",
+"Empezar de cero": "Начать с нуля",
+"Afinador": "Тюнер",
+"Afinar": "Настроить"
 });

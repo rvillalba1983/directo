@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "اطلاعات خاموش",
 "Cargador a mano": "چارجر پاس میں",
 "Instrumento afinado": "ساز سُر میں",
-"Mirar otra vez": "دوبارہ دیکھیں"
+"Mirar otra vez": "دوبارہ دیکھیں",
+"Reloj del concierto": "کنسرٹ کی گھڑی",
+"Llevas": "گزرا",
+"Tiempo pasado": "وقت سے اوپر",
+"Quedan": "باقی",
+"Acabarás a las": "ختم ہوگا",
+"Te vas a pasar": "زیادہ لگے گا",
+"Te van a sobrar": "بچے گا",
+"Vas en hora": "آپ وقت پر ہیں",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«کنسرٹ کی تفصیل» میں طے شدہ وقت لکھیں اور دیکھیں کتنا باقی ہے۔",
+"Pon la duración de las canciones y verás a qué hora acabas.": "گانوں کا دورانیہ لکھیں اور دیکھیں کب ختم ہوگا۔",
+"Empezar de cero": "صفر سے شروع کریں",
+"Afinador": "ٹیونر",
+"Afinar": "سُر ملائیں"
 });

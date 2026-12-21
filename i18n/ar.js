@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "الإشعارات صامتة",
 "Cargador a mano": "الشاحن في متناول اليد",
 "Instrumento afinado": "الآلة مدوزنة",
-"Mirar otra vez": "تحقق مرة أخرى"
+"Mirar otra vez": "تحقق مرة أخرى",
+"Reloj del concierto": "ساعة الحفل",
+"Llevas": "انقضى",
+"Tiempo pasado": "تجاوز الوقت",
+"Quedan": "المتبقي",
+"Acabarás a las": "ستنتهي في",
+"Te vas a pasar": "ستتجاوز بمقدار",
+"Te van a sobrar": "سيتبقى لك",
+"Vas en hora": "أنت في الموعد",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "أدخل المدة المتفق عليها في «بيانات الحفل» لترى كم بقي.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "أدخل مدة الأغاني لترى متى ستنتهي.",
+"Empezar de cero": "البدء من الصفر",
+"Afinador": "الموالف",
+"Afinar": "دوزن"
 });

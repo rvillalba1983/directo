@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "ปิดเสียงการแจ้งเตือน",
 "Cargador a mano": "มีที่ชาร์จใกล้มือ",
 "Instrumento afinado": "ตั้งสายเครื่องดนตรีแล้ว",
-"Mirar otra vez": "ตรวจอีกครั้ง"
+"Mirar otra vez": "ตรวจอีกครั้ง",
+"Reloj del concierto": "นาฬิกาคอนเสิร์ต",
+"Llevas": "ผ่านไป",
+"Tiempo pasado": "เกินเวลา",
+"Quedan": "เหลือ",
+"Acabarás a las": "จะจบเวลา",
+"Te vas a pasar": "จะเกิน",
+"Te van a sobrar": "จะเหลือ",
+"Vas en hora": "ตรงเวลา",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "ใส่เวลาที่ตกลงไว้ใน “ข้อมูลงานแสดง” แล้วจะเห็นว่าเหลือเท่าไร",
+"Pon la duración de las canciones y verás a qué hora acabas.": "ใส่ความยาวเพลงแล้วจะเห็นว่าจบกี่โมง",
+"Empezar de cero": "เริ่มจากศูนย์",
+"Afinador": "เครื่องตั้งสาย",
+"Afinar": "ตั้งสาย"
 });

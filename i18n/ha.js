@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "An yi shiru da sanarwa",
 "Cargador a mano": "Caja a kusa",
 "Instrumento afinado": "An daidaita kayan kiɗa",
-"Mirar otra vez": "Sake dubawa"
+"Mirar otra vez": "Sake dubawa",
+"Reloj del concierto": "Agogon taro",
+"Llevas": "Ya wuce",
+"Tiempo pasado": "An wuce lokaci",
+"Quedan": "Saura",
+"Acabarás a las": "Za ka gama da",
+"Te vas a pasar": "Za ka wuce da",
+"Te van a sobrar": "Zai rage maka",
+"Vas en hora": "Kana kan lokaci",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Saka lokacin da aka yarda a “Bayanan wasa” don ganin saura.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Saka tsawon waƙoƙi don ganin lokacin gamawa.",
+"Empezar de cero": "Fara daga sifili",
+"Afinador": "Mai daidaita sauti",
+"Afinar": "Daidaita"
 });

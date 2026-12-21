@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "اعلان‌ها بی‌صدا",
 "Cargador a mano": "شارژر دم دست",
 "Instrumento afinado": "ساز کوک شده",
-"Mirar otra vez": "بررسی دوباره"
+"Mirar otra vez": "بررسی دوباره",
+"Reloj del concierto": "ساعت کنسرت",
+"Llevas": "گذشته",
+"Tiempo pasado": "بیش از وقت",
+"Quedan": "مانده",
+"Acabarás a las": "پایان در ساعت",
+"Te vas a pasar": "بیشتر می‌شود",
+"Te van a sobrar": "وقت اضافه می‌ماند",
+"Vas en hora": "سر وقت هستی",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "زمان توافق‌شده را در «مشخصات کنسرت» بنویس تا ببینی چقدر مانده.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "مدت آهنگ‌ها را بنویس تا ببینی کی تمام می‌کنی.",
+"Empezar de cero": "شروع از صفر",
+"Afinador": "کوک‌کننده",
+"Afinar": "کوک کن"
 });

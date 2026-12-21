@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "通知オフ",
 "Cargador a mano": "充電器を用意",
 "Instrumento afinado": "楽器のチューニング済み",
-"Mirar otra vez": "もう一度確認"
+"Mirar otra vez": "もう一度確認",
+"Reloj del concierto": "ライブ時計",
+"Llevas": "経過",
+"Tiempo pasado": "超過",
+"Quedan": "残り",
+"Acabarás a las": "終了予定",
+"Te vas a pasar": "超過の見込み",
+"Te van a sobrar": "余る見込み",
+"Vas en hora": "時間どおり",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "「公演の情報」に約束の時間を入れると、残り時間が出ます。",
+"Pon la duración de las canciones y verás a qué hora acabas.": "曲の長さを入れると、終わる時刻が出ます。",
+"Empezar de cero": "ゼロから始める",
+"Afinador": "チューナー",
+"Afinar": "チューニング"
 });
