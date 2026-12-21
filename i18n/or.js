@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "ସ୍ୱର ଓ କାପୋ ସହ",
 "Con las reservas": "ଅତିରିକ୍ତ ଗୀତ ସହ",
 "Duración": "ଅବଧି",
-"Notas": "ଟିପ୍ପଣୀ"
+"Notas": "ଟିପ୍ପଣୀ",
+"Obras tocadas (SGAE)": "ବଜାଯାଇଥିବା ରଚନା (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "ଆପଣଙ୍କ ଲେଖକ ସଂସ୍ଥା ପାଇଁ (ସ୍ପେନରେ SGAE)। କଣ ବଜାଇଲେ ଓ କିଏ ରଚନା କଲେ ଯାଞ୍ଚ କରନ୍ତୁ। Directo କିଛି ପଠାଏ ନାହିଁ।",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE ସଦସ୍ୟମାନେ ଏହାର ଅନଲାଇନ କାର୍ଯ୍ୟାଳୟର Notificaciones ବିଭାଗରେ ଜଣାନ୍ତି। କାଗଜ ଫର୍ମ ପାଇଁ କନ୍ସର୍ଟରୁ ଏକ ମାସ ସମୟ ମିଳେ।",
+"Cómo notificarlo a SGAE": "SGAE କୁ କିପରି ଜଣାଇବେ",
+"Intérprete": "କଳାକାର",
+"Sala": "ସ୍ଥାନ",
+"Ciudad": "ସହର",
+"Compositor": "ସଙ୍ଗୀତକାର",
+"Arreglador": "ଆରେଞ୍ଜର",
+"Veces": "ଥର",
+"Sale marcado lo que has tocado en escena ese día.": "ସେଦିନ ମଞ୍ଚରେ ବଜାଇଥିବା ଗୀତ ଚିହ୍ନିତ ଅଛି।",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ସେଦିନ ମଞ୍ଚରେ ବଜାଇବାର ରେକର୍ଡ ନାହିଁ: ସମ୍ପୂର୍ଣ୍ଣ ତାଲିକା ଦିଆଯାଇଛି।",
+"Ya está notificado": "ଜଣାଯାଇଛି",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "ଆପଣ ଏହି କନ୍ସର୍ଟ SGAE କୁ ଜଣାଇଛନ୍ତି କି? {0} ଦିନ ବାକି।",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "ଆପଣ ଏହି କନ୍ସର୍ଟ SGAE କୁ ଜଣାଇଛନ୍ତି କି? {0} ଦିନ ବାକି।",
+"Dar el tono": "ସ୍ୱର ଦିଅନ୍ତୁ"
 });

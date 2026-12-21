@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "May tono at capo",
 "Con las reservas": "Kasama ang mga reserba",
 "Duración": "Haba",
-"Notas": "Mga tala"
+"Notas": "Mga tala",
+"Obras tocadas (SGAE)": "Mga tinugtog na obra (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Para sa samahan ng mga may-akda mo (sa Spain, SGAE). Suriin kung ano ang tinugtog mo at sino ang kumatha. Walang ipinapadala ang Directo.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Iniuulat ito ng mga miyembro ng SGAE sa online office nito, sa Notificaciones. Isang buwan mula sa konsyerto ang palugit ng papel na form.",
+"Cómo notificarlo a SGAE": "Paano ito iulat sa SGAE",
+"Intérprete": "Tagatanghal",
+"Sala": "Lugar",
+"Ciudad": "Lungsod",
+"Compositor": "Kompositor",
+"Arreglador": "Arranger",
+"Veces": "Beses",
+"Sale marcado lo que has tocado en escena ese día.": "Naka-check ang tinugtog mo sa entablado noong araw na iyon.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Walang tala na tumugtog ka sa entablado noong araw na iyon: ito ang buong listahan.",
+"Ya está notificado": "Naiulat na",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Naiulat mo na ba ang konsyertong ito sa SGAE? {0} araw na lang.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Naiulat mo na ba ang konsyertong ito sa SGAE? {0} araw na lang.",
+"Dar el tono": "Ibigay ang tono"
 });

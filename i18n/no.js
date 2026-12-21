@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Med toneart og capo",
 "Con las reservas": "Med reservene",
 "Duración": "Lengde",
-"Notas": "Notater"
+"Notas": "Notater",
+"Obras tocadas (SGAE)": "Spilte verk (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Til din opphavsrettsorganisasjon (i Spania SGAE). Sjekk hva du spilte og hvem som komponerte det. Directo sender ingenting.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAEs medlemmer melder det i nettkontoret under Notificaciones. Papirskjemaet gir en måned fra konserten.",
+"Cómo notificarlo a SGAE": "Slik melder du det til SGAE",
+"Intérprete": "Artist",
+"Sala": "Sted",
+"Ciudad": "By",
+"Compositor": "Komponist",
+"Arreglador": "Arrangør",
+"Veces": "Ganger",
+"Sale marcado lo que has tocado en escena ese día.": "Det du spilte på scenen den dagen er krysset av.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Det er ikke registrert at du spilte på scenen den dagen: her er hele listen.",
+"Ya está notificado": "Allerede meldt",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Har du meldt denne konserten til SGAE? {0} dager igjen.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Har du meldt denne konserten til SGAE? {0} dag igjen.",
+"Dar el tono": "Gi tonen"
 });

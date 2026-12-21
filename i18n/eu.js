@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Tonua eta kapoarekin",
 "Con las reservas": "Erreserbekin",
 "Duración": "Iraupena",
-"Notas": "Oharrak"
+"Notas": "Oharrak",
+"Obras tocadas (SGAE)": "Jotako obrak (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Zure egile-elkartearentzat (Espainian, SGAE). Begiratu zer jo duzun eta nork konposatu zuen. Directok ez du ezer bidaltzen.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAEko bazkideek egoitza elektronikoan jakinarazten dute, Notificaciones atalean. Paperezko inprimakiak hilabete ematen du kontzertutik.",
+"Cómo notificarlo a SGAE": "Nola jakinarazi SGAEri",
+"Intérprete": "Interpretea",
+"Sala": "Aretoa",
+"Ciudad": "Hiria",
+"Compositor": "Konposatzailea",
+"Arreglador": "Moldatzailea",
+"Veces": "Aldiz",
+"Sale marcado lo que has tocado en escena ese día.": "Egun horretan eszenan jotakoa markatuta dago.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Ez dago jasota egun horretan eszenan jo duzunik: zerrenda osoa agertzen da.",
+"Ya está notificado": "Jakinarazita dago",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Jakinarazi diozu kontzertu hau SGAEri? {0} egun geratzen dira.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Jakinarazi diozu kontzertu hau SGAEri? Egun {0} geratzen da.",
+"Dar el tono": "Eman tonua"
 });

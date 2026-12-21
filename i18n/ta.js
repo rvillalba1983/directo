@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "சுருதி, கேபோவுடன்",
 "Con las reservas": "இருப்புப் பாடல்களுடன்",
 "Duración": "நேரம்",
-"Notas": "குறிப்புகள்"
+"Notas": "குறிப்புகள்",
+"Obras tocadas (SGAE)": "வாசித்த படைப்புகள் (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "உங்கள் படைப்பாளர் அமைப்புக்கு (ஸ்பெயினில் SGAE). என்ன வாசித்தீர்கள், யார் இசையமைத்தார் என்று சரிபாருங்கள். Directo எதையும் அனுப்பாது.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE உறுப்பினர்கள் அதன் இணைய அலுவலகத்தில் Notificaciones பகுதியில் தெரிவிப்பார்கள். காகிதப் படிவத்துக்குக் கச்சேரியிலிருந்து ஒரு மாதம் அவகாசம்.",
+"Cómo notificarlo a SGAE": "SGAE-க்கு எப்படித் தெரிவிப்பது",
+"Intérprete": "கலைஞர்",
+"Sala": "அரங்கம்",
+"Ciudad": "நகரம்",
+"Compositor": "இசையமைப்பாளர்",
+"Arreglador": "இசை ஒழுங்கமைப்பாளர்",
+"Veces": "முறை",
+"Sale marcado lo que has tocado en escena ese día.": "அன்று மேடையில் வாசித்தவை குறியிடப்பட்டுள்ளன.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "அன்று மேடையில் வாசித்ததாகப் பதிவு இல்லை: முழுப் பட்டியல் காட்டப்படுகிறது.",
+"Ya está notificado": "தெரிவிக்கப்பட்டது",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "இந்தக் கச்சேரியை SGAE-க்குத் தெரிவித்தீர்களா? {0} நாட்கள் உள்ளன.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "இந்தக் கச்சேரியை SGAE-க்குத் தெரிவித்தீர்களா? {0} நாள் உள்ளது.",
+"Dar el tono": "சுருதி கொடு"
 });

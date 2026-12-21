@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Pamoja na ufunguo na kapo",
 "Con las reservas": "Pamoja na akiba",
 "Duración": "Muda",
-"Notas": "Vidokezo"
+"Notas": "Vidokezo",
+"Obras tocadas (SGAE)": "Kazi zilizopigwa (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Kwa shirika lako la watunzi (Uhispania, SGAE). Hakiki ulichopiga na nani alikitunga. Directo haitumi chochote.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Wanachama wa SGAE hutoa taarifa kwenye ofisi yake ya mtandaoni, sehemu ya Notificaciones. Fomu ya karatasi inatoa mwezi mmoja tangu tamasha.",
+"Cómo notificarlo a SGAE": "Jinsi ya kuarifu SGAE",
+"Intérprete": "Msanii",
+"Sala": "Ukumbi",
+"Ciudad": "Jiji",
+"Compositor": "Mtunzi",
+"Arreglador": "Mpangaji",
+"Veces": "Mara",
+"Sale marcado lo que has tocado en escena ese día.": "Ulichopiga jukwaani siku hiyo kimewekewa alama.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Hakuna rekodi ya kupiga jukwaani siku hiyo: hii ni orodha nzima.",
+"Ya está notificado": "Tayari imearifiwa",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Je, umearifu SGAE kuhusu tamasha hili? Zimebaki siku {0}.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Je, umearifu SGAE kuhusu tamasha hili? Imebaki siku {0}.",
+"Dar el tono": "Toa noti"
 });

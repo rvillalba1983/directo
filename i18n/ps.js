@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "له سُر او کاپو سره",
 "Con las reservas": "له زېرمو سره",
 "Duración": "موده",
-"Notas": "یادښتونه"
+"Notas": "یادښتونه",
+"Obras tocadas (SGAE)": "غږول شوي اثار (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "ستاسو د لیکوالو ټولنې لپاره (په هسپانیه کې SGAE). وګورئ چې څه مو وغږول او چا جوړ کړي. Directo هېڅ نه لېږي.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "د SGAE غړي یې په انلاین دفتر کې د Notificaciones برخه کې خبر ورکوي. کاغذي فورم له کنسرته یوه میاشت وخت ورکوي.",
+"Cómo notificarlo a SGAE": "SGAE ته څنګه خبر ورکړو",
+"Intérprete": "هنرمند",
+"Sala": "ځای",
+"Ciudad": "ښار",
+"Compositor": "کمپوزر",
+"Arreglador": "تنظیموونکی",
+"Veces": "ځل",
+"Sale marcado lo que has tocado en escena ese día.": "هغه څه چې په هغه ورځ مو پر سټېج وغږول نښه شوي.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "په هغه ورځ د سټېج د غږولو ریکارډ نشته: ټول لېست دلته دی.",
+"Ya está notificado": "خبر ورکړل شوی",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "دا کنسرت مو SGAE ته خبر کړی؟ {0} ورځې پاتې دي.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "دا کنسرت مو SGAE ته خبر کړی؟ {0} ورځ پاتې ده.",
+"Dar el tono": "سُر ورکړئ"
 });

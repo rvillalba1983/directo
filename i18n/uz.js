@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Tonallik va kapo bilan",
 "Con las reservas": "Zaxira bilan",
 "Duración": "Davomiyligi",
-"Notas": "Eslatmalar"
+"Notas": "Eslatmalar",
+"Obras tocadas (SGAE)": "Ijro etilgan asarlar (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Mualliflar jamiyatingiz uchun (Ispaniyada SGAE). Nima chalganingiz va kim bastalaganini tekshiring. Directo hech narsa yubormaydi.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE aʼzolari buni onlayn idorasining Notificaciones boʻlimida xabar qiladi. Qogʻoz shakl konsertdan boshlab bir oy muhlat beradi.",
+"Cómo notificarlo a SGAE": "SGAEga qanday xabar berish",
+"Intérprete": "Ijrochi",
+"Sala": "Zal",
+"Ciudad": "Shahar",
+"Compositor": "Bastakor",
+"Arreglador": "Aranjirovkachi",
+"Veces": "Marta",
+"Sale marcado lo que has tocado en escena ese día.": "Oʻsha kuni sahnada chalganlaringiz belgilangan.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Oʻsha kuni sahnada chalganingiz qayd etilmagan: butun roʻyxat koʻrsatilgan.",
+"Ya está notificado": "Xabar berilgan",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Bu konsert haqida SGAEga xabar berdingizmi? {0} kun qoldi.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Bu konsert haqida SGAEga xabar berdingizmi? {0} kun qoldi.",
+"Dar el tono": "Ohang berish"
 });

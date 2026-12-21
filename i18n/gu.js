@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "સૂર અને કેપો સાથે",
 "Con las reservas": "વધારાનાં ગીતો સાથે",
 "Duración": "સમયગાળો",
-"Notas": "નોંધો"
+"Notas": "નોંધો",
+"Obras tocadas (SGAE)": "વગાડેલી રચનાઓ (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "તમારી લેખક સંસ્થા માટે (સ્પેનમાં SGAE). શું વગાડ્યું અને કોણે રચ્યું તે તપાસો. Directo કંઈ મોકલતું નથી.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE ના સભ્યો તેની ઑનલાઇન કચેરીમાં Notificaciones વિભાગમાં જાણ કરે છે. કાગળના ફોર્મ માટે કોન્સર્ટથી એક મહિનો મળે છે.",
+"Cómo notificarlo a SGAE": "SGAE ને કેવી રીતે જાણ કરવી",
+"Intérprete": "કલાકાર",
+"Sala": "સ્થળ",
+"Ciudad": "શહેર",
+"Compositor": "સંગીતકાર",
+"Arreglador": "અરેન્જર",
+"Veces": "વખત",
+"Sale marcado lo que has tocado en escena ese día.": "તે દિવસે સ્ટેજ પર વગાડેલું ટિક કરેલું છે.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "તે દિવસે સ્ટેજ પર વગાડ્યાની નોંધ નથી: આખી યાદી બતાવી છે.",
+"Ya está notificado": "જાણ કરી દીધી",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "શું તમે આ કોન્સર્ટની SGAE ને જાણ કરી? {0} દિવસ બાકી.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "શું તમે આ કોન્સર્ટની SGAE ને જાણ કરી? {0} દિવસ બાકી.",
+"Dar el tono": "સૂર આપો"
 });

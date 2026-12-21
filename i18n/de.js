@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Mit Tonart und Kapodaster",
 "Con las reservas": "Mit der Reserve",
 "Duración": "Dauer",
-"Notas": "Notizen"
+"Notas": "Notizen",
+"Obras tocadas (SGAE)": "Gespielte Werke (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Für deine Verwertungsgesellschaft (in Spanien die SGAE). Prüfe, was du gespielt hast und wer es komponiert hat. Directo sendet nichts.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE-Mitglieder melden es im Online-Portal unter Notificaciones. Beim Papierformular hat man ab dem Konzert einen Monat Zeit.",
+"Cómo notificarlo a SGAE": "So meldest du es der SGAE",
+"Intérprete": "Interpret",
+"Sala": "Spielort",
+"Ciudad": "Stadt",
+"Compositor": "Komponist",
+"Arreglador": "Arrangeur",
+"Veces": "Anzahl",
+"Sale marcado lo que has tocado en escena ese día.": "Was du an dem Tag auf der Bühne gespielt hast, ist angekreuzt.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Für diesen Tag ist kein Auftritt vermerkt: hier ist die ganze Liste.",
+"Ya está notificado": "Schon gemeldet",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Hast du dieses Konzert der SGAE gemeldet? Noch {0} Tage.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Hast du dieses Konzert der SGAE gemeldet? Noch {0} Tag.",
+"Dar el tono": "Ton angeben"
 });

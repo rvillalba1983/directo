@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "顯示調性和移調夾",
 "Con las reservas": "包含備用歌曲",
 "Duración": "長度",
-"Notas": "備註"
+"Notas": "備註",
+"Obras tocadas (SGAE)": "演奏曲目（SGAE）",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "供您的著作權協會使用（西班牙為 SGAE）。請核對演奏了什麼、作曲者是誰。Directo 不會傳送任何內容。",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE 會員在其電子辦公平台的 Notificaciones 欄目申報。紙本表格的期限為音樂會後一個月。",
+"Cómo notificarlo a SGAE": "如何向 SGAE 申報",
+"Intérprete": "表演者",
+"Sala": "場地",
+"Ciudad": "城市",
+"Compositor": "作曲",
+"Arreglador": "編曲",
+"Veces": "次數",
+"Sale marcado lo que has tocado en escena ese día.": "已勾選當天在台上演奏的曲目。",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "沒有當天上台演奏的紀錄：顯示完整清單。",
+"Ya está notificado": "已申報",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "這場音樂會已向 SGAE 申報了嗎？還剩 {0} 天。",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "這場音樂會已向 SGAE 申報了嗎？還剩 {0} 天。",
+"Dar el tono": "給出起音"
 });

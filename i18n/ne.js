@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "सुर र क्यापोसहित",
 "Con las reservas": "अतिरिक्त गीतसहित",
 "Duración": "अवधि",
-"Notas": "नोटहरू"
+"Notas": "नोटहरू",
+"Obras tocadas (SGAE)": "बजाइएका रचना (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "तपाईंको लेखक संस्थाका लागि (स्पेनमा SGAE)। के बजाउनुभयो र कसले रच्यो जाँच्नुहोस्। Directo ले केही पठाउँदैन।",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE का सदस्यले यसको अनलाइन कार्यालयको Notificaciones मा जानकारी दिन्छन्। कागजी फारमका लागि कन्सर्टबाट एक महिना समय हुन्छ।",
+"Cómo notificarlo a SGAE": "SGAE लाई कसरी जानकारी दिने",
+"Intérprete": "कलाकार",
+"Sala": "स्थल",
+"Ciudad": "सहर",
+"Compositor": "सङ्गीतकार",
+"Arreglador": "एरेन्जर",
+"Veces": "पटक",
+"Sale marcado lo que has tocado en escena ese día.": "त्यो दिन मञ्चमा बजाएको छानिएको छ।",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "त्यो दिन मञ्चमा बजाएको अभिलेख छैन: पूरै सूची देखाइएको छ।",
+"Ya está notificado": "जानकारी दिइयो",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "यो कन्सर्टको जानकारी SGAE लाई दिनुभयो? {0} दिन बाँकी।",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "यो कन्सर्टको जानकारी SGAE लाई दिनुभयो? {0} दिन बाँकी।",
+"Dar el tono": "सुर दिनुहोस्"
 });

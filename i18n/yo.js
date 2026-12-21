@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Pẹ̀lú ohùn àti capo",
 "Con las reservas": "Pẹ̀lú àwọn ìpamọ́",
 "Duración": "Gígùn",
-"Notas": "Àkọsílẹ̀"
+"Notas": "Àkọsílẹ̀",
+"Obras tocadas (SGAE)": "Àwọn iṣẹ́ tí a kọ (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Fún ẹgbẹ́ àwọn òǹkọ̀wé rẹ (ní Spain, SGAE). Ṣàyẹ̀wò ohun tí o kọ àti ẹni tó ṣẹ̀dá rẹ̀. Directo kì í fi nǹkan kan ránṣẹ́.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Àwọn ọmọ ẹgbẹ́ SGAE ń ròyìn rẹ̀ ní ọ́fíìsì orí ayélujára rẹ̀, ní abala Notificaciones. Fọ́ọ̀mù ìwé fúnni ní oṣù kan láti ọjọ́ eré.",
+"Cómo notificarlo a SGAE": "Bí a ṣe ń ròyìn fún SGAE",
+"Intérprete": "Òṣèré",
+"Sala": "Ibi eré",
+"Ciudad": "Ìlú",
+"Compositor": "Olùdá orin",
+"Arreglador": "Olùtò orin",
+"Veces": "Ìgbà",
+"Sale marcado lo que has tocado en escena ese día.": "A ti sàmì sí ohun tí o kọ lórí ìtàgé lọ́jọ́ náà.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Kò sí àkọsílẹ̀ pé o kọrin lórí ìtàgé lọ́jọ́ náà: gbogbo àtòjọ nìyí.",
+"Ya está notificado": "A ti ròyìn rẹ̀",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Ṣé o ti ròyìn eré yìí fún SGAE? Ó ku ọjọ́ {0}.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Ṣé o ti ròyìn eré yìí fún SGAE? Ó ku ọjọ́ {0}.",
+"Dar el tono": "Fúnni ní ohùn"
 });

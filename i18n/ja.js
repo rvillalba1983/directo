@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "キーとカポを表示",
 "Con las reservas": "予備の曲も表示",
 "Duración": "長さ",
-"Notas": "メモ"
+"Notas": "メモ",
+"Obras tocadas (SGAE)": "演奏した作品（SGAE）",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "著作権団体向け（スペインではSGAE）。演奏した曲と作曲者を確認してください。Directoは何も送信しません。",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE会員はオンライン窓口のNotificacionesから届け出ます。紙の用紙は公演から1か月以内です。",
+"Cómo notificarlo a SGAE": "SGAEへの届け出方法",
+"Intérprete": "演奏者",
+"Sala": "会場",
+"Ciudad": "都市",
+"Compositor": "作曲",
+"Arreglador": "編曲",
+"Veces": "回数",
+"Sale marcado lo que has tocado en escena ese día.": "その日にステージで演奏した曲にチェックが付いています。",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "その日にステージで演奏した記録がありません：全曲を表示しています。",
+"Ya está notificado": "届け出済み",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "この公演をSGAEに届け出ましたか？残り{0}日です。",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "この公演をSGAEに届け出ましたか？残り{0}日です。",
+"Dar el tono": "音を出す"
 });

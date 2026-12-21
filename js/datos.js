@@ -13,7 +13,7 @@
  *   importar(files)           -> {canciones, conciertos, idsConciertos} añadidos (JSON de Directo, ChordPro .cho/.chopro/.pro, .txt)
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
- *           duracion (s), notas, cifrado, creada, cambiada}
+ *           duracion (s), notas, cifrado, compositor, arreglador, creada, cambiada}
  *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos} (lo propio de cada músico),
  *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó), practica…
  *   ver(c)                    la canción tal como la toca este músico: con su cejilla y su transporte encima
@@ -27,12 +27,12 @@ window.Directo = (function () {
   D.id = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   D.nueva = function (o) {
     return Object.assign({ id: D.id(), titulo: '', artista: '', tonica: null, menor: false, bpm: null, compas: '4/4',
-      capo: 0, semitonos: 0, formas: false, duracion: null, notas: '', cifrado: '', creada: Date.now(), cambiada: Date.now() }, o || {});
+      capo: 0, semitonos: 0, formas: false, duracion: null, notas: '', cifrado: '', compositor: '', arreglador: '', creada: Date.now(), cambiada: Date.now() }, o || {});
   };
 
   // Lo común a toda la banda. «cambiada» solo sube si cambia algo de esto: tocar lo propio, o abrir y cerrar la
   // ficha, no hace que tu copia pase por más nueva que la de los demás.
-  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado'];
+  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado', 'compositor', 'arreglador'];
   const valor = (c, f) => (c[f] == null || c[f] === '' ? null : c[f]);
   const comunes = c => { const o = {}; COMUNES.forEach(f => { o[f] = valor(c, f); }); return o; };
   const huella = c => JSON.stringify(comunes(c));
@@ -149,7 +149,8 @@ window.Directo = (function () {
       if (!m) return;
       const k = m[1].toLowerCase(), v = m[2];
       if (k === 'title' || k === 't') { c.titulo = v; quitar.push(i); }
-      else if (k === 'artist' || k === 'subtitle' || k === 'st' || k === 'composer') { if (!c.artista) c.artista = v; quitar.push(i); }
+      else if (k === 'artist' || k === 'subtitle' || k === 'st' || k === 'composer') { if (!c.artista) c.artista = v; if (k === 'composer') c.compositor = v; quitar.push(i); }
+      else if (k === 'arranger') { c.arreglador = v; quitar.push(i); }
       else if (k === 'key') { const a = Acordes.leer(v); if (a) { c.tonica = a.raiz; c.menor = Acordes.esMenor(a.calidad); } quitar.push(i); }
       else if (k === 'tempo') { const b = parseFloat(v); if (b > 0) c.bpm = Math.round(b); quitar.push(i); }
       else if (k === 'time') { if (/^\d+\/\d+$/.test(v)) c.compas = v; quitar.push(i); }

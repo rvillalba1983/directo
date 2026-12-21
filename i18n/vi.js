@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Kèm tông và capo",
 "Con las reservas": "Kèm bài dự phòng",
 "Duración": "Thời lượng",
-"Notas": "Ghi chú"
+"Notas": "Ghi chú",
+"Obras tocadas (SGAE)": "Tác phẩm đã chơi (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Dành cho hiệp hội tác giả của bạn (ở Tây Ban Nha là SGAE). Hãy kiểm tra bạn đã chơi gì và ai sáng tác. Directo không gửi gì cả.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Hội viên SGAE khai báo trên cổng điện tử, mục Notificaciones. Mẫu giấy có hạn một tháng kể từ buổi diễn.",
+"Cómo notificarlo a SGAE": "Cách khai báo với SGAE",
+"Intérprete": "Người biểu diễn",
+"Sala": "Địa điểm",
+"Ciudad": "Thành phố",
+"Compositor": "Nhạc sĩ",
+"Arreglador": "Người hòa âm",
+"Veces": "Số lần",
+"Sale marcado lo que has tocado en escena ese día.": "Những bài bạn đã chơi trên sân khấu hôm đó đã được đánh dấu.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Không có ghi nhận bạn đã chơi trên sân khấu hôm đó: đây là toàn bộ danh sách.",
+"Ya está notificado": "Đã khai báo",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Bạn đã khai báo buổi diễn này với SGAE chưa? Còn {0} ngày.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Bạn đã khai báo buổi diễn này với SGAE chưa? Còn {0} ngày.",
+"Dar el tono": "Lấy giọng"
 });

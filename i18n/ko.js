@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "키와 카포 표시",
 "Con las reservas": "예비곡 포함",
 "Duración": "길이",
-"Notas": "메모"
+"Notas": "메모",
+"Obras tocadas (SGAE)": "연주한 작품 (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "저작권 단체용입니다(스페인은 SGAE). 연주한 곡과 작곡가를 확인하세요. Directo는 아무것도 보내지 않습니다.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE 회원은 온라인 창구의 Notificaciones에서 신고합니다. 종이 양식은 공연 후 한 달 안에 제출합니다.",
+"Cómo notificarlo a SGAE": "SGAE에 신고하는 방법",
+"Intérprete": "연주자",
+"Sala": "공연장",
+"Ciudad": "도시",
+"Compositor": "작곡가",
+"Arreglador": "편곡자",
+"Veces": "횟수",
+"Sale marcado lo que has tocado en escena ese día.": "그날 무대에서 연주한 곡이 선택되어 있습니다.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "그날 무대에서 연주한 기록이 없습니다: 전체 목록을 표시합니다.",
+"Ya está notificado": "신고 완료",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "이 공연을 SGAE에 신고했나요? {0}일 남았습니다.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "이 공연을 SGAE에 신고했나요? {0}일 남았습니다.",
+"Dar el tono": "첫 음 주기"
 });

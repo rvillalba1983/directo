@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "স্কেল ও কাপো সহ",
 "Con las reservas": "অতিরিক্ত গান সহ",
 "Duración": "সময়কাল",
-"Notas": "নোট"
+"Notas": "নোট",
+"Obras tocadas (SGAE)": "বাজানো রচনা (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "আপনার লেখক সংস্থার জন্য (স্পেনে SGAE)। কী বাজিয়েছেন আর কে রচনা করেছেন দেখে নিন। Directo কিছু পাঠায় না।",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE-র সদস্যরা এর অনলাইন দপ্তরে Notificaciones অংশে জানান। কাগজের ফর্মে অনুষ্ঠানের পর এক মাস সময় থাকে।",
+"Cómo notificarlo a SGAE": "SGAE-কে কীভাবে জানাবেন",
+"Intérprete": "শিল্পী",
+"Sala": "স্থান",
+"Ciudad": "শহর",
+"Compositor": "সুরকার",
+"Arreglador": "সংগীতায়োজক",
+"Veces": "বার",
+"Sale marcado lo que has tocado en escena ese día.": "সেদিন মঞ্চে যা বাজিয়েছেন তা চিহ্নিত আছে।",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "সেদিন মঞ্চে বাজানোর রেকর্ড নেই: পুরো তালিকা দেখানো হচ্ছে।",
+"Ya está notificado": "জানানো হয়েছে",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "এই অনুষ্ঠান SGAE-কে জানিয়েছেন? {0} দিন বাকি।",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "এই অনুষ্ঠান SGAE-কে জানিয়েছেন? {0} দিন বাকি।",
+"Dar el tono": "সুর দিন"
 });

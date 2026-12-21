@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "С тональностью и каподастром",
 "Con las reservas": "С запасными",
 "Duración": "Длительность",
-"Notas": "Заметки"
+"Notas": "Заметки",
+"Obras tocadas (SGAE)": "Исполненные произведения (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Для вашего авторского общества (в Испании — SGAE). Проверьте, что вы играли и кто автор. Directo ничего не отправляет.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Члены SGAE сообщают об этом в электронном кабинете, раздел Notificaciones. Бумажная форма даёт месяц со дня концерта.",
+"Cómo notificarlo a SGAE": "Как сообщить в SGAE",
+"Intérprete": "Исполнитель",
+"Sala": "Площадка",
+"Ciudad": "Город",
+"Compositor": "Композитор",
+"Arreglador": "Аранжировщик",
+"Veces": "Раз",
+"Sale marcado lo que has tocado en escena ese día.": "Отмечено то, что вы играли на сцене в тот день.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Нет записи об игре на сцене в тот день: показан весь список.",
+"Ya está notificado": "Уже сообщено",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Вы сообщили об этом концерте в SGAE? Осталось дней: {0}.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Вы сообщили об этом концерте в SGAE? Остался {0} день.",
+"Dar el tono": "Дать тон"
 });

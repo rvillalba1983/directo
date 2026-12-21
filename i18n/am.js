@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "ከቁልፍ ድምፅና ካፖ ጋር",
 "Con las reservas": "ከተጠባባቂዎቹ ጋር",
 "Duración": "ርዝመት",
-"Notas": "ማስታወሻዎች"
+"Notas": "ማስታወሻዎች",
+"Obras tocadas (SGAE)": "የተጫወቱ ሥራዎች (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "ለደራሲዎች ማኅበርዎ (በስፔን SGAE)። ምን እንደተጫወቱና ማን እንዳቀናበረው ያረጋግጡ። Directo ምንም አይልክም።",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "የSGAE አባላት በመስመር ላይ ቢሮው Notificaciones ክፍል ያሳውቃሉ። የወረቀት ቅጹ ከኮንሰርቱ ጀምሮ አንድ ወር ይሰጣል።",
+"Cómo notificarlo a SGAE": "ለSGAE እንዴት እንደሚያሳውቁ",
+"Intérprete": "ተጫዋች",
+"Sala": "አዳራሽ",
+"Ciudad": "ከተማ",
+"Compositor": "አቀናባሪ",
+"Arreglador": "አዘጋጅ",
+"Veces": "ጊዜ",
+"Sale marcado lo que has tocado en escena ese día.": "በዚያ ቀን በመድረክ የተጫወቱት ምልክት ተደርጎበታል።",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "በዚያ ቀን በመድረክ የተጫወቱበት መዝገብ የለም: ሙሉው ዝርዝር ይኸው።",
+"Ya está notificado": "ተነግሯል",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "ይህን ኮንሰርት ለSGAE አሳውቀዋል? {0} ቀናት ቀርተዋል።",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "ይህን ኮንሰርት ለSGAE አሳውቀዋል? {0} ቀን ቀርቷል።",
+"Dar el tono": "ድምፁን ስጥ"
 });

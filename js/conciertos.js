@@ -31,6 +31,7 @@
             <label>Nombre<input class="k-nombre" autocomplete="off" translate="no"></label>
             <label>Fecha<input class="k-fecha" type="date"></label>
           </div>
+          <button type="button" class="k-sgae sgae-k" hidden></button>
           <p class="k-resumen"></p>
           <ol class="setlist"></ol>
           <div class="k-pausas">
@@ -48,6 +49,7 @@
           <div class="k-botones">
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
             <button type="button" class="boton imprimir-k">Lista en papel</button>
+            <button type="button" class="boton sgae-k">Obras tocadas (SGAE)</button>
             <button type="button" class="boton enviar">Enviar a la banda</button>
             <button type="button" class="boton enlace-k">Compartir enlace</button>
             <button type="button" class="boton qr-k">Código QR</button>
@@ -77,6 +79,9 @@
         caja.querySelector('.k-resumen').innerHTML = ids.length
           ? `<b>${ids.length} ${ids.length === 1 ? 'canción' : 'canciones'}</b>${total ? ` · <span translate="no">${D.mmss(total)}</span>` : ''}${sin && total ? ` · <span>${sin} sin duración</span>` : ''}${bises.length ? ` · <span>Bises</span> <span translate="no">${durBises ? D.mmss(durBises) : bises.length}</span>` : ''}`
           : '<span>Aún no tiene canciones.</span>';
+        const dias = D.sgaeDias(k), avisoS = caja.querySelector('.k-sgae');
+        avisoS.hidden = dias == null;
+        if (dias != null) avisoS.textContent = dias === 1 ? '¿Has notificado este concierto a SGAE? Queda 1 día.' : `¿Has notificado este concierto a SGAE? Quedan ${dias} días.`;
         let num = 0;
         ol.innerHTML = vacio ? '' : plano.map((id, i) => {
           if (id[0] === '#') {
@@ -215,6 +220,12 @@
         if (!D.soloCanciones(k.canciones.concat(k.bises)).length) { M.aviso('Añade canciones al concierto'); return; }
         D.hojas.lista(k);
       });
+      caja.querySelectorAll('.sgae-k').forEach(b => b.addEventListener('click', () => {
+        const k = D.conciertoActual(); if (!k) return;
+        limpiar(k);
+        if (!D.soloCanciones(k.canciones.concat(k.bises)).length) { M.aviso('Añade canciones al concierto'); return; }
+        D.hojas.sgae(k);
+      }));
       caja.querySelector('.enlace-k').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);

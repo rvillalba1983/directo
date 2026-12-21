@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Sävellajin ja capon kanssa",
 "Con las reservas": "Varakappaleiden kanssa",
 "Duración": "Kesto",
-"Notas": "Muistiinpanot"
+"Notas": "Muistiinpanot",
+"Obras tocadas (SGAE)": "Soitetut teokset (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Tekijänoikeusjärjestöllesi (Espanjassa SGAE). Tarkista, mitä soitit ja kuka sen sävelsi. Directo ei lähetä mitään.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAEn jäsenet ilmoittavat sen verkkoasioinnissa kohdassa Notificaciones. Paperilomakkeella on kuukausi aikaa konsertista.",
+"Cómo notificarlo a SGAE": "Näin ilmoitat SGAElle",
+"Intérprete": "Esittäjä",
+"Sala": "Paikka",
+"Ciudad": "Kaupunki",
+"Compositor": "Säveltäjä",
+"Arreglador": "Sovittaja",
+"Veces": "Kertaa",
+"Sale marcado lo que has tocado en escena ese día.": "Sinä päivänä lavalla soittamasi on merkitty.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Lavasoitosta sinä päivänä ei ole merkintää: tässä on koko lista.",
+"Ya está notificado": "Jo ilmoitettu",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Oletko ilmoittanut tämän konsertin SGAElle? {0} päivää jäljellä.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Oletko ilmoittanut tämän konsertin SGAElle? {0} päivä jäljellä.",
+"Dar el tono": "Anna sävel"
 });

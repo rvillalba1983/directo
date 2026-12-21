@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Dengan kunci dan capo",
 "Con las reservas": "Dengan simpanan",
 "Duración": "Tempoh",
-"Notas": "Nota"
+"Notas": "Nota",
+"Obras tocadas (SGAE)": "Karya dimainkan (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Untuk badan pengarang anda (di Sepanyol, SGAE). Semak apa yang anda mainkan dan siapa penggubahnya. Directo tidak menghantar apa-apa.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Ahli SGAE melaporkannya di pejabat dalam taliannya, bahagian Notificaciones. Borang kertas memberi sebulan dari konsert.",
+"Cómo notificarlo a SGAE": "Cara melaporkannya kepada SGAE",
+"Intérprete": "Penghibur",
+"Sala": "Tempat",
+"Ciudad": "Bandar",
+"Compositor": "Komposer",
+"Arreglador": "Penggubah aransemen",
+"Veces": "Kali",
+"Sale marcado lo que has tocado en escena ese día.": "Apa yang anda mainkan di pentas hari itu sudah ditanda.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Tiada rekod bermain di pentas hari itu: ini senarai penuh.",
+"Ya está notificado": "Sudah dilaporkan",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Sudahkah anda laporkan konsert ini kepada SGAE? Tinggal {0} hari.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Sudahkah anda laporkan konsert ini kepada SGAE? Tinggal {0} hari.",
+"Dar el tono": "Beri nada"
 });

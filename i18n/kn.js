@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "ಶ್ರುತಿ ಮತ್ತು ಕಾಪೋ ಜೊತೆ",
 "Con las reservas": "ಮೀಸಲು ಹಾಡುಗಳೊಂದಿಗೆ",
 "Duración": "ಅವಧಿ",
-"Notas": "ಟಿಪ್ಪಣಿಗಳು"
+"Notas": "ಟಿಪ್ಪಣಿಗಳು",
+"Obras tocadas (SGAE)": "ನುಡಿಸಿದ ಕೃತಿಗಳು (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "ನಿಮ್ಮ ಲೇಖಕರ ಸಂಸ್ಥೆಗೆ (ಸ್ಪೇನ್‌ನಲ್ಲಿ SGAE). ಏನು ನುಡಿಸಿದಿರಿ, ಯಾರು ಸಂಯೋಜಿಸಿದರು ಎಂದು ಪರಿಶೀಲಿಸಿ. Directo ಏನನ್ನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE ಸದಸ್ಯರು ಅದರ ಆನ್‌ಲೈನ್ ಕಚೇರಿಯ Notificaciones ವಿಭಾಗದಲ್ಲಿ ತಿಳಿಸುತ್ತಾರೆ. ಕಾಗದದ ನಮೂನೆಗೆ ಗೋಷ್ಠಿಯಿಂದ ಒಂದು ತಿಂಗಳು ಸಮಯವಿದೆ.",
+"Cómo notificarlo a SGAE": "SGAE ಗೆ ತಿಳಿಸುವುದು ಹೇಗೆ",
+"Intérprete": "ಕಲಾವಿದರು",
+"Sala": "ಸ್ಥಳ",
+"Ciudad": "ನಗರ",
+"Compositor": "ಸಂಯೋಜಕ",
+"Arreglador": "ವಾದ್ಯ ಸಂಯೋಜಕ",
+"Veces": "ಬಾರಿ",
+"Sale marcado lo que has tocado en escena ese día.": "ಆ ದಿನ ವೇದಿಕೆಯಲ್ಲಿ ನುಡಿಸಿದ್ದು ಗುರುತಾಗಿದೆ.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ಆ ದಿನ ವೇದಿಕೆಯಲ್ಲಿ ನುಡಿಸಿದ ದಾಖಲೆ ಇಲ್ಲ: ಪೂರ್ಣ ಪಟ್ಟಿ ಇಲ್ಲಿದೆ.",
+"Ya está notificado": "ತಿಳಿಸಲಾಗಿದೆ",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "ಈ ಗೋಷ್ಠಿಯನ್ನು SGAE ಗೆ ತಿಳಿಸಿದ್ದೀರಾ? {0} ದಿನಗಳು ಉಳಿದಿವೆ.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "ಈ ಗೋಷ್ಠಿಯನ್ನು SGAE ಗೆ ತಿಳಿಸಿದ್ದೀರಾ? {0} ದಿನ ಉಳಿದಿದೆ.",
+"Dar el tono": "ಶ್ರುತಿ ಕೊಡಿ"
 });

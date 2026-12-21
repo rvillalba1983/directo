@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Nokhiye ne-capo",
 "Con las reservas": "Neziyisipele",
 "Duración": "Ubude besikhathi",
-"Notas": "Amanothi"
+"Notas": "Amanothi",
+"Obras tocadas (SGAE)": "Imisebenzi edlaliwe (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Eyenhlangano yakho yababhali (eSpain, i-SGAE). Hlola okudlalile nokuthi ngubani owakuqamba. I-Directo ayithumeli lutho.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Amalungu e-SGAE akubika ehhovisi lawo le-inthanethi, esigabeni se-Notificaciones. Ifomu lephepha linika inyanga kusukela ekhonsathini.",
+"Cómo notificarlo a SGAE": "Ungakubika kanjani ku-SGAE",
+"Intérprete": "Umculi",
+"Sala": "Indawo",
+"Ciudad": "Idolobha",
+"Compositor": "Umqambi",
+"Arreglador": "Umhleli",
+"Veces": "Izikhathi",
+"Sale marcado lo que has tocado en escena ese día.": "Okudlalile esiteji ngalolo suku kumakiwe.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Alikho irekhodi lokuthi udlalile esiteji ngalolo suku: nalu uhlu lonke.",
+"Ya está notificado": "Sekubikiwe",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Usulibikile leli khonsathi ku-SGAE? Kusele izinsuku ezingu-{0}.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Usulibikile leli khonsathi ku-SGAE? Kusele usuku olungu-{0}.",
+"Dar el tono": "Nikeza ithoni"
 });

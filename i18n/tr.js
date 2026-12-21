@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Ton ve kapoyla",
 "Con las reservas": "Yedeklerle",
 "Duración": "Süre",
-"Notas": "Notlar"
+"Notas": "Notlar",
+"Obras tocadas (SGAE)": "Çalınan eserler (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Meslek birliğin için (İspanya'da SGAE). Ne çaldığını ve kimin bestelediğini kontrol et. Directo hiçbir şey göndermez.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE üyeleri bunu çevrimiçi ofisinde Notificaciones bölümünden bildirir. Kâğıt form konserden sonra bir ay süre tanır.",
+"Cómo notificarlo a SGAE": "SGAE'ye nasıl bildirilir",
+"Intérprete": "Yorumcu",
+"Sala": "Mekân",
+"Ciudad": "Şehir",
+"Compositor": "Besteci",
+"Arreglador": "Aranjör",
+"Veces": "Kez",
+"Sale marcado lo que has tocado en escena ese día.": "O gün sahnede çaldıkların işaretli.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "O gün sahnede çaldığına dair kayıt yok: tüm liste gösteriliyor.",
+"Ya está notificado": "Bildirildi",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Bu konseri SGAE'ye bildirdin mi? {0} gün kaldı.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Bu konseri SGAE'ye bildirdin mi? {0} gün kaldı.",
+"Dar el tono": "Ton ver"
 });
