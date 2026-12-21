@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "የእኔ ካፖ",
 "Mi transporte": "የእኔ ድምፅ ማዛወር",
 "Como la banda": "እንደ ባንዱ",
-"Volver a mi versión anterior": "ወደ ቀድሞው ቅጂዬ ተመለስ"
+"Volver a mi versión anterior": "ወደ ቀድሞው ቅጂዬ ተመለስ",
+"Añadir una pausa": "እረፍት ጨምር",
+"Descanso": "እረፍት",
+"Presentar a la banda": "ባንዱን ማስተዋወቅ",
+"Cambio de guitarra": "ጊታር መቀየር",
+"Otra": "ሌላ",
+"Bises": "ተጨማሪ ዘፈኖች",
+"Reservas": "ተጠባባቂ",
+"Arrastra aquí las canciones para después del final.": "ከመጨረሻው በኋላ የሚጫወቱትን ዘፈኖች ወደዚህ ይጎትቱ።",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "ምናልባት የሚያስፈልጉ ዘፈኖችን ወደዚህ ይጎትቱ። በርዝመቱ አይቆጠሩም።",
+"Pausa o aviso": "እረፍት ወይም ማስታወሻ",
+"Seguimos a las": "የምንቀጥለው በ",
+"Lista de canciones": "የዘፈኖች ዝርዝር",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "አሁን ለመጫወት ዘፈን ይንኩ: ከዚያ ወደነበሩበት ይመለሳሉ።",
+"No hay ninguna canción así.": "እንዲህ ያለ ዘፈን የለም።",
+"Seguir desde aquí": "ከዚህ ቀጥል",
+"Cerrar": "ዝጋ"
 });

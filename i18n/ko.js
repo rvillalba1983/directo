@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "내 카포",
 "Mi transporte": "내 조옮김",
 "Como la banda": "밴드와 같게",
-"Volver a mi versión anterior": "내 이전 버전으로 돌아가기"
+"Volver a mi versión anterior": "내 이전 버전으로 돌아가기",
+"Añadir una pausa": "휴식 추가",
+"Descanso": "휴식",
+"Presentar a la banda": "밴드 소개",
+"Cambio de guitarra": "기타 교체",
+"Otra": "기타 항목",
+"Bises": "앙코르",
+"Reservas": "예비곡",
+"Arrastra aquí las canciones para después del final.": "끝난 뒤에 연주할 곡을 여기로 끌어오세요.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "필요할 때를 위한 곡을 여기로 끌어오세요. 길이에는 포함되지 않습니다.",
+"Pausa o aviso": "휴식 또는 알림",
+"Seguimos a las": "다시 시작",
+"Lista de canciones": "노래 목록",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "지금 연주할 노래를 누르세요: 끝나면 원래 위치로 돌아갑니다.",
+"No hay ninguna canción así.": "그런 노래가 없습니다.",
+"Seguir desde aquí": "여기서부터 계속",
+"Cerrar": "닫기"
 });

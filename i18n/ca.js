@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "La meva celleta",
 "Mi transporte": "El meu transport",
 "Como la banda": "Com la banda",
-"Volver a mi versión anterior": "Torna a la meva versió anterior"
+"Volver a mi versión anterior": "Torna a la meva versió anterior",
+"Añadir una pausa": "Afegeix una pausa",
+"Descanso": "Descans",
+"Presentar a la banda": "Presentar la banda",
+"Cambio de guitarra": "Canvi de guitarra",
+"Otra": "Una altra",
+"Bises": "Bisos",
+"Reservas": "Reserves",
+"Arrastra aquí las canciones para después del final.": "Arrossega aquí les cançons per a després del final.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Arrossega aquí cançons per si calen. No compten en la durada.",
+"Pausa o aviso": "Pausa o avís",
+"Seguimos a las": "Seguim a les",
+"Lista de canciones": "Llista de cançons",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Toca una cançó per tocar-la ara: després tornes on eres.",
+"No hay ninguna canción así.": "No hi ha cap cançó així.",
+"Seguir desde aquí": "Segueix des d'aquí",
+"Cerrar": "Tanca"
 });

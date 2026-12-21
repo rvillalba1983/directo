@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "自分のカポ",
 "Mi transporte": "自分の移調",
 "Como la banda": "バンドと同じ",
-"Volver a mi versión anterior": "自分の前のバージョンに戻す"
+"Volver a mi versión anterior": "自分の前のバージョンに戻す",
+"Añadir una pausa": "休憩を追加",
+"Descanso": "休憩",
+"Presentar a la banda": "メンバー紹介",
+"Cambio de guitarra": "ギター交換",
+"Otra": "その他",
+"Bises": "アンコール",
+"Reservas": "予備",
+"Arrastra aquí las canciones para después del final.": "終演後に演奏する曲をここへドラッグ。",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "予備の曲をここへドラッグ。時間には含まれません。",
+"Pausa o aviso": "休憩またはメモ",
+"Seguimos a las": "再開",
+"Lista de canciones": "曲の一覧",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "曲をタップすると今すぐ演奏できます：終わったら元の位置に戻ります。",
+"No hay ninguna canción así.": "そのような曲はありません。",
+"Seguir desde aquí": "ここから続ける",
+"Cerrar": "閉じる"
 });

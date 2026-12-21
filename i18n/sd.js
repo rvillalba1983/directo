@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "منهنجو ڪيپو",
 "Mi transporte": "منهنجو ٽرانسپوز",
 "Como la banda": "بينڊ وانگر",
-"Volver a mi versión anterior": "منهنجي اڳئين نسخي ڏانهن موٽو"
+"Volver a mi versión anterior": "منهنجي اڳئين نسخي ڏانهن موٽو",
+"Añadir una pausa": "وقفو شامل ڪريو",
+"Descanso": "وقفو",
+"Presentar a la banda": "بينڊ جو تعارف",
+"Cambio de guitarra": "گٽار جي تبديلي",
+"Otra": "ٻيو",
+"Bises": "اينڪور",
+"Reservas": "اضافي گيت",
+"Arrastra aquí las canciones para después del final.": "پڄاڻي کانپوءِ وارا گيت هتي ڇڪيو.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "جيڪي گيت گهربل ٿي سگهن ٿا هتي ڇڪيو. مدت ۾ نه ڳڻيا ويندا.",
+"Pausa o aviso": "وقفو يا ياد ڏياريندڙ",
+"Seguimos a las": "ٻيهر شروع",
+"Lista de canciones": "گيتن جي فهرست",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "هاڻي وڄائڻ لاءِ گيت کي ڇهو: پوءِ توهان اتي ئي موٽندا جتي هئا.",
+"No hay ninguna canción así.": "اهڙو ڪو گيت ناهي.",
+"Seguir desde aquí": "هتان کان جاري رکو",
+"Cerrar": "بند ڪريو"
 });

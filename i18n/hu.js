@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Az én kapóm",
 "Mi transporte": "Az én transzponálásom",
 "Como la banda": "Mint a zenekar",
-"Volver a mi versión anterior": "Vissza az előző változatomhoz"
+"Volver a mi versión anterior": "Vissza az előző változatomhoz",
+"Añadir una pausa": "Szünet hozzáadása",
+"Descanso": "Szünet",
+"Presentar a la banda": "A zenekar bemutatása",
+"Cambio de guitarra": "Gitárcsere",
+"Otra": "Egyéb",
+"Bises": "Ráadások",
+"Reservas": "Tartalék",
+"Arrastra aquí las canciones para después del final.": "Húzd ide a befejezés utáni dalokat.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Húzz ide dalokat, ha kellenének. Nem számítanak bele az időtartamba.",
+"Pausa o aviso": "Szünet vagy emlékeztető",
+"Seguimos a las": "Folytatás:",
+"Lista de canciones": "Dallista",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Érints meg egy dalt, hogy most játszd el: utána visszatérsz oda, ahol voltál.",
+"No hay ninguna canción así.": "Nincs ilyen dal.",
+"Seguir desde aquí": "Folytatás innen",
+"Cerrar": "Bezárás"
 });

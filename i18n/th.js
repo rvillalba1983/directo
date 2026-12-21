@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "คาโป้ของฉัน",
 "Mi transporte": "การเปลี่ยนคีย์ของฉัน",
 "Como la banda": "เหมือนวง",
-"Volver a mi versión anterior": "กลับไปเวอร์ชันก่อนหน้าของฉัน"
+"Volver a mi versión anterior": "กลับไปเวอร์ชันก่อนหน้าของฉัน",
+"Añadir una pausa": "เพิ่มช่วงพัก",
+"Descanso": "พัก",
+"Presentar a la banda": "แนะนำวง",
+"Cambio de guitarra": "เปลี่ยนกีตาร์",
+"Otra": "อื่น ๆ",
+"Bises": "อังกอร์",
+"Reservas": "เพลงสำรอง",
+"Arrastra aquí las canciones para después del final.": "ลากเพลงสำหรับหลังจบการแสดงมาที่นี่",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "ลากเพลงสำรองมาที่นี่ ไม่นับรวมในความยาว",
+"Pausa o aviso": "พักหรือข้อเตือน",
+"Seguimos a las": "เริ่มต่อเวลา",
+"Lista de canciones": "รายการเพลง",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "แตะเพลงเพื่อเล่นตอนนี้: แล้วจะกลับมาที่เดิม",
+"No hay ninguna canción así.": "ไม่มีเพลงแบบนั้น",
+"Seguir desde aquí": "เล่นต่อจากตรงนี้",
+"Cerrar": "ปิด"
 });

@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "എന്റെ കാപ്പോ",
 "Mi transporte": "എന്റെ ട്രാൻസ്പോസ്",
 "Como la banda": "ബാൻഡിനെപ്പോലെ",
-"Volver a mi versión anterior": "എന്റെ മുൻ പതിപ്പിലേക്ക് മടങ്ങുക"
+"Volver a mi versión anterior": "എന്റെ മുൻ പതിപ്പിലേക്ക് മടങ്ങുക",
+"Añadir una pausa": "ഇടവേള ചേർക്കുക",
+"Descanso": "ഇടവേള",
+"Presentar a la banda": "ബാൻഡിനെ പരിചയപ്പെടുത്തൽ",
+"Cambio de guitarra": "ഗിറ്റാർ മാറ്റം",
+"Otra": "മറ്റുള്ളവ",
+"Bises": "എൻകോർ",
+"Reservas": "കരുതൽ പാട്ടുകൾ",
+"Arrastra aquí las canciones para después del final.": "അവസാനത്തിനു ശേഷമുള്ള പാട്ടുകൾ ഇവിടേക്ക് വലിക്കുക.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "ആവശ്യം വന്നേക്കാവുന്ന പാട്ടുകൾ ഇവിടേക്ക് വലിക്കുക. ദൈർഘ്യത്തിൽ കണക്കാക്കില്ല.",
+"Pausa o aviso": "ഇടവേള അല്ലെങ്കിൽ ഓർമ്മക്കുറിപ്പ്",
+"Seguimos a las": "വീണ്ടും തുടങ്ങുന്നത്",
+"Lista de canciones": "പാട്ടുകളുടെ പട്ടിക",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ഇപ്പോൾ വായിക്കാൻ ഒരു പാട്ടിൽ തൊടുക: പിന്നെ ഉണ്ടായിരുന്നിടത്തേക്ക് മടങ്ങും.",
+"No hay ninguna canción así.": "അങ്ങനെയൊരു പാട്ടില്ല.",
+"Seguir desde aquí": "ഇവിടെ നിന്ന് തുടരുക",
+"Cerrar": "അടയ്ക്കുക"
 });

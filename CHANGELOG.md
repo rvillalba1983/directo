@@ -11,6 +11,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Escenario: lista para saltar a cualquier canción del concierto o del repertorio y volver después a donde ibas; las tocadas salen con ✓ y no se repiten.
+- Conciertos: pausas y avisos con minutos (cuenta atrás en escena), bises y canciones de reserva.
 - «Solo para mí» en cada canción: mis notas, mi cejilla y mi transporte. No se envían a la banda.
 - Atajos del icono (Android y ordenador): Siguiente concierto, Repertorio, Armonía rápida, Mi práctica.
 - Acordes y escalas con sonido de guitarra española (muestras de nailon comunes).

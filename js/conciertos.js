@@ -33,6 +33,13 @@
           </div>
           <p class="k-resumen"></p>
           <ol class="setlist"></ol>
+          <div class="k-pausas">
+            <span class="etiqueta">Añadir una pausa</span>
+            <button type="button" class="boton" data-p="Descanso" data-min="15">Descanso</button>
+            <button type="button" class="boton" data-p="Presentar a la banda">Presentar a la banda</button>
+            <button type="button" class="boton" data-p="Cambio de guitarra">Cambio de guitarra</button>
+            <button type="button" class="boton" data-p="">Otra</button>
+          </div>
           <details class="anadir">
             <summary>Añadir canciones</summary>
             <input type="search" class="k-buscar" placeholder="Buscar en el repertorio" aria-label="Buscar en el repertorio">
@@ -63,19 +70,36 @@
         sel.value = k.id;
         if (document.activeElement !== nombre) nombre.value = k.nombre || '';
         if (document.activeElement !== fecha) fecha.value = k.fecha || '';
-        const ids = k.canciones.filter(id => D.canciones.has(id));
-        const total = D.duracion(ids), sin = ids.filter(id => !D.canciones.get(id).duracion).length;
+        const lista = D.items(k, 'canciones'), ids = D.soloCanciones(lista), bises = D.soloCanciones(D.items(k, 'bises'));
+        const plano = D.plano(k), vacio = plano.length === 2;
+        const total = D.duracion(lista, k), durBises = D.duracion(D.items(k, 'bises'), k), sin = ids.filter(id => !D.canciones.get(id).duracion).length;
         caja.querySelector('.k-resumen').innerHTML = ids.length
-          ? `<b>${ids.length} ${ids.length === 1 ? 'canción' : 'canciones'}</b>${total ? ` · <span translate="no">${D.mmss(total)}</span>` : ''}${sin && total ? ` · <span>${sin} sin duración</span>` : ''}`
+          ? `<b>${ids.length} ${ids.length === 1 ? 'canción' : 'canciones'}</b>${total ? ` · <span translate="no">${D.mmss(total)}</span>` : ''}${sin && total ? ` · <span>${sin} sin duración</span>` : ''}${bises.length ? ` · <span>Bises</span> <span translate="no">${durBises ? D.mmss(durBises) : bises.length}</span>` : ''}`
           : '<span>Aún no tiene canciones.</span>';
-        ol.innerHTML = ids.map((id, i) => {
+        let num = 0;
+        ol.innerHTML = vacio ? '' : plano.map((id, i) => {
+          if (id[0] === '#') {
+            const hueco = !plano[i + 1] || plano[i + 1][0] === '#';
+            num = 0;
+            return `<li class="grupo" data-i="${i}"><b>${id === '#bises' ? 'Bises' : 'Reservas'}</b>${hueco ? `<span>${id === '#bises' ? 'Arrastra aquí las canciones para después del final.' : 'Arrastra aquí canciones por si hacen falta. No cuentan en la duración.'}</span>` : ''}</li>`;
+          }
+          const mover = '<span class="mover"><button type="button" class="sube" aria-label="Subir">▲</button><button type="button" class="baja" aria-label="Bajar">▼</button></span>';
+          const p = D.pausa(k, id);
+          if (p) return `<li class="pausa" data-i="${i}" data-id="${id}">
+            <span class="asa" aria-hidden="true">⋮⋮</span>
+            <input class="p-texto" value="${esc(p.texto)}" aria-label="Pausa o aviso" autocomplete="off" translate="no">
+            <label class="p-min"><input type="number" min="0" max="180" step="any" inputmode="decimal" value="${p.seg ? +(p.seg / 60).toFixed(1) : ''}" placeholder="0"><span translate="no">min</span></label>
+            ${mover}
+            <button type="button" class="quitar" aria-label="Quitar del concierto" title="Quitar del concierto">×</button>
+          </li>`;
+          num++;
           const c = D.ver(D.canciones.get(id));
           return `<li data-i="${i}" data-id="${id}">
             <span class="asa" aria-hidden="true">⋮⋮</span>
-            <span class="num" translate="no">${i + 1}</span>
+            <span class="num" translate="no">${num}</span>
             <button type="button" class="ir"><span class="t" translate="no">${esc(c.titulo)}</span>
               <span class="meta">${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${c.bpm} BPM</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span></button>
-            <span class="mover"><button type="button" class="sube" aria-label="Subir">▲</button><button type="button" class="baja" aria-label="Bajar">▼</button></span>
+            ${mover}
             <button type="button" class="quitar" aria-label="Quitar del concierto" title="Quitar del concierto">×</button>
           </li>`;
         }).join('');
@@ -86,7 +110,7 @@
         const q = caja.querySelector('.k-buscar').value.trim().toLowerCase();
         const l = D.lista('titulo').filter(c => !q || (c.titulo + ' ' + c.artista).toLowerCase().includes(q));
         caja.querySelector('.k-repertorio').innerHTML = l.length ? l.map(c => {
-          const n = k.canciones.filter(x => x === c.id).length;
+          const n = D.plano(k).includes(c.id);
           return `<li><button type="button" class="poner" data-id="${c.id}"><span class="t" translate="no">${esc(c.titulo)}</span><span class="a" translate="no">${esc(c.artista)}</span>${n ? '<span class="ya">✓</span>' : ''}<span class="mas" aria-hidden="true">＋</span></button></li>`;
         }).join('') : '<li class="nota">El repertorio está vacío.</li>';
       }
@@ -115,14 +139,36 @@
         const b = e.target.closest('.poner'); const k = D.conciertoActual();
         if (b && k) { k.canciones.push(b.dataset.id); D.guardarConciertos(); }
       });
-      function limpiar(k) { k.canciones = k.canciones.filter(id => D.canciones.has(id)); }
+      const limpiar = D.limpiar;
+      // cambia la lista entera (canciones, bises y reservas seguidos) y guarda
+      function mover(k, desde, hasta) {
+        const l = D.plano(k);
+        if (hasta < 0 || hasta >= l.length) return;
+        const [x] = l.splice(desde, 1);
+        if (hasta != null) l.splice(hasta, 0, x);
+        D.ponerPlano(k, l); D.guardarConciertos();
+      }
+      caja.querySelector('.k-pausas').addEventListener('click', e => {
+        const b = e.target.closest('[data-p]'), k = D.conciertoActual(); if (!b || !k) return;
+        const id = 'p:' + D.id(), t = b.dataset.p;
+        k.pausas = k.pausas || {};
+        k.pausas[id] = { texto: t && window.I18N ? I18N.t(t) : t, seg: (Number(b.dataset.min) || 0) * 60 };
+        k.canciones.push(id); D.guardarConciertos();
+        if (!t) { const i = ol.querySelector(`[data-id="${id}"] .p-texto`); if (i) i.focus(); }
+      });
+      ol.addEventListener('change', e => {
+        const li = e.target.closest('li.pausa'), p = li && D.pausa(D.conciertoActual(), li.dataset.id); if (!p) return;
+        p.texto = li.querySelector('.p-texto').value.trim();
+        p.seg = Math.max(0, Math.min(180, parseFloat(li.querySelector('.p-min input').value) || 0)) * 60;
+        // sin repintar en mitad del toque: el clic que ha quitado el foco se perdería
+        setTimeout(() => D.guardarConciertos(), 0);
+      });
       ol.addEventListener('click', e => {
         const li = e.target.closest('li'), k = D.conciertoActual(); if (!li || !k) return;
-        limpiar(k);
         const i = Number(li.dataset.i);
-        if (e.target.closest('.quitar')) { k.canciones.splice(i, 1); D.guardarConciertos(); }
-        else if (e.target.closest('.sube') && i > 0) { k.canciones.splice(i - 1, 0, k.canciones.splice(i, 1)[0]); D.guardarConciertos(); }
-        else if (e.target.closest('.baja') && i < k.canciones.length - 1) { k.canciones.splice(i + 1, 0, k.canciones.splice(i, 1)[0]); D.guardarConciertos(); }
+        if (e.target.closest('.quitar')) mover(k, i, null);
+        else if (e.target.closest('.sube')) mover(k, i, i - 1);
+        else if (e.target.closest('.baja')) mover(k, i, i + 1);
         else if (e.target.closest('.ir')) D.abrirCancion(li.dataset.id);
       });
       // arrastrar por el asa (ratón y dedo)
@@ -146,7 +192,7 @@
         const k = D.conciertoActual();
         const hasta = [...ol.children].indexOf(arr.li);
         arr.li.classList.remove('arrastrando');
-        if (k && hasta !== arr.desde) { limpiar(k); k.canciones.splice(hasta, 0, k.canciones.splice(arr.desde, 1)[0]); D.guardarConciertos(); }
+        if (k && hasta !== arr.desde) mover(k, arr.desde, hasta);
         arr = null;
       };
       ol.addEventListener('pointerup', soltar); ol.addEventListener('pointercancel', soltar);
@@ -154,8 +200,8 @@
       caja.querySelector('.salir').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);
-        if (!k.canciones.length) { M.aviso('Añade canciones al concierto'); return; }
-        D.escena.abrir(k.canciones.slice(), 0, k.nombre);
+        if (!D.soloCanciones(k.canciones.concat(k.bises)).length) { M.aviso('Añade canciones al concierto'); return; }
+        D.escena.abrir(k.canciones.concat(k.bises), 0, k.nombre, k);
       });
       caja.querySelector('.enviar').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
@@ -174,7 +220,7 @@
       });
       caja.querySelector('.duplicar').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
-        const n = Object.assign({}, k, { id: D.id(), nombre: (k.nombre || '') + ' (2)', canciones: k.canciones.slice() });
+        const n = Object.assign(JSON.parse(JSON.stringify(k)), { id: D.id(), nombre: (k.nombre || '') + ' (2)' });
         D.conciertos.push(n); actualId = n.id; M.ajustes.set('concierto', actualId); D.guardarConciertos();
       });
       caja.querySelector('.borrar-k').addEventListener('click', e => {

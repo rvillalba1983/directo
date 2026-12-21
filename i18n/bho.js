@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "हमार कैपो",
 "Mi transporte": "हमार ट्रांसपोज",
 "Como la banda": "बैंड जइसन",
-"Volver a mi versión anterior": "हमार पिछला संस्करण पर लौटीं"
+"Volver a mi versión anterior": "हमार पिछला संस्करण पर लौटीं",
+"Añadir una pausa": "विराम जोड़ीं",
+"Descanso": "विराम",
+"Presentar a la banda": "बैंड के परिचय",
+"Cambio de guitarra": "गिटार बदलल",
+"Otra": "दोसर",
+"Bises": "एनकोर",
+"Reservas": "अतिरिक्त गाना",
+"Arrastra aquí las canciones para después del final.": "समापन के बाद वाला गाना इहाँ खींचीं।",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "जरूरत पड़े वाला गाना इहाँ खींचीं। ई समय में ना गिनाला।",
+"Pausa o aviso": "विराम भा याद",
+"Seguimos a las": "फेर शुरू",
+"Lista de canciones": "गाना के सूची",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "अभी बजावे खातिर गाना छुईं: फेर जहाँ रहीं उहें लौटब।",
+"No hay ninguna canción así.": "अइसन कवनो गाना नइखे।",
+"Seguir desde aquí": "इहाँ से आगे बढ़ीं",
+"Cerrar": "बंद करीं"
 });

@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "میرا کیپو",
 "Mi transporte": "میرا ٹرانسپوز",
 "Como la banda": "بینڈ جیسا",
-"Volver a mi versión anterior": "میرے پچھلے ورژن پر واپس جائیں"
+"Volver a mi versión anterior": "میرے پچھلے ورژن پر واپس جائیں",
+"Añadir una pausa": "وقفہ شامل کریں",
+"Descanso": "وقفہ",
+"Presentar a la banda": "بینڈ کا تعارف",
+"Cambio de guitarra": "گٹار کی تبدیلی",
+"Otra": "دیگر",
+"Bises": "اینکور",
+"Reservas": "اضافی گانے",
+"Arrastra aquí las canciones para después del final.": "اختتام کے بعد کے گانے یہاں گھسیٹیں۔",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "ضرورت کے گانے یہاں گھسیٹیں۔ یہ دورانیے میں شمار نہیں ہوتے۔",
+"Pausa o aviso": "وقفہ یا یاد دہانی",
+"Seguimos a las": "دوبارہ شروع",
+"Lista de canciones": "گانوں کی فہرست",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ابھی بجانے کے لیے گانا چھوئیں: پھر آپ وہیں لوٹیں گے جہاں تھے۔",
+"No hay ninguna canción así.": "ایسا کوئی گانا نہیں۔",
+"Seguir desde aquí": "یہاں سے جاری رکھیں",
+"Cerrar": "بند کریں"
 });

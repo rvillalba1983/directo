@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Мій каподастр",
 "Mi transporte": "Моя транспозиція",
 "Como la banda": "Як у гурту",
-"Volver a mi versión anterior": "Повернути мою попередню версію"
+"Volver a mi versión anterior": "Повернути мою попередню версію",
+"Añadir una pausa": "Додати паузу",
+"Descanso": "Перерва",
+"Presentar a la banda": "Представити гурт",
+"Cambio de guitarra": "Зміна гітари",
+"Otra": "Інше",
+"Bises": "Біси",
+"Reservas": "Запасні",
+"Arrastra aquí las canciones para después del final.": "Перетягніть сюди пісні на біс.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Перетягніть сюди пісні про запас. Вони не враховуються в тривалості.",
+"Pausa o aviso": "Пауза або нагадування",
+"Seguimos a las": "Продовжуємо о",
+"Lista de canciones": "Список пісень",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Торкніться пісні, щоб зіграти її зараз: потім ви повернетеся туди, де були.",
+"No hay ninguna canción así.": "Такої пісні немає.",
+"Seguir desde aquí": "Продовжити звідси",
+"Cerrar": "Закрити"
 });

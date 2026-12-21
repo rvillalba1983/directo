@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "我的移調夾",
 "Mi transporte": "我的移調",
 "Como la banda": "與樂團相同",
-"Volver a mi versión anterior": "恢復我之前的版本"
+"Volver a mi versión anterior": "恢復我之前的版本",
+"Añadir una pausa": "加入休息",
+"Descanso": "休息",
+"Presentar a la banda": "介紹樂團",
+"Cambio de guitarra": "更換吉他",
+"Otra": "其他",
+"Bises": "安可",
+"Reservas": "備用",
+"Arrastra aquí las canciones para después del final.": "把結束後要演奏的歌曲拖到這裡。",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "把備用歌曲拖到這裡，不計入長度。",
+"Pausa o aviso": "休息或提醒",
+"Seguimos a las": "繼續時間",
+"Lista de canciones": "歌曲列表",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "點一首歌現在演奏：之後會回到原來的位置。",
+"No hay ninguna canción así.": "沒有這樣的歌曲。",
+"Seguir desde aquí": "從這裡繼續",
+"Cerrar": "關閉"
 });

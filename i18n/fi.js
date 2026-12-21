@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Oma capo",
 "Mi transporte": "Oma transponointi",
 "Como la banda": "Kuten bändillä",
-"Volver a mi versión anterior": "Palaa aiempaan versiooni"
+"Volver a mi versión anterior": "Palaa aiempaan versiooni",
+"Añadir una pausa": "Lisää tauko",
+"Descanso": "Tauko",
+"Presentar a la banda": "Esittele bändi",
+"Cambio de guitarra": "Kitaran vaihto",
+"Otra": "Muu",
+"Bises": "Encoret",
+"Reservas": "Varalla",
+"Arrastra aquí las canciones para después del final.": "Vedä tähän lopetuksen jälkeiset kappaleet.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Vedä tähän kappaleita varalle. Niitä ei lasketa kestoon.",
+"Pausa o aviso": "Tauko tai muistutus",
+"Seguimos a las": "Jatketaan klo",
+"Lista de canciones": "Kappalelista",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Napauta kappaletta soittaaksesi sen nyt: sen jälkeen palaat siihen, missä olit.",
+"No hay ninguna canción así.": "Sellaista kappaletta ei ole.",
+"Seguir desde aquí": "Jatka tästä",
+"Cerrar": "Sulje"
 });

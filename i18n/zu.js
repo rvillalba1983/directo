@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "I-capo yami",
 "Mi transporte": "I-transpose yami",
 "Como la banda": "Njengebhendi",
-"Volver a mi versión anterior": "Buyela enguqulweni yami yangaphambili"
+"Volver a mi versión anterior": "Buyela enguqulweni yami yangaphambili",
+"Añadir una pausa": "Engeza ikhefu",
+"Descanso": "Ikhefu",
+"Presentar a la banda": "Yethula ibhendi",
+"Cambio de guitarra": "Ukushintsha isiginci",
+"Otra": "Okunye",
+"Bises": "Izingoma zokwengeza",
+"Reservas": "Eziyisipele",
+"Arrastra aquí las canciones para después del final.": "Hudulela lapha izingoma zangemva kokuphela.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Hudulela lapha izingoma uma zidingeka. Azibalwa esikhathini.",
+"Pausa o aviso": "Ikhefu noma isikhumbuzo",
+"Seguimos a las": "Siqhubeka ngo-",
+"Lista de canciones": "Uhlu lwezingoma",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Thinta ingoma ukuze uyidlale manje: bese ubuyela lapho ubukhona.",
+"No hay ninguna canción así.": "Ayikho ingoma enjalo.",
+"Seguir desde aquí": "Qhubeka kusuka lapha",
+"Cerrar": "Vala"
 });

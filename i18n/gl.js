@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "A miña cella",
 "Mi transporte": "O meu transporte",
 "Como la banda": "Como a banda",
-"Volver a mi versión anterior": "Volver á miña versión anterior"
+"Volver a mi versión anterior": "Volver á miña versión anterior",
+"Añadir una pausa": "Engadir unha pausa",
+"Descanso": "Descanso",
+"Presentar a la banda": "Presentar a banda",
+"Cambio de guitarra": "Cambio de guitarra",
+"Otra": "Outra",
+"Bises": "Bises",
+"Reservas": "Reservas",
+"Arrastra aquí las canciones para después del final.": "Arrastra aquí as cancións para despois do final.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Arrastra aquí cancións por se fan falta. Non contan na duración.",
+"Pausa o aviso": "Pausa ou aviso",
+"Seguimos a las": "Seguimos ás",
+"Lista de canciones": "Lista de cancións",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Toca unha canción para tocala agora: logo volves onde ías.",
+"No hay ninguna canción así.": "Non hai ningunha canción así.",
+"Seguir desde aquí": "Seguir desde aquí",
+"Cerrar": "Pechar"
 });

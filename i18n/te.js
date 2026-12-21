@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "నా కాపో",
 "Mi transporte": "నా ట్రాన్స్‌పోజ్",
 "Como la banda": "బ్యాండ్ లాగే",
-"Volver a mi versión anterior": "నా మునుపటి వెర్షన్‌కు తిరిగి వెళ్లు"
+"Volver a mi versión anterior": "నా మునుపటి వెర్షన్‌కు తిరిగి వెళ్లు",
+"Añadir una pausa": "విరామం జోడించు",
+"Descanso": "విరామం",
+"Presentar a la banda": "బ్యాండ్ పరిచయం",
+"Cambio de guitarra": "గిటార్ మార్పు",
+"Otra": "ఇతర",
+"Bises": "ఎన్‌కోర్‌లు",
+"Reservas": "అదనపు పాటలు",
+"Arrastra aquí las canciones para después del final.": "ముగింపు తర్వాతి పాటలను ఇక్కడికి లాగండి.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "అవసరమైతే వాడే పాటలను ఇక్కడికి లాగండి. ఇవి వ్యవధిలో లెక్కించబడవు.",
+"Pausa o aviso": "విరామం లేదా గుర్తు",
+"Seguimos a las": "మళ్లీ ప్రారంభం",
+"Lista de canciones": "పాటల జాబితా",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ఇప్పుడే వాయించడానికి పాటను తాకండి: తర్వాత మీరు ఉన్న చోటికే తిరిగి వస్తారు.",
+"No hay ninguna canción así.": "అలాంటి పాట లేదు.",
+"Seguir desde aquí": "ఇక్కడి నుండి కొనసాగించు",
+"Cerrar": "మూసివేయి"
 });

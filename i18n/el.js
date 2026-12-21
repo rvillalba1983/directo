@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Το καποτάστο μου",
 "Mi transporte": "Η μεταφορά μου",
 "Como la banda": "Όπως η μπάντα",
-"Volver a mi versión anterior": "Επιστροφή στην προηγούμενη έκδοσή μου"
+"Volver a mi versión anterior": "Επιστροφή στην προηγούμενη έκδοσή μου",
+"Añadir una pausa": "Προσθήκη διαλείμματος",
+"Descanso": "Διάλειμμα",
+"Presentar a la banda": "Παρουσίαση της μπάντας",
+"Cambio de guitarra": "Αλλαγή κιθάρας",
+"Otra": "Άλλο",
+"Bises": "Ανκόρ",
+"Reservas": "Εφεδρικά",
+"Arrastra aquí las canciones para después del final.": "Σύρε εδώ τα τραγούδια για μετά το φινάλε.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Σύρε εδώ τραγούδια για ώρα ανάγκης. Δεν μετρούν στη διάρκεια.",
+"Pausa o aviso": "Διάλειμμα ή υπενθύμιση",
+"Seguimos a las": "Συνεχίζουμε στις",
+"Lista de canciones": "Λίστα τραγουδιών",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Πάτησε ένα τραγούδι για να το παίξεις τώρα: μετά επιστρέφεις εκεί που ήσουν.",
+"No hay ninguna canción así.": "Δεν υπάρχει τέτοιο τραγούδι.",
+"Seguir desde aquí": "Συνέχεια από εδώ",
+"Cerrar": "Κλείσιμο"
 });

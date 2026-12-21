@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Мой каподастр",
 "Mi transporte": "Моя транспозиция",
 "Como la banda": "Как у группы",
-"Volver a mi versión anterior": "Вернуть мою прежнюю версию"
+"Volver a mi versión anterior": "Вернуть мою прежнюю версию",
+"Añadir una pausa": "Добавить паузу",
+"Descanso": "Перерыв",
+"Presentar a la banda": "Представить группу",
+"Cambio de guitarra": "Смена гитары",
+"Otra": "Другое",
+"Bises": "Бисы",
+"Reservas": "Запасные",
+"Arrastra aquí las canciones para después del final.": "Перетащите сюда песни на бис.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Перетащите сюда песни про запас. В длительность они не входят.",
+"Pausa o aviso": "Пауза или напоминание",
+"Seguimos a las": "Продолжаем в",
+"Lista de canciones": "Список песен",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Нажмите на песню, чтобы сыграть её сейчас: потом вы вернётесь туда, где были.",
+"No hay ninguna canción así.": "Такой песни нет.",
+"Seguir desde aquí": "Продолжить отсюда",
+"Cerrar": "Закрыть"
 });

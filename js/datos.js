@@ -5,7 +5,9 @@
  *   canciones                 Map id → canción (IndexedDB 'musica-directo', almacén 'canciones')
  *   lista(orden)              canciones ordenadas ('titulo' | 'artista' | 'reciente')
  *   guardar(c), borrar(id), nueva(datos)
- *   conciertos                [{id, nombre, fecha, canciones:[ids]}] (ajustes 'conciertos')
+ *   conciertos                [{id, nombre, fecha, canciones:[ids], bises:[ids], reservas:[ids], pausas:{'p:…': {texto, seg}}}]
+ *                             (ajustes 'conciertos'). En las listas de ids, 'p:…' es una pausa o un aviso, no una canción.
+ *   plano(k) / ponerPlano(k, l)  las tres listas en una sola, con '#bises' y '#reservas' de separadores
  *   guardarConciertos()
  *   exportar(soloConcierto?)  -> Blob JSON (copia de seguridad o un concierto con sus canciones)
  *   importar(files)           -> {canciones, conciertos, idsConciertos} añadidos (JSON de Directo, ChordPro .cho/.chopro/.pro, .txt)
@@ -60,7 +62,9 @@ window.Directo = (function () {
   D.borrar = function (id) {
     D.canciones.delete(id);
     let cambia = false;
-    D.conciertos.forEach(k => { const n = k.canciones.length; k.canciones = k.canciones.filter(x => x !== id); if (n !== k.canciones.length) cambia = true; });
+    D.conciertos.forEach(k => LISTAS.forEach(g => {
+      if (k[g] && k[g].includes(id)) { k[g] = k[g].filter(x => x !== id); cambia = true; }
+    }));
     if (cambia) D.guardarConciertos();
     M.emitir('canciones');
     return M.db.borrar('canciones', id);
@@ -74,7 +78,22 @@ window.Directo = (function () {
     return l;
   };
   D.guardarConciertos = function () { M.ajustes.set('conciertos', D.conciertos); M.emitir('conciertos'); };
-  D.duracion = ids => ids.reduce((s, id) => { const c = D.canciones.get(id); return s + (c && c.duracion ? c.duracion : 0); }, 0);
+  const LISTAS = ['canciones', 'bises', 'reservas'];
+  D.esPausa = x => /^p:/.test(x);
+  D.pausa = (k, x) => (k && k.pausas && k.pausas[x]) || null;
+  const vale = (k, x) => (D.esPausa(x) ? !!D.pausa(k, x) : D.canciones.has(x));
+  D.items = (k, g) => (k[g] || []).filter(x => vale(k, x));                    // canciones y pausas que existen
+  D.soloCanciones = l => l.filter(x => !D.esPausa(x));
+  D.limpiar = k => { LISTAS.forEach(g => { k[g] = D.items(k, g); }); return k; };
+  D.plano = k => [...D.items(k, 'canciones'), '#bises', ...D.items(k, 'bises'), '#reservas', ...D.items(k, 'reservas')];
+  D.ponerPlano = function (k, l) {
+    const b = l.indexOf('#bises'), r = l.indexOf('#reservas');
+    k.canciones = l.slice(0, b); k.bises = l.slice(b + 1, r); k.reservas = l.slice(r + 1);
+    const usadas = {};
+    l.forEach(x => { const p = D.pausa(k, x); if (p) usadas[x] = p; });
+    k.pausas = usadas;
+  };
+  D.duracion = (ids, k) => ids.reduce((s, id) => { const p = D.pausa(k, id), c = D.canciones.get(id); return s + (p ? p.seg || 0 : c && c.duracion ? c.duracion : 0); }, 0);
   D.mmss = function (s) {
     if (!s) return '';
     s = Math.round(s);
@@ -109,7 +128,7 @@ window.Directo = (function () {
     if (cancion) { datos.canciones = [cancion]; return datos; }
     if (concierto) {
       datos.conciertos = [concierto];
-      datos.canciones = concierto.canciones.map(id => D.canciones.get(id)).filter(Boolean);
+      datos.canciones = [...new Set(LISTAS.flatMap(g => concierto[g] || []))].map(id => D.canciones.get(id)).filter(Boolean);
     } else {
       datos.conciertos = D.conciertos;
       datos.canciones = [...D.canciones.values()];
@@ -205,7 +224,7 @@ window.Directo = (function () {
           meter(r, v ? null : n); nc++;
         });
         (j.conciertos || []).forEach(k => {
-          if (!k || !k.id) return;
+          if (!k || !k.id || !Array.isArray(k.canciones)) return;
           const i = D.conciertos.findIndex(x => x.id === k.id);
           if (i >= 0) D.conciertos[i] = k; else D.conciertos.push(k);
           idsK.push(k.id); nk++;

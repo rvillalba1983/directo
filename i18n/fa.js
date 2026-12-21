@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "کاپوی من",
 "Mi transporte": "انتقال گام من",
 "Como la banda": "مثل گروه",
-"Volver a mi versión anterior": "بازگشت به نسخهٔ قبلی من"
+"Volver a mi versión anterior": "بازگشت به نسخهٔ قبلی من",
+"Añadir una pausa": "افزودن وقفه",
+"Descanso": "استراحت",
+"Presentar a la banda": "معرفی گروه",
+"Cambio de guitarra": "تعویض گیتار",
+"Otra": "دیگر",
+"Bises": "اجرای اضافه",
+"Reservas": "ذخیره",
+"Arrastra aquí las canciones para después del final.": "آهنگ‌های بعد از پایان را اینجا بکشید.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "آهنگ‌هایی را که شاید لازم شوند اینجا بکشید. در مدت حساب نمی‌شوند.",
+"Pausa o aviso": "وقفه یا یادآوری",
+"Seguimos a las": "ادامه در ساعت",
+"Lista de canciones": "فهرست آهنگ‌ها",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "برای اجرای فوری روی آهنگ بزنید: بعد به همان جایی که بودید برمی‌گردید.",
+"No hay ninguna canción así.": "چنین آهنگی نیست.",
+"Seguir desde aquí": "ادامه از اینجا",
+"Cerrar": "بستن"
 });

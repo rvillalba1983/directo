@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Kapo yangu",
 "Mi transporte": "Transpose yangu",
 "Como la banda": "Kama bendi",
-"Volver a mi versión anterior": "Rudi kwenye toleo langu la awali"
+"Volver a mi versión anterior": "Rudi kwenye toleo langu la awali",
+"Añadir una pausa": "Ongeza mapumziko",
+"Descanso": "Mapumziko",
+"Presentar a la banda": "Tambulisha bendi",
+"Cambio de guitarra": "Kubadilisha gitaa",
+"Otra": "Nyingine",
+"Bises": "Nyimbo za nyongeza",
+"Reservas": "Akiba",
+"Arrastra aquí las canciones para después del final.": "Buruta hapa nyimbo za baada ya mwisho.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Buruta hapa nyimbo za tahadhari. Hazihesabiwi kwenye muda.",
+"Pausa o aviso": "Mapumziko au kikumbusho",
+"Seguimos a las": "Tunaendelea saa",
+"Lista de canciones": "Orodha ya nyimbo",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Gusa wimbo kuupiga sasa: kisha unarudi ulipokuwa.",
+"No hay ninguna canción así.": "Hakuna wimbo kama huo.",
+"Seguir desde aquí": "Endelea kuanzia hapa",
+"Cerrar": "Funga"
 });

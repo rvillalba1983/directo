@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "My capo",
 "Mi transporte": "My transposition",
 "Como la banda": "Same as the band",
-"Volver a mi versión anterior": "Go back to my previous version"
+"Volver a mi versión anterior": "Go back to my previous version",
+"Añadir una pausa": "Add a break",
+"Descanso": "Break",
+"Presentar a la banda": "Introduce the band",
+"Cambio de guitarra": "Guitar change",
+"Otra": "Other",
+"Bises": "Encores",
+"Reservas": "Spares",
+"Arrastra aquí las canciones para después del final.": "Drag the songs for after the ending here.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Drag songs here in case you need them. They don't count in the length.",
+"Pausa o aviso": "Break or reminder",
+"Seguimos a las": "Back at",
+"Lista de canciones": "Song list",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tap a song to play it now: then you go back to where you were.",
+"No hay ninguna canción así.": "No song like that.",
+"Seguir desde aquí": "Continue from here",
+"Cerrar": "Close"
 });

@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capodastrul meu",
 "Mi transporte": "Transpunerea mea",
 "Como la banda": "Ca trupa",
-"Volver a mi versión anterior": "Înapoi la versiunea mea anterioară"
+"Volver a mi versión anterior": "Înapoi la versiunea mea anterioară",
+"Añadir una pausa": "Adaugă o pauză",
+"Descanso": "Pauză",
+"Presentar a la banda": "Prezentarea trupei",
+"Cambio de guitarra": "Schimbare de chitară",
+"Otra": "Alta",
+"Bises": "Bisuri",
+"Reservas": "Rezerve",
+"Arrastra aquí las canciones para después del final.": "Trage aici cântecele pentru după final.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Trage aici cântece în caz de nevoie. Nu se socotesc la durată.",
+"Pausa o aviso": "Pauză sau memento",
+"Seguimos a las": "Continuăm la",
+"Lista de canciones": "Lista de cântece",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Atinge un cântec ca să-l cânți acum: apoi revii unde erai.",
+"No hay ninguna canción así.": "Nu există un astfel de cântec.",
+"Seguir desde aquí": "Continuă de aici",
+"Cerrar": "Închide"
 });

@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "ମୋ କାପୋ",
 "Mi transporte": "ମୋ ଟ୍ରାନ୍ସପୋଜ୍",
 "Como la banda": "ବ୍ୟାଣ୍ଡ ପରି",
-"Volver a mi versión anterior": "ମୋ ପୂର୍ବ ସଂସ୍କରଣକୁ ଫେରନ୍ତୁ"
+"Volver a mi versión anterior": "ମୋ ପୂର୍ବ ସଂସ୍କରଣକୁ ଫେରନ୍ତୁ",
+"Añadir una pausa": "ବିରତି ଯୋଡ଼ନ୍ତୁ",
+"Descanso": "ବିରତି",
+"Presentar a la banda": "ବ୍ୟାଣ୍ଡର ପରିଚୟ",
+"Cambio de guitarra": "ଗିଟାର ବଦଳ",
+"Otra": "ଅନ୍ୟ",
+"Bises": "ଏନକୋର",
+"Reservas": "ଅତିରିକ୍ତ ଗୀତ",
+"Arrastra aquí las canciones para después del final.": "ସମାପ୍ତି ପରର ଗୀତଗୁଡ଼ିକୁ ଏଠାକୁ ଟାଣନ୍ତୁ।",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "ଦରକାର ହୋଇପାରେ ଏମିତି ଗୀତ ଏଠାକୁ ଟାଣନ୍ତୁ। ଏହା ଅବଧିରେ ଗଣାଯାଏ ନାହିଁ।",
+"Pausa o aviso": "ବିରତି କିମ୍ବା ସୂଚନା",
+"Seguimos a las": "ପୁଣି ଆରମ୍ଭ",
+"Lista de canciones": "ଗୀତ ତାଲିକା",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ଏବେ ବଜାଇବାକୁ ଗୀତକୁ ଛୁଅଁନ୍ତୁ: ତା'ପରେ ଆପଣ ଥିବା ସ୍ଥାନକୁ ଫେରିବେ।",
+"No hay ninguna canción así.": "ଏମିତି କୌଣସି ଗୀତ ନାହିଁ।",
+"Seguir desde aquí": "ଏଠାରୁ ଜାରି ରଖନ୍ତୁ",
+"Cerrar": "ବନ୍ଦ କରନ୍ତୁ"
 });

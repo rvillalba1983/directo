@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "ನನ್ನ ಕಾಪೋ",
 "Mi transporte": "ನನ್ನ ಟ್ರಾನ್ಸ್‌ಪೋಸ್",
 "Como la banda": "ಬ್ಯಾಂಡ್‌ನಂತೆ",
-"Volver a mi versión anterior": "ನನ್ನ ಹಿಂದಿನ ಆವೃತ್ತಿಗೆ ಹಿಂತಿರುಗಿ"
+"Volver a mi versión anterior": "ನನ್ನ ಹಿಂದಿನ ಆವೃತ್ತಿಗೆ ಹಿಂತಿರುಗಿ",
+"Añadir una pausa": "ವಿರಾಮ ಸೇರಿಸಿ",
+"Descanso": "ವಿರಾಮ",
+"Presentar a la banda": "ಬ್ಯಾಂಡ್ ಪರಿಚಯ",
+"Cambio de guitarra": "ಗಿಟಾರ್ ಬದಲಾವಣೆ",
+"Otra": "ಇತರೆ",
+"Bises": "ಎನ್‌ಕೋರ್",
+"Reservas": "ಮೀಸಲು ಹಾಡುಗಳು",
+"Arrastra aquí las canciones para después del final.": "ಮುಕ್ತಾಯದ ನಂತರದ ಹಾಡುಗಳನ್ನು ಇಲ್ಲಿಗೆ ಎಳೆಯಿರಿ.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "ಬೇಕಾಗಬಹುದಾದ ಹಾಡುಗಳನ್ನು ಇಲ್ಲಿಗೆ ಎಳೆಯಿರಿ. ಅವಧಿಯಲ್ಲಿ ಎಣಿಸುವುದಿಲ್ಲ.",
+"Pausa o aviso": "ವಿರಾಮ ಅಥವಾ ಸೂಚನೆ",
+"Seguimos a las": "ಮತ್ತೆ ಆರಂಭ",
+"Lista de canciones": "ಹಾಡುಗಳ ಪಟ್ಟಿ",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ಈಗಲೇ ನುಡಿಸಲು ಹಾಡನ್ನು ಸ್ಪರ್ಶಿಸಿ: ನಂತರ ಇದ್ದಲ್ಲಿಗೆ ಮರಳುತ್ತೀರಿ.",
+"No hay ninguna canción así.": "ಅಂತಹ ಹಾಡು ಇಲ್ಲ.",
+"Seguir desde aquí": "ಇಲ್ಲಿಂದ ಮುಂದುವರಿಸಿ",
+"Cerrar": "ಮುಚ್ಚಿ"
 });

@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "ਮੇਰਾ ਕਾਪੋ",
 "Mi transporte": "ਮੇਰਾ ਟ੍ਰਾਂਸਪੋਜ਼",
 "Como la banda": "ਬੈਂਡ ਵਾਂਗ",
-"Volver a mi versión anterior": "ਮੇਰੇ ਪਿਛਲੇ ਵਰਜਨ ਤੇ ਵਾਪਸ ਜਾਓ"
+"Volver a mi versión anterior": "ਮੇਰੇ ਪਿਛਲੇ ਵਰਜਨ ਤੇ ਵਾਪਸ ਜਾਓ",
+"Añadir una pausa": "ਵਿਰਾਮ ਜੋੜੋ",
+"Descanso": "ਵਿਰਾਮ",
+"Presentar a la banda": "ਬੈਂਡ ਦੀ ਜਾਣ-ਪਛਾਣ",
+"Cambio de guitarra": "ਗਿਟਾਰ ਬਦਲਣਾ",
+"Otra": "ਹੋਰ",
+"Bises": "ਐਨਕੋਰ",
+"Reservas": "ਵਾਧੂ ਗੀਤ",
+"Arrastra aquí las canciones para después del final.": "ਸਮਾਪਤੀ ਤੋਂ ਬਾਅਦ ਦੇ ਗੀਤ ਇੱਥੇ ਖਿੱਚੋ।",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "ਲੋੜ ਪੈਣ ਵਾਲੇ ਗੀਤ ਇੱਥੇ ਖਿੱਚੋ। ਇਹ ਮਿਆਦ ਵਿੱਚ ਨਹੀਂ ਗਿਣੇ ਜਾਂਦੇ।",
+"Pausa o aviso": "ਵਿਰਾਮ ਜਾਂ ਯਾਦ-ਦਹਾਨੀ",
+"Seguimos a las": "ਮੁੜ ਸ਼ੁਰੂ",
+"Lista de canciones": "ਗੀਤਾਂ ਦੀ ਸੂਚੀ",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ਹੁਣੇ ਵਜਾਉਣ ਲਈ ਗੀਤ ਛੂਹੋ: ਫਿਰ ਤੁਸੀਂ ਉੱਥੇ ਹੀ ਮੁੜੋਗੇ ਜਿੱਥੇ ਸੀ।",
+"No hay ninguna canción así.": "ਅਜਿਹਾ ਕੋਈ ਗੀਤ ਨਹੀਂ।",
+"Seguir desde aquí": "ਇੱਥੋਂ ਜਾਰੀ ਰੱਖੋ",
+"Cerrar": "ਬੰਦ ਕਰੋ"
 });

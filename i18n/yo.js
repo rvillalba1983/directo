@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capo mi",
 "Mi transporte": "Ìyípadà ohùn mi",
 "Como la banda": "Bí ti ẹgbẹ́",
-"Volver a mi versión anterior": "Padà sí ẹ̀dà mi ti tẹ́lẹ̀"
+"Volver a mi versión anterior": "Padà sí ẹ̀dà mi ti tẹ́lẹ̀",
+"Añadir una pausa": "Fi ìsinmi kún un",
+"Descanso": "Ìsinmi",
+"Presentar a la banda": "Ṣàfihàn ẹgbẹ́",
+"Cambio de guitarra": "Pàṣípààrọ̀ gìtá",
+"Otra": "Òmíràn",
+"Bises": "Àfikún orin",
+"Reservas": "Ìpamọ́",
+"Arrastra aquí las canciones para después del final.": "Fa àwọn orin fún lẹ́yìn ìparí síbí.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Fa àwọn orin tí o lè nílò síbí. A kì í kà wọ́n mọ́ gígùn.",
+"Pausa o aviso": "Ìsinmi tàbí ìránnilétí",
+"Seguimos a las": "A máa tẹ̀síwájú ní",
+"Lista de canciones": "Àtòjọ orin",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Fọwọ́ kan orin láti kọ ọ́ nísinsìnyí: lẹ́yìn náà o máa padà síbi tí o wà.",
+"No hay ninguna canción así.": "Kò sí orin bẹ́ẹ̀.",
+"Seguir desde aquí": "Tẹ̀síwájú láti ibí",
+"Cerrar": "Pa dé"
 });

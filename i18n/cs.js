@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Moje kapodastr",
 "Mi transporte": "Moje transpozice",
 "Como la banda": "Jako kapela",
-"Volver a mi versión anterior": "Vrátit moji předchozí verzi"
+"Volver a mi versión anterior": "Vrátit moji předchozí verzi",
+"Añadir una pausa": "Přidat pauzu",
+"Descanso": "Přestávka",
+"Presentar a la banda": "Představit kapelu",
+"Cambio de guitarra": "Výměna kytary",
+"Otra": "Jiné",
+"Bises": "Přídavky",
+"Reservas": "Rezervy",
+"Arrastra aquí las canciones para después del final.": "Sem přetáhněte písně na po závěru.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Sem přetáhněte písně pro případ potřeby. Do délky se nepočítají.",
+"Pausa o aviso": "Pauza nebo připomínka",
+"Seguimos a las": "Pokračujeme v",
+"Lista de canciones": "Seznam písní",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Klepněte na píseň a zahrajte ji hned: pak se vrátíte tam, kde jste byli.",
+"No hay ninguna canción así.": "Žádná taková píseň.",
+"Seguir desde aquí": "Pokračovat odtud",
+"Cerrar": "Zavřít"
 });

@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "הקאפו שלי",
 "Mi transporte": "הטרנספוזיציה שלי",
 "Como la banda": "כמו הלהקה",
-"Volver a mi versión anterior": "חזרה לגרסה הקודמת שלי"
+"Volver a mi versión anterior": "חזרה לגרסה הקודמת שלי",
+"Añadir una pausa": "הוספת הפסקה",
+"Descanso": "הפסקה",
+"Presentar a la banda": "הצגת הלהקה",
+"Cambio de guitarra": "החלפת גיטרה",
+"Otra": "אחר",
+"Bises": "הדרנים",
+"Reservas": "רזרבה",
+"Arrastra aquí las canciones para después del final.": "גררו לכאן את השירים לאחרי הסיום.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "גררו לכאן שירים למקרה הצורך. הם לא נספרים במשך.",
+"Pausa o aviso": "הפסקה או תזכורת",
+"Seguimos a las": "ממשיכים ב־",
+"Lista de canciones": "רשימת שירים",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "געו בשיר כדי לנגן אותו עכשיו: ואז תחזרו למקום שבו הייתם.",
+"No hay ninguna canción así.": "אין שיר כזה.",
+"Seguir desde aquí": "להמשיך מכאן",
+"Cerrar": "סגירה"
 });

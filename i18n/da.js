@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Min capo",
 "Mi transporte": "Min transponering",
 "Como la banda": "Som bandet",
-"Volver a mi versión anterior": "Tilbage til min tidligere version"
+"Volver a mi versión anterior": "Tilbage til min tidligere version",
+"Añadir una pausa": "Tilføj pause",
+"Descanso": "Pause",
+"Presentar a la banda": "Præsentér bandet",
+"Cambio de guitarra": "Guitarskift",
+"Otra": "Andet",
+"Bises": "Ekstranumre",
+"Reservas": "Reserver",
+"Arrastra aquí las canciones para después del final.": "Træk sangene til efter slutningen hertil.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Træk sange hertil for en sikkerheds skyld. De tæller ikke med i længden.",
+"Pausa o aviso": "Pause eller påmindelse",
+"Seguimos a las": "Vi fortsætter kl.",
+"Lista de canciones": "Sangliste",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tryk på en sang for at spille den nu: bagefter vender du tilbage til, hvor du var.",
+"No hay ninguna canción así.": "Ingen sådan sang.",
+"Seguir desde aquí": "Fortsæt herfra",
+"Cerrar": "Luk"
 });
