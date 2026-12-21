@@ -465,3 +465,21 @@ input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); b
 .k-avisos li span { color: var(--suave); }
 .k-avisos .enlace { text-align: start; margin-inline-end: 18px; min-height: 40px; }
 .e-afin { font-weight: 700; }
+
+/* «¿Todo listo?» (21-dic) */
+.tl ul { list-style: none; margin: 0; padding: 0; }
+.tl li, .tl-mano label { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 0; border-bottom: 1px solid var(--borde); }
+.tl li > i { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font: 800 1rem 'Figtree', sans-serif; border: 2px solid var(--borde); }
+.tl li.bien > i { background: var(--verde); border-color: var(--verde); color: #000; }
+.tl li.bien > i::before { content: '✓'; }
+.tl li.mal > i { background: var(--foco); border-color: var(--foco); color: #000; }
+.tl li.mal > i::before { content: '!'; }
+.tl li > div { flex: 1; min-width: 0; }
+.tl li > div > b { display: block; }
+.tl li > div > span { color: var(--suave); }
+.tl-faltan { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.tl-faltan button { min-height: 40px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--borde); background: none; color: var(--texto); text-align: start; }
+.tl-mano label { cursor: pointer; }
+.tl-mano input { width: 26px; height: 26px; margin: 0 1px; flex: none; accent-color: var(--verde); }
+.tl-total { font: 400 1.7rem/1.2 'Anton', sans-serif; text-transform: uppercase; color: var(--foco); }
+.tl-total.bien { color: var(--verde); }

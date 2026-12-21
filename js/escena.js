@@ -434,7 +434,8 @@
   }
 
   D.escena = {
-    abrir(ids, i, nombre, k) { if (!E) E = crear(); E.abrir(ids, i, nombre, k); }
+    abrir(ids, i, nombre, k) { if (!E) E = crear(); E.abrir(ids, i, nombre, k); },
+    probarClic: () => Clic.empezar({ bpm: 100, porCompas: 4, compases: 1, continuo: false })
   };
 
   // ---------- pedal: teclas y MIDI ----------
@@ -445,7 +446,7 @@
       aprendiendo(codigo); return true;
     }
     if (alPedal) alPedal(codigo);
-    if (!E || !E.abierta) return false;
+    if (!E || !E.abierta) return codigo !== 'Escape' && !!D.pruebaPedal && D.pruebaPedal(codigo, (ACCIONES.find(x => x[0] === accionDe(codigo)) || [])[1]);
     if (codigo === 'Escape') { if (E.enLista) E.verLista(false); else E.cerrar(); return true; }
     if (E.enLista) return false;
     const a = accionDe(codigo);
@@ -463,7 +464,7 @@
     if (enCampo && !aprendiendo) return;
     // en escena, la barra espaciadora no pulsa el botón que tenga el foco
     const codigo = e.code || e.key;
-    if (!E || !E.abierta) { if (!aprendiendo && !alPedal) return; }
+    if (!E || !E.abierta) { if (!aprendiendo && !alPedal && !D.pruebaPedal) return; }
     if (pedal(codigo, e)) e.preventDefault();
   }, true);
 
@@ -538,7 +539,7 @@
         else if (t.name) AJ[t.name] = Number(t.value);
         guardarAj();
       });
-      caja.querySelector('.probar-clic').onclick = () => Clic.empezar({ bpm: 100, porCompas: 4, compases: 1, continuo: false });
+      caja.querySelector('.probar-clic').onclick = D.escena.probarClic;
 
       const ultima = caja.querySelector('.ultima'), hace = caja.querySelector('.hace');
       function pintarTeclas() {
