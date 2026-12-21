@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Mon capo",
 "Mi transporte": "Ma transposition",
 "Como la banda": "Comme le groupe",
-"Volver a mi versión anterior": "Revenir à ma version précédente"
+"Volver a mi versión anterior": "Revenir à ma version précédente",
+"Añadir una pausa": "Ajouter une pause",
+"Descanso": "Pause",
+"Presentar a la banda": "Présenter le groupe",
+"Cambio de guitarra": "Changement de guitare",
+"Otra": "Autre",
+"Bises": "Rappels",
+"Reservas": "Réserve",
+"Arrastra aquí las canciones para después del final.": "Glissez ici les chansons pour après la fin.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Glissez ici des chansons au cas où. Elles ne comptent pas dans la durée.",
+"Pausa o aviso": "Pause ou rappel",
+"Seguimos a las": "Reprise à",
+"Lista de canciones": "Liste des chansons",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Touchez une chanson pour la jouer maintenant : ensuite vous revenez où vous étiez.",
+"No hay ninguna canción así.": "Aucune chanson de ce nom.",
+"Seguir desde aquí": "Continuer d'ici",
+"Cerrar": "Fermer"
 });

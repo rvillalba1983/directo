@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Nire kapoa",
 "Mi transporte": "Nire transposizioa",
 "Como la banda": "Taldeak bezala",
-"Volver a mi versión anterior": "Itzuli nire aurreko bertsiora"
+"Volver a mi versión anterior": "Itzuli nire aurreko bertsiora",
+"Añadir una pausa": "Gehitu etenaldia",
+"Descanso": "Atsedenaldia",
+"Presentar a la banda": "Taldea aurkeztu",
+"Cambio de guitarra": "Gitarra-aldaketa",
+"Otra": "Beste bat",
+"Bises": "Bisak",
+"Reservas": "Erreserbak",
+"Arrastra aquí las canciones para después del final.": "Arrastatu hona amaieraren ondorengo abestiak.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Arrastatu hona abestiak, badaezpada. Ez dira iraupenean zenbatzen.",
+"Pausa o aviso": "Etenaldia edo oharra",
+"Seguimos a las": "Berriro hasiko gara:",
+"Lista de canciones": "Abestien zerrenda",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Ukitu abesti bat orain jotzeko: gero zeunden lekura itzuliko zara.",
+"No hay ninguna canción así.": "Ez dago horrelako abestirik.",
+"Seguir desde aquí": "Jarraitu hemendik",
+"Cerrar": "Itxi"
 });

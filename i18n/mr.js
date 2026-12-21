@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "माझा कॅपो",
 "Mi transporte": "माझा ट्रान्सपोज",
 "Como la banda": "बँडप्रमाणे",
-"Volver a mi versión anterior": "माझ्या आधीच्या आवृत्तीवर परत जा"
+"Volver a mi versión anterior": "माझ्या आधीच्या आवृत्तीवर परत जा",
+"Añadir una pausa": "विश्रांती जोडा",
+"Descanso": "विश्रांती",
+"Presentar a la banda": "बँडची ओळख",
+"Cambio de guitarra": "गिटार बदल",
+"Otra": "इतर",
+"Bises": "एन्कोर",
+"Reservas": "राखीव",
+"Arrastra aquí las canciones para después del final.": "शेवटानंतरची गाणी इथे ओढा.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "लागल्यास वापरायची गाणी इथे ओढा. ती कालावधीत मोजली जात नाहीत.",
+"Pausa o aviso": "विश्रांती किंवा सूचना",
+"Seguimos a las": "पुन्हा सुरू",
+"Lista de canciones": "गाण्यांची यादी",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "आता वाजवण्यासाठी गाण्यावर टॅप करा: मग तुम्ही होता तिथे परत याल.",
+"No hay ninguna canción así.": "असे कोणतेही गाणे नाही.",
+"Seguir desde aquí": "इथून पुढे चालू",
+"Cerrar": "बंद करा"
 });

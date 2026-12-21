@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "الكابو الخاص بي",
 "Mi transporte": "تصويري الخاص",
 "Como la banda": "مثل الفرقة",
-"Volver a mi versión anterior": "العودة إلى نسختي السابقة"
+"Volver a mi versión anterior": "العودة إلى نسختي السابقة",
+"Añadir una pausa": "إضافة استراحة",
+"Descanso": "استراحة",
+"Presentar a la banda": "تقديم الفرقة",
+"Cambio de guitarra": "تغيير الجيتار",
+"Otra": "أخرى",
+"Bises": "أغاني الختام الإضافية",
+"Reservas": "احتياطية",
+"Arrastra aquí las canciones para después del final.": "اسحب إلى هنا أغاني ما بعد النهاية.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "اسحب إلى هنا أغاني قد تحتاجها. لا تُحسب في المدة.",
+"Pausa o aviso": "استراحة أو تنبيه",
+"Seguimos a las": "نعود في",
+"Lista de canciones": "قائمة الأغاني",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "المس أغنية لعزفها الآن: ثم تعود إلى حيث كنت.",
+"No hay ninguna canción así.": "لا توجد أغنية كهذه.",
+"Seguir desde aquí": "المتابعة من هنا",
+"Cerrar": "إغلاق"
 });

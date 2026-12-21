@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "हमर कैपो",
 "Mi transporte": "हमर ट्रांसपोज",
 "Como la banda": "बैंड जकाँ",
-"Volver a mi versión anterior": "हमर पछिला संस्करण पर घुरू"
+"Volver a mi versión anterior": "हमर पछिला संस्करण पर घुरू",
+"Añadir una pausa": "विराम जोड़ू",
+"Descanso": "विराम",
+"Presentar a la banda": "बैंडक परिचय",
+"Cambio de guitarra": "गिटार बदलब",
+"Otra": "आन",
+"Bises": "एनकोर",
+"Reservas": "अतिरिक्त गीत",
+"Arrastra aquí las canciones para después del final.": "समापनक बादक गीत एतय खींचू।",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "जरूरत पड़ि सकय बला गीत एतय खींचू। ई समय मे नहि गिनल जाइत अछि।",
+"Pausa o aviso": "विराम वा सूचना",
+"Seguimos a las": "फेर शुरू",
+"Lista de canciones": "गीतक सूची",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "एखने बजेबाक लेल गीत छूबू: फेर जतय छलहुँ ओतहि घुरब।",
+"No hay ninguna canción así.": "एहन कोनो गीत नहि अछि।",
+"Seguir desde aquí": "एतय सँ आगू बढ़ू",
+"Cerrar": "बंद करू"
 });

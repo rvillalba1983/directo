@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capo của tôi",
 "Mi transporte": "Dịch giọng của tôi",
 "Como la banda": "Giống ban nhạc",
-"Volver a mi versión anterior": "Quay lại phiên bản trước của tôi"
+"Volver a mi versión anterior": "Quay lại phiên bản trước của tôi",
+"Añadir una pausa": "Thêm giờ nghỉ",
+"Descanso": "Nghỉ giải lao",
+"Presentar a la banda": "Giới thiệu ban nhạc",
+"Cambio de guitarra": "Đổi đàn guitar",
+"Otra": "Khác",
+"Bises": "Diễn thêm",
+"Reservas": "Dự phòng",
+"Arrastra aquí las canciones para después del final.": "Kéo vào đây các bài sau phần kết.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Kéo vào đây các bài phòng khi cần. Không tính vào thời lượng.",
+"Pausa o aviso": "Nghỉ hoặc nhắc nhở",
+"Seguimos a las": "Tiếp tục lúc",
+"Lista de canciones": "Danh sách bài hát",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Chạm vào một bài để chơi ngay: sau đó bạn trở lại chỗ cũ.",
+"No hay ninguna canción así.": "Không có bài hát nào như vậy.",
+"Seguir desde aquí": "Tiếp tục từ đây",
+"Cerrar": "Đóng"
 });

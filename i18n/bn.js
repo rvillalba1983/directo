@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "আমার কাপো",
 "Mi transporte": "আমার ট্রান্সপোজ",
 "Como la banda": "ব্যান্ডের মতো",
-"Volver a mi versión anterior": "আমার আগের সংস্করণে ফিরুন"
+"Volver a mi versión anterior": "আমার আগের সংস্করণে ফিরুন",
+"Añadir una pausa": "বিরতি যোগ করুন",
+"Descanso": "বিরতি",
+"Presentar a la banda": "ব্যান্ডের পরিচয়",
+"Cambio de guitarra": "গিটার বদল",
+"Otra": "অন্য",
+"Bises": "এনকোর",
+"Reservas": "অতিরিক্ত গান",
+"Arrastra aquí las canciones para después del final.": "শেষের পরের গানগুলো এখানে টেনে আনুন।",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "দরকার হতে পারে এমন গান এখানে টেনে আনুন। এগুলো সময়ে গোনা হয় না।",
+"Pausa o aviso": "বিরতি বা মনে করানো",
+"Seguimos a las": "আবার শুরু",
+"Lista de canciones": "গানের তালিকা",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "এখনই বাজাতে একটি গান ছুঁন: তারপর যেখানে ছিলেন সেখানে ফিরবেন।",
+"No hay ninguna canción así.": "এমন কোনো গান নেই।",
+"Seguir desde aquí": "এখান থেকে চালিয়ে যান",
+"Cerrar": "বন্ধ করুন"
 });

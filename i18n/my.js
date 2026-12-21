@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "ကျွန်ုပ်၏ကေပို",
 "Mi transporte": "ကျွန်ုပ်၏ကီးပြောင်းမှု",
 "Como la banda": "တီးဝိုင်းအတိုင်း",
-"Volver a mi versión anterior": "ကျွန်ုပ်၏ယခင်ဗားရှင်းသို့ ပြန်သွားရန်"
+"Volver a mi versión anterior": "ကျွန်ုပ်၏ယခင်ဗားရှင်းသို့ ပြန်သွားရန်",
+"Añadir una pausa": "နားချိန်ထည့်ရန်",
+"Descanso": "နားချိန်",
+"Presentar a la banda": "တီးဝိုင်းမိတ်ဆက်",
+"Cambio de guitarra": "ဂစ်တာလဲ",
+"Otra": "အခြား",
+"Bises": "ထပ်တိုးသီချင်း",
+"Reservas": "အရန်",
+"Arrastra aquí las canciones para después del final.": "ပြီးဆုံးပြီးနောက် တီးမည့်သီချင်းများကို ဤနေရာသို့ ဆွဲထည့်ပါ။",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "လိုအပ်နိုင်သော သီချင်းများကို ဤနေရာသို့ ဆွဲထည့်ပါ။ ကြာချိန်တွင် မပါဝင်ပါ။",
+"Pausa o aviso": "နားချိန် သို့မဟုတ် သတိပေးချက်",
+"Seguimos a las": "ပြန်စမည့်အချိန်",
+"Lista de canciones": "သီချင်းစာရင်း",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ယခုတီးရန် သီချင်းကို နှိပ်ပါ: ပြီးလျှင် မူလနေရာသို့ ပြန်ရောက်မည်။",
+"No hay ninguna canción así.": "ထိုသို့သော သီချင်းမရှိပါ။",
+"Seguir desde aquí": "ဤနေရာမှ ဆက်ရန်",
+"Cerrar": "ပိတ်ရန်"
 });

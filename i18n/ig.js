@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capo m",
 "Mi transporte": "Ntụgharị ụda m",
 "Como la banda": "Dị ka otu egwú",
-"Volver a mi versión anterior": "Laghachi na ụdị m gara aga"
+"Volver a mi versión anterior": "Laghachi na ụdị m gara aga",
+"Añadir una pausa": "Tinye ezumike",
+"Descanso": "Ezumike",
+"Presentar a la banda": "Mee ka a mata otu egwú",
+"Cambio de guitarra": "Mgbanwe guitar",
+"Otra": "Ọzọ",
+"Bises": "Abụ mgbakwunye",
+"Reservas": "Nke echekwara",
+"Arrastra aquí las canciones para después del final.": "Dọrọ abụ maka mgbe agwụchara ebe a.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Dọrọ abụ ndị ị nwere ike ịchọ ebe a. A naghị agụnye ha n'ogologo oge.",
+"Pausa o aviso": "Ezumike ma ọ bụ ncheta",
+"Seguimos a las": "Anyị ga-aga n'ihu na",
+"Lista de canciones": "Ndepụta abụ",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Metụ abụ aka ka ị kpọọ ya ugbu a: mgbe ahụ ị ga-alaghachi ebe ị nọ.",
+"No hay ninguna canción así.": "Enweghị abụ dị otú ahụ.",
+"Seguir desde aquí": "Gaa n'ihu site ebe a",
+"Cerrar": "Mechie"
 });

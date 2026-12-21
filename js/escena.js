@@ -1,8 +1,10 @@
 /*
  * escena.js — Directo: modo escenario y pedal (nivel 3).
  *
- * D.escena.abrir(ids, indice, nombre): pantalla completa con la canción en grande (letra y acordes),
+ * D.escena.abrir(ids, indice, nombre, concierto): pantalla completa con la canción en grande (letra y acordes),
  * tono, cejilla, tempo con luz que late, notas, siguiente canción, reloj y tiempo de concierto.
+ * Con un concierto: pausas con cuenta atrás, bises, y una lista para saltar a cualquier canción (también del
+ * repertorio) y volver después a donde ibas; las que ya han sonado fuera de orden no se repiten.
  * Cuenta de entrada y clic (con la pantalla bloqueada sigue sonando), desplazar la letra solo,
  * letra más grande o más pequeña, tema de noche o de día. Pantalla siempre encendida.
  * Pedal: cualquier pedal Bluetooth que haga de teclado (pasa páginas: AirTurn, PageFlip, Donner, M-Vave…)
@@ -102,7 +104,7 @@
     el.innerHTML = `
       <header class="e-cab">
         <button type="button" class="e-b cerrar" aria-label="Salir del escenario" title="Salir (Esc)">✕</button>
-        <span class="e-pos" translate="no"></span>
+        <button type="button" class="e-b e-lista-b" aria-label="Lista de canciones" title="Lista de canciones"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span class="e-pos" translate="no"></span></button>
         <h2 class="e-titulo" translate="no"></h2>
         <span class="e-reloj" translate="no"><b class="hora"></b><small class="lleva"></small></span>
       </header>
@@ -115,6 +117,12 @@
       <p class="e-notas mias" translate="no"></p>
       <div class="e-cuerpo"><div class="cifrado grande" translate="no"></div><div class="e-fin"></div></div>
       <div class="e-cuenta" aria-hidden="true" translate="no"></div>
+      <div class="e-lista" role="dialog" aria-label="Lista de canciones" hidden>
+        <div class="e-lista-cab"><input type="search" class="e-buscar" placeholder="Buscar en el repertorio" aria-label="Buscar en el repertorio">
+          <button type="button" class="e-b e-lista-x" aria-label="Cerrar">✕</button></div>
+        <p class="e-lista-nota">Toca una canción para tocarla ahora: luego vuelves a donde ibas.</p>
+        <div class="e-lista-c"></div>
+      </div>
       <footer class="e-pie">
         <div class="e-herr">
           <button type="button" class="e-t clic" aria-pressed="false" title="Clic durante la canción"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8l-2.6-15h-2.8z"/><path d="M12 15l5-9"/></svg><span>Clic</span></button>
@@ -133,15 +141,38 @@
     document.body.appendChild(el);
     const $ = s => el.querySelector(s);
     const cuerpo = $('.e-cuerpo');
-    const st = { ids: [], i: 0, nombre: '', inicio: 0, despl: false, vel: 1, ultimo: 0, raf: 0, reloj: 0 };
+    // extra: canción que se toca fuera de orden; vuelta: por dónde se sigue después; hechas: índices ya tocados fuera de orden
+    const st = { k: null, extra: null, vuelta: 0, hechas: new Set(), tocadas: new Set(), desde: 0, sono: false, pausas: {}, ids: [], i: 0, nombre: '', inicio: 0, despl: false, vel: 1, ultimo: 0, raf: 0, reloj: 0 };
 
-    function cancion() { return D.ver(D.canciones.get(st.ids[st.i])); }
+    const idActual = () => st.extra || st.ids[st.i];
+    function cancion() { return D.ver(D.canciones.get(idActual())); }
+    const pausa = () => (st.extra ? null : D.pausa(st.k, st.ids[st.i]));
+    const nombreDe = id => { const p = D.pausa(st.k, id), c = D.canciones.get(id); return p ? p.texto || trG('Pausa o aviso') : c ? c.titulo : ''; };
+    const nMain = () => (st.k ? (st.k.canciones || []).length : st.ids.length);
+    const siguienteDe = i => { do i++; while (st.hechas.has(i)); return i < st.ids.length ? i : -1; };
+    const siguiente = () => (st.extra ? st.vuelta : siguienteDe(st.i));
+    function posicion() {
+      if (st.extra || st.ids.length < 2 || pausa()) return '';
+      const n = nMain(), bis = st.i >= n, g = bis ? st.ids.slice(n) : st.ids.slice(0, n);
+      return (bis ? '+' : '') + D.soloCanciones(g.slice(0, st.i - (bis ? n : 0) + 1)).length + '/' + D.soloCanciones(g).length;
+    }
+    // canción tocada: con cuenta o clic, o más de 40 segundos en pantalla
+    const sonoYa = () => st.sono || Date.now() - st.desde > 40000;
+    function dejar() { if (!pausa() && cancion() && sonoYa()) st.tocadas.add(idActual()); }
+    function pintarPausa() {
+      const p = pausa(); if (!p || !p.seg) return;
+      const fin = (st.pausas[st.i] = st.pausas[st.i] || Date.now()) + p.seg * 1000, q = Math.round((fin - Date.now()) / 1000);
+      const r = $('.p-resta');
+      r.textContent = q > 0 ? D.mmss(q) : '+' + (D.mmss(-q) || '0:00');
+      r.classList.toggle('pasada', q <= 0);
+      $('.p-hora b').textContent = new Date(fin).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    }
     function pintar() {
-      const c = cancion();
+      const p = pausa(), c = p ? { titulo: nombreDe(st.ids[st.i]) } : cancion();
       if (!c) return;
-      el.className = 'escena tema-' + AJ.tema;
+      el.className = 'escena tema-' + AJ.tema + (p ? ' en-pausa' : '');
       el.style.setProperty('--letra', AJ.letra);
-      $('.e-pos').textContent = st.ids.length > 1 ? (st.i + 1) + '/' + st.ids.length : '';
+      $('.e-pos').textContent = posicion();
       $('.e-titulo').textContent = c.titulo;
       const n = c.semitonos || 0, formas = c.formas && c.capo > 0;
       $('.e-tono').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
@@ -154,13 +185,16 @@
       $('.e-notas.de-todos').hidden = !c.notas;
       $('.e-notas.mias').textContent = mias;
       $('.e-notas.mias').hidden = !mias;
-      $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor }) : '<p class="sin-letra">Sin letra ni acordes</p>';
-      const s = D.canciones.get(st.ids[st.i + 1]);
+      if (p) $('.cifrado').innerHTML = p.seg ? `<p class="p-resta"></p><p class="p-hora"><span>${esc(trG('Seguimos a las'))}</span> <b></b></p>` : '';
+      else $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor }) : `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>`;
+      const j = siguiente(), s = j >= 0;
       $('.sig').classList.toggle('ultima', !s);
-      $('.sig').style.visibility = st.ids.length < 2 ? 'hidden' : '';
-      $('.sig-txt b').textContent = s ? s.titulo : '';
-      $('.sig-txt small').textContent = s ? 'Siguiente' : (st.ids.length > 1 ? 'Fin del concierto' : '');
-      $('.ant').disabled = st.i === 0;
+      $('.sig').style.visibility = st.ids.length < 2 && !st.extra ? 'hidden' : '';
+      $('.sig-txt b').textContent = s ? nombreDe(st.ids[j]) : '';
+      $('.sig-txt small').textContent = s ? (st.k && j >= nMain() && st.i < nMain() ? 'Bises' : 'Siguiente') : (st.ids.length > 1 ? 'Fin del concierto' : '');
+      $('.ant').disabled = st.i === 0 && !st.extra;
+      $('.desplazar').disabled = !!p;
+      pintarPausa();
       $('.cuenta').disabled = !c.bpm;
       $('.clic').disabled = !c.bpm;
       cuerpo.scrollTop = 0;
@@ -189,6 +223,7 @@
       const c = cancion(); if (!c || !c.bpm) return;
       if (Clic.sonando) { Clic.parar(); pintarBotones(); return; }
       const pc = porCompasDe(c.compas);
+      st.sono = true;
       Clic.empezar({
         bpm: c.bpm, porCompas: pc, compases: AJ.cuenta, continuo: AJ.clic,
         cada: (p, enCompas, enCuenta) => latir(enCompas, enCuenta, enCompas + 1),
@@ -198,18 +233,62 @@
     }
     function ir(i) {
       if (i < 0 || i >= st.ids.length) return;
+      dejar();
       Clic.parar();
       desplazar(false);
-      st.i = i; pintar();
+      st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pintar();
+    }
+    const atras = () => ir(st.extra ? st.i : st.i - 1);
+    // tocar ahora otra canción (del concierto, i es su índice, o del repertorio) y volver después
+    function saltar(id, i) {
+      if (i === st.i && !st.extra) return;
+      const vuelta = st.extra ? st.vuelta : !pausa() && sonoYa() ? siguienteDe(st.i) : st.i;
+      if (i != null && i === vuelta) { ir(i); return; }
+      dejar();
+      Clic.parar(); desplazar(false);
+      st.extra = id; st.vuelta = vuelta; st.desde = Date.now(); st.sono = false;
+      if (i != null && i > st.i) st.hechas.add(i);
+      pintar();
+    }
+    function pintarLista() {
+      const q = $('.e-buscar').value.trim().toLowerCase(), k = st.k, n = nMain();
+      const casa = id => { const c = D.canciones.get(id); return !q || (c && (c.titulo + ' ' + c.artista).toLowerCase().includes(q)); };
+      let num = 0;
+      const fila = (id, i, conNum) => {
+        const p = D.pausa(k, id), c = D.ver(D.canciones.get(id));
+        if (!p) num++;
+        if (!casa(id)) return '';
+        const aqui = i != null && !st.extra ? i === st.i : i == null && id === st.extra;
+        const ya = !p && (st.tocadas.has(id) || (aqui && sonoYa()));
+        return `<li class="${p ? 'es-pausa' : ''}${aqui ? ' aqui' : ''}${ya ? ' ya' : ''}">
+          <button type="button" class="l-ir" data-id="${esc(id)}" ${i != null ? `data-i="${i}"` : ''}><span class="l-n" translate="no">${ya ? '✓' : conNum && !p ? num : ''}</span>
+            <span class="l-t" translate="no">${esc(nombreDe(id))}</span>${!p && c.tonica != null ? `<span class="l-m">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}</button>
+          ${i != null ? '<button type="button" class="l-seguir">Seguir desde aquí</button>' : ''}</li>`;
+      };
+      const grupo = (t, filas) => { const h = filas.join(''); num = 0; return h ? `${t ? `<h3>${t}</h3>` : ''}<ul>${h}</ul>` : ''; };
+      const enLista = new Set([...st.ids, ...((k && k.reservas) || [])]);
+      const resto = D.lista('titulo').filter(c => !enLista.has(c.id));
+      $('.e-lista-c').innerHTML =
+        grupo('', (st.ids.length > 1 ? st.ids.slice(0, n) : []).map((id, i) => fila(id, i, true)))
+        + grupo('Bises', st.ids.slice(n).map((id, i) => fila(id, n + i, true)))
+        + grupo('Reservas', k ? D.items(k, 'reservas').map(id => fila(id, null)) : [])
+        + grupo('Repertorio', resto.map(c => fila(c.id, null)))
+        || '<p class="e-lista-nota">No hay ninguna canción así.</p>';
+    }
+    function verLista(si) {
+      $('.e-lista').hidden = !si;
+      if (!si) { el.focus(); return; }
+      $('.e-buscar').value = ''; pintarLista();
+      const a = $('.e-lista .aqui'); if (a) a.scrollIntoView({ block: 'center' });
     }
     function avanzar() {
       const max = cuerpo.scrollHeight - cuerpo.clientHeight;
       if (AJ.modo === 'pagina' && cuerpo.scrollTop < max - 4) cuerpo.scrollBy({ top: cuerpo.clientHeight * 0.8, behavior: 'smooth' });
-      else if (st.i < st.ids.length - 1) ir(st.i + 1);
+      else ir(siguiente());
     }
     function volver() {
       if (AJ.modo === 'pagina' && cuerpo.scrollTop > 4) cuerpo.scrollBy({ top: -cuerpo.clientHeight * 0.8, behavior: 'smooth' });
-      else if (st.i > 0) ir(st.i - 1);
+      else atras();
     }
     // desplazar solo: con la duración de la canción baja toda la letra en ese tiempo; si no, a ritmo de lectura
     function desplazar(si) {
@@ -233,14 +312,26 @@
       pintarBotones();
     }
     function tic() {
+      pintarPausa();
       const d = new Date();
       $('.hora').textContent = d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
       $('.lleva').textContent = st.ids.length > 1 ? D.mmss(Math.max(1, (Date.now() - st.inicio) / 1000)) : '';
     }
 
     $('.cerrar').onclick = () => cerrar();
-    $('.ant').onclick = () => ir(st.i - 1);
-    $('.sig').onclick = () => ir(st.i + 1);
+    $('.ant').onclick = atras;
+    $('.sig').onclick = () => ir(siguiente());
+    $('.e-lista-b').onclick = () => verLista(true);
+    $('.e-lista-x').onclick = () => verLista(false);
+    $('.e-buscar').oninput = pintarLista;
+    $('.e-lista').addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); verLista(false); } });
+    $('.e-lista-c').onclick = e => {
+      const li = e.target.closest('li'), b = li && li.querySelector('.l-ir'); if (!b || !e.target.closest('button')) return;
+      const i = b.dataset.i == null ? null : Number(b.dataset.i);
+      if (e.target.closest('.l-seguir') || (i != null && D.esPausa(b.dataset.id))) { st.hechas.delete(i); ir(i); }
+      else saltar(b.dataset.id, i);
+      verLista(false);
+    };
     $('.cuenta').onclick = empezarCuenta;
     $('.clic').onclick = () => {
       AJ.clic = !AJ.clic; guardarAj();
@@ -298,7 +389,9 @@
       if (x < 0.3) volver(); else if (x > 0.7) avanzar();
     });
 
-    function abrir(ids, i, nombre) {
+    function abrir(ids, i, nombre, k) {
+      st.k = k || null; st.extra = null; st.hechas = new Set(); st.tocadas = new Set(); st.pausas = {}; st.desde = Date.now(); st.sono = false;
+      $('.e-lista').hidden = true;
       st.ids = ids; st.i = i || 0; st.nombre = nombre || ''; st.inicio = Date.now(); st.vel = 1;
       el.hidden = false;
       document.documentElement.classList.add('en-escena');
@@ -323,12 +416,12 @@
     window.addEventListener('popstate', () => cerrar(true));
     M.on('canciones', () => { if (!el.hidden) pintar(); });
     el.tabIndex = -1;
-    return { el, abrir, cerrar, avanzar, volver, empezarCuenta, pintarBotones, get abierta() { return !el.hidden; },
+    return { el, abrir, cerrar, get enLista() { return !$('.e-lista').hidden; }, verLista, avanzar, volver, empezarCuenta, pintarBotones, get abierta() { return !el.hidden; },
       clic() { $('.clic').click(); } };
   }
 
   D.escena = {
-    abrir(ids, i, nombre) { if (!E) E = crear(); E.abrir(ids, i, nombre); }
+    abrir(ids, i, nombre, k) { if (!E) E = crear(); E.abrir(ids, i, nombre, k); }
   };
 
   // ---------- pedal: teclas y MIDI ----------
@@ -340,7 +433,8 @@
     }
     if (alPedal) alPedal(codigo);
     if (!E || !E.abierta) return false;
-    if (codigo === 'Escape') { E.cerrar(); return true; }
+    if (codigo === 'Escape') { if (E.enLista) E.verLista(false); else E.cerrar(); return true; }
+    if (E.enLista) return false;
     const a = accionDe(codigo);
     if (a === 'avanzar') E.avanzar();
     else if (a === 'volver') E.volver();

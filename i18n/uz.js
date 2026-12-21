@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Mening kapom",
 "Mi transporte": "Mening transpozitsiyam",
 "Como la banda": "Guruhdagidek",
-"Volver a mi versión anterior": "Oldingi versiyamga qaytish"
+"Volver a mi versión anterior": "Oldingi versiyamga qaytish",
+"Añadir una pausa": "Tanaffus qoʻshish",
+"Descanso": "Tanaffus",
+"Presentar a la banda": "Guruhni tanishtirish",
+"Cambio de guitarra": "Gitarani almashtirish",
+"Otra": "Boshqa",
+"Bises": "Bis qoʻshiqlari",
+"Reservas": "Zaxira",
+"Arrastra aquí las canciones para después del final.": "Yakundan keyingi qoʻshiqlarni shu yerga torting.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Kerak boʻlib qolsa deb qoʻshiqlarni shu yerga torting. Davomiylikka kirmaydi.",
+"Pausa o aviso": "Tanaffus yoki eslatma",
+"Seguimos a las": "Davom etamiz:",
+"Lista de canciones": "Qoʻshiqlar roʻyxati",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Hozir chalish uchun qoʻshiqqa teging: keyin boʻlgan joyingizga qaytasiz.",
+"No hay ninguna canción así.": "Bunday qoʻshiq yoʻq.",
+"Seguir desde aquí": "Shu yerdan davom etish",
+"Cerrar": "Yopish"
 });

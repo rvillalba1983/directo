@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Kapom",
 "Mi transporte": "Transpozem",
 "Como la banda": "Grupla aynı",
-"Volver a mi versión anterior": "Önceki sürümüme dön"
+"Volver a mi versión anterior": "Önceki sürümüme dön",
+"Añadir una pausa": "Ara ekle",
+"Descanso": "Ara",
+"Presentar a la banda": "Grubu tanıt",
+"Cambio de guitarra": "Gitar değişimi",
+"Otra": "Diğer",
+"Bises": "Bisler",
+"Reservas": "Yedekler",
+"Arrastra aquí las canciones para después del final.": "Finalden sonraki şarkıları buraya sürükle.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Gerekirse diye şarkıları buraya sürükle. Süreye sayılmazlar.",
+"Pausa o aviso": "Ara veya hatırlatma",
+"Seguimos a las": "Devam saati",
+"Lista de canciones": "Şarkı listesi",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Şimdi çalmak için bir şarkıya dokun: sonra kaldığın yere dönersin.",
+"No hay ninguna canción así.": "Böyle bir şarkı yok.",
+"Seguir desde aquí": "Buradan devam et",
+"Cerrar": "Kapat"
 });

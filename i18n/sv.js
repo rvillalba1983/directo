@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Mitt capo",
 "Mi transporte": "Min transponering",
 "Como la banda": "Som bandet",
-"Volver a mi versión anterior": "Tillbaka till min tidigare version"
+"Volver a mi versión anterior": "Tillbaka till min tidigare version",
+"Añadir una pausa": "Lägg till paus",
+"Descanso": "Paus",
+"Presentar a la banda": "Presentera bandet",
+"Cambio de guitarra": "Gitarrbyte",
+"Otra": "Annan",
+"Bises": "Extranummer",
+"Reservas": "Reserver",
+"Arrastra aquí las canciones para después del final.": "Dra hit låtarna för efter avslutningen.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Dra hit låtar ifall de behövs. De räknas inte i längden.",
+"Pausa o aviso": "Paus eller påminnelse",
+"Seguimos a las": "Vi fortsätter kl.",
+"Lista de canciones": "Låtlista",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tryck på en låt för att spela den nu: sedan går du tillbaka dit du var.",
+"No hay ninguna canción así.": "Ingen sådan låt.",
+"Seguir desde aquí": "Fortsätt härifrån",
+"Cerrar": "Stäng"
 });

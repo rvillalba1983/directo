@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Il mio capotasto",
 "Mi transporte": "Il mio trasporto",
 "Como la banda": "Come la band",
-"Volver a mi versión anterior": "Torna alla mia versione precedente"
+"Volver a mi versión anterior": "Torna alla mia versione precedente",
+"Añadir una pausa": "Aggiungi una pausa",
+"Descanso": "Pausa",
+"Presentar a la banda": "Presentare la band",
+"Cambio de guitarra": "Cambio di chitarra",
+"Otra": "Altra",
+"Bises": "Bis",
+"Reservas": "Riserve",
+"Arrastra aquí las canciones para después del final.": "Trascina qui le canzoni per dopo il finale.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Trascina qui canzoni di scorta. Non contano nella durata.",
+"Pausa o aviso": "Pausa o promemoria",
+"Seguimos a las": "Si riprende alle",
+"Lista de canciones": "Elenco delle canzoni",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tocca una canzone per suonarla ora: poi torni dov'eri.",
+"No hay ninguna canción así.": "Nessuna canzone così.",
+"Seguir desde aquí": "Continua da qui",
+"Cerrar": "Chiudi"
 });

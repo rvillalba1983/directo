@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "என் கேபோ",
 "Mi transporte": "என் சுருதி மாற்றம்",
 "Como la banda": "இசைக்குழுவைப் போலவே",
-"Volver a mi versión anterior": "என் முந்தைய பதிப்புக்குத் திரும்பு"
+"Volver a mi versión anterior": "என் முந்தைய பதிப்புக்குத் திரும்பு",
+"Añadir una pausa": "இடைவேளை சேர்",
+"Descanso": "இடைவேளை",
+"Presentar a la banda": "இசைக்குழு அறிமுகம்",
+"Cambio de guitarra": "கிட்டார் மாற்றம்",
+"Otra": "மற்றவை",
+"Bises": "கூடுதல் பாடல்கள்",
+"Reservas": "இருப்புப் பாடல்கள்",
+"Arrastra aquí las canciones para después del final.": "முடிவுக்குப் பிந்தைய பாடல்களை இங்கே இழுக்கவும்.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "தேவைப்பட்டால் பயன்படுத்த பாடல்களை இங்கே இழுக்கவும். இவை நேரத்தில் கணக்கிடப்படாது.",
+"Pausa o aviso": "இடைவேளை அல்லது நினைவூட்டல்",
+"Seguimos a las": "மீண்டும் தொடக்கம்",
+"Lista de canciones": "பாடல் பட்டியல்",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "இப்போதே வாசிக்க ஒரு பாடலைத் தொடவும்: பிறகு இருந்த இடத்துக்கே திரும்புவீர்கள்.",
+"No hay ninguna canción así.": "அப்படி ஒரு பாடல் இல்லை.",
+"Seguir desde aquí": "இங்கிருந்து தொடர்",
+"Cerrar": "மூடு"
 });

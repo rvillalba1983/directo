@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Akong capo",
 "Mi transporte": "Akong transpose",
 "Como la banda": "Sama sa banda",
-"Volver a mi versión anterior": "Balik sa akong miaging bersyon"
+"Volver a mi versión anterior": "Balik sa akong miaging bersyon",
+"Añadir una pausa": "Pagdugang og pahulay",
+"Descanso": "Pahulay",
+"Presentar a la banda": "Ipaila ang banda",
+"Cambio de guitarra": "Ilis sa gitara",
+"Otra": "Lain pa",
+"Bises": "Mga encore",
+"Reservas": "Mga reserba",
+"Arrastra aquí las canciones para después del final.": "I-drag dinhi ang mga kanta para human sa katapusan.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "I-drag dinhi ang mga kanta kon kinahanglanon. Dili kini maihap sa gidugayon.",
+"Pausa o aviso": "Pahulay o pahinumdom",
+"Seguimos a las": "Balik sa",
+"Lista de canciones": "Listahan sa kanta",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Pislita ang kanta aron tugtogon karon: dayon mobalik ka kon asa ka.",
+"No hay ninguna canción así.": "Walay ingon ana nga kanta.",
+"Seguir desde aquí": "Padayon gikan dinhi",
+"Cerrar": "Isira"
 });

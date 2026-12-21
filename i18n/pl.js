@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Moje kapo",
 "Mi transporte": "Moja transpozycja",
 "Como la banda": "Jak zespół",
-"Volver a mi versión anterior": "Wróć do mojej poprzedniej wersji"
+"Volver a mi versión anterior": "Wróć do mojej poprzedniej wersji",
+"Añadir una pausa": "Dodaj przerwę",
+"Descanso": "Przerwa",
+"Presentar a la banda": "Przedstawienie zespołu",
+"Cambio de guitarra": "Zmiana gitary",
+"Otra": "Inna",
+"Bises": "Bisy",
+"Reservas": "Rezerwowe",
+"Arrastra aquí las canciones para después del final.": "Przeciągnij tu piosenki na po zakończeniu.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Przeciągnij tu piosenki na wszelki wypadek. Nie wliczają się do czasu.",
+"Pausa o aviso": "Przerwa lub przypomnienie",
+"Seguimos a las": "Wracamy o",
+"Lista de canciones": "Lista piosenek",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Dotknij piosenki, żeby zagrać ją teraz: potem wrócisz tam, gdzie byłeś.",
+"No hay ninguna canción así.": "Nie ma takiej piosenki.",
+"Seguir desde aquí": "Kontynuuj stąd",
+"Cerrar": "Zamknij"
 });

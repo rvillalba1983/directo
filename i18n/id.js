@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capo saya",
 "Mi transporte": "Transposisi saya",
 "Como la banda": "Sama seperti band",
-"Volver a mi versión anterior": "Kembali ke versi saya sebelumnya"
+"Volver a mi versión anterior": "Kembali ke versi saya sebelumnya",
+"Añadir una pausa": "Tambah jeda",
+"Descanso": "Istirahat",
+"Presentar a la banda": "Memperkenalkan band",
+"Cambio de guitarra": "Ganti gitar",
+"Otra": "Lainnya",
+"Bises": "Encore",
+"Reservas": "Cadangan",
+"Arrastra aquí las canciones para después del final.": "Seret ke sini lagu untuk setelah penutup.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Seret ke sini lagu untuk berjaga-jaga. Tidak dihitung dalam durasi.",
+"Pausa o aviso": "Jeda atau pengingat",
+"Seguimos a las": "Lanjut pukul",
+"Lista de canciones": "Daftar lagu",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Ketuk lagu untuk memainkannya sekarang: lalu Anda kembali ke tempat semula.",
+"No hay ninguna canción así.": "Tidak ada lagu seperti itu.",
+"Seguir desde aquí": "Lanjut dari sini",
+"Cerrar": "Tutup"
 });

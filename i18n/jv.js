@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capoku",
 "Mi transporte": "Transposisiku",
 "Como la banda": "Padha karo band",
-"Volver a mi versión anterior": "Bali menyang versiku sadurunge"
+"Volver a mi versión anterior": "Bali menyang versiku sadurunge",
+"Añadir una pausa": "Tambah jeda",
+"Descanso": "Istirahat",
+"Presentar a la banda": "Ngenalake band",
+"Cambio de guitarra": "Ganti gitar",
+"Otra": "Liyane",
+"Bises": "Encore",
+"Reservas": "Cadhangan",
+"Arrastra aquí las canciones para después del final.": "Geret mrene lagu kanggo sawise pungkasan.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Geret mrene lagu kanggo jaga-jaga. Ora diitung ing durasi.",
+"Pausa o aviso": "Jeda utawa pangeling",
+"Seguimos a las": "Diterusake jam",
+"Lista de canciones": "Dhaptar lagu",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tutul lagu kanggo dimainake saiki: banjur sampeyan bali menyang papan mau.",
+"No hay ninguna canción así.": "Ora ana lagu kaya ngono.",
+"Seguir desde aquí": "Terusake saka kene",
+"Cerrar": "Tutup"
 });

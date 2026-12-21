@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Mein Kapodaster",
 "Mi transporte": "Meine Transponierung",
 "Como la banda": "Wie die Band",
-"Volver a mi versión anterior": "Zurück zu meiner vorherigen Version"
+"Volver a mi versión anterior": "Zurück zu meiner vorherigen Version",
+"Añadir una pausa": "Pause hinzufügen",
+"Descanso": "Pause",
+"Presentar a la banda": "Band vorstellen",
+"Cambio de guitarra": "Gitarrenwechsel",
+"Otra": "Andere",
+"Bises": "Zugaben",
+"Reservas": "Reserve",
+"Arrastra aquí las canciones para después del final.": "Zieh die Songs für nach dem Schluss hierher.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Zieh Songs hierher, falls du sie brauchst. Sie zählen nicht zur Dauer.",
+"Pausa o aviso": "Pause oder Hinweis",
+"Seguimos a las": "Weiter um",
+"Lista de canciones": "Songliste",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tippe auf einen Song, um ihn jetzt zu spielen: danach geht es dort weiter, wo du warst.",
+"No hay ninguna canción así.": "Kein solcher Song.",
+"Seguir desde aquí": "Ab hier weiter",
+"Cerrar": "Schließen"
 });

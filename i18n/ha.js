@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capo ɗina",
 "Mi transporte": "Sauya muryata",
 "Como la banda": "Kamar ƙungiya",
-"Volver a mi versión anterior": "Koma ga nau'ina na baya"
+"Volver a mi versión anterior": "Koma ga nau'ina na baya",
+"Añadir una pausa": "Ƙara hutu",
+"Descanso": "Hutu",
+"Presentar a la banda": "Gabatar da ƙungiya",
+"Cambio de guitarra": "Canjin guitar",
+"Otra": "Wani",
+"Bises": "Ƙarin waƙoƙi",
+"Reservas": "Na ajiya",
+"Arrastra aquí las canciones para después del final.": "Ja waƙoƙin bayan ƙarshe zuwa nan.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Ja waƙoƙin da za a iya buƙata zuwa nan. Ba a ƙidaya su cikin tsawon lokaci.",
+"Pausa o aviso": "Hutu ko tunatarwa",
+"Seguimos a las": "Za a ci gaba da",
+"Lista de canciones": "Jerin waƙoƙi",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Taɓa waƙa don kunna ta yanzu: sannan ka koma inda kake.",
+"No hay ninguna canción así.": "Babu irin wannan waƙar.",
+"Seguir desde aquí": "Ci gaba daga nan",
+"Cerrar": "Rufe"
 });

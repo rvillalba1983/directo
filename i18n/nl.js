@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Mijn capo",
 "Mi transporte": "Mijn transponering",
 "Como la banda": "Zoals de band",
-"Volver a mi versión anterior": "Terug naar mijn vorige versie"
+"Volver a mi versión anterior": "Terug naar mijn vorige versie",
+"Añadir una pausa": "Pauze toevoegen",
+"Descanso": "Pauze",
+"Presentar a la banda": "Band voorstellen",
+"Cambio de guitarra": "Gitaarwissel",
+"Otra": "Andere",
+"Bises": "Toegiften",
+"Reservas": "Reserve",
+"Arrastra aquí las canciones para después del final.": "Sleep hier de nummers voor na het slot.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Sleep hier nummers voor het geval dat. Ze tellen niet mee in de duur.",
+"Pausa o aviso": "Pauze of herinnering",
+"Seguimos a las": "Verder om",
+"Lista de canciones": "Nummerlijst",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tik op een nummer om het nu te spelen: daarna ga je terug naar waar je was.",
+"No hay ninguna canción así.": "Geen nummer gevonden.",
+"Seguir desde aquí": "Vanaf hier verder",
+"Cerrar": "Sluiten"
 });

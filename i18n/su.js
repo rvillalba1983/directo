@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "Capo kuring",
 "Mi transporte": "Transposisi kuring",
 "Como la banda": "Sarua jeung band",
-"Volver a mi versión anterior": "Balik ka vérsi kuring saméméhna"
+"Volver a mi versión anterior": "Balik ka vérsi kuring saméméhna",
+"Añadir una pausa": "Tambah reureuh",
+"Descanso": "Reureuh",
+"Presentar a la banda": "Ngawanohkeun band",
+"Cambio de guitarra": "Ganti gitar",
+"Otra": "Séjén",
+"Bises": "Encore",
+"Reservas": "Cadangan",
+"Arrastra aquí las canciones para después del final.": "Sérét ka dieu lagu pikeun sanggeus panutup.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "Sérét ka dieu lagu bisi perlu. Teu diitung kana durasi.",
+"Pausa o aviso": "Reureuh atawa panginget",
+"Seguimos a las": "Dituluykeun jam",
+"Lista de canciones": "Daptar lagu",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Toél lagu pikeun dimaénkeun ayeuna: tuluy anjeun balik ka tempat tadi.",
+"No hay ninguna canción así.": "Teu aya lagu kawas kitu.",
+"Seguir desde aquí": "Tuluykeun ti dieu",
+"Cerrar": "Tutup"
 });

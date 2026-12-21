@@ -192,5 +192,21 @@ I18N.add({
 "Mi cejilla": "زما کاپو",
 "Mi transporte": "زما ټرانسپوز",
 "Como la banda": "د ډلې په څېر",
-"Volver a mi versión anterior": "زما پخوانۍ نسخې ته ستنېدل"
+"Volver a mi versión anterior": "زما پخوانۍ نسخې ته ستنېدل",
+"Añadir una pausa": "وقفه زیاته کړئ",
+"Descanso": "وقفه",
+"Presentar a la banda": "د ډلې پېژندنه",
+"Cambio de guitarra": "د ګیټار بدلول",
+"Otra": "بل",
+"Bises": "اضافي سندرې",
+"Reservas": "زېرمه",
+"Arrastra aquí las canciones para después del final.": "د پای وروسته سندرې دلته راکش کړئ.",
+"Arrastra aquí canciones por si hacen falta. No cuentan en la duración.": "هغه سندرې چې ښايي پکار شي دلته راکش کړئ. په موده کې نه شمېرل کېږي.",
+"Pausa o aviso": "وقفه یا یادونه",
+"Seguimos a las": "بیا پیل په",
+"Lista de canciones": "د سندرو لېست",
+"Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "د اوس غږولو لپاره سندره ووهئ: بیا هماغه ځای ته راګرځئ.",
+"No hay ninguna canción así.": "داسې سندره نشته.",
+"Seguir desde aquí": "له دې ځایه دوام",
+"Cerrar": "تړل"
 });
