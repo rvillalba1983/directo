@@ -51,11 +51,11 @@
   function tecnico(k, op) {
     const col = ['', 'Canción', 'Tono', 'BPM', 'Compás', 'Cejilla', 'Duración', 'Notas'];
     const lista = D.items(k, 'canciones'), total = D.duracion(lista, k);
-    return CSS + `<div class="hl-tec"><h1>${esc(k.nombre || '')}</h1><p>${esc([fecha(k.fecha), total ? D.mmss(total) : ''].filter(Boolean).join(' · '))}</p>
+    return CSS + `<div class="hl-tec"><h1>${esc(k.nombre || '')}</h1><p>${esc([fecha(k.fecha), k.sala, k.ciudad, total ? D.mmss(total) : ''].filter(Boolean).join(' · '))}${[['Prueba de sonido', k.prueba], ['Salida a escena', k.salida]].filter(x => x[1]).map(x => `<br>${esc(tr(x[0]))}: ${esc(x[1])}`).join('')}</p>
       <table><thead><tr>${col.map(x => `<th>${esc(tr(x))}</th>`).join('')}</tr></thead><tbody>` + filas(k, op.reservas).map(f =>
       f.tipo === 'grupo' ? `<tr class="g"><td colspan="8">${esc(f.texto)}</td></tr>`
         : f.tipo === 'pausa' ? `<tr class="p"><td colspan="8">${esc(conMin(f))}</td></tr>`
-          : `<tr><td>${f.n}</td><td class="t">${esc(f.c.titulo)}<small>${esc(f.c.artista)}</small></td><td>${esc(texTono(f.c))}</td><td>${f.c.bpm || ''}</td><td>${f.c.bpm ? esc(f.c.compas) : ''}</td><td>${f.c.capo || ''}</td><td>${D.mmss(f.c.duracion)}</td><td>${esc(f.c.notas)}</td></tr>`).join('') + '</tbody></table></div>';
+          : `<tr><td>${f.n}</td><td class="t">${esc(f.c.titulo)}<small>${esc(f.c.artista)}</small></td><td>${esc(texTono(f.c))}</td><td>${f.c.bpm || ''}</td><td>${f.c.bpm ? esc(f.c.compas) : ''}</td><td>${[f.c.capo || '', f.c.afinacion ? esc(tr(D.afinacion(f.c.afinacion)[1])) : ''].filter(Boolean).join('<br>')}</td><td>${D.mmss(f.c.duracion)}</td><td>${esc(f.c.notas)}</td></tr>`).join('') + '</tbody></table></div>';
   }
   const texto = (k, op) => [cabecera(k), ''].concat(filas(k, op.reservas).map(f =>
     f.tipo === 'grupo' ? '\n' + f.texto : f.tipo === 'pausa' ? '— ' + conMin(f) : `${f.n}. ${f.c.titulo}${op.tono && f.c.tonica != null ? ' (' + texTono(f.c) + ')' : ''}`)).join('\n');

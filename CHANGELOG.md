@@ -11,6 +11,9 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- «Ficha del bolo»: sala, dirección con mapa, prueba de sonido, salida a escena, tiempo pactado y material. El contacto y el pago se quedan en tu aparato: no viajan al compartir el concierto.
+- Avisos sobre el orden: tres seguidas en el mismo tono, lentas seguidas, muchos cambios de cejilla o de afinación, y si la lista se pasa o se queda corta del tiempo pactado. «Agrupar por afinación y cejilla» con «Deshacer».
+- Afinación de la guitarra en cada canción; se ve en el escenario y en la hoja del técnico.
 - «Obras tocadas (SGAE)»: hoja con título, compositor, arreglador, veces y duración de lo que ha sonado en escena, para notificar el concierto a la entidad de autores. Se corrige, se copia, se imprime o se baja para Excel. Avisa si va a pasar un mes sin notificarlo.
 - Compositor y arreglador en la ficha de canción.
 - Escenario: tocar el tono de la canción da el acorde, flojito. También con el pedal.
