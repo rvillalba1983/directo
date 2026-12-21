@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Daha yavaş",
 "Más rápida": "Daha sürətli",
 "Letra": "Mətn",
-"Anterior": "Əvvəlki"
+"Anterior": "Əvvəlki",
+"Solo para mí": "Yalnız mənim üçün",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Bu, qrupa göndərilmir və mahnının başqa versiyası gəlsə də qalır.",
+"Mis notas": "Qeydlərim",
+"Mi cejilla": "Kapom",
+"Mi transporte": "Transpozisiyam",
+"Como la banda": "Qrupdakı kimi",
+"Volver a mi versión anterior": "Əvvəlki versiyama qayıt"
 });

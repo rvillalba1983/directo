@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Lebih perlahan",
 "Más rápida": "Lebih laju",
 "Letra": "Teks",
-"Anterior": "Sebelumnya"
+"Anterior": "Sebelumnya",
+"Solo para mí": "Untuk saya sahaja",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Ini tidak dihantar kepada kumpulan, dan kekal walaupun anda menerima versi lain lagu itu.",
+"Mis notas": "Nota saya",
+"Mi cejilla": "Capo saya",
+"Mi transporte": "Transposisi saya",
+"Como la banda": "Sama seperti kumpulan",
+"Volver a mi versión anterior": "Kembali ke versi saya sebelum ini"
 });

@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Chậm hơn",
 "Más rápida": "Nhanh hơn",
 "Letra": "Chữ",
-"Anterior": "Trước"
+"Anterior": "Trước",
+"Solo para mí": "Chỉ cho tôi",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Phần này không gửi cho ban nhạc và vẫn giữ nguyên dù bạn nhận được phiên bản khác của bài hát.",
+"Mis notas": "Ghi chú của tôi",
+"Mi cejilla": "Capo của tôi",
+"Mi transporte": "Dịch giọng của tôi",
+"Como la banda": "Giống ban nhạc",
+"Volver a mi versión anterior": "Quay lại phiên bản trước của tôi"
 });

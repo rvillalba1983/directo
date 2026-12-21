@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "느리게",
 "Más rápida": "빠르게",
 "Letra": "글자",
-"Anterior": "이전"
+"Anterior": "이전",
+"Solo para mí": "나만 보기",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "밴드에 전송되지 않으며, 노래의 다른 버전을 받아도 그대로 남습니다.",
+"Mis notas": "내 메모",
+"Mi cejilla": "내 카포",
+"Mi transporte": "내 조옮김",
+"Como la banda": "밴드와 같게",
+"Volver a mi versión anterior": "내 이전 버전으로 돌아가기"
 });

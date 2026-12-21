@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "மெதுவாக",
 "Más rápida": "வேகமாக",
 "Letra": "உரை",
-"Anterior": "முந்தையது"
+"Anterior": "முந்தையது",
+"Solo para mí": "எனக்கு மட்டும்",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "இது இசைக்குழுவுக்கு அனுப்பப்படாது; பாடலின் வேறு பதிப்பு வந்தாலும் இது இருக்கும்.",
+"Mis notas": "என் குறிப்புகள்",
+"Mi cejilla": "என் கேபோ",
+"Mi transporte": "என் சுருதி மாற்றம்",
+"Como la banda": "இசைக்குழுவைப் போலவே",
+"Volver a mi versión anterior": "என் முந்தைய பதிப்புக்குத் திரும்பு"
 });

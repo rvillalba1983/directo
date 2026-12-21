@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Saktere",
 "Más rápida": "Raskere",
 "Letra": "Tekst",
-"Anterior": "Forrige"
+"Anterior": "Forrige",
+"Solo para mí": "Bare for meg",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Dette sendes ikke til bandet og blir værende selv om du får en annen versjon av sangen.",
+"Mis notas": "Mine notater",
+"Mi cejilla": "Min capo",
+"Mi transporte": "Min transponering",
+"Como la banda": "Som bandet",
+"Volver a mi versión anterior": "Tilbake til min forrige versjon"
 });

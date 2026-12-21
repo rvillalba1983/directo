@@ -25,7 +25,7 @@ I18N.add({
 "Buscar en el repertorio": "Keresse meg a repertoárt",
 "Buscar por título, artista o letra": "Keresés cím, előadó vagy dalszöveg szerint",
 "Cadencia andaluza:": "Andalúz kadencia:",
-"Canción": "Song",
+"Canción": "Dal",
 "Canción anterior": "Előző dal",
 "Canción borrada": "A dal törölve",
 "Cargar dos canciones de ejemplo": "Tölts be két példadalt",
@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Lassabban",
 "Más rápida": "Gyorsabban",
 "Letra": "Szöveg",
-"Anterior": "Előző"
+"Anterior": "Előző",
+"Solo para mí": "Csak nekem",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Ezt nem küldi el a zenekarnak, és akkor is megmarad, ha a dal másik változatát kapod.",
+"Mis notas": "Jegyzeteim",
+"Mi cejilla": "Az én kapóm",
+"Mi transporte": "Az én transzponálásom",
+"Como la banda": "Mint a zenekar",
+"Volver a mi versión anterior": "Vissza az előző változatomhoz"
 });

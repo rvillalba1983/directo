@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "A hankali",
 "Más rápida": "Da sauri",
 "Letra": "Rubutu",
-"Anterior": "Na baya"
+"Anterior": "Na baya",
+"Solo para mí": "Ni kaɗai",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Ba a aika wannan ga ƙungiya, kuma yana nan ko an aiko maka da wani nau'in waƙar.",
+"Mis notas": "Bayanana",
+"Mi cejilla": "Capo ɗina",
+"Mi transporte": "Sauya muryata",
+"Como la banda": "Kamar ƙungiya",
+"Volver a mi versión anterior": "Koma ga nau'ina na baya"
 });

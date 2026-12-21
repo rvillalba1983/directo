@@ -51,7 +51,7 @@
         caja.querySelector('.vacio').hidden = todas.length > 0;
         caja.querySelector('.cuenta').textContent = todas.length ? (q ? `${l.length} de ${todas.length} canciones` : (todas.length === 1 ? '1 canción' : `${todas.length} canciones`)) : '';
         const actual = D.conciertoActual && D.conciertoActual();
-        ul.innerHTML = l.map(c => `
+        ul.innerHTML = l.map(D.ver).map(c => `
           <li data-id="${c.id}">
             <button type="button" class="ir">
               <span class="t" translate="no">${esc(c.titulo || '—')}</span>
@@ -117,6 +117,15 @@
           <label>Duración (min:seg)<input name="duracion" placeholder="3:30" inputmode="numeric" autocomplete="off"></label>
         </div>
         <label class="bloque-campo">Notas para el escenario<input name="notas" autocomplete="off" placeholder="Empieza la guitarra sola, final con calderón…"></label>
+        <details class="mio">
+          <summary>Solo para mí</summary>
+          <p class="nota">Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.</p>
+          <label class="bloque-campo">Mis notas<input name="mNotas" autocomplete="off"></label>
+          <div class="campos">
+            <label>Mi cejilla<select name="mCapo"><option value="">Como la banda</option>${Array.from({ length: 13 }, (_, i) => `<option value="${i}" translate="no">${i}</option>`).join('')}</select></label>
+            <label>Mi transporte<select name="mSemi"><option value="">Como la banda</option>${Array.from({ length: 23 }, (_, i) => 11 - i).map(i => `<option value="${i}" translate="no">${i > 0 ? '+' : ''}${i}</option>`).join('')}</select></label>
+          </div>
+        </details>
         <div class="trans">
           <span class="etiqueta">Transportar</span>
           <button type="button" class="paso menos" aria-label="Bajar un semitono">−</button>
@@ -151,6 +160,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
           <button type="button" class="boton ap-elegir">Vincular audio de Practica</button>
           <a class="boton ap-abrir" href="#" target="_blank" rel="noopener" hidden>Abrir en Practica</a>
           <button type="button" class="boton ap-quitar" hidden>Quitar el audio</button>
+          <button type="button" class="boton anterior-c" hidden>Volver a mi versión anterior</button>
           <button type="button" class="boton peligro borrar-c">Borrar canción</button>
         </footer>
       </form>`;
@@ -182,6 +192,10 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     E.bpm.value = c.bpm || ''; E.compas.value = c.compas || '4/4'; E.capo.value = c.capo || 0;
     E.duracion.value = c.duracion ? D.mmss(c.duracion) : ''; E.notas.value = c.notas || ''; E.cifrado.value = c.cifrado || '';
     E.formas.checked = !!c.formas;
+    const mio = c.mio || {};
+    E.mNotas.value = mio.notas || ''; E.mCapo.value = mio.capo == null ? '' : String(mio.capo); E.mSemi.value = mio.semitonos == null ? '' : String(mio.semitonos);
+    hoja.querySelector('.mio').open = !!c.mio;
+    hoja.querySelector('.anterior-c').hidden = !c.anterior;
     hoja.querySelector('.borrar-c').hidden = !!nueva;
     hoja.querySelector('.borrar-c').textContent = 'Borrar canción';
     hoja.querySelector('.borrar-c').dataset.seguro = '';
@@ -195,6 +209,11 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       const b = parseInt(E.bpm.value, 10); c.bpm = b >= 20 && b <= 320 ? b : null;
       c.compas = E.compas.value; c.capo = Math.max(0, Math.min(12, parseInt(E.capo.value, 10) || 0));
       c.duracion = D.leerMmss(E.duracion.value); c.notas = E.notas.value; c.cifrado = E.cifrado.value; c.formas = E.formas.checked;
+      const m = {};
+      if (E.mNotas.value.trim()) m.notas = E.mNotas.value;
+      if (E.mCapo.value !== '') m.capo = Number(E.mCapo.value);
+      if (E.mSemi.value !== '') m.semitonos = Number(E.mSemi.value);
+      if (Object.keys(m).length) c.mio = m; else delete c.mio;
       if (c.tonica == null) { const a = A.acordesDe(c.cifrado)[0]; if (a) { c.tonica = a.raiz; c.menor = A.esMenor(a.calidad); E.tonica.value = String(a.raiz); E.menor.value = c.menor ? '1' : '0'; } }
       refrescar();
       clearTimeout(tGuardar); tGuardar = setTimeout(guardarYa, 500);
@@ -228,6 +247,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       apL.hidden = false;
     };
     hoja.querySelector('.ap-quitar').onclick = () => { delete c.practica; delete c.practicaNombre; f.oninput(); };
+    hoja.querySelector('.anterior-c').onclick = () => { clearTimeout(tGuardar); D.recuperarAnterior(c); abrir(c); };
     hoja.querySelector('.escena-1').onclick = () => { guardarYa(); hoja.close(); D.escena && D.escena.abrir([c.id], 0, c.titulo); };
     hoja.querySelector('.borrar-c').onclick = e => {
       const b = e.currentTarget;
@@ -246,9 +266,9 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
   }
 
   function refrescar() {
-    const c = hoja._c, E = hoja.querySelector('form').elements;
-    const n = c.semitonos || 0;
-    hoja.querySelector('.semi').textContent = (n > 0 ? '+' : '') + n;
+    const comun = hoja._c, c = D.ver(comun), E = hoja.querySelector('form').elements;
+    const n = c.semitonos || 0, nc = comun.semitonos || 0;
+    hoja.querySelector('.semi').textContent = (nc > 0 ? '+' : '') + nc;
     const formas = c.formas && c.capo > 0;
     const ver = n - (formas ? c.capo : 0);
     let s = '';

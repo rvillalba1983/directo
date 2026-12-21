@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Nwayọọ",
 "Más rápida": "Ngwa ngwa",
 "Letra": "Ederede",
-"Anterior": "Nke gara aga"
+"Anterior": "Nke gara aga",
+"Solo para mí": "Naanị m",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "A naghị eziga nke a na otu egwú, ọ na-adịgidekwa ma e zitere gị ụdị abụ ahụ ọzọ.",
+"Mis notas": "Ndetu m",
+"Mi cejilla": "Capo m",
+"Mi transporte": "Ntụgharị ụda m",
+"Como la banda": "Dị ka otu egwú",
+"Volver a mi versión anterior": "Laghachi na ụdị m gara aga"
 });

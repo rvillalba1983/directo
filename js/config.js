@@ -12,3 +12,4 @@ window.MusicaApp = {
 
   notacion: null                    // 'latina' (Do Re Mi), 'anglo' (C D E) o null = según el idioma
 };
+window.MusicaApp.version = ((document.currentScript && document.currentScript.src) || '').split('v=')[1] || '1';   // los diccionarios i18n/ van con la versión de config.js

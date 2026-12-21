@@ -25,7 +25,7 @@ I18N.add({
 "Buscar en el repertorio": "Etsi repertuaari",
 "Buscar por título, artista o letra": "Hae nimen, esittäjän tai sanoituksen mukaan",
 "Cadencia andaluza:": "Andalusialainen poljinnopeus:",
-"Canción": "Song",
+"Canción": "Kappale",
 "Canción anterior": "Edellinen kappale",
 "Canción borrada": "Kappale poistettu",
 "Cargar dos canciones de ejemplo": "Lataa kaksi esimerkkikappaletta",
@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Hitaammin",
 "Más rápida": "Nopeammin",
 "Letra": "Teksti",
-"Anterior": "Edellinen"
+"Anterior": "Edellinen",
+"Solo para mí": "Vain minulle",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Tätä ei lähetetä bändille, ja se säilyy, vaikka saisit kappaleesta toisen version.",
+"Mis notas": "Omat muistiinpanot",
+"Mi cejilla": "Oma capo",
+"Mi transporte": "Oma transponointi",
+"Como la banda": "Kuten bändillä",
+"Volver a mi versión anterior": "Palaa aiempaan versiooni"
 });

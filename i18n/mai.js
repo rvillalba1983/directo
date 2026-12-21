@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "धीमा",
 "Más rápida": "तेज",
 "Letra": "पाठ",
-"Anterior": "पछिला"
+"Anterior": "पछिला",
+"Solo para mí": "केवल हमरा लेल",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "ई बैंड केँ नहि पठाओल जाइत अछि, आ गीतक दोसर संस्करण अएलो पर रहैत अछि।",
+"Mis notas": "हमर नोट",
+"Mi cejilla": "हमर कैपो",
+"Mi transporte": "हमर ट्रांसपोज",
+"Como la banda": "बैंड जकाँ",
+"Volver a mi versión anterior": "हमर पछिला संस्करण पर घुरू"
 });

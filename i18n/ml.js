@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "പതുക്കെ",
 "Más rápida": "വേഗം",
 "Letra": "വാചകം",
-"Anterior": "മുമ്പത്തേത്"
+"Anterior": "മുമ്പത്തേത്",
+"Solo para mí": "എനിക്ക് മാത്രം",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "ഇത് ബാൻഡിന് അയയ്ക്കില്ല; പാട്ടിന്റെ മറ്റൊരു പതിപ്പ് വന്നാലും ഇത് നിലനിൽക്കും.",
+"Mis notas": "എന്റെ കുറിപ്പുകൾ",
+"Mi cejilla": "എന്റെ കാപ്പോ",
+"Mi transporte": "എന്റെ ട്രാൻസ്പോസ്",
+"Como la banda": "ബാൻഡിനെപ്പോലെ",
+"Volver a mi versión anterior": "എന്റെ മുൻ പതിപ്പിലേക്ക് മടങ്ങുക"
 });

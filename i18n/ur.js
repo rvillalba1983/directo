@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "آہستہ",
 "Más rápida": "تیز",
 "Letra": "متن",
-"Anterior": "پچھلا"
+"Anterior": "پچھلا",
+"Solo para mí": "صرف میرے لیے",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "یہ بینڈ کو نہیں بھیجا جاتا، اور گانے کا دوسرا ورژن آنے پر بھی برقرار رہتا ہے۔",
+"Mis notas": "میرے نوٹس",
+"Mi cejilla": "میرا کیپو",
+"Mi transporte": "میرا ٹرانسپوز",
+"Como la banda": "بینڈ جیسا",
+"Volver a mi versión anterior": "میرے پچھلے ورژن پر واپس جائیں"
 });

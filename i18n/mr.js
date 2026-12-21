@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "हळू",
 "Más rápida": "जलद",
 "Letra": "मजकूर",
-"Anterior": "मागील"
+"Anterior": "मागील",
+"Solo para mí": "फक्त माझ्यासाठी",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "हे बँडला पाठवले जात नाही, आणि गाण्याची दुसरी आवृत्ती आली तरी राहते.",
+"Mis notas": "माझ्या नोंदी",
+"Mi cejilla": "माझा कॅपो",
+"Mi transporte": "माझा ट्रान्सपोज",
+"Como la banda": "बँडप्रमाणे",
+"Volver a mi versión anterior": "माझ्या आधीच्या आवृत्तीवर परत जा"
 });

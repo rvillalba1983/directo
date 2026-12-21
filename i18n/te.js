@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "నెమ్మదిగా",
 "Más rápida": "వేగంగా",
 "Letra": "వచనం",
-"Anterior": "మునుపటి"
+"Anterior": "మునుపటి",
+"Solo para mí": "నాకు మాత్రమే",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "ఇది బ్యాండ్‌కు పంపబడదు, పాట యొక్క మరో వెర్షన్ వచ్చినా ఇది అలాగే ఉంటుంది.",
+"Mis notas": "నా గమనికలు",
+"Mi cejilla": "నా కాపో",
+"Mi transporte": "నా ట్రాన్స్‌పోజ్",
+"Como la banda": "బ్యాండ్ లాగే",
+"Volver a mi versión anterior": "నా మునుపటి వెర్షన్‌కు తిరిగి వెళ్లు"
 });

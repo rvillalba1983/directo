@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "遅く",
 "Más rápida": "速く",
 "Letra": "文字",
-"Anterior": "前へ"
+"Anterior": "前へ",
+"Solo para mí": "自分だけ",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "これはバンドには送られず、別のバージョンの曲を受け取っても残ります。",
+"Mis notas": "自分のメモ",
+"Mi cejilla": "自分のカポ",
+"Mi transporte": "自分の移調",
+"Como la banda": "バンドと同じ",
+"Volver a mi versión anterior": "自分の前のバージョンに戻す"
 });

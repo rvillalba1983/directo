@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Daha yavaş",
 "Más rápida": "Daha hızlı",
 "Letra": "Metin",
-"Anterior": "Önceki"
+"Anterior": "Önceki",
+"Solo para mí": "Sadece benim için",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Bu gruba gönderilmez ve şarkının başka bir sürümü gelse bile kalır.",
+"Mis notas": "Notlarım",
+"Mi cejilla": "Kapom",
+"Mi transporte": "Transpozem",
+"Como la banda": "Grupla aynı",
+"Volver a mi versión anterior": "Önceki sürümüme dön"
 });

@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Kancane",
 "Más rápida": "Ngokushesha",
 "Letra": "Umbhalo",
-"Anterior": "Edlule"
+"Anterior": "Edlule",
+"Solo para mí": "Okwami kuphela",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Lokhu akuthunyelwa ebhendini, futhi kuyahlala noma uthunyelwa enye inguqulo yengoma.",
+"Mis notas": "Amanothi ami",
+"Mi cejilla": "I-capo yami",
+"Mi transporte": "I-transpose yami",
+"Como la banda": "Njengebhendi",
+"Volver a mi versión anterior": "Buyela enguqulweni yami yangaphambili"
 });

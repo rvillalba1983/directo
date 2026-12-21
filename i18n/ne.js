@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ढिलो",
 "Más rápida": "छिटो",
 "Letra": "पाठ",
-"Anterior": "अघिल्लो"
+"Anterior": "अघिल्लो",
+"Solo para mí": "मेरो लागि मात्र",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "यो ब्यान्डलाई पठाइँदैन, र गीतको अर्को संस्करण आए पनि रहिरहन्छ।",
+"Mis notas": "मेरा नोटहरू",
+"Mi cejilla": "मेरो क्यापो",
+"Mi transporte": "मेरो ट्रान्सपोज",
+"Como la banda": "ब्यान्ड जस्तै",
+"Volver a mi versión anterior": "मेरो अघिल्लो संस्करणमा फर्कनुहोस्"
 });

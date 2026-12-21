@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Pomaleji",
 "Más rápida": "Rychleji",
 "Letra": "Text",
-"Anterior": "Předchozí"
+"Anterior": "Předchozí",
+"Solo para mí": "Jen pro mě",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Tohle se kapele neposílá a zůstane, i když dostanete jinou verzi písně.",
+"Mis notas": "Moje poznámky",
+"Mi cejilla": "Moje kapodastr",
+"Mi transporte": "Moje transpozice",
+"Como la banda": "Jako kapela",
+"Volver a mi versión anterior": "Vrátit moji předchozí verzi"
 });

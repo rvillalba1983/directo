@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Mas hinay",
 "Más rápida": "Mas paspas",
 "Letra": "Teksto",
-"Anterior": "Miaging"
+"Anterior": "Miaging",
+"Solo para mí": "Para nako lang",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Dili kini ipadala sa banda, ug magpabilin bisan padad-an ka ug laing bersyon sa kanta.",
+"Mis notas": "Akong mga nota",
+"Mi cejilla": "Akong capo",
+"Mi transporte": "Akong transpose",
+"Como la banda": "Sama sa banda",
+"Volver a mi versión anterior": "Balik sa akong miaging bersyon"
 });

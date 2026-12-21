@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ပိုနှေး",
 "Más rápida": "ပိုမြန်",
 "Letra": "စာသား",
-"Anterior": "ယခင်"
+"Anterior": "ယခင်",
+"Solo para mí": "ကျွန်ုပ်အတွက်သာ",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "ဤအရာကို တီးဝိုင်းသို့ မပို့ပါ၊ သီချင်း၏ အခြားဗားရှင်းရောက်လာလျှင်လည်း ကျန်ရှိနေမည်။",
+"Mis notas": "ကျွန်ုပ်၏မှတ်စု",
+"Mi cejilla": "ကျွန်ုပ်၏ကေပို",
+"Mi transporte": "ကျွန်ုပ်၏ကီးပြောင်းမှု",
+"Como la banda": "တီးဝိုင်းအတိုင်း",
+"Volver a mi versión anterior": "ကျွန်ုပ်၏ယခင်ဗားရှင်းသို့ ပြန်သွားရန်"
 });

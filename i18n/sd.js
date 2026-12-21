@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "آهستي",
 "Más rápida": "تيز",
 "Letra": "متن",
-"Anterior": "پويون"
+"Anterior": "پويون",
+"Solo para mí": "صرف منهنجي لاءِ",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "هي بينڊ ڏانهن نه موڪليو ويندو، ۽ گيت جو ٻيو نسخو اچي تڏهن به رهندو.",
+"Mis notas": "منهنجا نوٽ",
+"Mi cejilla": "منهنجو ڪيپو",
+"Mi transporte": "منهنجو ٽرانسپوز",
+"Como la banda": "بينڊ وانگر",
+"Volver a mi versión anterior": "منهنجي اڳئين نسخي ڏانهن موٽو"
 });

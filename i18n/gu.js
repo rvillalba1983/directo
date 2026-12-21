@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ધીમું",
 "Más rápida": "ઝડપી",
 "Letra": "લખાણ",
-"Anterior": "પાછલું"
+"Anterior": "પાછલું",
+"Solo para mí": "ફક્ત મારા માટે",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "આ બેન્ડને મોકલાતું નથી, અને ગીતનું બીજું વર્ઝન આવે તો પણ રહે છે.",
+"Mis notas": "મારી નોંધો",
+"Mi cejilla": "મારો કેપો",
+"Mi transporte": "મારું ટ્રાન્સપોઝ",
+"Como la banda": "બેન્ડ જેવું",
+"Volver a mi versión anterior": "મારા પહેલાંના વર્ઝન પર પાછા જાઓ"
 });

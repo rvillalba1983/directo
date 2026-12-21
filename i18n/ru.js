@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Медленнее",
 "Más rápida": "Быстрее",
 "Letra": "Текст",
-"Anterior": "Назад"
+"Anterior": "Назад",
+"Solo para mí": "Только для меня",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Это не отправляется группе и сохраняется, даже если вам пришлют другую версию песни.",
+"Mis notas": "Мои заметки",
+"Mi cejilla": "Мой каподастр",
+"Mi transporte": "Моя транспозиция",
+"Como la banda": "Как у группы",
+"Volver a mi versión anterior": "Вернуть мою прежнюю версию"
 });
