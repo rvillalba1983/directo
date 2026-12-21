@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ቀስ ብሎ",
 "Más rápida": "በፍጥነት",
 "Letra": "ጽሑፍ",
-"Anterior": "ቀዳሚ"
+"Anterior": "ቀዳሚ",
+"Solo para mí": "ለእኔ ብቻ",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "ይህ ለባንዱ አይላክም፤ ሌላ የዘፈኑ ቅጂ ቢላክልዎትም ይቆያል።",
+"Mis notas": "ማስታወሻዎቼ",
+"Mi cejilla": "የእኔ ካፖ",
+"Mi transporte": "የእኔ ድምፅ ማዛወር",
+"Como la banda": "እንደ ባንዱ",
+"Volver a mi versión anterior": "ወደ ቀድሞው ቅጂዬ ተመለስ"
 });

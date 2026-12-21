@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Langzamer",
 "Más rápida": "Sneller",
 "Letra": "Tekst",
-"Anterior": "Vorige"
+"Anterior": "Vorige",
+"Solo para mí": "Alleen voor mij",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Dit wordt niet naar de band gestuurd en blijft staan, ook als je een andere versie van het nummer krijgt.",
+"Mis notas": "Mijn notities",
+"Mi cejilla": "Mijn capo",
+"Mi transporte": "Mijn transponering",
+"Como la banda": "Zoals de band",
+"Volver a mi versión anterior": "Terug naar mijn vorige versie"
 });

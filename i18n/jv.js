@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Luwih alon",
 "Más rápida": "Luwih cepet",
 "Letra": "Teks",
-"Anterior": "Sadurunge"
+"Anterior": "Sadurunge",
+"Solo para mí": "Mung kanggo aku",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Iki ora dikirim menyang band, lan tetep ana sanajan sampeyan dikirimi versi liya saka lagune.",
+"Mis notas": "Cathetanku",
+"Mi cejilla": "Capoku",
+"Mi transporte": "Transposisiku",
+"Como la banda": "Padha karo band",
+"Volver a mi versión anterior": "Bali menyang versiku sadurunge"
 });

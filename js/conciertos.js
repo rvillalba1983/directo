@@ -69,7 +69,7 @@
           ? `<b>${ids.length} ${ids.length === 1 ? 'canción' : 'canciones'}</b>${total ? ` · <span translate="no">${D.mmss(total)}</span>` : ''}${sin && total ? ` · <span>${sin} sin duración</span>` : ''}`
           : '<span>Aún no tiene canciones.</span>';
         ol.innerHTML = ids.map((id, i) => {
-          const c = D.canciones.get(id);
+          const c = D.ver(D.canciones.get(id));
           return `<li data-i="${i}" data-id="${id}">
             <span class="asa" aria-hidden="true">⋮⋮</span>
             <span class="num" translate="no">${i + 1}</span>

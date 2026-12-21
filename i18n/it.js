@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Più lenta",
 "Más rápida": "Più veloce",
 "Letra": "Testo",
-"Anterior": "Precedente"
+"Anterior": "Precedente",
+"Solo para mí": "Solo per me",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Questo non viene inviato alla band e resta anche se ti mandano un'altra versione della canzone.",
+"Mis notas": "I miei appunti",
+"Mi cejilla": "Il mio capotasto",
+"Mi transporte": "Il mio trasporto",
+"Como la banda": "Come la band",
+"Volver a mi versión anterior": "Torna alla mia versione precedente"
 });

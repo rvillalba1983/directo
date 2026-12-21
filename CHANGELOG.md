@@ -5,7 +5,13 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 
 ## [Sin publicar]
 
+### Corregido
+- Recibir una versión más nueva de una canción ya no borra lo tuyo: se mezcla campo a campo y, si los dos habéis tocado lo mismo, lo tuyo se guarda.
+- Abrir y cerrar una canción sin cambiarla ya no la marca como más nueva que la de la banda.
+- Los textos traducidos se guardan bien para usarlos sin conexión.
+
 ### Añadido
+- «Solo para mí» en cada canción: mis notas, mi cejilla y mi transporte. No se envían a la banda.
 - Atajos del icono (Android y ordenador): Siguiente concierto, Repertorio, Armonía rápida, Mi práctica.
 - Acordes y escalas con sonido de guitarra española (muestras de nailon comunes).
 - Modo escenario: pie replanteado (herramientas en baldosas con icono y nombre; anterior, cuenta y siguiente en grande).

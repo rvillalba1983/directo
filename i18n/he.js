@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "לאט יותר",
 "Más rápida": "מהר יותר",
 "Letra": "טקסט",
-"Anterior": "הקודם"
+"Anterior": "הקודם",
+"Solo para mí": "רק בשבילי",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "זה לא נשלח ללהקה, ונשאר גם אם ישלחו לך גרסה אחרת של השיר.",
+"Mis notas": "ההערות שלי",
+"Mi cejilla": "הקאפו שלי",
+"Mi transporte": "הטרנספוזיציה שלי",
+"Como la banda": "כמו הלהקה",
+"Volver a mi versión anterior": "חזרה לגרסה הקודמת שלי"
 });

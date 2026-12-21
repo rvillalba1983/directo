@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Πιο αργά",
 "Más rápida": "Πιο γρήγορα",
 "Letra": "Κείμενο",
-"Anterior": "Προηγούμενο"
+"Anterior": "Προηγούμενο",
+"Solo para mí": "Μόνο για μένα",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Αυτό δεν στέλνεται στην μπάντα και μένει ακόμη κι αν σου στείλουν άλλη έκδοση του τραγουδιού.",
+"Mis notas": "Οι σημειώσεις μου",
+"Mi cejilla": "Το καποτάστο μου",
+"Mi transporte": "Η μεταφορά μου",
+"Como la banda": "Όπως η μπάντα",
+"Volver a mi versión anterior": "Επιστροφή στην προηγούμενη έκδοσή μου"
 });

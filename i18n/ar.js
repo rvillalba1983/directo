@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "أبطأ",
 "Más rápida": "أسرع",
 "Letra": "النص",
-"Anterior": "السابقة"
+"Anterior": "السابقة",
+"Solo para mí": "لي فقط",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "هذا لا يُرسل إلى الفرقة، ويبقى حتى لو أرسلوا لك نسخة أخرى من الأغنية.",
+"Mis notas": "ملاحظاتي",
+"Mi cejilla": "الكابو الخاص بي",
+"Mi transporte": "تصويري الخاص",
+"Como la banda": "مثل الفرقة",
+"Volver a mi versión anterior": "العودة إلى نسختي السابقة"
 });

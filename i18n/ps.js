@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ورو",
 "Más rápida": "چټک",
 "Letra": "متن",
-"Anterior": "مخکینۍ"
+"Anterior": "مخکینۍ",
+"Solo para mí": "یوازې زما لپاره",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "دا ډلې ته نه لېږل کېږي، او که د سندرې بله نسخه هم راشي پاتې کېږي.",
+"Mis notas": "زما یادښتونه",
+"Mi cejilla": "زما کاپو",
+"Mi transporte": "زما ټرانسپوز",
+"Como la banda": "د ډلې په څېر",
+"Volver a mi versión anterior": "زما پخوانۍ نسخې ته ستنېدل"
 });

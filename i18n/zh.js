@@ -25,7 +25,7 @@ I18N.add({
 "Buscar en el repertorio": "搜索曲目",
 "Buscar por título, artista o letra": "按标题、艺术家或歌词搜索",
 "Cadencia andaluza:": "安达卢西亚节奏：",
-"Canción": "宋",
+"Canción": "歌曲",
 "Canción anterior": "上一首歌曲",
 "Canción borrada": "歌曲已删除",
 "Cargar dos canciones de ejemplo": "加载两首示例歌曲",
@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "更慢",
 "Más rápida": "更快",
 "Letra": "文字",
-"Anterior": "上一首"
+"Anterior": "上一首",
+"Solo para mí": "仅自己可见",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "这些内容不会发给乐队，即使别人发来歌曲的新版本也会保留。",
+"Mis notas": "我的备注",
+"Mi cejilla": "我的变调夹",
+"Mi transporte": "我的移调",
+"Como la banda": "与乐队相同",
+"Volver a mi versión anterior": "恢复我之前的版本"
 });

@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ধীরে",
 "Más rápida": "দ্রুত",
 "Letra": "লেখা",
-"Anterior": "আগের"
+"Anterior": "আগের",
+"Solo para mí": "শুধু আমার জন্য",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "এটি ব্যান্ডকে পাঠানো হয় না, আর গানের অন্য সংস্করণ এলেও থেকে যায়।",
+"Mis notas": "আমার নোট",
+"Mi cejilla": "আমার কাপো",
+"Mi transporte": "আমার ট্রান্সপোজ",
+"Como la banda": "ব্যান্ডের মতো",
+"Volver a mi versión anterior": "আমার আগের সংস্করণে ফিরুন"
 });

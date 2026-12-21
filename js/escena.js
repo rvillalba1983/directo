@@ -111,7 +111,8 @@
         <span class="e-tempo"><i class="luz" aria-hidden="true"></i><b translate="no"></b></span>
         <span class="e-compas" translate="no"></span>
       </div>
-      <p class="e-notas" translate="no"></p>
+      <p class="e-notas de-todos" translate="no"></p>
+      <p class="e-notas mias" translate="no"></p>
       <div class="e-cuerpo"><div class="cifrado grande" translate="no"></div><div class="e-fin"></div></div>
       <div class="e-cuenta" aria-hidden="true" translate="no"></div>
       <footer class="e-pie">
@@ -134,7 +135,7 @@
     const cuerpo = $('.e-cuerpo');
     const st = { ids: [], i: 0, nombre: '', inicio: 0, despl: false, vel: 1, ultimo: 0, raf: 0, reloj: 0 };
 
-    function cancion() { return D.canciones.get(st.ids[st.i]); }
+    function cancion() { return D.ver(D.canciones.get(st.ids[st.i])); }
     function pintar() {
       const c = cancion();
       if (!c) return;
@@ -148,8 +149,11 @@
       $('.e-tempo').hidden = !c.bpm;
       $('.e-tempo b').textContent = c.bpm ? c.bpm + ' BPM' : '';
       $('.e-compas').textContent = c.compas && c.bpm ? c.compas : '';
-      $('.e-notas').textContent = c.notas || '';
-      $('.e-notas').hidden = !c.notas;
+      const mias = (c.mio && c.mio.notas) || '';
+      $('.e-notas.de-todos').textContent = c.notas || '';
+      $('.e-notas.de-todos').hidden = !c.notas;
+      $('.e-notas.mias').textContent = mias;
+      $('.e-notas.mias').hidden = !mias;
       $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor }) : '<p class="sin-letra">Sin letra ni acordes</p>';
       const s = D.canciones.get(st.ids[st.i + 1]);
       $('.sig').classList.toggle('ultima', !s);

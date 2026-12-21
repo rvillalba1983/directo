@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Polepole zaidi",
 "Más rápida": "Haraka zaidi",
 "Letra": "Maandishi",
-"Anterior": "Iliyotangulia"
+"Anterior": "Iliyotangulia",
+"Solo para mí": "Kwa ajili yangu tu",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Hii haitumwi kwa bendi, na inabaki hata ukitumiwa toleo jingine la wimbo.",
+"Mis notas": "Vidokezo vyangu",
+"Mi cejilla": "Kapo yangu",
+"Mi transporte": "Transpose yangu",
+"Como la banda": "Kama bendi",
+"Volver a mi versión anterior": "Rudi kwenye toleo langu la awali"
 });

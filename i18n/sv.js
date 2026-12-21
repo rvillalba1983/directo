@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Långsammare",
 "Más rápida": "Snabbare",
 "Letra": "Text",
-"Anterior": "Föregående"
+"Anterior": "Föregående",
+"Solo para mí": "Bara för mig",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Det här skickas inte till bandet och finns kvar även om du får en annan version av låten.",
+"Mis notas": "Mina anteckningar",
+"Mi cejilla": "Mitt capo",
+"Mi transporte": "Min transponering",
+"Como la banda": "Som bandet",
+"Volver a mi versión anterior": "Tillbaka till min tidigare version"
 });

@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ช้าลง",
 "Más rápida": "เร็วขึ้น",
 "Letra": "ตัวอักษร",
-"Anterior": "ก่อนหน้า"
+"Anterior": "ก่อนหน้า",
+"Solo para mí": "สำหรับฉันเท่านั้น",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "ส่วนนี้จะไม่ถูกส่งให้วง และจะยังอยู่แม้ได้รับเพลงเวอร์ชันอื่น",
+"Mis notas": "โน้ตของฉัน",
+"Mi cejilla": "คาโป้ของฉัน",
+"Mi transporte": "การเปลี่ยนคีย์ของฉัน",
+"Como la banda": "เหมือนวง",
+"Volver a mi versión anterior": "กลับไปเวอร์ชันก่อนหน้าของฉัน"
 });

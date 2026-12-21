@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Mai încet",
 "Más rápida": "Mai repede",
 "Letra": "Text",
-"Anterior": "Anterioara"
+"Anterior": "Anterioara",
+"Solo para mí": "Doar pentru mine",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Acestea nu se trimit trupei și rămân chiar dacă primești altă versiune a cântecului.",
+"Mis notas": "Notele mele",
+"Mi cejilla": "Capodastrul meu",
+"Mi transporte": "Transpunerea mea",
+"Como la banda": "Ca trupa",
+"Volver a mi versión anterior": "Înapoi la versiunea mea anterioară"
 });

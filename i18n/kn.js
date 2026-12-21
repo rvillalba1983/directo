@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "ನಿಧಾನ",
 "Más rápida": "ವೇಗ",
 "Letra": "ಪಠ್ಯ",
-"Anterior": "ಹಿಂದಿನದು"
+"Anterior": "ಹಿಂದಿನದು",
+"Solo para mí": "ನನಗೆ ಮಾತ್ರ",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "ಇದನ್ನು ಬ್ಯಾಂಡ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ, ಹಾಡಿನ ಬೇರೆ ಆವೃತ್ತಿ ಬಂದರೂ ಇದು ಉಳಿಯುತ್ತದೆ.",
+"Mis notas": "ನನ್ನ ಟಿಪ್ಪಣಿಗಳು",
+"Mi cejilla": "ನನ್ನ ಕಾಪೋ",
+"Mi transporte": "ನನ್ನ ಟ್ರಾನ್ಸ್‌ಪೋಸ್",
+"Como la banda": "ಬ್ಯಾಂಡ್‌ನಂತೆ",
+"Volver a mi versión anterior": "ನನ್ನ ಹಿಂದಿನ ಆವೃತ್ತಿಗೆ ಹಿಂತಿರುಗಿ"
 });

@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "آهسته‌تر",
 "Más rápida": "تندتر",
 "Letra": "متن",
-"Anterior": "قبلی"
+"Anterior": "قبلی",
+"Solo para mí": "فقط برای من",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "این برای گروه فرستاده نمی‌شود و حتی اگر نسخهٔ دیگری از آهنگ برسد باقی می‌ماند.",
+"Mis notas": "یادداشت‌های من",
+"Mi cejilla": "کاپوی من",
+"Mi transporte": "انتقال گام من",
+"Como la banda": "مثل گروه",
+"Volver a mi versión anterior": "بازگشت به نسخهٔ قبلی من"
 });

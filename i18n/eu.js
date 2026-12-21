@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Motelago",
 "Más rápida": "Azkarrago",
 "Letra": "Letra",
-"Anterior": "Aurrekoa"
+"Anterior": "Aurrekoa",
+"Solo para mí": "Niretzat bakarrik",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Hau ez zaio taldeari bidaltzen, eta gorde egiten da abestiaren beste bertsio bat bidaltzen badizute ere.",
+"Mis notas": "Nire oharrak",
+"Mi cejilla": "Nire kapoa",
+"Mi transporte": "Nire transposizioa",
+"Como la banda": "Taldeak bezala",
+"Volver a mi versión anterior": "Itzuli nire aurreko bertsiora"
 });

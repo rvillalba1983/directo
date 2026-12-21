@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Leuwih laun",
 "Más rápida": "Leuwih gancang",
 "Letra": "Téks",
-"Anterior": "Saméméhna"
+"Anterior": "Saméméhna",
+"Solo para mí": "Ngan keur kuring",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Ieu teu dikirim ka band, sarta tetep aya sanajan anjeun dikiriman versi séjén tina laguna.",
+"Mis notas": "Catetan kuring",
+"Mi cejilla": "Capo kuring",
+"Mi transporte": "Transposisi kuring",
+"Como la banda": "Sarua jeung band",
+"Volver a mi versión anterior": "Balik ka vérsi kuring saméméhna"
 });

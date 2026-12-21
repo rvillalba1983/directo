@@ -12,6 +12,9 @@
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, creada, cambiada}
+ *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos} (lo propio de cada músico),
+ *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó), practica…
+ *   ver(c)                    la canción tal como la toca este músico: con su cejilla y su transporte encima
  * Eventos (Musica.on): 'canciones', 'conciertos'.
  */
 window.Directo = (function () {
@@ -25,13 +28,31 @@ window.Directo = (function () {
       capo: 0, semitonos: 0, formas: false, duracion: null, notas: '', cifrado: '', creada: Date.now(), cambiada: Date.now() }, o || {});
   };
 
+  // Lo común a toda la banda. «cambiada» solo sube si cambia algo de esto: tocar lo propio, o abrir y cerrar la
+  // ficha, no hace que tu copia pase por más nueva que la de los demás.
+  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado'];
+  const valor = (c, f) => (c[f] == null || c[f] === '' ? null : c[f]);
+  const comunes = c => { const o = {}; COMUNES.forEach(f => { o[f] = valor(c, f); }); return o; };
+  const huella = c => JSON.stringify(comunes(c));
+  const huellas = new Map();
+  D.ver = function (c) {
+    const m = c && c.mio;
+    if (!m) return c;
+    const o = Object.assign({}, c);
+    if (m.capo != null) o.capo = m.capo;
+    if (m.semitonos != null) o.semitonos = m.semitonos;
+    return o;
+  };
+
   D.listo = M.db.todos('canciones').then(t => {
-    (t || []).forEach(c => D.canciones.set(c.id, c));
+    (t || []).forEach(c => { D.canciones.set(c.id, c); huellas.set(c.id, huella(c)); });
     M.emitir('canciones');
   }).catch(e => { console.error(e); M.aviso('Este navegador no deja guardar el repertorio.'); });
 
   D.guardar = function (c) {
-    c.cambiada = Date.now();
+    const h = huella(c);
+    if (huellas.get(c.id) !== h) c.cambiada = Date.now(); else c.miaCambiada = Date.now();
+    huellas.set(c.id, h);
     D.canciones.set(c.id, c);
     M.emitir('canciones', c);
     return M.db.guardar('canciones', c);
@@ -70,11 +91,17 @@ window.Directo = (function () {
 
   // ---------- copia de seguridad / compartir ----------
   // Lo que viaja en un archivo o en un enlace: un concierto con sus canciones, una canción o todo
-  // el audio vinculado de Practica es de este aparato: no viaja en archivos ni enlaces
-  const sinAudio = c => { const o = Object.assign({}, c); delete o.practica; delete o.practicaNombre; return o; };
+  // el audio vinculado de Practica es de este aparato: no viaja en archivos ni enlaces. Lo propio de cada músico
+  // solo entra en tu copia de seguridad, no en lo que se comparte.
+  const LOCALES = ['practica', 'practicaNombre', 'recibida', 'anterior', 'miaCambiada'];
+  const limpia = (c, todo) => { const o = Object.assign({}, c); LOCALES.forEach(f => delete o[f]); if (!todo) delete o.mio; return o; };
+  const apuntarBase = (c, n) => { c.recibida = Object.assign(comunes(n), { cambiada: n.cambiada || 0 }); };
   D.paquete = function (concierto, cancion) {
     const d = D.paquete1(concierto, cancion);
-    d.canciones = (d.canciones || []).map(sinAudio);
+    const todo = !concierto && !cancion;
+    // lo que se manda queda apuntado: así, cuando vuelva cambiado, se sabe qué ha tocado cada uno
+    if (!todo) d.canciones.forEach(c => { if (D.canciones.has(c.id)) { apuntarBase(c, c); M.db.guardar('canciones', c); } });
+    d.canciones = (d.canciones || []).map(c => limpia(c, todo));
     return d;
   };
   D.paquete1 = function (concierto, cancion) {
@@ -123,6 +150,43 @@ window.Directo = (function () {
     return c;
   }
 
+  // Una canción que ya tienes y llega otra vez (v = la tuya, n = la que llega). Campo a campo: lo que solo ha
+  // cambiado uno se respeta; si lo han cambiado los dos gana la más nueva, y lo tuyo no se pierde: las notas, la
+  // cejilla y el transporte pasan a «Solo para mí», y el resto queda en «anterior». Devuelve null si no hay nada nuevo.
+  function fundir(v, n) {
+    const b = v.recibida, nueva = (n.cambiada || 0) > (v.cambiada || 0);
+    if (b ? (n.cambiada || 0) <= b.cambiada : !nueva) return null;
+    const r = Object.assign({}, v), mio = Object.assign({}, v.mio);
+    let pierdo = false;
+    COMUNES.forEach(f => {
+      const a = valor(v, f), z = valor(n, f);
+      if (a === z) return;
+      const miaCambia = b ? a !== b[f] : true, suyaCambia = b ? z !== b[f] : true;
+      if (!suyaCambia || (miaCambia && !nueva)) return;       // se queda la mía
+      r[f] = n[f] === undefined ? null : n[f];
+      if (!miaCambia) return;
+      if (f === 'notas') { if (a && !mio.notas) mio.notas = a; }
+      else if (f === 'capo' || f === 'semitonos') { if ((b || a) && mio[f] == null) mio[f] = a || 0; }
+      else if (a) pierdo = true;
+    });
+    if (Object.keys(mio).length) r.mio = mio;
+    if (pierdo) r.anterior = Object.assign(comunes(v), { cambiada: v.cambiada || 0 });
+    apuntarBase(r, n);
+    r.cambiada = huella(r) === huella(n) ? n.cambiada : Math.max(v.cambiada || 0, n.cambiada || 0) + 1;
+    return r;
+  }
+  // Volver a tu versión de antes de recibir la última (y otra vez, para deshacerlo)
+  D.recuperarAnterior = function (c) {
+    const a = c.anterior;
+    if (!a) return;
+    c.anterior = Object.assign(comunes(c), { cambiada: c.cambiada });
+    COMUNES.forEach(f => { c[f] = a[f]; });
+    const d = D.nueva();
+    COMUNES.forEach(f => { if (c[f] == null) c[f] = d[f]; });
+    return D.guardar(c);
+  };
+  function meter(c, base) { D.canciones.set(c.id, c); huellas.set(c.id, huella(c)); if (base) apuntarBase(c, base); return M.db.guardar('canciones', c); }
+
   D.importar = async function (files) {
     let nc = 0, nk = 0;
     const idsK = [];
@@ -134,7 +198,11 @@ window.Directo = (function () {
         (j.canciones || []).forEach(c => {
           if (!c || !c.id) return;
           const v = D.canciones.get(c.id);
-          if (!v || (c.cambiada || 0) > (v.cambiada || 0)) { D.canciones.set(c.id, Object.assign(D.nueva(), c)); M.db.guardar('canciones', D.canciones.get(c.id)); nc++; }
+          const n = Object.assign(D.nueva(), limpia(c, true));
+          const r = v ? fundir(v, n) : n;
+          if (!r) return;
+          if (v && !v.mio && n.mio) r.mio = Object.assign({}, n.mio, r.mio);
+          meter(r, v ? null : n); nc++;
         });
         (j.conciertos || []).forEach(k => {
           if (!k || !k.id) return;
@@ -144,7 +212,7 @@ window.Directo = (function () {
         });
       } else {
         const c = deChordPro(txt, f.name);
-        if (c.titulo || c.cifrado) { D.canciones.set(c.id, c); await M.db.guardar('canciones', c); nc++; }
+        if (c.titulo || c.cifrado) { await meter(c); nc++; }
       }
     }
     if (nk) D.guardarConciertos();

@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Sekinroq",
 "Más rápida": "Tezroq",
 "Letra": "Matn",
-"Anterior": "Oldingi"
+"Anterior": "Oldingi",
+"Solo para mí": "Faqat men uchun",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "Bu guruhga yuborilmaydi va qoʻshiqning boshqa versiyasi kelsa ham saqlanib qoladi.",
+"Mis notas": "Mening eslatmalarim",
+"Mi cejilla": "Mening kapom",
+"Mi transporte": "Mening transpozitsiyam",
+"Como la banda": "Guruhdagidek",
+"Volver a mi versión anterior": "Oldingi versiyamga qaytish"
 });

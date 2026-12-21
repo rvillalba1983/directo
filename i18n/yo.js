@@ -185,5 +185,12 @@ I18N.add({
 "Más lenta": "Lọra si",
 "Más rápida": "Yara si",
 "Letra": "Ọrọ",
-"Anterior": "Ti tẹlẹ"
+"Anterior": "Ti tẹlẹ",
+"Solo para mí": "Fún mi nìkan",
+"Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.": "A kì í fi èyí ránṣẹ́ sí ẹgbẹ́ olórin, ó sì máa wà bí wọ́n tilẹ̀ fi ẹ̀dà orin mìíràn ránṣẹ́ sí ọ.",
+"Mis notas": "Àkọsílẹ̀ mi",
+"Mi cejilla": "Capo mi",
+"Mi transporte": "Ìyípadà ohùn mi",
+"Como la banda": "Bí ti ẹgbẹ́",
+"Volver a mi versión anterior": "Padà sí ẹ̀dà mi ti tẹ́lẹ̀"
 });
