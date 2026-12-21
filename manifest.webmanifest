@@ -18,5 +18,11 @@
   ],
   "file_handlers": [
     { "action": "./", "accept": { "application/json": [".json"], "text/plain": [".cho", ".chopro", ".pro", ".txt"] } }
+  ],
+  "shortcuts": [
+    { "name": "Siguiente concierto", "url": "./?atajo=concierto", "icons": [{ "src": "img/iconos/icono-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Repertorio", "url": "./#h-repertorio", "icons": [{ "src": "img/iconos/icono-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Armonía rápida", "url": "./#h-armonia", "icons": [{ "src": "img/iconos/icono-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Mi práctica", "url": "./#mi-practica", "icons": [{ "src": "img/iconos/icono-192.png", "sizes": "192x192", "type": "image/png" }] }
   ]
 }
