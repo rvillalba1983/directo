@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Jakinarazpenak isilean",
 "Cargador a mano": "Kargagailua eskura",
 "Instrumento afinado": "Tresna afinatuta",
-"Mirar otra vez": "Begiratu berriro"
+"Mirar otra vez": "Begiratu berriro",
+"Reloj del concierto": "Kontzertuaren erlojua",
+"Llevas": "Daramazu",
+"Tiempo pasado": "Denboraz gain",
+"Quedan": "Geratzen da",
+"Acabarás a las": "Amaiera-ordua",
+"Te vas a pasar": "Pasatuko zara",
+"Te van a sobrar": "Soberan izango duzu",
+"Vas en hora": "Garaiz zoaz",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Jarri adostutako denbora «Emanaldiaren fitxa» atalean, eta zenbat geratzen den ikusiko duzu.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Jarri abestien iraupena, eta zer ordutan amaituko duzun ikusiko duzu.",
+"Empezar de cero": "Zerotik hasi",
+"Afinador": "Afinagailua",
+"Afinar": "Afinatu"
 });

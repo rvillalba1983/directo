@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notifikationer på lydløs",
 "Cargador a mano": "Oplader ved hånden",
 "Instrumento afinado": "Instrumentet er stemt",
-"Mirar otra vez": "Tjek igen"
+"Mirar otra vez": "Tjek igen",
+"Reloj del concierto": "Koncertur",
+"Llevas": "Spillet",
+"Tiempo pasado": "Over tiden",
+"Quedan": "Tilbage",
+"Acabarás a las": "Du slutter kl.",
+"Te vas a pasar": "Du går over med",
+"Te van a sobrar": "Du får tilovers",
+"Vas en hora": "Du er i tide",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Skriv den aftalte tid under “Koncertoplysninger”, så ser du, hvor meget der er tilbage.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Skriv sangenes længde, så ser du, hvornår du slutter.",
+"Empezar de cero": "Start fra nul",
+"Afinador": "Stemmeapparat",
+"Afinar": "Stem"
 });

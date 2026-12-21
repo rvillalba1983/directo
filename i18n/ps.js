@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "خبرتیاوې غلې",
 "Cargador a mano": "چارجر نږدې",
 "Instrumento afinado": "ساز سُر دی",
-"Mirar otra vez": "بیا وګوره"
+"Mirar otra vez": "بیا وګوره",
+"Reloj del concierto": "د کنسرټ ساعت",
+"Llevas": "تېر شوی",
+"Tiempo pasado": "له وخته زیات",
+"Quedan": "پاتې",
+"Acabarás a las": "پای ته به ورسېږې په",
+"Te vas a pasar": "زیات به شي",
+"Te van a sobrar": "پاتې به شي",
+"Vas en hora": "پر وخت یې",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "په «د کنسرت معلومات» کې ټاکلی وخت ولیکه چې وګورې څومره پاتې دی.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "د سندرو اوږدوالی ولیکه چې وګورې کله پای ته رسېږې.",
+"Empezar de cero": "له صفره پیل",
+"Afinador": "سُر برابروونکی",
+"Afinar": "سُر کړه"
 });

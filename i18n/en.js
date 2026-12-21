@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notifications silenced",
 "Cargador a mano": "Charger at hand",
 "Instrumento afinado": "Instrument in tune",
-"Mirar otra vez": "Check again"
+"Mirar otra vez": "Check again",
+"Reloj del concierto": "Gig clock",
+"Llevas": "Elapsed",
+"Tiempo pasado": "Over time",
+"Quedan": "Left",
+"Acabarás a las": "You will finish at",
+"Te vas a pasar": "You will run over by",
+"Te van a sobrar": "You will have spare",
+"Vas en hora": "You are on time",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Enter the agreed length in “Gig details” to see how much is left.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Enter the length of the songs to see when you will finish.",
+"Empezar de cero": "Start from zero",
+"Afinador": "Tuner",
+"Afinar": "Tune"
 });

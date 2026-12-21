@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "通知已静音",
 "Cargador a mano": "充电器在手边",
 "Instrumento afinado": "乐器已调好音",
-"Mirar otra vez": "再检查一次"
+"Mirar otra vez": "再检查一次",
+"Reloj del concierto": "演出时钟",
+"Llevas": "已用",
+"Tiempo pasado": "超时",
+"Quedan": "剩余",
+"Acabarás a las": "预计结束时间",
+"Te vas a pasar": "将超时",
+"Te van a sobrar": "将剩余",
+"Vas en hora": "时间正好",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "在“演出信息”里填写约定时长，就能看到还剩多少。",
+"Pon la duración de las canciones y verás a qué hora acabas.": "填写歌曲时长，就能看到几点结束。",
+"Empezar de cero": "从零开始",
+"Afinador": "调音器",
+"Afinar": "调音"
 });

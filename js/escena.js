@@ -5,6 +5,8 @@
  * tono, cejilla, tempo con luz que late, notas, siguiente canción, reloj y tiempo de concierto.
  * Con un concierto: pausas con cuenta atrás, bises, y una lista para saltar a cualquier canción (también del
  * repertorio) y volver después a donde ibas; las que ya han sonado fuera de orden no se repiten.
+ * Afinador (afinar.js de musica-comun, con la afinación de la canción) y reloj del concierto: lo que queda del tiempo
+ * pactado y, con las duraciones, a qué hora se acaba y si te pasas.
  * Cuenta de entrada y clic (con la pantalla bloqueada sigue sonando), desplazar la letra solo,
  * letra más grande o más pequeña, tema de noche o de día. Pantalla siempre encendida.
  * Pedal: cualquier pedal Bluetooth que haga de teclado (pasa páginas: AirTurn, PageFlip, Donner, M-Vave…)
@@ -106,12 +108,13 @@
         <button type="button" class="e-b cerrar" aria-label="Salir del escenario" title="Salir (Esc)">✕</button>
         <button type="button" class="e-b e-lista-b" aria-label="Lista de canciones" title="Lista de canciones"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span class="e-pos" translate="no"></span></button>
         <h2 class="e-titulo" translate="no"></h2>
-        <span class="e-reloj" translate="no"><b class="hora"></b><small class="lleva"></small></span>
+        <button type="button" class="e-reloj" title="Reloj del concierto" aria-label="Reloj del concierto"><span translate="no"><b class="hora"></b><small class="lleva"></small></span></button>
       </header>
       <div class="e-datos">
-        <button type="button" class="e-tono" title="Dar el tono" aria-label="Dar el tono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg><span></span></button><span class="e-capo"></span><span class="e-afin"></span>
+        <button type="button" class="e-tono" title="Dar el tono" aria-label="Dar el tono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg><span></span></button><span class="e-capo"></span>
         <span class="e-tempo"><i class="luz" aria-hidden="true"></i><b translate="no"></b></span>
         <span class="e-compas" translate="no"></span>
+        <button type="button" class="e-tono e-afin" title="Afinador" aria-label="Afinador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v7a4 4 0 0 0 8 0V3M12 14v7"/></svg><span></span></button>
       </div>
       <p class="e-notas de-todos" translate="no"></p>
       <p class="e-notas mias" translate="no"></p>
@@ -123,6 +126,12 @@
         <p class="e-lista-nota">Toca una canción para tocarla ahora: luego vuelves a donde ibas.</p>
         <div class="e-lista-c"></div>
       </div>
+      <div class="e-lista e-afinar" role="dialog" aria-label="Afinador" hidden>
+        <div class="e-lista-cab"><h3 class="af-t"></h3><button type="button" class="e-b af-x" aria-label="Cerrar">✕</button></div>
+        <div class="af-caja"></div>
+      </div>
+      <div class="e-horas" role="dialog" aria-label="Reloj del concierto" hidden><dl></dl><p></p>
+        <div class="fila-botones"><button type="button" class="e-b h-cero">Empezar de cero</button><button type="button" class="e-b h-x">Cerrar</button></div></div>
       <footer class="e-pie">
         <div class="e-herr">
           <button type="button" class="e-t clic" aria-pressed="false" title="Clic durante la canción"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8l-2.6-15h-2.8z"/><path d="M12 15l5-9"/></svg><span>Clic</span></button>
@@ -142,7 +151,7 @@
     const $ = s => el.querySelector(s);
     const cuerpo = $('.e-cuerpo');
     // extra: canción que se toca fuera de orden; vuelta: por dónde se sigue después; hechas: índices ya tocados fuera de orden
-    const st = { k: null, extra: null, vuelta: 0, hechas: new Set(), tocadas: new Set(), desde: 0, sono: false, pausas: {}, ids: [], i: 0, nombre: '', inicio: 0, despl: false, vel: 1, ultimo: 0, raf: 0, reloj: 0 };
+    const st = { k: null, extra: null, vuelta: 0, hechas: new Set(), tocadas: new Set(), desde: 0, sono: false, pausas: {}, ids: [], i: 0, nombre: '', inicio: 0, sesion: 0, cierre: 0, despl: false, vel: 1, ultimo: 0, raf: 0, reloj: 0 };
 
     const idActual = () => st.extra || st.ids[st.i];
     function cancion() { return D.ver(D.canciones.get(idActual())); }
@@ -161,13 +170,56 @@
     function dejar() {
       if (pausa() || !cancion() || !sonoYa()) return;
       st.tocadas.add(idActual());
-      if (st.k && D.apuntarTocada) D.apuntarTocada(st.k.id, idActual(), st.inicio);
+      if (st.k && D.apuntarTocada) D.apuntarTocada(st.k.id, idActual(), st.sesion);
     }
     // dar el tono: el acorde de la tónica, flojito, para entrar afinado
     function darTono() {
       const c = pausa() ? null : cancion();
       if (c && c.tonica != null) A.tocar({ raiz: (c.tonica + (c.semitonos || 0) + 120) % 12, calidad: c.menor ? 'm' : '', bajo: null }, { vol: 0.2, dur: 3 });
     }
+    // la de la canción; en una pausa, la de la siguiente
+    function afinacion() {
+      const c = pausa() ? D.canciones.get(st.ids.slice(st.i).find(id => !D.esPausa(id))) : cancion();
+      return D.afinacion(c && c.afinacion);
+    }
+    let af = null;
+    function afinador(si) {
+      if (af) { af.parar(); af = null; }
+      $('.e-afinar').hidden = !si;
+      if (!si) { el.focus(); return; }
+      verHoras(false);
+      Clic.parar(); desplazar(false);
+      $('.af-t').textContent = afinacion()[1];
+      af = Afinar.crear($('.af-caja'), { cuerdas: afinacion()[2] });
+    }
+    // reloj del concierto: lo que falta por tocar (sin bises hasta llegar a ellos) contra lo que queda del tiempo pactado
+    function horas() {
+      const ahora = Date.now(), n = nMain(), p = pausa(), c = p ? null : cancion();
+      const desde = st.extra ? st.vuelta : st.i + 1, enPrincipal = (st.extra ? desde : st.i) < n;
+      const falta = desde < 0 ? [] : st.ids.slice(desde, enPrincipal ? n : undefined).filter((x, j) => !st.hechas.has(desde + j));
+      const esta = p ? (p.seg || 0) - (ahora - (st.pausas[st.i] || ahora)) / 1000 : ((c && c.duracion) || 0) - (ahora - st.desde) / 1000;
+      const completas = (p || (c && c.duracion)) && D.soloCanciones(falta).every(id => D.canciones.get(id).duracion);
+      const lleva = (ahora - st.inicio) / 1000, resto = Math.max(0, esta) + D.duracion(falta, st.k);
+      const quedan = st.k && st.k.tiempo ? st.k.tiempo * 60 - lleva : null;
+      return { lleva, quedan, acaba: completas ? ahora + resto * 1000 : null, pasa: completas && quedan != null ? resto - quedan : null };
+    }
+    const signo = s => (s < 0 ? '−' : '+') + (D.mmss(Math.abs(s)) || '0:00');
+    function pintarReloj() {
+      const hora = t => new Date(t).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      $('.hora').textContent = hora(Date.now());
+      const varias = st.ids.length > 1, h = varias && horas();
+      $('.e-reloj').disabled = !varias;
+      $('.lleva').textContent = !varias ? '' : h.quedan == null ? D.mmss(Math.max(1, h.lleva)) : signo(-h.quedan);
+      $('.e-reloj').classList.toggle('tarde', !!h && ((h.quedan != null && h.quedan < 0) || h.pasa > 60));
+      if ($('.e-horas').hidden || !varias) return;
+      const f = [['Llevas', D.mmss(Math.max(1, h.lleva))]];
+      if (h.quedan != null) f.push(h.quedan < 0 ? ['Tiempo pasado', D.mmss(-h.quedan) || '0:00'] : ['Quedan', D.mmss(h.quedan) || '0:00']);
+      if (h.acaba) f.push(['Acabarás a las', hora(h.acaba)]);
+      if (h.pasa != null) f.push(h.pasa > 60 ? ['Te vas a pasar', D.mmss(h.pasa), 1] : h.pasa < -60 ? ['Te van a sobrar', D.mmss(-h.pasa)] : ['Vas en hora', '✓']);
+      $('.e-horas dl').innerHTML = f.map(([t, v, mal]) => `<div${mal ? ' class="tarde"' : ''}><dt>${t}</dt><dd translate="no">${v}</dd></div>`).join('');
+      $('.e-horas p').textContent = st.k && !st.k.tiempo ? 'Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.' : !h.acaba ? 'Pon la duración de las canciones y verás a qué hora acabas.' : '';
+    }
+    function verHoras(si) { $('.e-horas').hidden = !si; if (si) pintarReloj(); }
     function pintarPausa() {
       const p = pausa(); if (!p || !p.seg) return;
       const fin = (st.pausas[st.i] = st.pausas[st.i] || Date.now()) + p.seg * 1000, q = Math.round((fin - Date.now()) / 1000);
@@ -187,7 +239,7 @@
       $('.e-tono').hidden = c.tonica == null;
       $('.e-tono span').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
       $('.e-capo').innerHTML = c.capo ? `<span>Cejilla</span> <b translate="no">${c.capo}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
-      $('.e-afin').textContent = c.afinacion ? D.afinacion(c.afinacion)[1] : '';
+      $('.e-afin span').textContent = afinacion()[0] ? afinacion()[1] : 'Afinar';
       $('.e-tempo').hidden = !c.bpm;
       $('.e-tempo b').textContent = c.bpm ? c.bpm + ' BPM' : '';
       $('.e-compas').textContent = c.compas && c.bpm ? c.compas : '';
@@ -324,14 +376,18 @@
     }
     function tic() {
       pintarPausa();
-      const d = new Date();
-      $('.hora').textContent = d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-      $('.lleva').textContent = st.ids.length > 1 ? D.mmss(Math.max(1, (Date.now() - st.inicio) / 1000)) : '';
+      pintarReloj();
     }
 
     $('.cerrar').onclick = () => cerrar();
     $('.ant').onclick = atras;
     $('.e-tono').onclick = darTono;
+    $('.e-afin').onclick = () => afinador(true);
+    $('.af-x').onclick = () => afinador(false);
+    $('.e-reloj').onclick = () => verHoras($('.e-horas').hidden);
+    $('.h-x').onclick = () => verHoras(false);
+    $('.h-cero').onclick = () => { st.inicio = Date.now(); pintarReloj(); };
+    M.on('oculta', () => { if (af) afinador(false); });
     $('.sig').onclick = () => ir(siguiente());
     $('.e-lista-b').onclick = () => verLista(true);
     $('.e-lista-x').onclick = () => verLista(false);
@@ -402,21 +458,28 @@
     });
 
     function abrir(ids, i, nombre, k) {
-      st.k = k || null; st.extra = null; st.hechas = new Set(); st.tocadas = new Set(); st.pausas = {}; st.desde = Date.now(); st.sono = false;
+      // si has salido un momento a mitad del concierto, el reloj y lo ya tocado siguen
+      const sigue = !!k && !!st.k && k.id === st.k.id && st.tocadas.size > 0 && Date.now() - st.cierre < 15 * 60000;
+      if (!sigue) { st.tocadas = new Set(); st.inicio = st.sesion = Date.now(); }
+      verHoras(false);
+      st.k = k || null; st.extra = null; st.hechas = new Set(); st.pausas = {}; st.desde = Date.now(); st.sono = false;
       $('.e-lista').hidden = true;
-      st.ids = ids; st.i = i || 0; st.nombre = nombre || ''; st.inicio = Date.now(); st.vel = 1;
+      st.ids = ids; st.i = i || 0; st.nombre = nombre || ''; st.vel = 1;
       el.hidden = false;
       document.documentElement.classList.add('en-escena');
       pintar();
       tic(); st.reloj = setInterval(tic, 1000);
       M.despierto(true);
-      try { if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen({ navigationUI: 'hide' }).catch(() => {}); } catch (e) {}
+      try { if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen({ navigationUI: 'hide' })
+        // si se cierra antes de llegar a pantalla completa, se sale de ella
+        .then(() => { if (el.hidden && document.fullscreenElement) return document.exitFullscreen(); }).catch(() => {}); } catch (e) {}
       history.pushState({ escena: 1 }, '');
       el.focus();
     }
     function cerrar(desdeHistoria) {
       if (el.hidden) return;
-      dejar();
+      dejar(); st.cierre = Date.now();
+      if (af) afinador(false);
       Clic.parar(); desplazar(false);
       clearInterval(st.reloj);
       if (gr.rec) pararEnsayo();
@@ -429,7 +492,7 @@
     window.addEventListener('popstate', () => cerrar(true));
     M.on('canciones', () => { if (!el.hidden) pintar(); });
     el.tabIndex = -1;
-    return { el, abrir, cerrar, darTono, get enLista() { return !$('.e-lista').hidden; }, verLista, avanzar, volver, empezarCuenta, pintarBotones, get abierta() { return !el.hidden; },
+    return { el, abrir, cerrar, darTono, get enLista() { return !$('.e-lista').hidden; }, verLista, get afinando() { return !!af; }, afinador, avanzar, volver, empezarCuenta, pintarBotones, get abierta() { return !el.hidden; },
       clic() { $('.clic').click(); } };
   }
 
@@ -447,14 +510,16 @@
     }
     if (alPedal) alPedal(codigo);
     if (!E || !E.abierta) return codigo !== 'Escape' && !!D.pruebaPedal && D.pruebaPedal(codigo, (ACCIONES.find(x => x[0] === accionDe(codigo)) || [])[1]);
-    if (codigo === 'Escape') { if (E.enLista) E.verLista(false); else E.cerrar(); return true; }
-    if (E.enLista) return false;
+    if (codigo === 'Escape') { if (E.afinando) E.afinador(false); else if (E.enLista) E.verLista(false); else E.cerrar(); return true; }
     const a = accionDe(codigo);
+    if (E.afinando) { if (a) E.afinador(false); return !!a; }     // cualquier pisada cierra el afinador
+    if (E.enLista) return false;
     if (a === 'avanzar') E.avanzar();
     else if (a === 'volver') E.volver();
     else if (a === 'cuenta') E.empezarCuenta();
     else if (a === 'clic') E.clic();
     else if (a === 'tono') E.darTono();
+    else if (a === 'afinar') E.afinador(true);
     else return false;
     return true;
   }
@@ -486,7 +551,7 @@
   if (M.ajustes.get('midi', false)) usarMidi().catch(() => {});
 
   // ---------- utilidad «Escenario y pedal» ----------
-  const ACCIONES = [['avanzar', 'Avanzar'], ['volver', 'Volver'], ['cuenta', 'Cuenta de entrada'], ['clic', 'Clic sí o no'], ['tono', 'Dar el tono']];
+  const ACCIONES = [['avanzar', 'Avanzar'], ['volver', 'Volver'], ['cuenta', 'Cuenta de entrada'], ['clic', 'Clic sí o no'], ['tono', 'Dar el tono'], ['afinar', 'Afinador']];
   M.registrar({
     id: 'escenario', titulo: 'Escenario y pedal', icono: ICONO,
     resumen: 'Cómo se ve y suena el modo escenario, y tu pedal para pasar páginas y canciones sin manos.',

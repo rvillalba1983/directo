@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "నోటిఫికేషన్‌లు నిశ్శబ్దం",
 "Cargador a mano": "ఛార్జర్ దగ్గర ఉంది",
 "Instrumento afinado": "వాయిద్యం శ్రుతిలో ఉంది",
-"Mirar otra vez": "మళ్లీ చూడండి"
+"Mirar otra vez": "మళ్లీ చూడండి",
+"Reloj del concierto": "కచేరీ గడియారం",
+"Llevas": "గడిచింది",
+"Tiempo pasado": "సమయం దాటింది",
+"Quedan": "మిగిలింది",
+"Acabarás a las": "ముగిసే సమయం",
+"Te vas a pasar": "ఎక్కువ పడుతుంది",
+"Te van a sobrar": "మిగులుతుంది",
+"Vas en hora": "సమయానికి ఉన్నారు",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«కచేరీ వివరాలు»లో అనుకున్న సమయం రాస్తే ఎంత మిగిలిందో కనిపిస్తుంది.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "పాటల నిడివి రాస్తే ఎప్పుడు ముగుస్తుందో కనిపిస్తుంది.",
+"Empezar de cero": "సున్నా నుండి మొదలు",
+"Afinador": "ట్యూనర్",
+"Afinar": "శ్రుతి చేయి"
 });

@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Ìfitónilétí ti dákẹ́",
 "Cargador a mano": "Ṣájà wà nítòsí",
 "Instrumento afinado": "Ohun èlò orin ti bá ohùn mu",
-"Mirar otra vez": "Tún wò ó"
+"Mirar otra vez": "Tún wò ó",
+"Reloj del concierto": "Aago eré",
+"Llevas": "Ó ti kọjá",
+"Tiempo pasado": "Ó ti ju àkókò",
+"Quedan": "Ó kù",
+"Acabarás a las": "Wàá parí ní",
+"Te vas a pasar": "Wàá fi kọjá",
+"Te van a sobrar": "Yóò ṣẹ́kù fún ọ",
+"Vas en hora": "O wà ní àkókò",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Fi àkókò tí ẹ fohùn ṣọ̀kan lé sínú “Àlàyé eré” láti rí èyí tó kù.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Fi gígùn àwọn orin sí i láti rí ìgbà tí wàá parí.",
+"Empezar de cero": "Bẹ̀rẹ̀ láti òdo",
+"Afinador": "Atún-ohùn-ṣe",
+"Afinar": "Tún ohùn ṣe"
 });

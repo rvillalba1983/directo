@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notificări pe silențios",
 "Cargador a mano": "Încărcător la îndemână",
 "Instrumento afinado": "Instrument acordat",
-"Mirar otra vez": "Verifică din nou"
+"Mirar otra vez": "Verifică din nou",
+"Reloj del concierto": "Ceasul concertului",
+"Llevas": "Trecut",
+"Tiempo pasado": "Peste timp",
+"Quedan": "Rămas",
+"Acabarás a las": "Termini la",
+"Te vas a pasar": "Vei depăși cu",
+"Te van a sobrar": "Îți vor rămâne",
+"Vas en hora": "Ești la timp",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Pune timpul stabilit în „Fișa concertului” și vezi cât a rămas.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Pune durata cântecelor și vezi la ce oră termini.",
+"Empezar de cero": "Ia-o de la zero",
+"Afinador": "Acordor",
+"Afinar": "Acordează"
 });

@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Đã tắt tiếng thông báo",
 "Cargador a mano": "Có sẵn bộ sạc",
 "Instrumento afinado": "Nhạc cụ đã lên dây",
-"Mirar otra vez": "Kiểm tra lại"
+"Mirar otra vez": "Kiểm tra lại",
+"Reloj del concierto": "Đồng hồ buổi diễn",
+"Llevas": "Đã qua",
+"Tiempo pasado": "Quá giờ",
+"Quedan": "Còn lại",
+"Acabarás a las": "Sẽ xong lúc",
+"Te vas a pasar": "Sẽ quá",
+"Te van a sobrar": "Sẽ dư",
+"Vas en hora": "Đúng giờ",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Nhập thời lượng đã thỏa thuận trong “Thông tin buổi diễn” để xem còn bao nhiêu.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Nhập thời lượng bài hát để xem mấy giờ xong.",
+"Empezar de cero": "Bắt đầu lại từ đầu",
+"Afinador": "Máy lên dây",
+"Afinar": "Lên dây"
 });

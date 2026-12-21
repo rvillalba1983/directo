@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notifiche silenziate",
 "Cargador a mano": "Caricatore a portata di mano",
 "Instrumento afinado": "Strumento accordato",
-"Mirar otra vez": "Controlla di nuovo"
+"Mirar otra vez": "Controlla di nuovo",
+"Reloj del concierto": "Orologio del concerto",
+"Llevas": "Trascorso",
+"Tiempo pasado": "Tempo superato",
+"Quedan": "Rimane",
+"Acabarás a las": "Finirai alle",
+"Te vas a pasar": "Sforerai di",
+"Te van a sobrar": "Ti avanzeranno",
+"Vas en hora": "Sei in orario",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Inserisci il tempo concordato in «Scheda del concerto» per vedere quanto manca.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Inserisci la durata delle canzoni per vedere a che ora finisci.",
+"Empezar de cero": "Ricomincia da zero",
+"Afinador": "Accordatore",
+"Afinar": "Accorda"
 });

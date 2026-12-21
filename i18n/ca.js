@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notificacions en silenci",
 "Cargador a mano": "Carregador a mà",
 "Instrumento afinado": "Instrument afinat",
-"Mirar otra vez": "Torna-ho a mirar"
+"Mirar otra vez": "Torna-ho a mirar",
+"Reloj del concierto": "Rellotge del concert",
+"Llevas": "Portes",
+"Tiempo pasado": "Temps passat",
+"Quedan": "Queden",
+"Acabarás a las": "Acabaràs a les",
+"Te vas a pasar": "Et passaràs",
+"Te van a sobrar": "Et sobraran",
+"Vas en hora": "Vas a l’hora",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Posa el temps pactat a «Fitxa del bolo» i veuràs quant queda.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Posa la durada de les cançons i veuràs a quina hora acabes.",
+"Empezar de cero": "Començar de zero",
+"Afinador": "Afinador",
+"Afinar": "Afinar"
 });

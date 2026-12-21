@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Ọkwa agbachiela nkịtị",
 "Cargador a mano": "Chaja dị nso",
 "Instrumento afinado": "A kwụziela ngwá egwú",
-"Mirar otra vez": "Lelee ọzọ"
+"Mirar otra vez": "Lelee ọzọ",
+"Reloj del concierto": "Elekere ihe nkiri",
+"Llevas": "Gafere",
+"Tiempo pasado": "Karịrị oge",
+"Quedan": "Fọdụrụ",
+"Acabarás a las": "Ị ga-emecha na",
+"Te vas a pasar": "Ị ga-akarị",
+"Te van a sobrar": "Ọ ga-afọdụrụ gị",
+"Vas en hora": "Ị nọ n’oge",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Tinye oge ekwekọrịtara na “Ozi mmemme egwú” ka ị hụ ihe fọdụrụ.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Tinye ogologo abụ ka ị hụ mgbe ị ga-emecha.",
+"Empezar de cero": "Malite na efu",
+"Afinador": "Ngwa nkwụzi ụda",
+"Afinar": "Kwụzie ụda"
 });

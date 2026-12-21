@@ -277,8 +277,12 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .e-cab { display: flex; align-items: center; gap: 12px; padding: 10px 14px 4px; }
 .e-titulo { flex: 1; min-width: 0; font-size: clamp(1.4rem, 4.5vw, 2.6rem); text-transform: uppercase; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .e-pos { font: 500 1rem 'DM Mono', monospace; opacity: .6; }
-.e-reloj { display: flex; flex-direction: column; align-items: flex-end; font: 500 1.05rem 'DM Mono', monospace; }
-.e-reloj small { opacity: .6; font-size: .8rem; }
+.e-reloj { min-height: 48px; padding: 2px 4px; border: 0; background: none; color: inherit; font: 500 1.05rem 'DM Mono', monospace; }
+.e-reloj span { direction: ltr; display: flex; flex-direction: column; align-items: flex-end; }
+.e-reloj b { font-weight: inherit; }
+.e-reloj small { opacity: .7; font-size: .85rem; }
+.e-reloj.tarde small { opacity: 1; color: var(--piloto); font-weight: 700; }
+.e-reloj:disabled { cursor: default; }
 .e-b { min-width: 52px; min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 12px; border-radius: 14px; border: 1px solid rgba(255, 255, 255, .2); background: rgba(255, 255, 255, .06); color: inherit; font-weight: 800; }
 .tema-dia .e-b { border-color: rgba(0, 0, 0, .25); background: rgba(0, 0, 0, .04); }
 .e-b svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 2.4; }
@@ -412,7 +416,7 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 
 /* escenario: pausa con cuenta atrás y lista para saltar de canción */
 .en-pausa .e-cuerpo { display: grid; place-content: center; text-align: center; }
-.en-pausa .e-fin, .en-pausa .e-datos, .en-pausa .e-notas { display: none; }
+.en-pausa .e-fin, .en-pausa .e-notas { display: none; }
 .p-resta { margin: 0; font: 400 min(34vw, 38vh)/1 'Anton', sans-serif; font-variant-numeric: tabular-nums; }
 .p-resta.pasada { color: var(--piloto); }
 .p-hora { margin: .6em 0 0; font: 700 1.3rem 'Figtree', sans-serif; }
@@ -464,7 +468,6 @@ input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); b
 .k-avisos li { padding: 4px 0; }
 .k-avisos li span { color: var(--suave); }
 .k-avisos .enlace { text-align: start; margin-inline-end: 18px; min-height: 40px; }
-.e-afin { font-weight: 700; }
 
 /* «¿Todo listo?» (21-dic) */
 .tl ul { list-style: none; margin: 0; padding: 0; }
@@ -483,3 +486,22 @@ input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); b
 .tl-mano input { width: 26px; height: 26px; margin: 0 1px; flex: none; accent-color: var(--verde); }
 .tl-total { font: 400 1.7rem/1.2 'Anton', sans-serif; text-transform: uppercase; color: var(--foco); }
 .tl-total.bien { color: var(--verde); }
+
+/* escenario: afinador y reloj del concierto (21-dic) */
+.e-tono[hidden] { display: none; }
+.e-afinar .e-lista-cab { align-items: center; }
+.e-afinar h3 { flex: 1; margin: 0; }
+.af-caja { flex: 1; overflow: auto; display: grid; align-content: center; padding: 0 14px 30px; }
+.af-caja .af-nota { font-family: 'Anton', sans-serif; font-weight: 400; }
+.tema-dia .af { --af-ok: #147a3f; --af-mal: #B4231A; }
+.e-horas { position: absolute; z-index: 2; top: calc(66px + env(safe-area-inset-top)); inset-inline-end: 10px; width: min(330px, calc(100vw - 20px)); padding: 14px 16px; border-radius: 16px; border: 1px solid rgba(128, 128, 128, .5); background: #161412; }
+.tema-dia .e-horas { background: #fff; }
+.e-horas dl { margin: 0; }
+.e-horas dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 5px 0; }
+.e-horas dt { opacity: .8; }
+.e-horas dd { margin: 0; font: 500 1.35rem 'DM Mono', monospace; }
+.e-horas .tarde dd { color: var(--piloto); }
+.e-horas p { margin: 8px 0 0; font-size: .92rem; opacity: .75; }
+.e-horas p:empty { display: none; }
+.e-horas .fila-botones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.e-horas .e-b { flex: 1 1 auto; min-height: 46px; }

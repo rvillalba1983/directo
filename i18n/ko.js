@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "알림 무음",
 "Cargador a mano": "충전기 준비",
 "Instrumento afinado": "악기 조율 완료",
-"Mirar otra vez": "다시 확인"
+"Mirar otra vez": "다시 확인",
+"Reloj del concierto": "공연 시계",
+"Llevas": "지난 시간",
+"Tiempo pasado": "초과",
+"Quedan": "남은 시간",
+"Acabarás a las": "끝나는 시각",
+"Te vas a pasar": "초과 예상",
+"Te van a sobrar": "남을 예상",
+"Vas en hora": "시간에 맞아요",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "‘공연 정보’에 약속한 시간을 적으면 남은 시간이 보여요.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "곡 길이를 적으면 끝나는 시각이 보여요.",
+"Empezar de cero": "처음부터",
+"Afinador": "튜너",
+"Afinar": "조율"
 });

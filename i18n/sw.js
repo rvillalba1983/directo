@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Arifa zimenyamazishwa",
 "Cargador a mano": "Chaja iko karibu",
 "Instrumento afinado": "Ala imelinganishwa",
-"Mirar otra vez": "Angalia tena"
+"Mirar otra vez": "Angalia tena",
+"Reloj del concierto": "Saa ya tamasha",
+"Llevas": "Umepita",
+"Tiempo pasado": "Umezidi muda",
+"Quedan": "Umebaki",
+"Acabarás a las": "Utamaliza saa",
+"Te vas a pasar": "Utazidi kwa",
+"Te van a sobrar": "Utabakiwa na",
+"Vas en hora": "Uko kwa wakati",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Weka muda uliokubaliwa kwenye “Taarifa za tamasha” uone uliobaki.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Weka urefu wa nyimbo uone utamaliza saa ngapi.",
+"Empezar de cero": "Anza kutoka sifuri",
+"Afinador": "Kilinganishi",
+"Afinar": "Linganisha"
 });

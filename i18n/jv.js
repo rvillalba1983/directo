@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notifikasi disenyapake",
 "Cargador a mano": "Pangisi daya cedhak",
 "Instrumento afinado": "Alat musik wis disetem",
-"Mirar otra vez": "Priksa maneh"
+"Mirar otra vez": "Priksa maneh",
+"Reloj del concierto": "Jam konser",
+"Llevas": "Wis mlaku",
+"Tiempo pasado": "Kliwat wektu",
+"Quedan": "Isih",
+"Acabarás a las": "Rampung jam",
+"Te vas a pasar": "Bakal kliwat",
+"Te van a sobrar": "Bakal turah",
+"Vas en hora": "Pas wektune",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Isi wektu sing disarujuki ing “Katrangan konser” supaya katon isih pira.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Isi dawane lagu supaya katon rampung jam pira.",
+"Empezar de cero": "Miwiti saka nol",
+"Afinador": "Penyetem",
+"Afinar": "Setem"
 });

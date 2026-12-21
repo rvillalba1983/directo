@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "התראות מושתקות",
 "Cargador a mano": "מטען בהישג יד",
 "Instrumento afinado": "הכלי מכוון",
-"Mirar otra vez": "לבדוק שוב"
+"Mirar otra vez": "לבדוק שוב",
+"Reloj del concierto": "שעון ההופעה",
+"Llevas": "עבר",
+"Tiempo pasado": "מעבר לזמן",
+"Quedan": "נותר",
+"Acabarás a las": "תסיימו בשעה",
+"Te vas a pasar": "תחרגו ב־",
+"Te van a sobrar": "יישאר לכם",
+"Vas en hora": "אתם בזמן",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "הזינו את הזמן שסוכם תחת «פרטי ההופעה» ותראו כמה נותר.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "הזינו את אורך השירים ותראו מתי תסיימו.",
+"Empezar de cero": "להתחיל מאפס",
+"Afinador": "כלי כוונון",
+"Afinar": "כוונון"
 });

@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Béwara dijempékeun",
 "Cargador a mano": "Pangeusi batré deukeut",
 "Instrumento afinado": "Alat musik geus disetem",
-"Mirar otra vez": "Pariksa deui"
+"Mirar otra vez": "Pariksa deui",
+"Reloj del concierto": "Jam konsér",
+"Llevas": "Geus jalan",
+"Tiempo pasado": "Kaliwat waktu",
+"Quedan": "Sésa",
+"Acabarás a las": "Réngsé jam",
+"Te vas a pasar": "Bakal kaleuwihan",
+"Te van a sobrar": "Bakal nyésa",
+"Vas en hora": "Pas waktuna",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Eusian waktu nu disapukan dina “Katerangan konsér” sangkan katingali sésana.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Eusian panjang lagu sangkan katingali réngsé jam sabaraha.",
+"Empezar de cero": "Mimitian ti nol",
+"Afinador": "Panyetém",
+"Afinar": "Setém"
 });

@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "ਸੂਚਨਾਵਾਂ ਚੁੱਪ",
 "Cargador a mano": "ਚਾਰਜਰ ਕੋਲ",
 "Instrumento afinado": "ਸਾਜ਼ ਸੁਰ ਵਿੱਚ",
-"Mirar otra vez": "ਫਿਰ ਵੇਖੋ"
+"Mirar otra vez": "ਫਿਰ ਵੇਖੋ",
+"Reloj del concierto": "ਪ੍ਰੋਗਰਾਮ ਦੀ ਘੜੀ",
+"Llevas": "ਲੰਘਿਆ",
+"Tiempo pasado": "ਸਮੇਂ ਤੋਂ ਵੱਧ",
+"Quedan": "ਬਾਕੀ",
+"Acabarás a las": "ਖਤਮ ਹੋਵੇਗਾ",
+"Te vas a pasar": "ਵੱਧ ਲੱਗੇਗਾ",
+"Te van a sobrar": "ਬਚੇਗਾ",
+"Vas en hora": "ਤੁਸੀਂ ਸਮੇਂ ਸਿਰ ਹੋ",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«ਸਮਾਰੋਹ ਦਾ ਵੇਰਵਾ» ਵਿੱਚ ਤੈਅ ਸਮਾਂ ਲਿਖੋ ਅਤੇ ਵੇਖੋ ਕਿੰਨਾ ਬਾਕੀ ਹੈ।",
+"Pon la duración de las canciones y verás a qué hora acabas.": "ਗਾਣਿਆਂ ਦੀ ਮਿਆਦ ਲਿਖੋ ਅਤੇ ਵੇਖੋ ਕਦੋਂ ਖਤਮ ਹੋਵੇਗਾ।",
+"Empezar de cero": "ਸਿਫ਼ਰ ਤੋਂ ਸ਼ੁਰੂ",
+"Afinador": "ਟਿਊਨਰ",
+"Afinar": "ਸੁਰ ਮਿਲਾਓ"
 });

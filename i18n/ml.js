@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "അറിയിപ്പുകൾ നിശ്ശബ്ദം",
 "Cargador a mano": "ചാർജർ അടുത്തുണ്ട്",
 "Instrumento afinado": "ഉപകരണം ശ്രുതി ചേർത്തു",
-"Mirar otra vez": "വീണ്ടും നോക്കൂ"
+"Mirar otra vez": "വീണ്ടും നോക്കൂ",
+"Reloj del concierto": "കച്ചേരി ഘടികാരം",
+"Llevas": "കഴിഞ്ഞത്",
+"Tiempo pasado": "സമയം കടന്നു",
+"Quedan": "ബാക്കി",
+"Acabarás a las": "തീരുന്ന സമയം",
+"Te vas a pasar": "കൂടുതലാകും",
+"Te van a sobrar": "മിച്ചം വരും",
+"Vas en hora": "സമയത്തിന് തന്നെ",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«കച്ചേരി വിവരങ്ങൾ»-ൽ പറഞ്ഞുറപ്പിച്ച സമയം എഴുതിയാൽ എത്ര ബാക്കിയെന്ന് കാണാം.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "പാട്ടുകളുടെ ദൈർഘ്യം എഴുതിയാൽ എപ്പോൾ തീരുമെന്ന് കാണാം.",
+"Empezar de cero": "പൂജ്യത്തിൽ നിന്ന് തുടങ്ങൂ",
+"Afinador": "ട്യൂണർ",
+"Afinar": "ശ്രുതി ചേർക്കൂ"
 });

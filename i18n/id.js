@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Notifikasi dibisukan",
 "Cargador a mano": "Pengisi daya siap",
 "Instrumento afinado": "Instrumen sudah disetem",
-"Mirar otra vez": "Cek lagi"
+"Mirar otra vez": "Cek lagi",
+"Reloj del concierto": "Jam konser",
+"Llevas": "Berjalan",
+"Tiempo pasado": "Lewat waktu",
+"Quedan": "Sisa",
+"Acabarás a las": "Selesai pukul",
+"Te vas a pasar": "Akan lewat",
+"Te van a sobrar": "Akan tersisa",
+"Vas en hora": "Tepat waktu",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Isi durasi yang disepakati di “Info konser” untuk melihat sisa waktu.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Isi durasi lagu untuk melihat jam berapa selesai.",
+"Empezar de cero": "Mulai dari nol",
+"Afinador": "Penyetem",
+"Afinar": "Setem"
 });

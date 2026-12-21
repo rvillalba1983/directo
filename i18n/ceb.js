@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Hilom ang mga notification",
 "Cargador a mano": "Duol ang charger",
 "Instrumento afinado": "Natono na ang instrumento",
-"Mirar otra vez": "Susiha pag-usab"
+"Mirar otra vez": "Susiha pag-usab",
+"Reloj del concierto": "Orasan sa konsyerto",
+"Llevas": "Milabay",
+"Tiempo pasado": "Lapas sa oras",
+"Quedan": "Nahibilin",
+"Acabarás a las": "Mahuman ka sa",
+"Te vas a pasar": "Molapas kag",
+"Te van a sobrar": "Aduna kay sobra nga",
+"Vas en hora": "Naa ka sa oras",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Ibutang ang nasabotang gidugayon sa “Detalye sa konsyerto” aron makita ang nahibilin.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Ibutang ang gidugayon sa mga kanta aron makita kanus-a mahuman.",
+"Empezar de cero": "Sugdi sa zero",
+"Afinador": "Tuner",
+"Afinar": "Tonoha"
 });

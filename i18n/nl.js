@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "Meldingen op stil",
 "Cargador a mano": "Oplader bij de hand",
 "Instrumento afinado": "Instrument gestemd",
-"Mirar otra vez": "Nog eens kijken"
+"Mirar otra vez": "Nog eens kijken",
+"Reloj del concierto": "Concertklok",
+"Llevas": "Verstreken",
+"Tiempo pasado": "Over tijd",
+"Quedan": "Nog over",
+"Acabarás a las": "Je bent klaar om",
+"Te vas a pasar": "Je loopt uit met",
+"Te van a sobrar": "Je houdt over",
+"Vas en hora": "Je ligt op schema",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "Vul de afgesproken tijd in bij “Concertgegevens” om te zien hoeveel er over is.",
+"Pon la duración de las canciones y verás a qué hora acabas.": "Vul de duur van de nummers in om te zien hoe laat je klaar bent.",
+"Empezar de cero": "Vanaf nul beginnen",
+"Afinador": "Stemapparaat",
+"Afinar": "Stemmen"
 });

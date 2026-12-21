@@ -277,5 +277,18 @@ I18N.add({
 "Notificaciones en silencio": "सूचना शांत",
 "Cargador a mano": "चार्जर लग मे",
 "Instrumento afinado": "वाद्य सुर मे",
-"Mirar otra vez": "फेर देखू"
+"Mirar otra vez": "फेर देखू",
+"Reloj del concierto": "कार्यक्रमक घड़ी",
+"Llevas": "बीतल",
+"Tiempo pasado": "समय सँ बेसी",
+"Quedan": "बाकी",
+"Acabarás a las": "समाप्त होयत",
+"Te vas a pasar": "बेसी लागत",
+"Te van a sobrar": "बचत",
+"Vas en hora": "अहाँ समय पर छी",
+"Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.": "«कार्यक्रमक विवरण» मे तय समय लिखू आ देखू कतेक बाकी अछि।",
+"Pon la duración de las canciones y verás a qué hora acabas.": "गीतक अवधि लिखू आ देखू कखन समाप्त होयत।",
+"Empezar de cero": "शून्य सँ शुरू करू",
+"Afinador": "ट्यूनर",
+"Afinar": "सुर मिलाउ"
 });
