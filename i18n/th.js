@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "แตะเพลงเพื่อเล่นตอนนี้: แล้วจะกลับมาที่เดิม",
 "No hay ninguna canción así.": "ไม่มีเพลงแบบนั้น",
 "Seguir desde aquí": "เล่นต่อจากตรงนี้",
-"Cerrar": "ปิด"
+"Cerrar": "ปิด",
+"Lista en papel": "รายการเพลงบนกระดาษ",
+"Para el suelo": "สำหรับวางพื้น",
+"Para el técnico": "สำหรับซาวด์เอนจิเนียร์",
+"Con el tono y la cejilla": "แสดงคีย์และคาโป้",
+"Con las reservas": "รวมเพลงสำรอง",
+"Duración": "ความยาว",
+"Notas": "หมายเหตุ"
 });

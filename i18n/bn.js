@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "এখনই বাজাতে একটি গান ছুঁন: তারপর যেখানে ছিলেন সেখানে ফিরবেন।",
 "No hay ninguna canción así.": "এমন কোনো গান নেই।",
 "Seguir desde aquí": "এখান থেকে চালিয়ে যান",
-"Cerrar": "বন্ধ করুন"
+"Cerrar": "বন্ধ করুন",
+"Lista en papel": "কাগজের তালিকা",
+"Para el suelo": "মেঝের জন্য",
+"Para el técnico": "সাউন্ড ইঞ্জিনিয়ারের জন্য",
+"Con el tono y la cejilla": "স্কেল ও কাপো সহ",
+"Con las reservas": "অতিরিক্ত গান সহ",
+"Duración": "সময়কাল",
+"Notas": "নোট"
 });

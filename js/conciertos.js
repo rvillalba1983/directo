@@ -47,6 +47,7 @@
           </details>
           <div class="k-botones">
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
+            <button type="button" class="boton imprimir-k">Lista en papel</button>
             <button type="button" class="boton enviar">Enviar a la banda</button>
             <button type="button" class="boton enlace-k">Compartir enlace</button>
             <button type="button" class="boton qr-k">Código QR</button>
@@ -207,6 +208,12 @@
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);
         D.compartir(D.exportar(k), 'directo-' + (k.nombre || 'concierto').toLowerCase().replace(/[^a-z0-9áéíóúñü]+/gi, '-').replace(/^-|-$/g, '') + '.json');
+      });
+      caja.querySelector('.imprimir-k').addEventListener('click', () => {
+        const k = D.conciertoActual(); if (!k) return;
+        limpiar(k);
+        if (!D.soloCanciones(k.canciones.concat(k.bises)).length) { M.aviso('Añade canciones al concierto'); return; }
+        D.hojas.lista(k);
       });
       caja.querySelector('.enlace-k').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Touchez une chanson pour la jouer maintenant : ensuite vous revenez où vous étiez.",
 "No hay ninguna canción así.": "Aucune chanson de ce nom.",
 "Seguir desde aquí": "Continuer d'ici",
-"Cerrar": "Fermer"
+"Cerrar": "Fermer",
+"Lista en papel": "Liste papier",
+"Para el suelo": "Pour le sol",
+"Para el técnico": "Pour l'ingé son",
+"Con el tono y la cejilla": "Avec la tonalité et le capo",
+"Con las reservas": "Avec la réserve",
+"Duración": "Durée",
+"Notas": "Notes"
 });

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tik op een nummer om het nu te spelen: daarna ga je terug naar waar je was.",
 "No hay ninguna canción así.": "Geen nummer gevonden.",
 "Seguir desde aquí": "Vanaf hier verder",
-"Cerrar": "Sluiten"
+"Cerrar": "Sluiten",
+"Lista en papel": "Setlist op papier",
+"Para el suelo": "Voor op de vloer",
+"Para el técnico": "Voor de geluidstechnicus",
+"Con el tono y la cejilla": "Met toonsoort en capo",
+"Con las reservas": "Met de reserve",
+"Duración": "Duur",
+"Notas": "Notities"
 });

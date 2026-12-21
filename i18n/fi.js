@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Napauta kappaletta soittaaksesi sen nyt: sen jälkeen palaat siihen, missä olit.",
 "No hay ninguna canción así.": "Sellaista kappaletta ei ole.",
 "Seguir desde aquí": "Jatka tästä",
-"Cerrar": "Sulje"
+"Cerrar": "Sulje",
+"Lista en papel": "Settilista paperilla",
+"Para el suelo": "Lattialle",
+"Para el técnico": "Äänimiehelle",
+"Con el tono y la cejilla": "Sävellajin ja capon kanssa",
+"Con las reservas": "Varakappaleiden kanssa",
+"Duración": "Kesto",
+"Notas": "Muistiinpanot"
 });

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ယခုတီးရန် သီချင်းကို နှိပ်ပါ: ပြီးလျှင် မူလနေရာသို့ ပြန်ရောက်မည်။",
 "No hay ninguna canción así.": "ထိုသို့သော သီချင်းမရှိပါ။",
 "Seguir desde aquí": "ဤနေရာမှ ဆက်ရန်",
-"Cerrar": "ပိတ်ရန်"
+"Cerrar": "ပိတ်ရန်",
+"Lista en papel": "စက္ကူစာရင်း",
+"Para el suelo": "ကြမ်းပြင်အတွက်",
+"Para el técnico": "အသံအင်ဂျင်နီယာအတွက်",
+"Con el tono y la cejilla": "ကီးနှင့် ကေပိုပါ",
+"Con las reservas": "အရန်သီချင်းများပါ",
+"Duración": "ကြာချိန်",
+"Notas": "မှတ်စုများ"
 });

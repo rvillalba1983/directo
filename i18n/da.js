@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tryk på en sang for at spille den nu: bagefter vender du tilbage til, hvor du var.",
 "No hay ninguna canción así.": "Ingen sådan sang.",
 "Seguir desde aquí": "Fortsæt herfra",
-"Cerrar": "Luk"
+"Cerrar": "Luk",
+"Lista en papel": "Sætliste på papir",
+"Para el suelo": "Til gulvet",
+"Para el técnico": "Til lydteknikeren",
+"Con el tono y la cejilla": "Med toneart og capo",
+"Con las reservas": "Med reserverne",
+"Duración": "Længde",
+"Notas": "Noter"
 });

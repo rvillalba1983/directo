@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "अभी बजाने के लिए गाना छुएँ: फिर आप वहीं लौटेंगे जहाँ थे।",
 "No hay ninguna canción así.": "ऐसा कोई गाना नहीं है।",
 "Seguir desde aquí": "यहाँ से आगे बढ़ें",
-"Cerrar": "बंद करें"
+"Cerrar": "बंद करें",
+"Lista en papel": "काग़ज़ी सूची",
+"Para el suelo": "फ़र्श के लिए",
+"Para el técnico": "साउंड इंजीनियर के लिए",
+"Con el tono y la cejilla": "सुर और कैपो के साथ",
+"Con las reservas": "अतिरिक्त गानों के साथ",
+"Duración": "अवधि",
+"Notas": "नोट्स"
 });

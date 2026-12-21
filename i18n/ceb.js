@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Pislita ang kanta aron tugtogon karon: dayon mobalik ka kon asa ka.",
 "No hay ninguna canción así.": "Walay ingon ana nga kanta.",
 "Seguir desde aquí": "Padayon gikan dinhi",
-"Cerrar": "Isira"
+"Cerrar": "Isira",
+"Lista en papel": "Listahan sa papel",
+"Para el suelo": "Para sa salog",
+"Para el técnico": "Para sa sound engineer",
+"Con el tono y la cejilla": "Uban ang tono ug capo",
+"Con las reservas": "Uban ang mga reserba",
+"Duración": "Gidugayon",
+"Notas": "Mga nota"
 });

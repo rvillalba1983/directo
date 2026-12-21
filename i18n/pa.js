@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ਹੁਣੇ ਵਜਾਉਣ ਲਈ ਗੀਤ ਛੂਹੋ: ਫਿਰ ਤੁਸੀਂ ਉੱਥੇ ਹੀ ਮੁੜੋਗੇ ਜਿੱਥੇ ਸੀ।",
 "No hay ninguna canción así.": "ਅਜਿਹਾ ਕੋਈ ਗੀਤ ਨਹੀਂ।",
 "Seguir desde aquí": "ਇੱਥੋਂ ਜਾਰੀ ਰੱਖੋ",
-"Cerrar": "ਬੰਦ ਕਰੋ"
+"Cerrar": "ਬੰਦ ਕਰੋ",
+"Lista en papel": "ਕਾਗਜ਼ੀ ਸੂਚੀ",
+"Para el suelo": "ਫਰਸ਼ ਲਈ",
+"Para el técnico": "ਸਾਊਂਡ ਇੰਜੀਨੀਅਰ ਲਈ",
+"Con el tono y la cejilla": "ਸੁਰ ਅਤੇ ਕਾਪੋ ਨਾਲ",
+"Con las reservas": "ਵਾਧੂ ਗੀਤਾਂ ਨਾਲ",
+"Duración": "ਮਿਆਦ",
+"Notas": "ਨੋਟਸ"
 });

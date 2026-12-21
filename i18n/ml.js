@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ഇപ്പോൾ വായിക്കാൻ ഒരു പാട്ടിൽ തൊടുക: പിന്നെ ഉണ്ടായിരുന്നിടത്തേക്ക് മടങ്ങും.",
 "No hay ninguna canción así.": "അങ്ങനെയൊരു പാട്ടില്ല.",
 "Seguir desde aquí": "ഇവിടെ നിന്ന് തുടരുക",
-"Cerrar": "അടയ്ക്കുക"
+"Cerrar": "അടയ്ക്കുക",
+"Lista en papel": "കടലാസ് പട്ടിക",
+"Para el suelo": "തറയ്ക്ക്",
+"Para el técnico": "സൗണ്ട് എഞ്ചിനീയർക്ക്",
+"Con el tono y la cejilla": "ശ്രുതിയും കാപ്പോയും സഹിതം",
+"Con las reservas": "കരുതൽ പാട്ടുകൾ സഹിതം",
+"Duración": "ദൈർഘ്യം",
+"Notas": "കുറിപ്പുകൾ"
 });

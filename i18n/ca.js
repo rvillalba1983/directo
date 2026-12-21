@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Toca una cançó per tocar-la ara: després tornes on eres.",
 "No hay ninguna canción así.": "No hi ha cap cançó així.",
 "Seguir desde aquí": "Segueix des d'aquí",
-"Cerrar": "Tanca"
+"Cerrar": "Tanca",
+"Lista en papel": "Llista en paper",
+"Para el suelo": "Per a terra",
+"Para el técnico": "Per al tècnic",
+"Con el tono y la cejilla": "Amb el to i la celleta",
+"Con las reservas": "Amb les reserves",
+"Duración": "Durada",
+"Notas": "Notes"
 });

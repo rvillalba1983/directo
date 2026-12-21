@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "برای اجرای فوری روی آهنگ بزنید: بعد به همان جایی که بودید برمی‌گردید.",
 "No hay ninguna canción así.": "چنین آهنگی نیست.",
 "Seguir desde aquí": "ادامه از اینجا",
-"Cerrar": "بستن"
+"Cerrar": "بستن",
+"Lista en papel": "فهرست کاغذی",
+"Para el suelo": "برای کف صحنه",
+"Para el técnico": "برای صدابردار",
+"Con el tono y la cejilla": "با گام و کاپو",
+"Con las reservas": "با ذخیره‌ها",
+"Duración": "مدت",
+"Notas": "یادداشت‌ها"
 });

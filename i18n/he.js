@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "געו בשיר כדי לנגן אותו עכשיו: ואז תחזרו למקום שבו הייתם.",
 "No hay ninguna canción así.": "אין שיר כזה.",
 "Seguir desde aquí": "להמשיך מכאן",
-"Cerrar": "סגירה"
+"Cerrar": "סגירה",
+"Lista en papel": "רשימה על נייר",
+"Para el suelo": "לרצפה",
+"Para el técnico": "לטכנאי הסאונד",
+"Con el tono y la cejilla": "עם הסולם והקאפו",
+"Con las reservas": "עם הרזרבה",
+"Duración": "משך",
+"Notas": "הערות"
 });

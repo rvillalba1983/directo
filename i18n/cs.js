@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Klepněte na píseň a zahrajte ji hned: pak se vrátíte tam, kde jste byli.",
 "No hay ninguna canción así.": "Žádná taková píseň.",
 "Seguir desde aquí": "Pokračovat odtud",
-"Cerrar": "Zavřít"
+"Cerrar": "Zavřít",
+"Lista en papel": "Seznam na papíře",
+"Para el suelo": "Na podlahu",
+"Para el técnico": "Pro zvukaře",
+"Con el tono y la cejilla": "S tóninou a kapodastrem",
+"Con las reservas": "S rezervami",
+"Duración": "Délka",
+"Notas": "Poznámky"
 });

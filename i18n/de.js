@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tippe auf einen Song, um ihn jetzt zu spielen: danach geht es dort weiter, wo du warst.",
 "No hay ninguna canción así.": "Kein solcher Song.",
 "Seguir desde aquí": "Ab hier weiter",
-"Cerrar": "Schließen"
+"Cerrar": "Schließen",
+"Lista en papel": "Setliste auf Papier",
+"Para el suelo": "Für den Boden",
+"Para el técnico": "Für die Tontechnik",
+"Con el tono y la cejilla": "Mit Tonart und Kapodaster",
+"Con las reservas": "Mit der Reserve",
+"Duración": "Dauer",
+"Notas": "Notizen"
 });

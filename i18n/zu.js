@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Thinta ingoma ukuze uyidlale manje: bese ubuyela lapho ubukhona.",
 "No hay ninguna canción así.": "Ayikho ingoma enjalo.",
 "Seguir desde aquí": "Qhubeka kusuka lapha",
-"Cerrar": "Vala"
+"Cerrar": "Vala",
+"Lista en papel": "Uhlu lwephepha",
+"Para el suelo": "Olwaphansi",
+"Para el técnico": "Olonjiniyela womsindo",
+"Con el tono y la cejilla": "Nokhiye ne-capo",
+"Con las reservas": "Neziyisipele",
+"Duración": "Ubude besikhathi",
+"Notas": "Amanothi"
 });

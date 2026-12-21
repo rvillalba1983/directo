@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Pindutin ang isang kanta para tugtugin ngayon: saka ka babalik sa kinaroroonan mo.",
 "No hay ninguna canción así.": "Walang ganoong kanta.",
 "Seguir desde aquí": "Magpatuloy mula rito",
-"Cerrar": "Isara"
+"Cerrar": "Isara",
+"Lista en papel": "Listahan sa papel",
+"Para el suelo": "Para sa sahig",
+"Para el técnico": "Para sa sound engineer",
+"Con el tono y la cejilla": "May tono at capo",
+"Con las reservas": "Kasama ang mga reserba",
+"Duración": "Haba",
+"Notas": "Mga tala"
 });

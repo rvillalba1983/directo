@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Ukitu abesti bat orain jotzeko: gero zeunden lekura itzuliko zara.",
 "No hay ninguna canción así.": "Ez dago horrelako abestirik.",
 "Seguir desde aquí": "Jarraitu hemendik",
-"Cerrar": "Itxi"
+"Cerrar": "Itxi",
+"Lista en papel": "Zerrenda paperean",
+"Para el suelo": "Lurrerako",
+"Para el técnico": "Soinu-teknikariarentzat",
+"Con el tono y la cejilla": "Tonua eta kapoarekin",
+"Con las reservas": "Erreserbekin",
+"Duración": "Iraupena",
+"Notas": "Oharrak"
 });

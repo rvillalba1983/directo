@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "曲をタップすると今すぐ演奏できます：終わったら元の位置に戻ります。",
 "No hay ninguna canción así.": "そのような曲はありません。",
 "Seguir desde aquí": "ここから続ける",
-"Cerrar": "閉じる"
+"Cerrar": "閉じる",
+"Lista en papel": "紙のセットリスト",
+"Para el suelo": "床置き用",
+"Para el técnico": "音響さん用",
+"Con el tono y la cejilla": "キーとカポを表示",
+"Con las reservas": "予備の曲も表示",
+"Duración": "長さ",
+"Notas": "メモ"
 });
