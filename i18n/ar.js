@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "مع المقام والكابو",
 "Con las reservas": "مع الاحتياطية",
 "Duración": "المدة",
-"Notas": "ملاحظات"
+"Notas": "ملاحظات",
+"Obras tocadas (SGAE)": "الأعمال المعزوفة (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "لجمعية المؤلفين الخاصة بك (في إسبانيا SGAE). راجع ما عزفته ومن لحّنه. Directo لا يرسل شيئًا.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "يبلّغ أعضاء SGAE عنها في مكتبها الإلكتروني، في قسم Notificaciones. الاستمارة الورقية تمنح شهرًا من تاريخ الحفل.",
+"Cómo notificarlo a SGAE": "كيفية إبلاغ SGAE",
+"Intérprete": "المؤدي",
+"Sala": "القاعة",
+"Ciudad": "المدينة",
+"Compositor": "الملحن",
+"Arreglador": "الموزع",
+"Veces": "المرات",
+"Sale marcado lo que has tocado en escena ese día.": "ما عزفته على المسرح ذلك اليوم محدد.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "لا يوجد سجل لعزفها على المسرح ذلك اليوم: تظهر القائمة كاملة.",
+"Ya está notificado": "تم الإبلاغ",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "هل أبلغت SGAE بهذا الحفل؟ بقي {0} يومًا.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "هل أبلغت SGAE بهذا الحفل؟ بقي {0} يوم.",
+"Dar el tono": "إعطاء النغمة"
 });

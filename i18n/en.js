@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "With key and capo",
 "Con las reservas": "With the spares",
 "Duración": "Length",
-"Notas": "Notes"
+"Notas": "Notes",
+"Obras tocadas (SGAE)": "Works played (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "For your authors' society (in Spain, SGAE). Check what you played and who composed it. Directo sends nothing.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE members report it in their online office, under Notificaciones. The paper form allows one month from the gig.",
+"Cómo notificarlo a SGAE": "How to report it to SGAE",
+"Intérprete": "Performer",
+"Sala": "Venue",
+"Ciudad": "City",
+"Compositor": "Composer",
+"Arreglador": "Arranger",
+"Veces": "Times",
+"Sale marcado lo que has tocado en escena ese día.": "What you played on stage that day is ticked.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "There is no record of playing it on stage that day: here is the whole list.",
+"Ya está notificado": "Already reported",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Have you reported this gig to SGAE? {0} days left.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Have you reported this gig to SGAE? {0} day left.",
+"Dar el tono": "Give the key"
 });

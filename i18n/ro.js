@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Cu tonalitatea și capodastrul",
 "Con las reservas": "Cu rezervele",
 "Duración": "Durată",
-"Notas": "Note"
+"Notas": "Note",
+"Obras tocadas (SGAE)": "Lucrări cântate (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Pentru societatea ta de autori (în Spania, SGAE). Verifică ce ai cântat și cine a compus. Directo nu trimite nimic.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Membrii SGAE notifică prin sediul electronic, la secțiunea Notificaciones. Formularul pe hârtie oferă o lună de la concert.",
+"Cómo notificarlo a SGAE": "Cum notifici SGAE",
+"Intérprete": "Interpret",
+"Sala": "Sală",
+"Ciudad": "Oraș",
+"Compositor": "Compozitor",
+"Arreglador": "Aranjor",
+"Veces": "Ori",
+"Sale marcado lo que has tocado en escena ese día.": "Este bifat ce ai cântat pe scenă în ziua aceea.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Nu există înregistrare că ai cântat pe scenă în ziua aceea: apare toată lista.",
+"Ya está notificado": "Deja notificat",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Ai notificat acest concert la SGAE? Mai sunt {0} zile.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Ai notificat acest concert la SGAE? Mai este {0} zi.",
+"Dar el tono": "Dă tonul"
 });

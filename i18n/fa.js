@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "با گام و کاپو",
 "Con las reservas": "با ذخیره‌ها",
 "Duración": "مدت",
-"Notas": "یادداشت‌ها"
+"Notas": "یادداشت‌ها",
+"Obras tocadas (SGAE)": "آثار اجراشده (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "برای انجمن مؤلفان شما (در اسپانیا SGAE). بررسی کنید چه نواخته‌اید و آهنگ‌ساز کیست. Directo چیزی نمی‌فرستد.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "اعضای SGAE آن را در دفتر الکترونیکی، بخش Notificaciones اعلام می‌کنند. فرم کاغذی از روز کنسرت یک ماه مهلت دارد.",
+"Cómo notificarlo a SGAE": "چگونه به SGAE اعلام کنیم",
+"Intérprete": "اجراکننده",
+"Sala": "سالن",
+"Ciudad": "شهر",
+"Compositor": "آهنگ‌ساز",
+"Arreglador": "تنظیم‌کننده",
+"Veces": "بار",
+"Sale marcado lo que has tocado en escena ese día.": "آنچه آن روز روی صحنه نواخته‌اید علامت خورده است.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ثبتی از اجرای آن روز روی صحنه نیست: کل فهرست آمده است.",
+"Ya está notificado": "اعلام شده",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "این کنسرت را به SGAE اعلام کرده‌اید؟ {0} روز مانده.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "این کنسرت را به SGAE اعلام کرده‌اید؟ {0} روز مانده.",
+"Dar el tono": "دادن نُت"
 });

@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Με τόνο και καποτάστο",
 "Con las reservas": "Με τα εφεδρικά",
 "Duración": "Διάρκεια",
-"Notas": "Σημειώσεις"
+"Notas": "Σημειώσεις",
+"Obras tocadas (SGAE)": "Έργα που παίχτηκαν (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Για τον οργανισμό δημιουργών σου (στην Ισπανία, SGAE). Έλεγξε τι έπαιξες και ποιος το συνέθεσε. Το Directo δεν στέλνει τίποτα.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Τα μέλη της SGAE το δηλώνουν στην ηλεκτρονική υπηρεσία της, στην ενότητα Notificaciones. Το έντυπο δίνει έναν μήνα από τη συναυλία.",
+"Cómo notificarlo a SGAE": "Πώς να το δηλώσεις στη SGAE",
+"Intérprete": "Ερμηνευτής",
+"Sala": "Χώρος",
+"Ciudad": "Πόλη",
+"Compositor": "Συνθέτης",
+"Arreglador": "Ενορχηστρωτής",
+"Veces": "Φορές",
+"Sale marcado lo que has tocado en escena ese día.": "Είναι τσεκαρισμένα όσα έπαιξες στη σκηνή εκείνη τη μέρα.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Δεν υπάρχει καταγραφή ότι έπαιξες στη σκηνή εκείνη τη μέρα: εμφανίζεται όλη η λίστα.",
+"Ya está notificado": "Έχει δηλωθεί",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Δήλωσες αυτή τη συναυλία στη SGAE; Απομένουν {0} μέρες.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Δήλωσες αυτή τη συναυλία στη SGAE; Απομένει {0} μέρα.",
+"Dar el tono": "Δώσε τον τόνο"
 });

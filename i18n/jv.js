@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Nganggo nada dhasar lan capo",
 "Con las reservas": "Karo cadhangan",
 "Duración": "Durasi",
-"Notas": "Cathetan"
+"Notas": "Cathetan",
+"Obras tocadas (SGAE)": "Karya sing dimainake (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Kanggo lembaga pangripta sampeyan (ing Spanyol, SGAE). Priksa apa sing dimainake lan sapa sing nganggit. Directo ora ngirim apa-apa.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Anggota SGAE nglapurake ing kantor online, bagean Notificaciones. Formulir kertas menehi wektu sesasi wiwit konser.",
+"Cómo notificarlo a SGAE": "Carane nglapurake menyang SGAE",
+"Intérprete": "Penampil",
+"Sala": "Papan",
+"Ciudad": "Kutha",
+"Compositor": "Komponis",
+"Arreglador": "Pangaransemen",
+"Veces": "Kaping",
+"Sale marcado lo que has tocado en escena ese día.": "Sing dimainake ing panggung dina iku wis dicenthang.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Ora ana cathetan main ing panggung dina iku: iki kabeh dhaptare.",
+"Ya está notificado": "Wis dilapurake",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Konser iki wis dilapurake menyang SGAE? Kari {0} dina.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Konser iki wis dilapurake menyang SGAE? Kari {0} dina.",
+"Dar el tono": "Wenehi nada"
 });

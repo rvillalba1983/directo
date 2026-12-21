@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "سُر ۽ ڪيپو سان",
 "Con las reservas": "اضافي گيتن سان",
 "Duración": "مدت",
-"Notas": "نوٽ"
+"Notas": "نوٽ",
+"Obras tocadas (SGAE)": "وڄايل ڪم (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "توهان جي ليکڪن جي تنظيم لاءِ (اسپين ۾ SGAE). ڏسو ته ڇا وڄايو ۽ ڪنهن ٺاهيو. Directo ڪجهه نٿو موڪلي.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE جا ميمبر ان جي آنلائن آفيس ۾ Notificaciones ڀاڱي ۾ اطلاع ڏين ٿا. ڪاغذي فارم لاءِ ڪنسرٽ کان هڪ مهينو ملي ٿو.",
+"Cómo notificarlo a SGAE": "SGAE کي ڪيئن اطلاع ڏجي",
+"Intérprete": "فنڪار",
+"Sala": "هال",
+"Ciudad": "شهر",
+"Compositor": "موسيقار",
+"Arreglador": "ارينجر",
+"Veces": "ڀيرا",
+"Sale marcado lo que has tocado en escena ese día.": "ان ڏينهن اسٽيج تي جيڪو وڄايو سو نشان ٿيل آهي.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ان ڏينهن اسٽيج تي وڄائڻ جو رڪارڊ ناهي: سڄي فهرست ڏنل آهي.",
+"Ya está notificado": "اطلاع ڏنو ويو",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "ڇا توهان هن ڪنسرٽ جو SGAE کي اطلاع ڏنو؟ {0} ڏينهن باقي آهن.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "ڇا توهان هن ڪنسرٽ جو SGAE کي اطلاع ڏنو؟ {0} ڏينهن باقي آهي.",
+"Dar el tono": "سُر ڏيو"
 });

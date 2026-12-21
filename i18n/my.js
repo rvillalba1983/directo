@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "ကီးနှင့် ကေပိုပါ",
 "Con las reservas": "အရန်သီချင်းများပါ",
 "Duración": "ကြာချိန်",
-"Notas": "မှတ်စုများ"
+"Notas": "မှတ်စုများ",
+"Obras tocadas (SGAE)": "တီးခဲ့သောလက်ရာများ (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "သင့်စာရေးဆရာအသင်းအတွက် (စပိန်တွင် SGAE)။ ဘာတီးခဲ့သည်၊ မည်သူရေးစပ်သည်ကို စစ်ဆေးပါ။ Directo က ဘာမျှမပို့ပါ။",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE အဖွဲ့ဝင်များသည် အွန်လိုင်းရုံး၏ Notificaciones ကဏ္ဍတွင် အကြောင်းကြားသည်။ စက္ကူပုံစံအတွက် ဖျော်ဖြေပွဲမှ တစ်လအချိန်ရသည်။",
+"Cómo notificarlo a SGAE": "SGAE သို့ အကြောင်းကြားနည်း",
+"Intérprete": "ဖျော်ဖြေသူ",
+"Sala": "နေရာ",
+"Ciudad": "မြို့",
+"Compositor": "တေးရေး",
+"Arreglador": "တေးစီစဉ်သူ",
+"Veces": "ကြိမ်",
+"Sale marcado lo que has tocado en escena ese día.": "ထိုနေ့က စင်ပေါ်တွင် တီးခဲ့သည်များကို အမှန်ခြစ်ထားသည်။",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ထိုနေ့က စင်ပေါ်တီးသည့်မှတ်တမ်းမရှိပါ: စာရင်းအပြည့်အစုံ ဖော်ပြထားသည်။",
+"Ya está notificado": "အကြောင်းကြားပြီး",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "ဤဖျော်ဖြေပွဲကို SGAE သို့ အကြောင်းကြားပြီးပြီလား? {0} ရက်ကျန်သည်။",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "ဤဖျော်ဖြေပွဲကို SGAE သို့ အကြောင်းကြားပြီးပြီလား? {0} ရက်ကျန်သည်။",
+"Dar el tono": "အသံပေးရန်"
 });

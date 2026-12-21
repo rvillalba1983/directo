@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Kalawan nada dasar jeung capo",
 "Con las reservas": "Kalawan cadangan",
 "Duración": "Durasi",
-"Notas": "Catetan"
+"Notas": "Catetan",
+"Obras tocadas (SGAE)": "Karya nu dimaénkeun (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Pikeun lembaga pangarang anjeun (di Spanyol, SGAE). Pariksa naon nu dimaénkeun jeung saha nu ngarang. Directo teu ngirim nanaon.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Anggota SGAE ngalaporkeunana di kantor online, bagian Notificaciones. Formulir kertas méré waktu sabulan ti konsér.",
+"Cómo notificarlo a SGAE": "Cara ngalaporkeun ka SGAE",
+"Intérprete": "Pintonan",
+"Sala": "Tempat",
+"Ciudad": "Kota",
+"Compositor": "Komposer",
+"Arreglador": "Pangaransemén",
+"Veces": "Kali",
+"Sale marcado lo que has tocado en escena ese día.": "Nu dimaénkeun di panggung poé éta geus dicéntang.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Teu aya catetan manggung poé éta: ieu sakabéh daptarna.",
+"Ya está notificado": "Geus dilaporkeun",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Konsér ieu geus dilaporkeun ka SGAE? Sésa {0} poé.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Konsér ieu geus dilaporkeun ka SGAE? Sésa {0} poé.",
+"Dar el tono": "Béré nada"
 });

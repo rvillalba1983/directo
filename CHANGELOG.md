@@ -11,6 +11,9 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- «Obras tocadas (SGAE)»: hoja con título, compositor, arreglador, veces y duración de lo que ha sonado en escena, para notificar el concierto a la entidad de autores. Se corrige, se copia, se imprime o se baja para Excel. Avisa si va a pasar un mes sin notificarlo.
+- Compositor y arreglador en la ficha de canción.
+- Escenario: tocar el tono de la canción da el acorde, flojito. También con el pedal.
 - «Lista en papel»: la lista del concierto para imprimir o guardar en PDF. Una hoja para el suelo con los títulos lo más grandes que quepan y otra para el técnico con tono, tempo, compás, cejilla, duración y notas.
 - Escenario: lista para saltar a cualquier canción del concierto o del repertorio y volver después a donde ibas; las tocadas salen con ✓ y no se repiten.
 - Conciertos: pausas y avisos con minutos (cuenta atrás en escena), bises y canciones de reserva.

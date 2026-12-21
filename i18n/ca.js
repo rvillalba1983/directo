@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Amb el to i la celleta",
 "Con las reservas": "Amb les reserves",
 "Duración": "Durada",
-"Notas": "Notes"
+"Notas": "Notes",
+"Obras tocadas (SGAE)": "Obres tocades (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Per a la teva entitat d'autors (a Espanya, SGAE). Revisa què has tocat i qui ho va compondre. Directo no envia res.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Els socis de SGAE ho notifiquen a la seva seu electrònica, a l'apartat Notificaciones. El formulari en paper dona un mes des del concert.",
+"Cómo notificarlo a SGAE": "Com notificar-ho a SGAE",
+"Intérprete": "Intèrpret",
+"Sala": "Sala",
+"Ciudad": "Ciutat",
+"Compositor": "Compositor",
+"Arreglador": "Arranjador",
+"Veces": "Vegades",
+"Sale marcado lo que has tocado en escena ese día.": "Surt marcat el que vas tocar a l'escenari aquell dia.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "No consta que toquessis a l'escenari aquell dia: surt la llista sencera.",
+"Ya está notificado": "Ja està notificat",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Has notificat aquest concert a SGAE? Queden {0} dies.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Has notificat aquest concert a SGAE? Queda {0} dia.",
+"Dar el tono": "Dona el to"
 });

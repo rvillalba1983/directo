@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Uban ang tono ug capo",
 "Con las reservas": "Uban ang mga reserba",
 "Duración": "Gidugayon",
-"Notas": "Mga nota"
+"Notas": "Mga nota",
+"Obras tocadas (SGAE)": "Mga obra nga gitugtog (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Para sa kapunongan sa mga tagsulat nimo (sa Spain, SGAE). Susiha kon unsay imong gitugtog ug kinsay nagkatha. Walay ipadala ang Directo.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Ang mga miyembro sa SGAE mag-report niini sa online office, sa Notificaciones. Ang papel nga porma naghatag og usa ka bulan sukad sa konsyerto.",
+"Cómo notificarlo a SGAE": "Unsaon pag-report sa SGAE",
+"Intérprete": "Tigpasundayag",
+"Sala": "Lugar",
+"Ciudad": "Siyudad",
+"Compositor": "Kompositor",
+"Arreglador": "Arranger",
+"Veces": "Kahigayon",
+"Sale marcado lo que has tocado en escena ese día.": "Gimarkahan ang imong gitugtog sa entablado nianang adlawa.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Walay rekord nga nagtugtog ka sa entablado nianang adlawa: ania ang tibuok listahan.",
+"Ya está notificado": "Na-report na",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Na-report na ba nimo kining konsyerto sa SGAE? {0} ka adlaw na lang.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Na-report na ba nimo kining konsyerto sa SGAE? {0} ka adlaw na lang.",
+"Dar el tono": "Ihatag ang tono"
 });

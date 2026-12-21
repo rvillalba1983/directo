@@ -114,6 +114,8 @@
             <button type="button" class="boton toques" title="Toca al ritmo para sacar el tempo">Toques</button></span></label>
           <label>Compás<select name="compas">${COMPASES.map(c => `<option translate="no">${c}</option>`).join('')}</select></label>
           <label>Cejilla<input name="capo" type="number" min="0" max="12" inputmode="numeric"></label>
+          <label>Compositor<input name="compositor" autocomplete="off"></label>
+          <label>Arreglador<input name="arreglador" autocomplete="off"></label>
           <label>Duración (min:seg)<input name="duracion" placeholder="3:30" inputmode="numeric" autocomplete="off"></label>
         </div>
         <label class="bloque-campo">Notas para el escenario<input name="notas" autocomplete="off" placeholder="Empieza la guitarra sola, final con calderón…"></label>
@@ -191,6 +193,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     E.tonica.value = c.tonica == null ? '' : String(c.tonica); E.menor.value = c.menor ? '1' : '0';
     E.bpm.value = c.bpm || ''; E.compas.value = c.compas || '4/4'; E.capo.value = c.capo || 0;
     E.duracion.value = c.duracion ? D.mmss(c.duracion) : ''; E.notas.value = c.notas || ''; E.cifrado.value = c.cifrado || '';
+    E.compositor.value = c.compositor || ''; E.arreglador.value = c.arreglador || '';
     E.formas.checked = !!c.formas;
     const mio = c.mio || {};
     E.mNotas.value = mio.notas || ''; E.mCapo.value = mio.capo == null ? '' : String(mio.capo); E.mSemi.value = mio.semitonos == null ? '' : String(mio.semitonos);
@@ -209,6 +212,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       const b = parseInt(E.bpm.value, 10); c.bpm = b >= 20 && b <= 320 ? b : null;
       c.compas = E.compas.value; c.capo = Math.max(0, Math.min(12, parseInt(E.capo.value, 10) || 0));
       c.duracion = D.leerMmss(E.duracion.value); c.notas = E.notas.value; c.cifrado = E.cifrado.value; c.formas = E.formas.checked;
+      c.compositor = E.compositor.value.trim(); c.arreglador = E.arreglador.value.trim();
       const m = {};
       if (E.mNotas.value.trim()) m.notas = E.mNotas.value;
       if (E.mCapo.value !== '') m.capo = Number(E.mCapo.value);

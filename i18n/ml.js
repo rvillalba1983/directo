@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "ശ്രുതിയും കാപ്പോയും സഹിതം",
 "Con las reservas": "കരുതൽ പാട്ടുകൾ സഹിതം",
 "Duración": "ദൈർഘ്യം",
-"Notas": "കുറിപ്പുകൾ"
+"Notas": "കുറിപ്പുകൾ",
+"Obras tocadas (SGAE)": "വായിച്ച കൃതികൾ (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "നിങ്ങളുടെ രചയിതാക്കളുടെ സംഘടനയ്ക്ക് (സ്പെയിനിൽ SGAE). എന്താണ് വായിച്ചതെന്നും ആരാണ് രചിച്ചതെന്നും പരിശോധിക്കുക. Directo ഒന്നും അയയ്ക്കില്ല.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE അംഗങ്ങൾ അതിന്റെ ഓൺലൈൻ ഓഫീസിലെ Notificaciones വിഭാഗത്തിൽ അറിയിക്കുന്നു. കടലാസ് ഫോമിന് കച്ചേരി മുതൽ ഒരു മാസം സമയമുണ്ട്.",
+"Cómo notificarlo a SGAE": "SGAE-യെ എങ്ങനെ അറിയിക്കാം",
+"Intérprete": "കലാകാരർ",
+"Sala": "വേദി",
+"Ciudad": "നഗരം",
+"Compositor": "സംഗീതസംവിധായകർ",
+"Arreglador": "അറേഞ്ചർ",
+"Veces": "തവണ",
+"Sale marcado lo que has tocado en escena ese día.": "അന്ന് വേദിയിൽ വായിച്ചവ അടയാളപ്പെടുത്തിയിട്ടുണ്ട്.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "അന്ന് വേദിയിൽ വായിച്ചതായി രേഖയില്ല: മുഴുവൻ പട്ടികയും ഇതാ.",
+"Ya está notificado": "അറിയിച്ചു",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "ഈ കച്ചേരി SGAE-യെ അറിയിച്ചോ? {0} ദിവസം ബാക്കി.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "ഈ കച്ചേരി SGAE-യെ അറിയിച്ചോ? {0} ദിവസം ബാക്കി.",
+"Dar el tono": "ശ്രുതി നൽകുക"
 });

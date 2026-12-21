@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Com o tom e o capo",
 "Con las reservas": "Com as reservas",
 "Duración": "Duração",
-"Notas": "Notas"
+"Notas": "Notas",
+"Obras tocadas (SGAE)": "Obras tocadas (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Para a sua entidade de autores (em Espanha, a SGAE). Reveja o que tocou e quem compôs. O Directo não envia nada.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Os sócios da SGAE notificam-no na sede eletrónica, em Notificaciones. O formulário em papel dá um mês a partir do concerto.",
+"Cómo notificarlo a SGAE": "Como notificar a SGAE",
+"Intérprete": "Intérprete",
+"Sala": "Sala",
+"Ciudad": "Cidade",
+"Compositor": "Compositor",
+"Arreglador": "Arranjador",
+"Veces": "Vezes",
+"Sale marcado lo que has tocado en escena ese día.": "Está marcado o que tocou em palco nesse dia.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Não consta que tenha tocado em palco nesse dia: aparece a lista inteira.",
+"Ya está notificado": "Já está notificado",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Já notificou este concerto à SGAE? Faltam {0} dias.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Já notificou este concerto à SGAE? Falta {0} dia.",
+"Dar el tono": "Dar o tom"
 });

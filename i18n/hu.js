@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Hangnemmel és kapóval",
 "Con las reservas": "A tartalékokkal",
 "Duración": "Időtartam",
-"Notas": "Jegyzetek"
+"Notas": "Jegyzetek",
+"Obras tocadas (SGAE)": "Eljátszott művek (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "A szerzői jogi egyesületednek (Spanyolországban az SGAE). Ellenőrizd, mit játszottál, és ki szerezte. A Directo semmit sem küld el.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Az SGAE tagjai az online ügyfélszolgálaton, a Notificaciones részben jelentik be. A papíralapú űrlapra a koncerttől egy hónap van.",
+"Cómo notificarlo a SGAE": "Hogyan jelentsd be az SGAE-nél",
+"Intérprete": "Előadó",
+"Sala": "Helyszín",
+"Ciudad": "Város",
+"Compositor": "Zeneszerző",
+"Arreglador": "Hangszerelő",
+"Veces": "Alkalom",
+"Sale marcado lo que has tocado en escena ese día.": "Be van jelölve, amit aznap a színpadon játszottál.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Nincs nyoma, hogy aznap a színpadon játszottál: itt a teljes lista.",
+"Ya está notificado": "Már bejelentve",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Bejelentetted ezt a koncertet az SGAE-nél? Még {0} nap van hátra.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Bejelentetted ezt a koncertet az SGAE-nél? Még {0} nap van hátra.",
+"Dar el tono": "Hang megadása"
 });

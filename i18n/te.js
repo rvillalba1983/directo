@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "శ్రుతి, కాపోతో",
 "Con las reservas": "అదనపు పాటలతో",
 "Duración": "వ్యవధి",
-"Notas": "గమనికలు"
+"Notas": "గమనికలు",
+"Obras tocadas (SGAE)": "వాయించిన రచనలు (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "మీ రచయితల సంస్థ కోసం (స్పెయిన్‌లో SGAE). ఏం వాయించారో, ఎవరు స్వరపరిచారో చూసుకోండి. Directo ఏమీ పంపదు.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE సభ్యులు దాని ఆన్‌లైన్ కార్యాలయంలో Notificaciones విభాగంలో తెలియజేస్తారు. కాగితపు ఫారానికి కచేరీ నుండి ఒక నెల గడువు ఉంటుంది.",
+"Cómo notificarlo a SGAE": "SGAEకి ఎలా తెలియజేయాలి",
+"Intérprete": "కళాకారులు",
+"Sala": "వేదిక",
+"Ciudad": "నగరం",
+"Compositor": "స్వరకర్త",
+"Arreglador": "అరేంజర్",
+"Veces": "సార్లు",
+"Sale marcado lo que has tocado en escena ese día.": "ఆ రోజు వేదికపై వాయించినవి గుర్తు పెట్టబడ్డాయి.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ఆ రోజు వేదికపై వాయించిన నమోదు లేదు: మొత్తం జాబితా ఇదే.",
+"Ya está notificado": "తెలియజేశాను",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "ఈ కచేరీని SGAEకి తెలియజేశారా? {0} రోజులు మిగిలాయి.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "ఈ కచేరీని SGAEకి తెలియజేశారా? {0} రోజు మిగిలింది.",
+"Dar el tono": "శ్రుతి ఇవ్వు"
 });

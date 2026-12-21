@@ -438,3 +438,16 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .e-lista .aqui { background: rgba(255, 59, 47, .2); }
 .e-lista .es-pausa .l-t { font: 700 1rem 'Figtree', sans-serif; text-transform: none; }
 @media (max-width: 560px) { .setlist li.pausa { flex-wrap: wrap; } .p-texto { flex: 1 1 calc(100% - 60px); order: 1; } .setlist li.pausa .p-min { order: 2; margin-inline: auto 8px; } .setlist li.pausa .mover { order: 3; flex-direction: row; } .setlist li.pausa .quitar { order: 4; } }
+
+/* dar el tono, y hoja de obras tocadas (21-dic) */
+.e-tono { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 2px 12px 2px 8px; border-radius: 999px; border: 1px solid rgba(128, 128, 128, .5); background: none; font-weight: inherit; }
+.e-tono svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2; opacity: .7; }
+.k-sgae { width: 100%; margin-top: 12px; padding: 12px 14px; text-align: start; font-weight: 700; border-radius: 10px; border: 1px solid var(--foco); background: rgba(255, 207, 110, .12); color: var(--foco); }
+.sg label { display: flex; flex-direction: column; gap: 3px; font-size: .85rem; }
+.sg .hoja-op, .sg .sg-si { flex-direction: row; font-size: 1rem; align-items: center; gap: 10px; }
+.sg input[type="checkbox"] { width: 22px; height: 22px; flex: none; accent-color: var(--piloto); }
+.sg-datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; }
+.sg-lista { list-style: none; margin: 10px 0; padding: 0; }
+.sg-lista li { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; padding: 10px 0; border-top: 1px solid var(--borde); }
+.sg-lista .sg-v { flex-direction: row; align-items: center; justify-content: flex-end; }
+.sg-lista .sg-v input { width: 4em; }

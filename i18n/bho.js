@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "सुर आ कैपो के साथे",
 "Con las reservas": "अतिरिक्त गाना के साथे",
 "Duración": "समय",
-"Notas": "नोट"
+"Notas": "नोट",
+"Obras tocadas (SGAE)": "बजावल रचना (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "रउरा लेखक संस्था खातिर (स्पेन में SGAE)। देखीं का बजवनी आ के रचलस। Directo कुछ ना भेजेला।",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "SGAE के सदस्य ओकर ऑनलाइन दफ्तर में Notificaciones में बतावेलें। कागजी फॉर्म खातिर कार्यक्रम से एक महीना मिलेला।",
+"Cómo notificarlo a SGAE": "SGAE के कइसे बताईं",
+"Intérprete": "कलाकार",
+"Sala": "जगह",
+"Ciudad": "शहर",
+"Compositor": "संगीतकार",
+"Arreglador": "अरेंजर",
+"Veces": "बेर",
+"Sale marcado lo que has tocado en escena ese día.": "ओह दिन मंच पर जवन बजवनी ऊ चुनल बा।",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ओह दिन मंच पर बजावे के रिकॉर्ड नइखे: पूरा सूची बा।",
+"Ya está notificado": "बता दिहल गइल",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "का रउरा ई कार्यक्रम SGAE के बतवनी? {0} दिन बाकी बा।",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "का रउरा ई कार्यक्रम SGAE के बतवनी? {0} दिन बाकी बा।",
+"Dar el tono": "सुर दीं"
 });

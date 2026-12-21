@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Tare da sautin waƙa da capo",
 "Con las reservas": "Tare da na ajiya",
 "Duración": "Tsawon lokaci",
-"Notas": "Bayanai"
+"Notas": "Bayanai",
+"Obras tocadas (SGAE)": "Ayyukan da aka kunna (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Don ƙungiyar marubutanka (a Spain, SGAE). Duba abin da ka kunna da wanda ya tsara shi. Directo ba ya aika komai.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Membobin SGAE suna sanarwa a ofishinta na intanet, a sashen Notificaciones. Fom na takarda yana ba da wata ɗaya daga ranar wasan.",
+"Cómo notificarlo a SGAE": "Yadda ake sanar da SGAE",
+"Intérprete": "Mai yin waƙa",
+"Sala": "Wuri",
+"Ciudad": "Birni",
+"Compositor": "Mawaƙi mai tsarawa",
+"Arreglador": "Mai gyara",
+"Veces": "Sau",
+"Sale marcado lo que has tocado en escena ese día.": "An yi alama a kan abin da ka kunna a dandamali ranar.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Babu rubutun cewa ka kunna a dandamali ranar: ga jerin gaba ɗaya.",
+"Ya está notificado": "An riga an sanar",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Ka sanar da SGAE wannan wasan? Kwanaki {0} suka rage.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Ka sanar da SGAE wannan wasan? Kwana {0} ya rage.",
+"Dar el tono": "Ba da sauti"
 });

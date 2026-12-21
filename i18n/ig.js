@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "Ya na ụda na capo",
 "Con las reservas": "Ya na nke echekwara",
 "Duración": "Ogologo oge",
-"Notas": "Ndetu"
+"Notas": "Ndetu",
+"Obras tocadas (SGAE)": "Ọrụ ndị a kpọrọ (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Maka otu ndị ode akwụkwọ gị (na Spain, SGAE). Lelee ihe ị kpọrọ na onye dere ya. Directo anaghị eziga ihe ọ bụla.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Ndị otu SGAE na-akọ ya n'ụlọ ọrụ ịntanetị ya, na ngalaba Notificaciones. Fọm akwụkwọ na-enye otu ọnwa site n'ụbọchị egwú.",
+"Cómo notificarlo a SGAE": "Otu esi akọrọ SGAE",
+"Intérprete": "Onye na-eme",
+"Sala": "Ebe",
+"Ciudad": "Obodo",
+"Compositor": "Onye dere egwú",
+"Arreglador": "Onye haziri",
+"Veces": "Ugboro",
+"Sale marcado lo que has tocado en escena ese día.": "A kara akara n'ihe ị kpọrọ n'ogbo ụbọchị ahụ.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Enweghị ndekọ na ị kpọrọ n'ogbo ụbọchị ahụ: lee ndepụta niile.",
+"Ya está notificado": "A kọọla ya",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Ị kọọrọla SGAE maka egwú a? Ọ fọrọ ụbọchị {0}.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Ị kọọrọla SGAE maka egwú a? Ọ fọrọ ụbọchị {0}.",
+"Dar el tono": "Nye ụda"
 });

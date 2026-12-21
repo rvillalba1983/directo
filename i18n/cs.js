@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "S tóninou a kapodastrem",
 "Con las reservas": "S rezervami",
 "Duración": "Délka",
-"Notas": "Poznámky"
+"Notas": "Poznámky",
+"Obras tocadas (SGAE)": "Zahraná díla (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Pro vaši autorskou organizaci (ve Španělsku SGAE). Zkontrolujte, co jste hráli a kdo to složil. Directo nic neodesílá.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Členové SGAE to hlásí v její elektronické kanceláři v části Notificaciones. Papírový formulář dává měsíc od koncertu.",
+"Cómo notificarlo a SGAE": "Jak to nahlásit SGAE",
+"Intérprete": "Interpret",
+"Sala": "Sál",
+"Ciudad": "Město",
+"Compositor": "Skladatel",
+"Arreglador": "Aranžér",
+"Veces": "Krát",
+"Sale marcado lo que has tocado en escena ese día.": "Zaškrtnuto je to, co jste ten den hráli na pódiu.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Není záznam, že jste ten den hráli na pódiu: zde je celý seznam.",
+"Ya está notificado": "Už nahlášeno",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Nahlásili jste tento koncert SGAE? Zbývá dní: {0}.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Nahlásili jste tento koncert SGAE? Zbývá {0} den.",
+"Dar el tono": "Dát tón"
 });

@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "แสดงคีย์และคาโป้",
 "Con las reservas": "รวมเพลงสำรอง",
 "Duración": "ความยาว",
-"Notas": "หมายเหตุ"
+"Notas": "หมายเหตุ",
+"Obras tocadas (SGAE)": "ผลงานที่เล่น (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "สำหรับองค์กรลิขสิทธิ์ของคุณ (ในสเปนคือ SGAE) ตรวจดูว่าเล่นอะไรและใครแต่ง Directo ไม่ส่งข้อมูลใด ๆ",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "สมาชิก SGAE แจ้งได้ที่สำนักงานออนไลน์ หัวข้อ Notificaciones แบบฟอร์มกระดาษมีเวลาหนึ่งเดือนนับจากคอนเสิร์ต",
+"Cómo notificarlo a SGAE": "วิธีแจ้ง SGAE",
+"Intérprete": "ผู้แสดง",
+"Sala": "สถานที่",
+"Ciudad": "เมือง",
+"Compositor": "ผู้ประพันธ์",
+"Arreglador": "ผู้เรียบเรียง",
+"Veces": "ครั้ง",
+"Sale marcado lo que has tocado en escena ese día.": "เพลงที่เล่นบนเวทีวันนั้นถูกเลือกไว้แล้ว",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "ไม่มีบันทึกว่าเล่นบนเวทีวันนั้น: แสดงรายการทั้งหมด",
+"Ya está notificado": "แจ้งแล้ว",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "แจ้งคอนเสิร์ตนี้ต่อ SGAE แล้วหรือยัง? เหลืออีก {0} วัน",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "แจ้งคอนเสิร์ตนี้ต่อ SGAE แล้วหรือยัง? เหลืออีก {0} วัน",
+"Dar el tono": "ให้เสียงคีย์"
 });

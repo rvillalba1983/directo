@@ -109,7 +109,7 @@
         <span class="e-reloj" translate="no"><b class="hora"></b><small class="lleva"></small></span>
       </header>
       <div class="e-datos">
-        <span class="e-tono"></span><span class="e-capo"></span>
+        <button type="button" class="e-tono" title="Dar el tono" aria-label="Dar el tono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg><span></span></button><span class="e-capo"></span>
         <span class="e-tempo"><i class="luz" aria-hidden="true"></i><b translate="no"></b></span>
         <span class="e-compas" translate="no"></span>
       </div>
@@ -158,7 +158,16 @@
     }
     // canción tocada: con cuenta o clic, o más de 40 segundos en pantalla
     const sonoYa = () => st.sono || Date.now() - st.desde > 40000;
-    function dejar() { if (!pausa() && cancion() && sonoYa()) st.tocadas.add(idActual()); }
+    function dejar() {
+      if (pausa() || !cancion() || !sonoYa()) return;
+      st.tocadas.add(idActual());
+      if (st.k && D.apuntarTocada) D.apuntarTocada(st.k.id, idActual(), st.inicio);
+    }
+    // dar el tono: el acorde de la tónica, flojito, para entrar afinado
+    function darTono() {
+      const c = pausa() ? null : cancion();
+      if (c && c.tonica != null) A.tocar({ raiz: (c.tonica + (c.semitonos || 0) + 120) % 12, calidad: c.menor ? 'm' : '', bajo: null }, { vol: 0.2, dur: 3 });
+    }
     function pintarPausa() {
       const p = pausa(); if (!p || !p.seg) return;
       const fin = (st.pausas[st.i] = st.pausas[st.i] || Date.now()) + p.seg * 1000, q = Math.round((fin - Date.now()) / 1000);
@@ -175,7 +184,8 @@
       $('.e-pos').textContent = posicion();
       $('.e-titulo').textContent = c.titulo;
       const n = c.semitonos || 0, formas = c.formas && c.capo > 0;
-      $('.e-tono').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
+      $('.e-tono').hidden = c.tonica == null;
+      $('.e-tono span').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
       $('.e-capo').innerHTML = c.capo ? `<span>Cejilla</span> <b translate="no">${c.capo}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
       $('.e-tempo').hidden = !c.bpm;
       $('.e-tempo b').textContent = c.bpm ? c.bpm + ' BPM' : '';
@@ -320,6 +330,7 @@
 
     $('.cerrar').onclick = () => cerrar();
     $('.ant').onclick = atras;
+    $('.e-tono').onclick = darTono;
     $('.sig').onclick = () => ir(siguiente());
     $('.e-lista-b').onclick = () => verLista(true);
     $('.e-lista-x').onclick = () => verLista(false);
@@ -404,6 +415,7 @@
     }
     function cerrar(desdeHistoria) {
       if (el.hidden) return;
+      dejar();
       Clic.parar(); desplazar(false);
       clearInterval(st.reloj);
       if (gr.rec) pararEnsayo();
@@ -416,7 +428,7 @@
     window.addEventListener('popstate', () => cerrar(true));
     M.on('canciones', () => { if (!el.hidden) pintar(); });
     el.tabIndex = -1;
-    return { el, abrir, cerrar, get enLista() { return !$('.e-lista').hidden; }, verLista, avanzar, volver, empezarCuenta, pintarBotones, get abierta() { return !el.hidden; },
+    return { el, abrir, cerrar, darTono, get enLista() { return !$('.e-lista').hidden; }, verLista, avanzar, volver, empezarCuenta, pintarBotones, get abierta() { return !el.hidden; },
       clic() { $('.clic').click(); } };
   }
 
@@ -440,6 +452,7 @@
     else if (a === 'volver') E.volver();
     else if (a === 'cuenta') E.empezarCuenta();
     else if (a === 'clic') E.clic();
+    else if (a === 'tono') E.darTono();
     else return false;
     return true;
   }
@@ -471,7 +484,7 @@
   if (M.ajustes.get('midi', false)) usarMidi().catch(() => {});
 
   // ---------- utilidad «Escenario y pedal» ----------
-  const ACCIONES = [['avanzar', 'Avanzar'], ['volver', 'Volver'], ['cuenta', 'Cuenta de entrada'], ['clic', 'Clic sí o no']];
+  const ACCIONES = [['avanzar', 'Avanzar'], ['volver', 'Volver'], ['cuenta', 'Cuenta de entrada'], ['clic', 'Clic sí o no'], ['tono', 'Dar el tono']];
   M.registrar({
     id: 'escenario', titulo: 'Escenario y pedal', icono: ICONO,
     resumen: 'Cómo se ve y suena el modo escenario, y tu pedal para pasar páginas y canciones sin manos.',

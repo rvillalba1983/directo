@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "עם הסולם והקאפו",
 "Con las reservas": "עם הרזרבה",
 "Duración": "משך",
-"Notas": "הערות"
+"Notas": "הערות",
+"Obras tocadas (SGAE)": "יצירות שנוגנו (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "לארגון היוצרים שלכם (בספרד, SGAE). בדקו מה ניגנתם ומי הלחין. Directo לא שולחת דבר.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "חברי SGAE מדווחים במשרד המקוון שלה, במדור Notificaciones. בטופס הנייר יש חודש ממועד ההופעה.",
+"Cómo notificarlo a SGAE": "איך לדווח ל־SGAE",
+"Intérprete": "מבצע",
+"Sala": "אולם",
+"Ciudad": "עיר",
+"Compositor": "מלחין",
+"Arreglador": "מעבד",
+"Veces": "פעמים",
+"Sale marcado lo que has tocado en escena ese día.": "מסומן מה שניגנתם על הבמה באותו יום.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "אין רישום שניגנתם על הבמה באותו יום: מופיעה הרשימה המלאה.",
+"Ya está notificado": "כבר דווח",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "דיווחתם על ההופעה הזו ל־SGAE? נותרו {0} ימים.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "דיווחתם על ההופעה הזו ל־SGAE? נותר יום {0}.",
+"Dar el tono": "לתת את הצליל"
 });

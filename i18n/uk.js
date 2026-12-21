@@ -215,5 +215,21 @@ I18N.add({
 "Con el tono y la cejilla": "З тональністю й каподастром",
 "Con las reservas": "Із запасними",
 "Duración": "Тривалість",
-"Notas": "Нотатки"
+"Notas": "Нотатки",
+"Obras tocadas (SGAE)": "Зіграні твори (SGAE)",
+"Para tu entidad de autores (en España, SGAE). Revisa lo que has tocado y quién lo compuso. Directo no envía nada.": "Для вашого авторського товариства (в Іспанії — SGAE). Перевірте, що ви грали і хто автор. Directo нічого не надсилає.",
+"Los socios de SGAE lo notifican en su Sede Electrónica, en el apartado Notificaciones. El formulario en papel da un mes desde el concierto.": "Члени SGAE повідомляють про це в електронному кабінеті, розділ Notificaciones. Паперова форма дає місяць від дня концерту.",
+"Cómo notificarlo a SGAE": "Як повідомити SGAE",
+"Intérprete": "Виконавець",
+"Sala": "Майданчик",
+"Ciudad": "Місто",
+"Compositor": "Композитор",
+"Arreglador": "Аранжувальник",
+"Veces": "Разів",
+"Sale marcado lo que has tocado en escena ese día.": "Позначено те, що ви грали на сцені того дня.",
+"No consta que lo hayas tocado en escena ese día: sale la lista entera.": "Немає запису про гру на сцені того дня: показано весь список.",
+"Ya está notificado": "Уже повідомлено",
+"¿Has notificado este concierto a SGAE? Quedan {0} días.": "Ви повідомили SGAE про цей концерт? Залишилося днів: {0}.",
+"¿Has notificado este concierto a SGAE? Queda {0} día.": "Ви повідомили SGAE про цей концерт? Залишився {0} день.",
+"Dar el tono": "Дати тон"
 });
