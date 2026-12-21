@@ -11,6 +11,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- «¿Todo listo?» en cada concierto: antes de salir repasa las canciones sin letra, tempo o duración, si la app está guardada para usarla sin internet, si la pantalla se queda encendida, la batería, el pedal y el sonido; y casillas para lo demás, con el material de la ficha del bolo.
 - «Ficha del bolo»: sala, dirección con mapa, prueba de sonido, salida a escena, tiempo pactado y material. El contacto y el pago se quedan en tu aparato: no viajan al compartir el concierto.
 - Avisos sobre el orden: tres seguidas en el mismo tono, lentas seguidas, muchos cambios de cejilla o de afinación, y si la lista se pasa o se queda corta del tiempo pactado. «Agrupar por afinación y cejilla» con «Deshacer».
 - Afinación de la guitarra en cada canción; se ve en el escenario y en la hoja del técnico.

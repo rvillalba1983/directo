@@ -6,7 +6,7 @@
  *   lista(orden)              canciones ordenadas ('titulo' | 'artista' | 'reciente')
  *   guardar(c), borrar(id), nueva(datos)
  *   conciertos                [{id, nombre, fecha, canciones:[ids], bises:[ids], reservas:[ids], pausas:{'p:…': {texto, seg}},
- *                             sala, ciudad, direccion, prueba, salida, tiempo (min), material, privado:{contacto, pago}}]
+ *                             sala, ciudad, direccion, prueba, salida, tiempo (min), material, privado:{contacto, pago, listo}}]
  *                             (ajustes 'conciertos'). En las listas de ids, 'p:…' es una pausa o un aviso, no una canción.
  *   plano(k) / ponerPlano(k, l)  las tres listas en una sola, con '#bises' y '#reservas' de separadores
  *   guardarConciertos()

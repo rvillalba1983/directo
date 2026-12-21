@@ -9,6 +9,11 @@
   const ICONO = '<svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>';
   let actualId = M.ajustes.get('concierto', null);
   D.conciertoActual = () => D.conciertos.find(k => k.id === actualId) || null;
+  D.salirAEscena = k => {
+    D.limpiar(k);
+    if (!D.soloCanciones(k.canciones.concat(k.bises)).length) { M.aviso('Añade canciones al concierto'); return; }
+    D.escena.abrir(k.canciones.concat(k.bises), 0, k.nombre, k);
+  };
   // al abrir un enlace con un concierto: queda elegido y se va a Conciertos
   D.verConcierto = id => {
     actualId = id; M.ajustes.set('concierto', id); M.emitir('conciertos');
@@ -50,6 +55,7 @@
           ${D.bolo.html}
           <div class="k-botones">
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
+            <button type="button" class="boton listo-k">¿Todo listo?</button>
             <button type="button" class="boton imprimir-k">Lista en papel</button>
             <button type="button" class="boton sgae-k">Obras tocadas (SGAE)</button>
             <button type="button" class="boton enviar">Enviar a la banda</button>
@@ -224,10 +230,13 @@
       ol.addEventListener('pointerup', soltar); ol.addEventListener('pointercancel', soltar);
 
       caja.querySelector('.salir').addEventListener('click', () => {
+        const k = D.conciertoActual(); if (k) D.salirAEscena(k);
+      });
+      caja.querySelector('.listo-k').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);
         if (!D.soloCanciones(k.canciones.concat(k.bises)).length) { M.aviso('Añade canciones al concierto'); return; }
-        D.escena.abrir(k.canciones.concat(k.bises), 0, k.nombre, k);
+        D.todoListo(k);
       });
       caja.querySelector('.enviar').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
@@ -259,6 +268,7 @@
       caja.querySelector('.duplicar').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
         const n = Object.assign(JSON.parse(JSON.stringify(k)), { id: D.id(), nombre: (k.nombre || '') + ' (2)' });
+        if (n.privado) delete n.privado.listo;         // el repaso de «¿Todo listo?» empieza de cero
         D.conciertos.push(n); actualId = n.id; M.ajustes.set('concierto', actualId); D.guardarConciertos();
       });
       caja.querySelector('.borrar-k').addEventListener('click', e => {
