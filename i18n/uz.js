@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Hozir chalish uchun qoʻshiqqa teging: keyin boʻlgan joyingizga qaytasiz.",
 "No hay ninguna canción así.": "Bunday qoʻshiq yoʻq.",
 "Seguir desde aquí": "Shu yerdan davom etish",
-"Cerrar": "Yopish"
+"Cerrar": "Yopish",
+"Lista en papel": "Qogʻozdagi roʻyxat",
+"Para el suelo": "Pol uchun",
+"Para el técnico": "Ovoz rejissyori uchun",
+"Con el tono y la cejilla": "Tonallik va kapo bilan",
+"Con las reservas": "Zaxira bilan",
+"Duración": "Davomiyligi",
+"Notas": "Eslatmalar"
 });

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Gusa wimbo kuupiga sasa: kisha unarudi ulipokuwa.",
 "No hay ninguna canción así.": "Hakuna wimbo kama huo.",
 "Seguir desde aquí": "Endelea kuanzia hapa",
-"Cerrar": "Funga"
+"Cerrar": "Funga",
+"Lista en papel": "Orodha ya karatasi",
+"Para el suelo": "Kwa sakafu",
+"Para el técnico": "Kwa fundi sauti",
+"Con el tono y la cejilla": "Pamoja na ufunguo na kapo",
+"Con las reservas": "Pamoja na akiba",
+"Duración": "Muda",
+"Notas": "Vidokezo"
 });

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ଏବେ ବଜାଇବାକୁ ଗୀତକୁ ଛୁଅଁନ୍ତୁ: ତା'ପରେ ଆପଣ ଥିବା ସ୍ଥାନକୁ ଫେରିବେ।",
 "No hay ninguna canción así.": "ଏମିତି କୌଣସି ଗୀତ ନାହିଁ।",
 "Seguir desde aquí": "ଏଠାରୁ ଜାରି ରଖନ୍ତୁ",
-"Cerrar": "ବନ୍ଦ କରନ୍ତୁ"
+"Cerrar": "ବନ୍ଦ କରନ୍ତୁ",
+"Lista en papel": "କାଗଜ ତାଲିକା",
+"Para el suelo": "ଚଟାଣ ପାଇଁ",
+"Para el técnico": "ସାଉଣ୍ଡ ଇଞ୍ଜିନିୟରଙ୍କ ପାଇଁ",
+"Con el tono y la cejilla": "ସ୍ୱର ଓ କାପୋ ସହ",
+"Con las reservas": "ଅତିରିକ୍ତ ଗୀତ ସହ",
+"Duración": "ଅବଧି",
+"Notas": "ଟିପ୍ପଣୀ"
 });

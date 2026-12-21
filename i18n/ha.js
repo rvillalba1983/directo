@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Taɓa waƙa don kunna ta yanzu: sannan ka koma inda kake.",
 "No hay ninguna canción así.": "Babu irin wannan waƙar.",
 "Seguir desde aquí": "Ci gaba daga nan",
-"Cerrar": "Rufe"
+"Cerrar": "Rufe",
+"Lista en papel": "Jeri a takarda",
+"Para el suelo": "Don ƙasa",
+"Para el técnico": "Don injiniyan sauti",
+"Con el tono y la cejilla": "Tare da sautin waƙa da capo",
+"Con las reservas": "Tare da na ajiya",
+"Duración": "Tsawon lokaci",
+"Notas": "Bayanai"
 });

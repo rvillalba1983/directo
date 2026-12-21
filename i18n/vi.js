@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Chạm vào một bài để chơi ngay: sau đó bạn trở lại chỗ cũ.",
 "No hay ninguna canción así.": "Không có bài hát nào như vậy.",
 "Seguir desde aquí": "Tiếp tục từ đây",
-"Cerrar": "Đóng"
+"Cerrar": "Đóng",
+"Lista en papel": "Danh sách trên giấy",
+"Para el suelo": "Để dưới sàn",
+"Para el técnico": "Cho kỹ thuật âm thanh",
+"Con el tono y la cejilla": "Kèm tông và capo",
+"Con las reservas": "Kèm bài dự phòng",
+"Duración": "Thời lượng",
+"Notas": "Ghi chú"
 });

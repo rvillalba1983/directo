@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "अभी बजावे खातिर गाना छुईं: फेर जहाँ रहीं उहें लौटब।",
 "No hay ninguna canción así.": "अइसन कवनो गाना नइखे।",
 "Seguir desde aquí": "इहाँ से आगे बढ़ीं",
-"Cerrar": "बंद करीं"
+"Cerrar": "बंद करीं",
+"Lista en papel": "कागज के सूची",
+"Para el suelo": "फर्श खातिर",
+"Para el técnico": "साउंड इंजीनियर खातिर",
+"Con el tono y la cejilla": "सुर आ कैपो के साथे",
+"Con las reservas": "अतिरिक्त गाना के साथे",
+"Duración": "समय",
+"Notas": "नोट"
 });

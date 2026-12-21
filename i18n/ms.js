@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Sentuh lagu untuk memainkannya sekarang: kemudian anda kembali ke tempat tadi.",
 "No hay ninguna canción así.": "Tiada lagu seperti itu.",
 "Seguir desde aquí": "Sambung dari sini",
-"Cerrar": "Tutup"
+"Cerrar": "Tutup",
+"Lista en papel": "Senarai kertas",
+"Para el suelo": "Untuk lantai",
+"Para el técnico": "Untuk jurutera bunyi",
+"Con el tono y la cejilla": "Dengan kunci dan capo",
+"Con las reservas": "Dengan simpanan",
+"Duración": "Tempoh",
+"Notas": "Nota"
 });

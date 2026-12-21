@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "İndi çalmaq üçün mahnıya toxun: sonra olduğun yerə qayıdırsan.",
 "No hay ninguna canción así.": "Belə mahnı yoxdur.",
 "Seguir desde aquí": "Buradan davam et",
-"Cerrar": "Bağla"
+"Cerrar": "Bağla",
+"Lista en papel": "Kağız siyahı",
+"Para el suelo": "Döşəmə üçün",
+"Para el técnico": "Səs mühəndisi üçün",
+"Con el tono y la cejilla": "Tonallıq və kapo ilə",
+"Con las reservas": "Ehtiyatlarla",
+"Duración": "Müddət",
+"Notas": "Qeydlər"
 });

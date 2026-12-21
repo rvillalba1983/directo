@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "点一首歌现在演奏：之后会回到原来的位置。",
 "No hay ninguna canción así.": "没有这样的歌曲。",
 "Seguir desde aquí": "从这里继续",
-"Cerrar": "关闭"
+"Cerrar": "关闭",
+"Lista en papel": "纸质歌单",
+"Para el suelo": "放在地上",
+"Para el técnico": "给调音师",
+"Con el tono y la cejilla": "显示调性和变调夹",
+"Con las reservas": "包含备用歌曲",
+"Duración": "时长",
+"Notas": "备注"
 });

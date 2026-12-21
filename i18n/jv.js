@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tutul lagu kanggo dimainake saiki: banjur sampeyan bali menyang papan mau.",
 "No hay ninguna canción así.": "Ora ana lagu kaya ngono.",
 "Seguir desde aquí": "Terusake saka kene",
-"Cerrar": "Tutup"
+"Cerrar": "Tutup",
+"Lista en papel": "Dhaptar ing kertas",
+"Para el suelo": "Kanggo jogan",
+"Para el técnico": "Kanggo teknisi swara",
+"Con el tono y la cejilla": "Nganggo nada dhasar lan capo",
+"Con las reservas": "Karo cadhangan",
+"Duración": "Durasi",
+"Notas": "Cathetan"
 });

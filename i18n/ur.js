@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ابھی بجانے کے لیے گانا چھوئیں: پھر آپ وہیں لوٹیں گے جہاں تھے۔",
 "No hay ninguna canción así.": "ایسا کوئی گانا نہیں۔",
 "Seguir desde aquí": "یہاں سے جاری رکھیں",
-"Cerrar": "بند کریں"
+"Cerrar": "بند کریں",
+"Lista en papel": "کاغذی فہرست",
+"Para el suelo": "فرش کے لیے",
+"Para el técnico": "ساؤنڈ انجینئر کے لیے",
+"Con el tono y la cejilla": "سُر اور کیپو کے ساتھ",
+"Con las reservas": "اضافی گانوں کے ساتھ",
+"Duración": "دورانیہ",
+"Notas": "نوٹس"
 });

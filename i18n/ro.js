@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Atinge un cântec ca să-l cânți acum: apoi revii unde erai.",
 "No hay ninguna canción así.": "Nu există un astfel de cântec.",
 "Seguir desde aquí": "Continuă de aici",
-"Cerrar": "Închide"
+"Cerrar": "Închide",
+"Lista en papel": "Listă pe hârtie",
+"Para el suelo": "Pentru podea",
+"Para el técnico": "Pentru sunetist",
+"Con el tono y la cejilla": "Cu tonalitatea și capodastrul",
+"Con las reservas": "Cu rezervele",
+"Duración": "Durată",
+"Notas": "Note"
 });

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tocca una canzone per suonarla ora: poi torni dov'eri.",
 "No hay ninguna canción así.": "Nessuna canzone così.",
 "Seguir desde aquí": "Continua da qui",
-"Cerrar": "Chiudi"
+"Cerrar": "Chiudi",
+"Lista en papel": "Scaletta su carta",
+"Para el suelo": "Per terra",
+"Para el técnico": "Per il fonico",
+"Con el tono y la cejilla": "Con tonalità e capotasto",
+"Con las reservas": "Con le riserve",
+"Duración": "Durata",
+"Notas": "Note"
 });

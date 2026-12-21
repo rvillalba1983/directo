@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "المس أغنية لعزفها الآن: ثم تعود إلى حيث كنت.",
 "No hay ninguna canción así.": "لا توجد أغنية كهذه.",
 "Seguir desde aquí": "المتابعة من هنا",
-"Cerrar": "إغلاق"
+"Cerrar": "إغلاق",
+"Lista en papel": "قائمة ورقية",
+"Para el suelo": "للأرض",
+"Para el técnico": "لمهندس الصوت",
+"Con el tono y la cejilla": "مع المقام والكابو",
+"Con las reservas": "مع الاحتياطية",
+"Duración": "المدة",
+"Notas": "ملاحظات"
 });

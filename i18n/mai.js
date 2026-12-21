@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "एखने बजेबाक लेल गीत छूबू: फेर जतय छलहुँ ओतहि घुरब।",
 "No hay ninguna canción así.": "एहन कोनो गीत नहि अछि।",
 "Seguir desde aquí": "एतय सँ आगू बढ़ू",
-"Cerrar": "बंद करू"
+"Cerrar": "बंद करू",
+"Lista en papel": "कागजक सूची",
+"Para el suelo": "फर्शक लेल",
+"Para el técnico": "साउंड इंजीनियरक लेल",
+"Con el tono y la cejilla": "सुर आ कैपोक संग",
+"Con las reservas": "अतिरिक्त गीतक संग",
+"Duración": "अवधि",
+"Notas": "नोट"
 });

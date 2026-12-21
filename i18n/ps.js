@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "د اوس غږولو لپاره سندره ووهئ: بیا هماغه ځای ته راګرځئ.",
 "No hay ninguna canción así.": "داسې سندره نشته.",
 "Seguir desde aquí": "له دې ځایه دوام",
-"Cerrar": "تړل"
+"Cerrar": "تړل",
+"Lista en papel": "کاغذي لېست",
+"Para el suelo": "د فرش لپاره",
+"Para el técnico": "د غږ انجنیر لپاره",
+"Con el tono y la cejilla": "له سُر او کاپو سره",
+"Con las reservas": "له زېرمو سره",
+"Duración": "موده",
+"Notas": "یادښتونه"
 });

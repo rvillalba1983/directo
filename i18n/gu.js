@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "હમણાં વગાડવા ગીત પર ટૅપ કરો: પછી તમે હતા ત્યાં પાછા આવશો.",
 "No hay ninguna canción así.": "એવું કોઈ ગીત નથી.",
 "Seguir desde aquí": "અહીંથી ચાલુ રાખો",
-"Cerrar": "બંધ કરો"
+"Cerrar": "બંધ કરો",
+"Lista en papel": "કાગળની યાદી",
+"Para el suelo": "ફ્લોર માટે",
+"Para el técnico": "સાઉન્ડ એન્જિનિયર માટે",
+"Con el tono y la cejilla": "સૂર અને કેપો સાથે",
+"Con las reservas": "વધારાનાં ગીતો સાથે",
+"Duración": "સમયગાળો",
+"Notas": "નોંધો"
 });

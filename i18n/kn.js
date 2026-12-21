@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ಈಗಲೇ ನುಡಿಸಲು ಹಾಡನ್ನು ಸ್ಪರ್ಶಿಸಿ: ನಂತರ ಇದ್ದಲ್ಲಿಗೆ ಮರಳುತ್ತೀರಿ.",
 "No hay ninguna canción así.": "ಅಂತಹ ಹಾಡು ಇಲ್ಲ.",
 "Seguir desde aquí": "ಇಲ್ಲಿಂದ ಮುಂದುವರಿಸಿ",
-"Cerrar": "ಮುಚ್ಚಿ"
+"Cerrar": "ಮುಚ್ಚಿ",
+"Lista en papel": "ಕಾಗದದ ಪಟ್ಟಿ",
+"Para el suelo": "ನೆಲಕ್ಕೆ",
+"Para el técnico": "ಸೌಂಡ್ ಇಂಜಿನಿಯರ್‌ಗೆ",
+"Con el tono y la cejilla": "ಶ್ರುತಿ ಮತ್ತು ಕಾಪೋ ಜೊತೆ",
+"Con las reservas": "ಮೀಸಲು ಹಾಡುಗಳೊಂದಿಗೆ",
+"Duración": "ಅವಧಿ",
+"Notas": "ಟಿಪ್ಪಣಿಗಳು"
 });

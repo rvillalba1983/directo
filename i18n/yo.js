@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Fọwọ́ kan orin láti kọ ọ́ nísinsìnyí: lẹ́yìn náà o máa padà síbi tí o wà.",
 "No hay ninguna canción así.": "Kò sí orin bẹ́ẹ̀.",
 "Seguir desde aquí": "Tẹ̀síwájú láti ibí",
-"Cerrar": "Pa dé"
+"Cerrar": "Pa dé",
+"Lista en papel": "Àtòjọ orí ìwé",
+"Para el suelo": "Fún ilẹ̀",
+"Para el técnico": "Fún onímọ̀ ohùn",
+"Con el tono y la cejilla": "Pẹ̀lú ohùn àti capo",
+"Con las reservas": "Pẹ̀lú àwọn ìpamọ́",
+"Duración": "Gígùn",
+"Notas": "Àkọsílẹ̀"
 });

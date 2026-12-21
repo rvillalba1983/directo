@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Metụ abụ aka ka ị kpọọ ya ugbu a: mgbe ahụ ị ga-alaghachi ebe ị nọ.",
 "No hay ninguna canción así.": "Enweghị abụ dị otú ahụ.",
 "Seguir desde aquí": "Gaa n'ihu site ebe a",
-"Cerrar": "Mechie"
+"Cerrar": "Mechie",
+"Lista en papel": "Ndepụta n'akwụkwọ",
+"Para el suelo": "Maka ala",
+"Para el técnico": "Maka onye na-ahụ ụda",
+"Con el tono y la cejilla": "Ya na ụda na capo",
+"Con las reservas": "Ya na nke echekwara",
+"Duración": "Ogologo oge",
+"Notas": "Ndetu"
 });

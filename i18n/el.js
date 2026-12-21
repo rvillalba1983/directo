@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Πάτησε ένα τραγούδι για να το παίξεις τώρα: μετά επιστρέφεις εκεί που ήσουν.",
 "No hay ninguna canción así.": "Δεν υπάρχει τέτοιο τραγούδι.",
 "Seguir desde aquí": "Συνέχεια από εδώ",
-"Cerrar": "Κλείσιμο"
+"Cerrar": "Κλείσιμο",
+"Lista en papel": "Λίστα σε χαρτί",
+"Para el suelo": "Για το πάτωμα",
+"Para el técnico": "Για τον ηχολήπτη",
+"Con el tono y la cejilla": "Με τόνο και καποτάστο",
+"Con las reservas": "Με τα εφεδρικά",
+"Duración": "Διάρκεια",
+"Notas": "Σημειώσεις"
 });

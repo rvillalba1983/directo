@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Dotknij piosenki, żeby zagrać ją teraz: potem wrócisz tam, gdzie byłeś.",
 "No hay ninguna canción así.": "Nie ma takiej piosenki.",
 "Seguir desde aquí": "Kontynuuj stąd",
-"Cerrar": "Zamknij"
+"Cerrar": "Zamknij",
+"Lista en papel": "Lista na papierze",
+"Para el suelo": "Na podłogę",
+"Para el técnico": "Dla akustyka",
+"Con el tono y la cejilla": "Z tonacją i kapo",
+"Con las reservas": "Z rezerwowymi",
+"Duración": "Czas",
+"Notas": "Notatki"
 });

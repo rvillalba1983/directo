@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "இப்போதே வாசிக்க ஒரு பாடலைத் தொடவும்: பிறகு இருந்த இடத்துக்கே திரும்புவீர்கள்.",
 "No hay ninguna canción así.": "அப்படி ஒரு பாடல் இல்லை.",
 "Seguir desde aquí": "இங்கிருந்து தொடர்",
-"Cerrar": "மூடு"
+"Cerrar": "மூடு",
+"Lista en papel": "காகிதப் பட்டியல்",
+"Para el suelo": "தரைக்கு",
+"Para el técnico": "ஒலிப் பொறியாளருக்கு",
+"Con el tono y la cejilla": "சுருதி, கேபோவுடன்",
+"Con las reservas": "இருப்புப் பாடல்களுடன்",
+"Duración": "நேரம்",
+"Notas": "குறிப்புகள்"
 });

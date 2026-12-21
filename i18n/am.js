@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "አሁን ለመጫወት ዘፈን ይንኩ: ከዚያ ወደነበሩበት ይመለሳሉ።",
 "No hay ninguna canción así.": "እንዲህ ያለ ዘፈን የለም።",
 "Seguir desde aquí": "ከዚህ ቀጥል",
-"Cerrar": "ዝጋ"
+"Cerrar": "ዝጋ",
+"Lista en papel": "የወረቀት ዝርዝር",
+"Para el suelo": "ለወለሉ",
+"Para el técnico": "ለድምፅ ባለሙያው",
+"Con el tono y la cejilla": "ከቁልፍ ድምፅና ካፖ ጋር",
+"Con las reservas": "ከተጠባባቂዎቹ ጋር",
+"Duración": "ርዝመት",
+"Notas": "ማስታወሻዎች"
 });

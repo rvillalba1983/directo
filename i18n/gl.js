@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Toca unha canción para tocala agora: logo volves onde ías.",
 "No hay ninguna canción así.": "Non hai ningunha canción así.",
 "Seguir desde aquí": "Seguir desde aquí",
-"Cerrar": "Pechar"
+"Cerrar": "Pechar",
+"Lista en papel": "Lista en papel",
+"Para el suelo": "Para o chan",
+"Para el técnico": "Para o técnico",
+"Con el tono y la cejilla": "Co ton e a cella",
+"Con las reservas": "Coas reservas",
+"Duración": "Duración",
+"Notas": "Notas"
 });

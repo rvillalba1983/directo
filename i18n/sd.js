@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "هاڻي وڄائڻ لاءِ گيت کي ڇهو: پوءِ توهان اتي ئي موٽندا جتي هئا.",
 "No hay ninguna canción así.": "اهڙو ڪو گيت ناهي.",
 "Seguir desde aquí": "هتان کان جاري رکو",
-"Cerrar": "بند ڪريو"
+"Cerrar": "بند ڪريو",
+"Lista en papel": "ڪاغذي فهرست",
+"Para el suelo": "فرش لاءِ",
+"Para el técnico": "سائونڊ انجنيئر لاءِ",
+"Con el tono y la cejilla": "سُر ۽ ڪيپو سان",
+"Con las reservas": "اضافي گيتن سان",
+"Duración": "مدت",
+"Notas": "نوٽ"
 });

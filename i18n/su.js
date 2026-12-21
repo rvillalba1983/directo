@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Toél lagu pikeun dimaénkeun ayeuna: tuluy anjeun balik ka tempat tadi.",
 "No hay ninguna canción así.": "Teu aya lagu kawas kitu.",
 "Seguir desde aquí": "Tuluykeun ti dieu",
-"Cerrar": "Tutup"
+"Cerrar": "Tutup",
+"Lista en papel": "Daptar dina kertas",
+"Para el suelo": "Pikeun lanté",
+"Para el técnico": "Pikeun teknisi sora",
+"Con el tono y la cejilla": "Kalawan nada dasar jeung capo",
+"Con las reservas": "Kalawan cadangan",
+"Duración": "Durasi",
+"Notas": "Catetan"
 });

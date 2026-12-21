@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Érints meg egy dalt, hogy most játszd el: utána visszatérsz oda, ahol voltál.",
 "No hay ninguna canción así.": "Nincs ilyen dal.",
 "Seguir desde aquí": "Folytatás innen",
-"Cerrar": "Bezárás"
+"Cerrar": "Bezárás",
+"Lista en papel": "Papíralapú lista",
+"Para el suelo": "A földre",
+"Para el técnico": "A hangtechnikusnak",
+"Con el tono y la cejilla": "Hangnemmel és kapóval",
+"Con las reservas": "A tartalékokkal",
+"Duración": "Időtartam",
+"Notas": "Jegyzetek"
 });

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Торкніться пісні, щоб зіграти її зараз: потім ви повернетеся туди, де були.",
 "No hay ninguna canción así.": "Такої пісні немає.",
 "Seguir desde aquí": "Продовжити звідси",
-"Cerrar": "Закрити"
+"Cerrar": "Закрити",
+"Lista en papel": "Список на папері",
+"Para el suelo": "На підлогу",
+"Para el técnico": "Для звукорежисера",
+"Con el tono y la cejilla": "З тональністю й каподастром",
+"Con las reservas": "Із запасними",
+"Duración": "Тривалість",
+"Notas": "Нотатки"
 });

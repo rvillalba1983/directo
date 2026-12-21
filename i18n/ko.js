@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "지금 연주할 노래를 누르세요: 끝나면 원래 위치로 돌아갑니다.",
 "No hay ninguna canción así.": "그런 노래가 없습니다.",
 "Seguir desde aquí": "여기서부터 계속",
-"Cerrar": "닫기"
+"Cerrar": "닫기",
+"Lista en papel": "종이 세트리스트",
+"Para el suelo": "바닥용",
+"Para el técnico": "음향 담당자용",
+"Con el tono y la cejilla": "키와 카포 표시",
+"Con las reservas": "예비곡 포함",
+"Duración": "길이",
+"Notas": "메모"
 });

@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "Tap a song to play it now: then you go back to where you were.",
 "No hay ninguna canción así.": "No song like that.",
 "Seguir desde aquí": "Continue from here",
-"Cerrar": "Close"
+"Cerrar": "Close",
+"Lista en papel": "Paper setlist",
+"Para el suelo": "For the floor",
+"Para el técnico": "For the sound engineer",
+"Con el tono y la cejilla": "With key and capo",
+"Con las reservas": "With the spares",
+"Duración": "Length",
+"Notas": "Notes"
 });

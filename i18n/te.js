@@ -208,5 +208,12 @@ I18N.add({
 "Toca una canción para tocarla ahora: luego vuelves a donde ibas.": "ఇప్పుడే వాయించడానికి పాటను తాకండి: తర్వాత మీరు ఉన్న చోటికే తిరిగి వస్తారు.",
 "No hay ninguna canción así.": "అలాంటి పాట లేదు.",
 "Seguir desde aquí": "ఇక్కడి నుండి కొనసాగించు",
-"Cerrar": "మూసివేయి"
+"Cerrar": "మూసివేయి",
+"Lista en papel": "కాగితపు జాబితా",
+"Para el suelo": "నేల కోసం",
+"Para el técnico": "సౌండ్ ఇంజనీర్ కోసం",
+"Con el tono y la cejilla": "శ్రుతి, కాపోతో",
+"Con las reservas": "అదనపు పాటలతో",
+"Duración": "వ్యవధి",
+"Notas": "గమనికలు"
 });
