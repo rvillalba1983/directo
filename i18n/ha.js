@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Saka tsawon waƙoƙi don ganin lokacin gamawa.",
 "Empezar de cero": "Fara daga sifili",
 "Afinador": "Mai daidaita sauti",
-"Afinar": "Daidaita"
+"Afinar": "Daidaita",
+"Rider y plano": "Rider da taswira",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Taswira tana tafiya tare da taron kiɗa idan ka raba shi da ƙungiya. Lambar tana fitowa a rider, amma ba a aika ta ga ƙungiya."
 });

@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Fi gígùn àwọn orin sí i láti rí ìgbà tí wàá parí.",
 "Empezar de cero": "Bẹ̀rẹ̀ láti òdo",
 "Afinador": "Atún-ohùn-ṣe",
-"Afinar": "Tún ohùn ṣe"
+"Afinar": "Tún ohùn ṣe",
+"Rider y plano": "Rider àti àwòrán",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Àwòrán náà ń bá eré lọ nígbà tí o bá pín in pẹ̀lú ẹgbẹ́. Ìkànsí ń hàn nínú rider, ṣùgbọ́n a kì í fi ránṣẹ́ sí ẹgbẹ́."
 });

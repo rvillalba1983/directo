@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "ใส่ความยาวเพลงแล้วจะเห็นว่าจบกี่โมง",
 "Empezar de cero": "เริ่มจากศูนย์",
 "Afinador": "เครื่องตั้งสาย",
-"Afinar": "ตั้งสาย"
+"Afinar": "ตั้งสาย",
+"Rider y plano": "ไรเดอร์และผังเวที",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ผังจะไปพร้อมคอนเสิร์ตเมื่อคุณแชร์ให้วง ข้อมูลติดต่อจะอยู่ในไรเดอร์แต่ไม่ถูกส่งให้วง"
 });

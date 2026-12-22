@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Ibutang ang gidugayon sa mga kanta aron makita kanus-a mahuman.",
 "Empezar de cero": "Sugdi sa zero",
 "Afinador": "Tuner",
-"Afinar": "Tonoha"
+"Afinar": "Tonoha",
+"Rider y plano": "Rider ug plano",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Mouban ang plano sa konsiyerto kon ipaambit nimo kini sa banda. Makita ang kontak sa rider, apan dili ipadala sa banda."
 });

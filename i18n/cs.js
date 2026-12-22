@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Zadej délku písní a uvidíš, v kolik skončíš.",
 "Empezar de cero": "Začít od nuly",
 "Afinador": "Ladička",
-"Afinar": "Ladit"
+"Afinar": "Ladit",
+"Rider y plano": "Rider a plán pódia",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Plán jde s koncertem, když ho sdílíte s kapelou. Kontakt je v rideru, ale kapele se neposílá."
 });

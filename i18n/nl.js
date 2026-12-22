@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Vul de duur van de nummers in om te zien hoe laat je klaar bent.",
 "Empezar de cero": "Vanaf nul beginnen",
 "Afinador": "Stemapparaat",
-"Afinar": "Stemmen"
+"Afinar": "Stemmen",
+"Rider y plano": "Rider en podiumplan",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Het plan gaat mee met het concert als je het met de band deelt. Het contact staat op de rider, maar wordt niet naar de band gestuurd."
 });

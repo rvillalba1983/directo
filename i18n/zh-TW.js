@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "填寫歌曲長度，就能看到幾點結束。",
 "Empezar de cero": "從零開始",
 "Afinador": "調音器",
-"Afinar": "調音"
+"Afinar": "調音",
+"Rider y plano": "技術需求表和舞台圖",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "把演出分享給樂團時，配置圖會一起傳送。聯絡方式會顯示在技術需求表上，但不會傳給樂團。"
 });

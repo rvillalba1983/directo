@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Skriv låtarnas längd så ser du när du slutar.",
 "Empezar de cero": "Börja från noll",
 "Afinador": "Stämapparat",
-"Afinar": "Stäm"
+"Afinar": "Stäm",
+"Rider y plano": "Rider och scenplan",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planen följer med konserten när du delar den med bandet. Kontakten syns i ridern men skickas inte till bandet."
 });

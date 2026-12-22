@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "د سندرو اوږدوالی ولیکه چې وګورې کله پای ته رسېږې.",
 "Empezar de cero": "له صفره پیل",
 "Afinador": "سُر برابروونکی",
-"Afinar": "سُر کړه"
+"Afinar": "سُر کړه",
+"Rider y plano": "رایډر او نقشه",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "کله چې کنسرټ له ډلې سره شریکوئ نقشه هم ورسره ځي. اړیکه په رایډر کې ښکاري خو ډلې ته نه لېږل کېږي."
 });

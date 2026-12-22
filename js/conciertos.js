@@ -59,6 +59,7 @@
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
             <button type="button" class="boton listo-k">¿Todo listo?</button>
             <button type="button" class="boton imprimir-k">Lista en papel</button>
+            <button type="button" class="boton rider-k">Rider y plano</button>
             <button type="button" class="boton sgae-k">Obras tocadas (SGAE)</button>
             <button type="button" class="boton enviar">Enviar a la banda</button>
             <button type="button" class="boton enlace-k">Compartir enlace</button>
@@ -251,6 +252,7 @@
         if (!D.soloCanciones(k.canciones.concat(k.bises)).length) { M.aviso('Añade canciones al concierto'); return; }
         D.hojas.lista(k);
       });
+      caja.querySelector('.rider-k').addEventListener('click', () => { const k = D.conciertoActual(); if (k) D.rider(k); });
       caja.querySelectorAll('.sgae-k').forEach(b => b.addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);

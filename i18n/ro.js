@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Pune durata cântecelor și vezi la ce oră termini.",
 "Empezar de cero": "Ia-o de la zero",
 "Afinador": "Acordor",
-"Afinar": "Acordează"
+"Afinar": "Acordează",
+"Rider y plano": "Rider și plan",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planul merge odată cu concertul când îl trimiți trupei. Contactul apare în rider, dar nu se trimite trupei."
 });

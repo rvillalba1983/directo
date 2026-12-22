@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Isi durasi lagu untuk melihat jam berapa selesai.",
 "Empezar de cero": "Mulai dari nol",
 "Afinador": "Penyetem",
-"Afinar": "Setem"
+"Afinar": "Setem",
+"Rider y plano": "Rider dan denah",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Denah ikut bersama konser saat kamu membagikannya ke band. Kontak tampil di rider, tetapi tidak dikirim ke band."
 });

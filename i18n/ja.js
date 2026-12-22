@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "曲の長さを入れると、終わる時刻が出ます。",
 "Empezar de cero": "ゼロから始める",
 "Afinador": "チューナー",
-"Afinar": "チューニング"
+"Afinar": "チューニング",
+"Rider y plano": "ライダーと配置図",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ライブをバンドに共有すると配置図も一緒に届きます。連絡先はライダーに載りますが、バンドには送られません。"
 });

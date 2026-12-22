@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "పాటల నిడివి రాస్తే ఎప్పుడు ముగుస్తుందో కనిపిస్తుంది.",
 "Empezar de cero": "సున్నా నుండి మొదలు",
 "Afinador": "ట్యూనర్",
-"Afinar": "శ్రుతి చేయి"
+"Afinar": "శ్రుతి చేయి",
+"Rider y plano": "రైడర్, ప్లాన్",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "కచేరీని బ్యాండ్‌తో పంచుకున్నప్పుడు ప్లాన్ కూడా వెళ్తుంది. సంప్రదింపు రైడర్‌లో ఉంటుంది, కానీ బ్యాండ్‌కు పంపబడదు."
 });

@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Укажите длительность песен, и увидите, когда закончите.",
 "Empezar de cero": "Начать с нуля",
 "Afinador": "Тюнер",
-"Afinar": "Настроить"
+"Afinar": "Настроить",
+"Rider y plano": "Райдер и план сцены",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "План передаётся вместе с концертом, когда вы делитесь им с группой. Контакт есть в райдере, но группе не отправляется."
 });

@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Trag die Dauer der Songs ein, dann siehst du, wann du fertig bist.",
 "Empezar de cero": "Bei null anfangen",
 "Afinador": "Stimmgerät",
-"Afinar": "Stimmen"
+"Afinar": "Stimmen",
+"Rider y plano": "Rider und Bühnenplan",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Der Plan geht mit dem Konzert mit, wenn du es mit der Band teilst. Der Kontakt steht im Rider, wird aber nicht an die Band geschickt."
 });

@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Tinye ogologo abụ ka ị hụ mgbe ị ga-emecha.",
 "Empezar de cero": "Malite na efu",
 "Afinador": "Ngwa nkwụzi ụda",
-"Afinar": "Kwụzie ụda"
+"Afinar": "Kwụzie ụda",
+"Rider y plano": "Rider na atụmatụ",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Atụmatụ ahụ na-eso mmemme egwu mgbe ị na-ekerịta ya na otu egwu. Kọntaktị na-apụta na rider, mana anaghị ezigara ya otu egwu."
 });

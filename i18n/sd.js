@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "گانن جو عرصو لکو ۽ ڏسو ڪڏهن ختم ٿيندو.",
 "Empezar de cero": "ٻڙيءَ کان شروع",
 "Afinador": "ٽيونر",
-"Afinar": "سُر ملايو"
+"Afinar": "سُر ملايو",
+"Rider y plano": "رائيڊر ۽ نقشو",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "جڏهن اوهان ڪنسرٽ بينڊ سان شيئر ڪريو ٿا ته نقشو به گڏ وڃي ٿو. رابطو رائيڊر ۾ اچي ٿو پر بينڊ ڏانهن نٿو موڪليو وڃي."
 });

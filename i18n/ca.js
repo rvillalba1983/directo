@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Posa la durada de les cançons i veuràs a quina hora acabes.",
 "Empezar de cero": "Començar de zero",
 "Afinador": "Afinador",
-"Afinar": "Afinar"
+"Afinar": "Afinar",
+"Rider y plano": "Rider i plànol",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "El plànol va amb el concert quan el comparteixes amb la banda. El contacte surt al rider, però no s'envia a la banda."
 });
