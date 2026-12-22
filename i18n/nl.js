@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Leerlingenuitvoering",
 "Acordes de cada grado (toca para oírlos)": "Akkoorden op elke graad (tik om ze te horen)",
 "Al avanzar": "Bij het verder gaan",
 "Aprendido": "Geleerd",

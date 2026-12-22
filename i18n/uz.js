@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Oʻquvchilar konserti",
 "Acordes de cada grado (toca para oírlos)": "Har bir darajadagi akkordlar (eshitish uchun bosing)",
 "Al avanzar": "Davom etayotganda",
 "Aprendido": "O'rgangan",

@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "വിദ്യാർഥികളുടെ സംഗീത പരിപാടി",
 "Acordes de cada grado (toca para oírlos)": "ഓരോ ഡിഗ്രിയിലെയും കോർഡുകൾ (അവ കേൾക്കാൻ ടാപ്പുചെയ്യുക)",
 "Al avanzar": "നീങ്ങുമ്പോൾ",
 "Aprendido": "പഠിച്ചു",

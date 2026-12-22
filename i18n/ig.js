@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Ihe ngosi ụmụ akwụkwọ",
 "Acordes de cada grado (toca para oírlos)": "Kpọọdọ na ogo ọ bụla (pịa ka ịnụ ha)",
 "Al avanzar": "Mgbe na-aga n'ihu",
 "Aprendido": "mụtara",

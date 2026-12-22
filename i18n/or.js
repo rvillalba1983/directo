@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "ଛାତ୍ରଛାତ୍ରୀଙ୍କ ସଙ୍ଗୀତ କାର୍ଯ୍ୟକ୍ରମ",
 "Acordes de cada grado (toca para oírlos)": "ପ୍ରତ୍ୟେକ ଡିଗ୍ରୀରେ କୋର୍ଡସ୍ (ସେଗୁଡିକ ଶୁଣିବାକୁ ଟ୍ୟାପ୍ କରନ୍ତୁ)",
 "Al avanzar": "ଆଗକୁ ବ When ିବାବେଳେ |",
 "Aprendido": "ଶିଖିଲେ |",

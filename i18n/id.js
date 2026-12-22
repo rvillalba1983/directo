@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Konser siswa",
 "Acordes de cada grado (toca para oírlos)": "Akord pada setiap derajat (ketuk untuk mendengarkannya)",
 "Al avanzar": "Saat melanjutkan",
 "Aprendido": "Belajar",

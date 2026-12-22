@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "生徒の発表会",
 "Acordes de cada grado (toca para oírlos)": "各度のコード (タップして聞いてください)",
 "Al avanzar": "先に進むとき",
 "Aprendido": "学んだ",

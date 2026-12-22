@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "การแสดงของนักเรียน",
 "Acordes de cada grado (toca para oírlos)": "คอร์ดในแต่ละดีกรี (แตะเพื่อฟัง)",
 "Al avanzar": "เมื่อก้าวต่อไป",
 "Aprendido": "ได้เรียนรู้",

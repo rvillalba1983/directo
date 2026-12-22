@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Taron ɗalibai",
 "Acordes de cada grado (toca para oírlos)": "Lambobin ƙira a kowane mataki (matsa don jin su)",
 "Al avanzar": "Lokacin ci gaba",
 "Aprendido": "Koyi",

@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Pagtatanghal ng mga mag-aaral",
 "Acordes de cada grado (toca para oírlos)": "Chords sa bawat degree (i-tap para marinig ang mga ito)",
 "Al avanzar": "Kapag naka-move on",
 "Aprendido": "Natutunan",

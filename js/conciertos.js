@@ -1,5 +1,6 @@
 /*
  * conciertos.js — Directo: listas de canciones para cada concierto o ensayo (nivel 3). Sin límite.
+ * «Audición de alumnos» abre audicion.js de musica-comun (lo carga sello.js al ver #audicion).
  * Ordenar arrastrando o con flechas, duración total, enviar a la banda y salir a escena.
  */
 (function () {
@@ -29,6 +30,7 @@
           <select class="elegir" aria-label="Concierto"></select>
           <button type="button" class="boton nuevo"><span aria-hidden="true">＋</span> Nuevo concierto</button>
           <label class="boton importar-k"><input type="file" class="importar-k-archivo" accept=".json,application/json" multiple hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> Importar concierto</label>
+          <a class="boton audicion-k" href="#audicion">Audición de alumnos</a>
         </div>
         <div class="vacio-k" hidden><p>Crea un concierto y añade canciones desde el repertorio con el botón ＋ o desde aquí.</p><p class="nota">¿Te han mandado un concierto? Ábrelo con Importar concierto.</p></div>
         <div class="concierto" hidden>

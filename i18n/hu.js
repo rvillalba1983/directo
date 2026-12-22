@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Növendékhangverseny",
 "Acordes de cada grado (toca para oírlos)": "Akkordok minden fokozaton (koppintson a meghallgatáshoz)",
 "Al avanzar": "Amikor továbblép",
 "Aprendido": "Tanult",

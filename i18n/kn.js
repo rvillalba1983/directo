@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "ವಿದ್ಯಾರ್ಥಿಗಳ ಸಂಗೀತ ಕಾರ್ಯಕ್ರಮ",
 "Acordes de cada grado (toca para oírlos)": "ಪ್ರತಿ ಡಿಗ್ರಿಯಲ್ಲಿ ಸ್ವರಮೇಳಗಳು (ಅವುಗಳನ್ನು ಕೇಳಲು ಟ್ಯಾಪ್ ಮಾಡಿ)",
 "Al avanzar": "ಚಲಿಸುವಾಗ",
 "Aprendido": "ಕಲಿತೆ",

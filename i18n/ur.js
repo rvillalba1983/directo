@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "طلبہ کی محفل",
 "Acordes de cada grado (toca para oírlos)": "ہر ڈگری پر راگ (ان کو سننے کے لیے تھپتھپائیں)",
 "Al avanzar": "جب آگے بڑھتے ہیں۔",
 "Aprendido": "سیکھا۔",
