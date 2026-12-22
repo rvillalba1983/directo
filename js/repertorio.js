@@ -128,6 +128,14 @@
             <label>Mi cejilla<select name="mCapo"><option value="">Como la banda</option>${Array.from({ length: 13 }, (_, i) => `<option value="${i}" translate="no">${i}</option>`).join('')}</select></label>
             <label>Mi transporte<select name="mSemi"><option value="">Como la banda</option>${Array.from({ length: 23 }, (_, i) => 11 - i).map(i => `<option value="${i}" translate="no">${i > 0 ? '+' : ''}${i}</option>`).join('')}</select></label>
           </div>
+          <div class="midi-c" hidden>
+            <div class="campos">
+              <label>Programa MIDI<input name="mPrograma" type="number" min="1" max="128" inputmode="numeric" placeholder="1–128"></label>
+              <label>Canal<input name="mCanal" type="number" min="1" max="16" inputmode="numeric" placeholder="1"></label>
+              <label>Banco<input name="mBanco" type="number" min="0" max="16383" inputmode="numeric" placeholder="—"></label>
+            </div>
+            <p class="nota">Si tu aparato empieza a contar en 0, suma 1 al programa.</p>
+          </div>
         </details>
         <div class="trans">
           <span class="etiqueta">Transportar</span>
@@ -198,6 +206,9 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     E.formas.checked = !!c.formas;
     const mio = c.mio || {};
     E.mNotas.value = mio.notas || ''; E.mCapo.value = mio.capo == null ? '' : String(mio.capo); E.mSemi.value = mio.semitonos == null ? '' : String(mio.semitonos);
+    const mi = mio.midi || {};
+    E.mPrograma.value = mi.p || ''; E.mCanal.value = mi.c > 1 ? mi.c : ''; E.mBanco.value = mi.b == null ? '' : mi.b;
+    hoja.querySelector('.midi-c').hidden = !mio.midi && !(window.MidiSalida && MidiSalida.puede);
     hoja.querySelector('.mio').open = !!c.mio;
     hoja.querySelector('.anterior-c').hidden = !c.anterior;
     hoja.querySelector('.borrar-c').hidden = !!nueva;
@@ -218,6 +229,9 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       if (E.mNotas.value.trim()) m.notas = E.mNotas.value;
       if (E.mCapo.value !== '') m.capo = Number(E.mCapo.value);
       if (E.mSemi.value !== '') m.semitonos = Number(E.mSemi.value);
+      const num = (e, min, max) => { const v = parseInt(e.value, 10); return v >= min && v <= max ? v : null; };
+      const p = num(E.mPrograma, 1, 128);
+      if (p) m.midi = { p, c: num(E.mCanal, 1, 16) || 1, b: num(E.mBanco, 0, 16383) };
       if (Object.keys(m).length) c.mio = m; else delete c.mio;
       if (c.tonica == null) { const a = A.acordesDe(c.cifrado)[0]; if (a) { c.tonica = a.raiz; c.menor = A.esMenor(a.calidad); E.tonica.value = String(a.raiz); E.menor.value = c.menor ? '1' : '0'; } }
       refrescar();
