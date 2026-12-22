@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Penyetem",
 "Afinar": "Setem",
 "Rider y plano": "Rider dan denah",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Denah ikut bersama konser saat kamu membagikannya ke band. Kontak tampil di rider, tetapi tidak dikirim ke band."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Denah ikut bersama konser saat kamu membagikannya ke band. Kontak tampil di rider, tetapi tidak dikirim ke band.",
+"Partitura": "Partitur",
+"Tamaño": "Ukuran",
+"Partitura en oscuro": "Partitur gelap",
+"Sin título": "Tanpa judul",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Tetap di perangkat ini dan tidak dikirim ke band. Tidak berubah saat ditransposisi.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partitur tidak ikut di salinan ini: simpan dengan cadangan di bagian bawah halaman."
 });

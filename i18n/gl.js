@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Afinador",
 "Afinar": "Afinar",
 "Rider y plano": "Rider e plano",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "O plano vai co concerto cando o compartes coa banda. O contacto sae no rider, pero non se envía á banda."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "O plano vai co concerto cando o compartes coa banda. O contacto sae no rider, pero non se envía á banda.",
+"Partitura": "Partitura",
+"Tamaño": "Tamaño",
+"Partitura en oscuro": "Partitura en escuro",
+"Sin título": "Sen título",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Quedan neste aparello: non se envían á banda. Ao transportar non cambian.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "As partituras non van nesta copia: gárdaas coa copia de seguranza do pé da páxina."
 });

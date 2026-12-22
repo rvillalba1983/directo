@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ਟਿਊਨਰ",
 "Afinar": "ਸੁਰ ਮਿਲਾਓ",
 "Rider y plano": "ਰਾਈਡਰ ਅਤੇ ਨਕਸ਼ਾ",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ਜਦੋਂ ਤੁਸੀਂ ਕੰਸਰਟ ਬੈਂਡ ਨਾਲ ਸਾਂਝਾ ਕਰਦੇ ਹੋ ਤਾਂ ਨਕਸ਼ਾ ਵੀ ਨਾਲ ਜਾਂਦਾ ਹੈ। ਸੰਪਰਕ ਰਾਈਡਰ ਵਿੱਚ ਦਿਸਦਾ ਹੈ, ਪਰ ਬੈਂਡ ਨੂੰ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ਜਦੋਂ ਤੁਸੀਂ ਕੰਸਰਟ ਬੈਂਡ ਨਾਲ ਸਾਂਝਾ ਕਰਦੇ ਹੋ ਤਾਂ ਨਕਸ਼ਾ ਵੀ ਨਾਲ ਜਾਂਦਾ ਹੈ। ਸੰਪਰਕ ਰਾਈਡਰ ਵਿੱਚ ਦਿਸਦਾ ਹੈ, ਪਰ ਬੈਂਡ ਨੂੰ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।",
+"Partitura": "ਸੁਰਲਿਪੀ",
+"Tamaño": "ਆਕਾਰ",
+"Partitura en oscuro": "ਗੂੜ੍ਹੀ ਸੁਰਲਿਪੀ",
+"Sin título": "ਬਿਨਾਂ ਸਿਰਲੇਖ",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ਇਹ ਇਸੇ ਡਿਵਾਈਸ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ, ਬੈਂਡ ਨੂੰ ਨਹੀਂ ਭੇਜੀਆਂ ਜਾਂਦੀਆਂ। ਸੁਰ ਬਦਲਣ ਨਾਲ ਨਹੀਂ ਬਦਲਦੀਆਂ।",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ਸੁਰਲਿਪੀ ਇਸ ਕਾਪੀ ਵਿੱਚ ਨਹੀਂ ਹੈ: ਇਸਨੂੰ ਸਫ਼ੇ ਦੇ ਹੇਠਾਂ ਵਾਲੇ ਬੈਕਅੱਪ ਨਾਲ ਸੰਭਾਲੋ।"
 });

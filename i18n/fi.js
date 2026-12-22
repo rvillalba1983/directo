@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Viritysmittari",
 "Afinar": "Viritä",
 "Rider y plano": "Raideri ja lavakartta",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Lavakartta kulkee keikan mukana, kun jaat sen bändille. Yhteystieto näkyy raiderissa, mutta sitä ei lähetetä bändille."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Lavakartta kulkee keikan mukana, kun jaat sen bändille. Yhteystieto näkyy raiderissa, mutta sitä ei lähetetä bändille.",
+"Partitura": "Nuotit",
+"Tamaño": "Koko",
+"Partitura en oscuro": "Tummat nuotit",
+"Sin título": "Nimetön",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ne pysyvät tällä laitteella, eikä niitä lähetetä bändille. Transponointi ei muuta niitä.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nuotit eivät ole tässä kopiossa: tallenna ne sivun alareunan varmuuskopiolla."
 });

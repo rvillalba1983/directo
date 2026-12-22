@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ट्यूनर",
 "Afinar": "सुर मिलाउ",
 "Rider y plano": "राइडर आ नक्शा",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "बैंडक संग कॉन्सर्ट साझा कएलापर नक्शा सेहो संग जाइत अछि। संपर्क राइडरमे देखाइत अछि, मुदा बैंडकेँ नहि पठाओल जाइत अछि।"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "बैंडक संग कॉन्सर्ट साझा कएलापर नक्शा सेहो संग जाइत अछि। संपर्क राइडरमे देखाइत अछि, मुदा बैंडकेँ नहि पठाओल जाइत अछि।",
+"Partitura": "स्वरलिपि",
+"Tamaño": "आकार",
+"Partitura en oscuro": "गाढ़ स्वरलिपि",
+"Sin título": "बिना शीर्षक",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ई एही डिवाइस पर रहैत अछि, बैंड केँ नहि पठाओल जाइत अछि। सुर बदलला पर नहि बदलैत अछि।",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि एहि कॉपी मे नहि अछि: ओकरा पन्नाक नीचाँ देल बैकअप सँ सहेजू।"
 });

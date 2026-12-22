@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Tuner",
 "Afinar": "Itono",
 "Rider y plano": "Rider at plano",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Kasama ng konsiyerto ang plano kapag ibinahagi mo ito sa banda. Nasa rider ang contact pero hindi ito ipinapadala sa banda."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Kasama ng konsiyerto ang plano kapag ibinahagi mo ito sa banda. Nasa rider ang contact pero hindi ito ipinapadala sa banda.",
+"Partitura": "Piyesa",
+"Tamaño": "Laki",
+"Partitura en oscuro": "Madilim na piyesa",
+"Sin título": "Walang pamagat",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Nananatili sa device na ito at hindi ipinapadala sa banda. Hindi nagbabago kapag nag-transpose.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Wala ang mga piyesa sa kopyang ito: i-save gamit ang backup sa ibaba ng pahina."
 });

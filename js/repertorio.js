@@ -1,6 +1,6 @@
 /*
  * repertorio.js — Directo: tus canciones sin límite (nivel 3). Cada una con su tono, tempo, compás, cejilla,
- * duración, notas para el escenario y el cifrado (acordes encima de la letra o ChordPro). Se guarda sola.
+ * duración, notas para el escenario, partituras o fotos y el cifrado (acordes encima de la letra o ChordPro). Se guarda sola.
  */
 (function () {
   'use strict';
@@ -56,7 +56,7 @@
             <button type="button" class="ir">
               <span class="t" translate="no">${esc(c.titulo || '—')}</span>
               <span class="a" translate="no">${esc(c.artista)}</span>
-              <span class="meta">${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${c.bpm} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${c.capo}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
+              <span class="meta">${D.conHojas(c) ? '<span class="chip">Partitura</span>' : ''}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${c.bpm} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${c.capo}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
             </button>
             ${actual ? `<button type="button" class="mas" title="Añadir al concierto" aria-label="Añadir al concierto">＋</button>` : ''}
           </li>`).join('');
@@ -87,6 +87,7 @@
       });
       caja.querySelector('.copia').addEventListener('click', () => {
         if (!D.canciones.size) { M.aviso('Aún no hay canciones.'); return; }
+        if ([...D.canciones.values()].some(D.conHojas)) M.aviso('Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.', 8000);
         D.compartir(D.exportar(), 'directo-copia-' + new Date().toISOString().slice(0, 10) + '.json');
       });
       D.listo.then(pintar);
@@ -145,6 +146,7 @@
           <span class="suena"></span>
           <label class="si formas-l"><input type="checkbox" name="formas"> Ver las formas con cejilla</label>
         </div>
+        <div class="hojas-c"></div>
         <div class="cifrado-zona">
           <label class="bloque-campo">Letra y acordes
             <textarea name="cifrado" rows="12" spellcheck="false" placeholder="Acordes encima de la letra:
@@ -214,6 +216,18 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.borrar-c').hidden = !!nueva;
     hoja.querySelector('.borrar-c').textContent = 'Borrar canción';
     hoja.querySelector('.borrar-c').dataset.seguro = '';
+    const trH = s => (window.I18N ? I18N.t(s) : s);
+    const hojas = Partituras.editor(hoja.querySelector('.hojas-c'), {
+      id: D.idHojas(c), clase: 'boton', nota: trH('Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.'),
+      alCambiar(n, nombre) {
+        // una canción nueva que empieza por su partitura: se llama como el archivo (las fotos no traen un nombre que sirva)
+        if (!c.titulo.trim() && n) {
+          c.titulo = nombre && !/^(image|imagen|img|foto|photo|pxl|dsc|\d)/i.test(nombre) ? nombre.slice(0, 60) : trH('Sin título');
+          if (hoja._c === c) E.titulo.value = c.titulo;
+        }
+        if (c.titulo.trim()) D.guardar(c);
+      }
+    });
     refrescar();
     if (!hoja.open) { if (hoja.showModal) hoja.showModal(); else hoja.setAttribute('open', ''); }
     if (nueva) setTimeout(() => E.titulo.focus(), 60);
@@ -271,7 +285,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.borrar-c').onclick = e => {
       const b = e.currentTarget;
       if (!b.dataset.seguro) { b.dataset.seguro = '1'; b.textContent = '¿Seguro? Pulsa otra vez para borrar.'; return; }
-      hoja._c = null; D.borrar(c.id); hoja.close(); M.aviso('Canción borrada');
+      hojas.parar(); hoja._c = null; D.borrar(c.id); hoja.close(); M.aviso('Canción borrada');
     };
     hoja.querySelector('.toques').onclick = (() => {
       let t = [];

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Penyetem",
 "Afinar": "Setem",
 "Rider y plano": "Rider lan denah",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Denah mèlu konser nalika kokbagi karo band. Kontak katon ing rider, nanging ora dikirim menyang band."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Denah mèlu konser nalika kokbagi karo band. Kontak katon ing rider, nanging ora dikirim menyang band.",
+"Partitura": "Partitur",
+"Tamaño": "Ukuran",
+"Partitura en oscuro": "Partitur peteng",
+"Sin título": "Tanpa judhul",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Tetep ing piranti iki lan ora dikirim menyang band. Ora owah nalika ditransposisi.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partitur ora melu ing salinan iki: simpenen nganggo cadhangan ing sisih ngisor kaca."
 });

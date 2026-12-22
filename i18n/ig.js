@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Ngwa nkwụzi ụda",
 "Afinar": "Kwụzie ụda",
 "Rider y plano": "Rider na atụmatụ",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Atụmatụ ahụ na-eso mmemme egwu mgbe ị na-ekerịta ya na otu egwu. Kọntaktị na-apụta na rider, mana anaghị ezigara ya otu egwu."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Atụmatụ ahụ na-eso mmemme egwu mgbe ị na-ekerịta ya na otu egwu. Kọntaktị na-apụta na rider, mana anaghị ezigara ya otu egwu.",
+"Partitura": "Akwụkwọ egwu",
+"Tamaño": "Nha",
+"Partitura en oscuro": "Akwụkwọ egwu gbara ọchịchịrị",
+"Sin título": "Enweghị aha",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ha na-anọ na ngwaọrụ a, anaghị ezigara ha otu egwu. Ha anaghị agbanwe mgbe a gbanwere ụda.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Akwụkwọ egwu adịghị na nnomi a: jiri nnomi nchekwa dị n'ala ibe chekwaa ha."
 });

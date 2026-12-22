@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Κουρδιστήρι",
 "Afinar": "Κούρδισμα",
 "Rider y plano": "Rider και σχέδιο σκηνής",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Το σχέδιο πάει μαζί με τη συναυλία όταν τη μοιράζεσαι με το συγκρότημα. Η επικοινωνία φαίνεται στο rider, αλλά δεν στέλνεται στο συγκρότημα."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Το σχέδιο πάει μαζί με τη συναυλία όταν τη μοιράζεσαι με το συγκρότημα. Η επικοινωνία φαίνεται στο rider, αλλά δεν στέλνεται στο συγκρότημα.",
+"Partitura": "Παρτιτούρα",
+"Tamaño": "Μέγεθος",
+"Partitura en oscuro": "Σκούρα παρτιτούρα",
+"Sin título": "Χωρίς τίτλο",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Μένουν σε αυτή τη συσκευή και δεν στέλνονται στην μπάντα. Με τη μεταφορά τόνου δεν αλλάζουν.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Οι παρτιτούρες δεν είναι σε αυτό το αντίγραφο: φύλαξέ τες με το αντίγραφο ασφαλείας στο κάτω μέρος της σελίδας."
 });

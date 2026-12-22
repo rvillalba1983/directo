@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Kökləyici",
 "Afinar": "Köklə",
 "Rider y plano": "Rayder və səhnə planı",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konserti qrupla paylaşanda plan da gedir. Əlaqə rayderdə görünür, amma qrupa göndərilmir."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konserti qrupla paylaşanda plan da gedir. Əlaqə rayderdə görünür, amma qrupa göndərilmir.",
+"Partitura": "Not",
+"Tamaño": "Ölçü",
+"Partitura en oscuro": "Tünd not",
+"Sin título": "Adsız",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Bu cihazda qalır, qrupa göndərilmir. Transpozisiya edəndə dəyişmir.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notlar bu nüsxədə yoxdur: onları səhifənin altındakı ehtiyat nüsxə ilə saxla."
 });

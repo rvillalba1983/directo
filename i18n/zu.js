@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Isishuni",
 "Afinar": "Shuna",
 "Rider y plano": "I-rider nepulani",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Ipulani ihamba nekhonsathi uma uyabelana nebhendi. Oxhumana naye uvela ku-rider, kodwa akathunyelwa ebhendini."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Ipulani ihamba nekhonsathi uma uyabelana nebhendi. Oxhumana naye uvela ku-rider, kodwa akathunyelwa ebhendini.",
+"Partitura": "Amanothi",
+"Tamaño": "Usayizi",
+"Partitura en oscuro": "Amanothi amnyama",
+"Sin título": "Ayinasihloko",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ahlala kule divayisi, awathunyelwa eqenjini. Awashintshi uma ushintsha ukhiye.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Amanothi awekho kule khophi: walondoloze ngekhophi yokulondoloza engezansi kwekhasi."
 });

@@ -35,7 +35,7 @@
         if (!caja.isConnected) { repintar = null; return; }
         const ids = [...new Set(D.soloCanciones(['canciones', 'bises', 'reservas'].flatMap(g => D.items(k, g))))];
         const cs = ids.map(id => D.ver(D.canciones.get(id)));
-        const faltas = [['Letra o acordes', c => c.cifrado], ['Tempo', c => c.bpm], ['Duración', c => c.duracion]].map(([t, f]) => [t, cs.filter(c => !f(c))]);
+        const faltas = [['Letra o acordes', c => c.cifrado || D.conHojas(c)], ['Tempo', c => c.bpm], ['Duración', c => c.duracion]].map(([t, f]) => [t, cs.filter(c => !f(c))]);
         $('.tl-can').innerHTML = faltas.map(([t, l]) => fila(!l.length, t, l.length
           ? `<span>Falta en:</span><span class="tl-faltan">${l.map(c => `<button type="button" data-id="${esc(c.id)}" translate="no">${esc(c.titulo)}</button>`).join('')}</span>` : '')).join('');
         const b = ap.bateria, malB = b && !b.cargando && b.nivel < BATERIA;

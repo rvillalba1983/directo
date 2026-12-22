@@ -11,6 +11,8 @@
  * letra más grande o más pequeña, tema de noche o de día. Pantalla siempre encendida.
  * Pedal: cualquier pedal Bluetooth que haga de teclado (pasa páginas: AirTurn, PageFlip, Donner, M-Vave…)
  * o un pedal MIDI. Avanzar baja la letra y, al final, pasa a la siguiente; Volver al revés.
+ * Partituras y fotos (partituras.js de musica-comun): si la canción tiene, salen en vez de la letra y se pasan página a página;
+ * el botón «Letra» / «Partitura» cambia de una a otra y se recuerda en cada canción. De noche se pueden poner en oscuro.
  * Cambio de sonido por MIDI (midi.js de musica-comun): al llegar a una canción se manda su programa a la pedalera o al
  * teclado. El botón «MIDI n» lo repite; sale tachado si el aparato elegido no está conectado.
  * La utilidad «escenario» de la página son los ajustes y la prueba del pedal.
@@ -23,7 +25,7 @@
   const POR_DEFECTO = { PageDown: 'avanzar', ArrowRight: 'avanzar', ArrowDown: 'avanzar', Space: 'avanzar',
     PageUp: 'volver', ArrowLeft: 'volver', ArrowUp: 'volver' };
   const AJ = Object.assign({ letra: 1, modo: 'pagina', cuenta: 1, clic: false, vol: 0.7, luz: true, tocar: true, tema: 'noche',
-    desplazar: true, aprendidas: {} }, M.ajustes.get('escena', {}));
+    desplazar: true, hojasZoom: 0, hojasOscuras: false, aprendidas: {} }, M.ajustes.get('escena', {}));
   const guardarAj = () => M.ajustes.set('escena', AJ);
 
   function accionDe(codigo) {
@@ -118,10 +120,13 @@
         <span class="e-compas" translate="no"></span>
         <button type="button" class="e-tono e-afin" title="Afinador" aria-label="Afinador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v7a4 4 0 0 0 8 0V3M12 14v7"/></svg><span></span></button>
         <button type="button" class="e-tono e-midi" title="Cambio de sonido por MIDI" aria-label="Cambio de sonido por MIDI" hidden><span translate="no"></span></button>
+        <button type="button" class="e-tono e-vista" hidden><span></span></button>
+        <button type="button" class="e-tono e-oscura" title="Partitura en oscuro" aria-label="Partitura en oscuro" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+        <span class="e-pag" translate="no"></span>
       </div>
       <p class="e-notas de-todos" translate="no"></p>
       <p class="e-notas mias" translate="no"></p>
-      <div class="e-cuerpo"><div class="cifrado grande" translate="no"></div><div class="e-fin"></div></div>
+      <div class="e-cuerpo"><div class="cifrado grande" translate="no"></div><div class="e-hojas"></div><div class="e-fin"></div></div>
       <div class="e-cuenta" aria-hidden="true" translate="no"></div>
       <div class="e-lista" role="dialog" aria-label="Lista de canciones" hidden>
         <div class="e-lista-cab"><input type="search" class="e-buscar" placeholder="Buscar en el repertorio" aria-label="Buscar en el repertorio">
@@ -141,8 +146,8 @@
           <button type="button" class="e-t grabar" aria-pressed="false" title="Grabar el ensayo (micrófono y clic)" hidden><i class="punto" aria-hidden="true"></i><span class="grabar-txt">Grabar</span></button>
           <button type="button" class="e-t desplazar" aria-pressed="false" title="Desplazar la letra sola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg><span>Bajar sola</span></button>
           <span class="e-vel" hidden><button type="button" class="e-t lento" aria-label="Más despacio"><b aria-hidden="true">−</b><span>Más lenta</span></button><button type="button" class="e-t rapido" aria-label="Más deprisa"><b aria-hidden="true">＋</b><span>Más rápida</span></button></span>
-          <button type="button" class="e-t letra-menos" aria-label="Letra más pequeña"><b aria-hidden="true" translate="no">A−</b><span>Letra</span></button>
-          <button type="button" class="e-t letra-mas" aria-label="Letra más grande"><b aria-hidden="true" translate="no">A＋</b><span>Letra</span></button>
+          <button type="button" class="e-t letra-menos" aria-label="Letra más pequeña"><b aria-hidden="true" translate="no">A−</b><span class="t-letra">Letra</span></button>
+          <button type="button" class="e-t letra-mas" aria-label="Letra más grande"><b aria-hidden="true" translate="no">A＋</b><span class="t-letra">Letra</span></button>
         </div>
         <div class="e-nav">
           <button type="button" class="e-b ant" aria-label="Canción anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg><span class="ant-txt">Anterior</span></button>
@@ -243,6 +248,39 @@
       $('.e-horas dl').innerHTML = f.map(([t, v, mal]) => `<div${mal ? ' class="tarde"' : ''}><dt>${t}</dt><dd translate="no">${v}</dd></div>`).join('');
       $('.e-horas p').textContent = st.k && !st.k.tiempo ? 'Pon el tiempo pactado en la ficha del bolo y verás cuánto queda.' : !h.acaba ? 'Pon la duración de las canciones y verás a qué hora acabas.' : '';
     }
+    // partituras: hj.id es la canción que se está viendo; hj.v, su visor cuando ha terminado de cargar
+    const hj = { id: null, v: null, rota: null };
+    function quitarHojas() { if (hj.v) hj.v.cerrar(); hj.v = hj.id = null; $('.e-pag').textContent = ''; }
+    function pintarHojas(c) {
+      const hay = !!c && !!c.id && D.conHojas(c) && hj.rota !== c.id, ver = hay && !(c.vista === 'letra' && c.cifrado);
+      $('.cifrado').hidden = $('.e-fin').hidden = ver;
+      $('.e-hojas').hidden = $('.e-pag').hidden = !ver;
+      $('.e-oscura').hidden = !ver || AJ.tema !== 'noche';
+      $('.e-vista').hidden = !hay || !c.cifrado;
+      $('.e-vista span').textContent = ver ? 'Letra' : 'Partitura';
+      el.querySelectorAll('.t-letra').forEach(x => { x.textContent = ver ? 'Tamaño' : 'Letra'; });
+      $('.letra-menos').setAttribute('aria-label', ver ? trG('Tamaño') + ' −' : 'Letra más pequeña');
+      $('.letra-mas').setAttribute('aria-label', ver ? trG('Tamaño') + ' +' : 'Letra más grande');
+      oscurecer();
+      if (!ver) { quitarHojas(); return; }
+      if (hj.id === c.id) { if (hj.v) hj.v.inicio(); return; }
+      quitarHojas(); hj.id = c.id;
+      const id = c.id;
+      Partituras.tira(cuerpo, $('.e-hojas'), D.idHojas(c), { zoom: AJ.hojasZoom, alMover: t => { if (hj.id === id) $('.e-pag').textContent = t; } }).then(v => {
+        if (hj.id !== id) { if (v) v.cerrar(); return; }       // ya se está viendo otra
+        hj.v = v;
+        if (v) oscurecer(); else { hj.id = null; hj.rota = id; pintar(); }
+      });
+    }
+    function oscurecer() {
+      const si = AJ.hojasOscuras && AJ.tema === 'noche', t = $('.pt-tira');
+      if (t) t.classList.toggle('oscura', si);
+      $('.e-oscura').setAttribute('aria-pressed', si ? 'true' : 'false');
+    }
+    function tamano(f) {
+      if (hj.id) { if (hj.v) { AJ.hojasZoom = hj.v.zoom(f); guardarAj(); } return; }
+      AJ.letra = Math.max(0.6, Math.min(3, +(AJ.letra * f).toFixed(2))); guardarAj(); el.style.setProperty('--letra', AJ.letra);
+    }
     function verHoras(si) { $('.e-horas').hidden = !si; if (si) pintarReloj(); }
     function pintarPausa() {
       const p = pausa(); if (!p || !p.seg) return;
@@ -275,6 +313,7 @@
       $('.e-notas.mias').hidden = !mias;
       if (p) $('.cifrado').innerHTML = p.seg ? `<p class="p-resta"></p><p class="p-hora"><span>${esc(trG('Seguimos a las'))}</span> <b></b></p>` : '';
       else $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor }) : `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>`;
+      pintarHojas(p ? null : c);
       const j = siguiente(), s = j >= 0;
       $('.sig').classList.toggle('ultima', !s);
       $('.sig').style.visibility = st.ids.length < 2 && !st.extra ? 'hidden' : '';
@@ -370,11 +409,13 @@
       const a = $('.e-lista .aqui'); if (a) a.scrollIntoView({ block: 'center' });
     }
     function avanzar() {
+      if (hj.id && AJ.modo === 'pagina') { if (hj.v && !hj.v.avanzar()) ir(siguiente()); return; }
       const max = cuerpo.scrollHeight - cuerpo.clientHeight;
       if (AJ.modo === 'pagina' && cuerpo.scrollTop < max - 4) cuerpo.scrollBy({ top: cuerpo.clientHeight * 0.8, behavior: 'smooth' });
       else ir(siguiente());
     }
     function volver() {
+      if (hj.id && AJ.modo === 'pagina') { if (hj.v && !hj.v.volver()) atras(); return; }
       if (AJ.modo === 'pagina' && cuerpo.scrollTop > 4) cuerpo.scrollBy({ top: -cuerpo.clientHeight * 0.8, behavior: 'smooth' });
       else atras();
     }
@@ -473,8 +514,14 @@
     if (G && G.grabar && G.panel) { $('.grabar').hidden = false; $('.grabar').onclick = grabarEnsayo; }
     $('.lento').onclick = () => { st.vel = Math.max(0.3, st.vel / 1.2); };
     $('.rapido').onclick = () => { st.vel = Math.min(4, st.vel * 1.2); };
-    $('.letra-menos').onclick = () => { AJ.letra = Math.max(0.6, +(AJ.letra / 1.12).toFixed(2)); guardarAj(); el.style.setProperty('--letra', AJ.letra); };
-    $('.letra-mas').onclick = () => { AJ.letra = Math.min(3, +(AJ.letra * 1.12).toFixed(2)); guardarAj(); el.style.setProperty('--letra', AJ.letra); };
+    $('.letra-menos').onclick = () => tamano(1 / 1.12);
+    $('.letra-mas').onclick = () => tamano(1.12);
+    $('.e-oscura').onclick = () => { AJ.hojasOscuras = !AJ.hojasOscuras; guardarAj(); oscurecer(); };
+    $('.e-vista').onclick = () => {
+      const c = D.canciones.get(idActual()); if (!c) return;
+      if (c.vista === 'letra') delete c.vista; else c.vista = 'letra';
+      desplazar(false); D.guardar(c);            // guardar avisa y vuelve a pintar
+    };
     cuerpo.addEventListener('click', e => {
       const b = e.target.closest('.ac[data-ac]');
       if (b) { A.tocar(b.dataset.ac); return; }
@@ -488,6 +535,7 @@
       const sigue = !!k && !!st.k && k.id === st.k.id && st.tocadas.size > 0 && Date.now() - st.cierre < 15 * 60000;
       if (!sigue) { st.tocadas = new Set(); st.inicio = st.sesion = Date.now(); }
       verHoras(false);
+      hj.rota = null;
       st.k = k || null; st.extra = null; st.hechas = new Set(); st.pausas = {}; st.desde = Date.now(); st.sono = false;
       $('.e-lista').hidden = true;
       st.ids = ids; st.i = i || 0; st.nombre = nombre || ''; st.vel = 1;
@@ -507,7 +555,7 @@
       if (el.hidden) return;
       dejar(); st.cierre = Date.now();
       if (af) afinador(false);
-      Clic.parar(); desplazar(false);
+      Clic.parar(); desplazar(false); quitarHojas();
       clearInterval(st.reloj);
       if (gr.rec) pararEnsayo();
       el.hidden = true;

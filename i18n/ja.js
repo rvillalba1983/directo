@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "チューナー",
 "Afinar": "チューニング",
 "Rider y plano": "ライダーと配置図",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ライブをバンドに共有すると配置図も一緒に届きます。連絡先はライダーに載りますが、バンドには送られません。"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ライブをバンドに共有すると配置図も一緒に届きます。連絡先はライダーに載りますが、バンドには送られません。",
+"Partitura": "楽譜",
+"Tamaño": "サイズ",
+"Partitura en oscuro": "暗い楽譜",
+"Sin título": "無題",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "この端末に残り、バンドには送られません。移調しても変わりません。",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "楽譜はこのコピーに入りません。ページ下部のバックアップで保存してください。"
 });

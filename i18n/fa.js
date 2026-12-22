@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "کوک‌کننده",
 "Afinar": "کوک کن",
 "Rider y plano": "رایدر و نقشه",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "وقتی کنسرت را با گروه به اشتراک می‌گذاری نقشه هم همراهش می‌رود. تماس در رایدر می‌آید ولی برای گروه فرستاده نمی‌شود."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "وقتی کنسرت را با گروه به اشتراک می‌گذاری نقشه هم همراهش می‌رود. تماس در رایدر می‌آید ولی برای گروه فرستاده نمی‌شود.",
+"Partitura": "نت",
+"Tamaño": "اندازه",
+"Partitura en oscuro": "نت تیره",
+"Sin título": "بدون عنوان",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "در این دستگاه می‌مانند و برای گروه فرستاده نمی‌شوند. با انتقال گام تغییر نمی‌کنند.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نت‌ها در این نسخه نیستند: با پشتیبان‌گیری پایین صفحه ذخیره‌شان کن."
 });

@@ -1,7 +1,7 @@
 # Directo
 
 Repertorio y modo escenario para músicos: tus canciones sin límite (tono, tempo, compás, cejilla, duración,
-notas y letra con acordes), la lista de cada concierto con su duración total, el modo escenario (letra en
+notas, letra con acordes, partituras y fotos), la lista de cada concierto con su duración total, el modo escenario (letra en
 grande, cuenta de entrada, clic, luz al tempo, letra que baja sola) con pedal Bluetooth o MIDI, y armonía
 rápida (transportar, cejilla, escalas con sus acordes, oír acordes y progresiones). Todo se queda en el
 aparato (IndexedDB): no se sube nada. PWA: funciona sin conexión en ordenador y móvil. 62 idiomas.

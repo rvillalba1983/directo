@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Stemmeapparat",
 "Afinar": "Stem",
 "Rider y plano": "Rider og sceneplan",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planen følger med konserten når du deler den med bandet. Kontakten står i rideren, men sendes ikke til bandet."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planen følger med konserten når du deler den med bandet. Kontakten står i rideren, men sendes ikke til bandet.",
+"Partitura": "Noter",
+"Tamaño": "Størrelse",
+"Partitura en oscuro": "Mørke noter",
+"Sin título": "Uten tittel",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "De blir på denne enheten og sendes ikke til bandet. De endres ikke når du transponerer.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notene er ikke med i denne kopien: lagre dem med sikkerhetskopien nederst på siden."
 });

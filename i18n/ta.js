@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "சுருதி கருவி",
 "Afinar": "சுருதி சேர்",
 "Rider y plano": "ரைடரும் வரைபடமும்",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "கச்சேரியைக் குழுவுடன் பகிரும்போது வரைபடமும் செல்லும். தொடர்பு ரைடரில் இருக்கும், ஆனால் குழுவிற்கு அனுப்பப்படாது."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "கச்சேரியைக் குழுவுடன் பகிரும்போது வரைபடமும் செல்லும். தொடர்பு ரைடரில் இருக்கும், ஆனால் குழுவிற்கு அனுப்பப்படாது.",
+"Partitura": "இசைக் குறிப்பு",
+"Tamaño": "அளவு",
+"Partitura en oscuro": "இருண்ட இசைக் குறிப்பு",
+"Sin título": "தலைப்பு இல்லை",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "இவை இந்தச் சாதனத்திலேயே இருக்கும், குழுவுக்கு அனுப்பப்படாது. சுருதி மாற்றினாலும் மாறாது.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "இசைக் குறிப்புகள் இந்த நகலில் இல்லை: பக்கத்தின் கீழுள்ள காப்புப்பிரதியால் சேமிக்கவும்."
 });

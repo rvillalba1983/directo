@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Tyuner",
 "Afinar": "Sozlash",
 "Rider y plano": "Rayder va sahna rejasi",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konsertni guruh bilan ulashganingizda reja ham ketadi. Aloqa rayderda koʻrinadi, lekin guruhga yuborilmaydi."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konsertni guruh bilan ulashganingizda reja ham ketadi. Aloqa rayderda koʻrinadi, lekin guruhga yuborilmaydi.",
+"Partitura": "Nota",
+"Tamaño": "Oʻlcham",
+"Partitura en oscuro": "Qorongʻi nota",
+"Sin título": "Nomsiz",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ular shu qurilmada qoladi, guruhga yuborilmaydi. Transpozitsiyada oʻzgarmaydi.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notalar bu nusxada yoʻq: ularni sahifa pastidagi zaxira nusxa bilan saqlang."
 });

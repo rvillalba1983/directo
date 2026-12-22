@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ಟ್ಯೂನರ್",
 "Afinar": "ಶ್ರುತಿ ಮಾಡಿ",
 "Rider y plano": "ರೈಡರ್ ಮತ್ತು ನಕ್ಷೆ",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ಕಛೇರಿಯನ್ನು ಬ್ಯಾಂಡ್ ಜೊತೆ ಹಂಚಿಕೊಂಡಾಗ ನಕ್ಷೆಯೂ ಹೋಗುತ್ತದೆ. ಸಂಪರ್ಕ ರೈಡರ್‌ನಲ್ಲಿ ಇರುತ್ತದೆ, ಆದರೆ ಬ್ಯಾಂಡ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ಕಛೇರಿಯನ್ನು ಬ್ಯಾಂಡ್ ಜೊತೆ ಹಂಚಿಕೊಂಡಾಗ ನಕ್ಷೆಯೂ ಹೋಗುತ್ತದೆ. ಸಂಪರ್ಕ ರೈಡರ್‌ನಲ್ಲಿ ಇರುತ್ತದೆ, ಆದರೆ ಬ್ಯಾಂಡ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+"Partitura": "ಸ್ವರಲಿಪಿ",
+"Tamaño": "ಗಾತ್ರ",
+"Partitura en oscuro": "ಗಾಢ ಸ್ವರಲಿಪಿ",
+"Sin título": "ಶೀರ್ಷಿಕೆ ಇಲ್ಲ",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ಇವು ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ, ಬ್ಯಾಂಡ್‌ಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ಶ್ರುತಿ ಬದಲಿಸಿದರೂ ಬದಲಾಗುವುದಿಲ್ಲ.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ಸ್ವರಲಿಪಿ ಈ ಪ್ರತಿಯಲ್ಲಿ ಇಲ್ಲ: ಪುಟದ ಕೆಳಗಿನ ಬ್ಯಾಕಪ್‌ನಿಂದ ಉಳಿಸಿ."
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Hangoló",
 "Afinar": "Hangolás",
 "Rider y plano": "Rider és színpadterv",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "A terv a koncerttel együtt megy, amikor megosztod a zenekarral. Az elérhetőség a rideren szerepel, de a zenekarnak nem küldjük el."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "A terv a koncerttel együtt megy, amikor megosztod a zenekarral. Az elérhetőség a rideren szerepel, de a zenekarnak nem küldjük el.",
+"Partitura": "Kotta",
+"Tamaño": "Méret",
+"Partitura en oscuro": "Sötét kotta",
+"Sin título": "Cím nélkül",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ezen az eszközön maradnak, a zenekarnak nem küldjük el. Transzponáláskor nem változnak.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "A kották nincsenek ebben a másolatban: mentsd el őket az oldal alján lévő biztonsági mentéssel."
 });

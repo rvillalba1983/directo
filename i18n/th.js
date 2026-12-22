@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "เครื่องตั้งสาย",
 "Afinar": "ตั้งสาย",
 "Rider y plano": "ไรเดอร์และผังเวที",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ผังจะไปพร้อมคอนเสิร์ตเมื่อคุณแชร์ให้วง ข้อมูลติดต่อจะอยู่ในไรเดอร์แต่ไม่ถูกส่งให้วง"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ผังจะไปพร้อมคอนเสิร์ตเมื่อคุณแชร์ให้วง ข้อมูลติดต่อจะอยู่ในไรเดอร์แต่ไม่ถูกส่งให้วง",
+"Partitura": "โน้ตเพลง",
+"Tamaño": "ขนาด",
+"Partitura en oscuro": "โน้ตเพลงแบบมืด",
+"Sin título": "ไม่มีชื่อ",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "เก็บไว้ในอุปกรณ์นี้ ไม่ส่งให้วง และไม่เปลี่ยนเมื่อย้ายคีย์",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "โน้ตเพลงไม่อยู่ในสำเนานี้ ให้บันทึกด้วยการสำรองข้อมูลที่ด้านล่างของหน้า"
 });

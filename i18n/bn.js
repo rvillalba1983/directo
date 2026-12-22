@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "টিউনার",
 "Afinar": "সুর মেলাও",
 "Rider y plano": "রাইডার ও নকশা",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ব্যান্ডের সঙ্গে কনসার্ট শেয়ার করলে নকশাও সঙ্গে যায়। যোগাযোগ রাইডারে থাকে, কিন্তু ব্যান্ডকে পাঠানো হয় না।"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ব্যান্ডের সঙ্গে কনসার্ট শেয়ার করলে নকশাও সঙ্গে যায়। যোগাযোগ রাইডারে থাকে, কিন্তু ব্যান্ডকে পাঠানো হয় না।",
+"Partitura": "স্বরলিপি",
+"Tamaño": "আকার",
+"Partitura en oscuro": "গাঢ় স্বরলিপি",
+"Sin título": "শিরোনামহীন",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "এগুলো এই ডিভাইসেই থাকে, ব্যান্ডকে পাঠানো হয় না। সুর বদলালে বদলায় না।",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "স্বরলিপি এই কপিতে নেই: পৃষ্ঠার নিচের ব্যাকআপ দিয়ে সংরক্ষণ করুন।"
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Tuner",
 "Afinar": "Tune",
 "Rider y plano": "Rider and stage plot",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "The plot goes with the gig when you share it with the band. The contact appears on the rider but is not sent to the band."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "The plot goes with the gig when you share it with the band. The contact appears on the rider but is not sent to the band.",
+"Partitura": "Sheet music",
+"Tamaño": "Size",
+"Partitura en oscuro": "Dark sheet music",
+"Sin título": "Untitled",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "They stay on this device and are not sent to the band. Transposing doesn't change them.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Sheet music is not in this copy: save it with the backup at the bottom of the page."
 });

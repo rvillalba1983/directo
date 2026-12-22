@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Ladička",
 "Afinar": "Ladit",
 "Rider y plano": "Rider a plán pódia",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Plán jde s koncertem, když ho sdílíte s kapelou. Kontakt je v rideru, ale kapele se neposílá."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Plán jde s koncertem, když ho sdílíte s kapelou. Kontakt je v rideru, ale kapele se neposílá.",
+"Partitura": "Noty",
+"Tamaño": "Velikost",
+"Partitura en oscuro": "Tmavé noty",
+"Sin título": "Bez názvu",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Zůstávají v tomto zařízení a kapele se neposílají. Transpozice je nemění.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Noty v této kopii nejsou: ulož je zálohou dole na stránce."
 });

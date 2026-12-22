@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Stimmgerät",
 "Afinar": "Stimmen",
 "Rider y plano": "Rider und Bühnenplan",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Der Plan geht mit dem Konzert mit, wenn du es mit der Band teilst. Der Kontakt steht im Rider, wird aber nicht an die Band geschickt."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Der Plan geht mit dem Konzert mit, wenn du es mit der Band teilst. Der Kontakt steht im Rider, wird aber nicht an die Band geschickt.",
+"Partitura": "Noten",
+"Tamaño": "Größe",
+"Partitura en oscuro": "Noten dunkel",
+"Sin título": "Ohne Titel",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Sie bleiben auf diesem Gerät und werden nicht an die Band geschickt. Beim Transponieren ändern sie sich nicht.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Die Noten sind nicht in dieser Kopie: Sichere sie mit der Sicherungskopie unten auf der Seite."
 });

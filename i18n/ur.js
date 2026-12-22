@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ٹیونر",
 "Afinar": "سُر ملائیں",
 "Rider y plano": "رائیڈر اور نقشہ",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "جب آپ کنسرٹ بینڈ کے ساتھ شیئر کرتے ہیں تو نقشہ ساتھ جاتا ہے۔ رابطہ رائیڈر میں آتا ہے مگر بینڈ کو نہیں بھیجا جاتا۔"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "جب آپ کنسرٹ بینڈ کے ساتھ شیئر کرتے ہیں تو نقشہ ساتھ جاتا ہے۔ رابطہ رائیڈر میں آتا ہے مگر بینڈ کو نہیں بھیجا جاتا۔",
+"Partitura": "نوٹیشن",
+"Tamaño": "سائز",
+"Partitura en oscuro": "گہری نوٹیشن",
+"Sin título": "بلا عنوان",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "یہ اسی ڈیوائس میں رہتی ہیں، بینڈ کو نہیں بھیجی جاتیں۔ سُر بدلنے پر نہیں بدلتیں۔",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوٹیشن اس کاپی میں شامل نہیں: اسے صفحے کے نیچے موجود بیک اپ سے محفوظ کریں۔"
 });
