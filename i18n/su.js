@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Panyetém",
 "Afinar": "Setém",
 "Rider y plano": "Rider jeung dénah",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Dénah miluan jeung konser nalika dibagikeun ka band. Kontak aya dina rider, tapi teu dikirim ka band."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Dénah miluan jeung konser nalika dibagikeun ka band. Kontak aya dina rider, tapi teu dikirim ka band.",
+"Partitura": "Partitur",
+"Tamaño": "Ukuran",
+"Partitura en oscuro": "Partitur poék",
+"Sin título": "Tanpa judul",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Tetep dina alat ieu sarta teu dikirim ka band. Teu robah nalika ditransposisi.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partitur teu kaasup dina salinan ieu: simpen ku cadangan di handapeun kaca."
 });

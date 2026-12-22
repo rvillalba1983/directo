@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Accordeur",
 "Afinar": "Accorder",
 "Rider y plano": "Fiche technique et plan",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Le plan accompagne le concert quand vous le partagez avec le groupe. Le contact figure sur la fiche technique mais n'est pas envoyé au groupe."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Le plan accompagne le concert quand vous le partagez avec le groupe. Le contact figure sur la fiche technique mais n'est pas envoyé au groupe.",
+"Partitura": "Partition",
+"Tamaño": "Taille",
+"Partitura en oscuro": "Partition en sombre",
+"Sin título": "Sans titre",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Elles restent sur cet appareil et ne sont pas envoyées au groupe. La transposition ne les change pas.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Les partitions ne sont pas dans cette copie : garde-les avec la sauvegarde en bas de la page."
 });

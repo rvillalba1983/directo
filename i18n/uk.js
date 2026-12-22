@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Тюнер",
 "Afinar": "Настроїти",
 "Rider y plano": "Райдер і план сцени",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "План передається разом із концертом, коли ви ділитеся ним із гуртом. Контакт є в райдері, але гурту не надсилається."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "План передається разом із концертом, коли ви ділитеся ним із гуртом. Контакт є в райдері, але гурту не надсилається.",
+"Partitura": "Ноти",
+"Tamaño": "Розмір",
+"Partitura en oscuro": "Темні ноти",
+"Sin título": "Без назви",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Вони залишаються на цьому пристрої й не надсилаються гурту. Під час транспонування не змінюються.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Нот у цій копії немає: збережи їх резервною копією внизу сторінки."
 });

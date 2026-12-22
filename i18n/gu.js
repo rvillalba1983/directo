@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ટ્યુનર",
 "Afinar": "સૂર મેળવો",
 "Rider y plano": "રાઇડર અને નકશો",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "તમે કોન્સર્ટ બેન્ડ સાથે શેર કરો ત્યારે નકશો પણ જાય છે. સંપર્ક રાઇડરમાં દેખાય છે, પણ બેન્ડને મોકલાતો નથી."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "તમે કોન્સર્ટ બેન્ડ સાથે શેર કરો ત્યારે નકશો પણ જાય છે. સંપર્ક રાઇડરમાં દેખાય છે, પણ બેન્ડને મોકલાતો નથી.",
+"Partitura": "સ્વરલિપિ",
+"Tamaño": "કદ",
+"Partitura en oscuro": "ઘેરી સ્વરલિપિ",
+"Sin título": "શીર્ષક વિનાનું",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "તે આ ઉપકરણ પર જ રહે છે, બેન્ડને મોકલાતી નથી. સૂર બદલવાથી બદલાતી નથી.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "સ્વરલિપિ આ નકલમાં નથી: પાનાની નીચેના બેકઅપથી તેને સાચવો."
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Afinador",
 "Afinar": "Afinar",
 "Rider y plano": "Rider e mapa de palco",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "O mapa vai com o show quando você o compartilha com a banda. O contato aparece no rider, mas não é enviado à banda."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "O mapa vai com o show quando você o compartilha com a banda. O contato aparece no rider, mas não é enviado à banda.",
+"Partitura": "Partitura",
+"Tamaño": "Tamanho",
+"Partitura en oscuro": "Partitura no escuro",
+"Sin título": "Sem título",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ficam neste aparelho: não são enviadas à banda. Ao transpor não mudam.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "As partituras não vão nesta cópia: guarde-as com a cópia de segurança no rodapé da página."
 });

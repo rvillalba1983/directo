@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "כלי כוונון",
 "Afinar": "כוונון",
 "Rider y plano": "ריידר ותרשים במה",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "התרשים הולך עם ההופעה כשמשתפים אותה עם הלהקה. איש הקשר מופיע בריידר אבל לא נשלח ללהקה."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "התרשים הולך עם ההופעה כשמשתפים אותה עם הלהקה. איש הקשר מופיע בריידר אבל לא נשלח ללהקה.",
+"Partitura": "תווים",
+"Tamaño": "גודל",
+"Partitura en oscuro": "תווים כהים",
+"Sin título": "ללא שם",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "הם נשארים במכשיר הזה ולא נשלחים ללהקה. הם לא משתנים בטרנספוזיציה.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "התווים לא נכללים בעותק הזה: שמרו אותם עם הגיבוי שבתחתית העמוד."
 });

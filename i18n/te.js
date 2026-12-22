@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ట్యూనర్",
 "Afinar": "శ్రుతి చేయి",
 "Rider y plano": "రైడర్, ప్లాన్",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "కచేరీని బ్యాండ్‌తో పంచుకున్నప్పుడు ప్లాన్ కూడా వెళ్తుంది. సంప్రదింపు రైడర్‌లో ఉంటుంది, కానీ బ్యాండ్‌కు పంపబడదు."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "కచేరీని బ్యాండ్‌తో పంచుకున్నప్పుడు ప్లాన్ కూడా వెళ్తుంది. సంప్రదింపు రైడర్‌లో ఉంటుంది, కానీ బ్యాండ్‌కు పంపబడదు.",
+"Partitura": "స్వరలిపి",
+"Tamaño": "పరిమాణం",
+"Partitura en oscuro": "ముదురు స్వరలిపి",
+"Sin título": "శీర్షిక లేదు",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ఇవి ఈ పరికరంలోనే ఉంటాయి, బ్యాండ్‌కు పంపబడవు. శ్రుతి మార్చినా మారవు.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "స్వరలిపి ఈ కాపీలో లేదు: పేజీ కింద ఉన్న బ్యాకప్‌తో భద్రపరచండి."
 });

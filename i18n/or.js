@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ଟ୍ୟୁନର",
 "Afinar": "ସୁର ମିଳାନ୍ତୁ",
 "Rider y plano": "ରାଇଡର ଓ ନକ୍ସା",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ବ୍ୟାଣ୍ଡ ସହ କନସର୍ଟ ସେୟାର କଲେ ନକ୍ସା ମଧ୍ୟ ସାଙ୍ଗରେ ଯାଏ। ଯୋଗାଯୋଗ ରାଇଡରରେ ଦେଖାଯାଏ, କିନ୍ତୁ ବ୍ୟାଣ୍ଡକୁ ପଠାଯାଏ ନାହିଁ।"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ବ୍ୟାଣ୍ଡ ସହ କନସର୍ଟ ସେୟାର କଲେ ନକ୍ସା ମଧ୍ୟ ସାଙ୍ଗରେ ଯାଏ। ଯୋଗାଯୋଗ ରାଇଡରରେ ଦେଖାଯାଏ, କିନ୍ତୁ ବ୍ୟାଣ୍ଡକୁ ପଠାଯାଏ ନାହିଁ।",
+"Partitura": "ସ୍ୱରଲିପି",
+"Tamaño": "ଆକାର",
+"Partitura en oscuro": "ଗାଢ଼ ସ୍ୱରଲିପି",
+"Sin título": "ଶୀର୍ଷକ ନାହିଁ",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ଏଗୁଡ଼ିକ ଏହି ଡିଭାଇସରେ ରହେ, ବ୍ୟାଣ୍ଡକୁ ପଠାଯାଏ ନାହିଁ। ସୁର ବଦଳାଇଲେ ବଦଳେ ନାହିଁ।",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ସ୍ୱରଲିପି ଏହି କପିରେ ନାହିଁ: ପୃଷ୍ଠା ତଳେ ଥିବା ବ୍ୟାକଅପରେ ସଞ୍ଚୟ କରନ୍ତୁ।"
 });

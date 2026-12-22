@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "سُر برابروونکی",
 "Afinar": "سُر کړه",
 "Rider y plano": "رایډر او نقشه",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "کله چې کنسرټ له ډلې سره شریکوئ نقشه هم ورسره ځي. اړیکه په رایډر کې ښکاري خو ډلې ته نه لېږل کېږي."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "کله چې کنسرټ له ډلې سره شریکوئ نقشه هم ورسره ځي. اړیکه په رایډر کې ښکاري خو ډلې ته نه لېږل کېږي.",
+"Partitura": "نوټ",
+"Tamaño": "اندازه",
+"Partitura en oscuro": "تیاره نوټ",
+"Sin título": "بې سرلیکه",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "په همدې وسیله کې پاتې کېږي او ډلې ته نه لېږل کېږي. د سُر په بدلولو نه بدلېږي.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوټونه په دې کاپي کې نشته: د مخ په پای کې د بېک اپ په مرسته یې خوندي کړئ."
 });

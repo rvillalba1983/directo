@@ -12,6 +12,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Partituras y fotos en cada canción: se añaden desde un PDF o desde la cámara, se ordenan y se giran, y en el escenario salen en grande y se pasan con el pedal, tocando a los lados o solas. Con dos páginas a la vez en pantallas anchas y en oscuro para la noche. Se quedan en el aparato: no viajan al compartir (pieza común `partituras.js` de musica-comun).
 - «Audición de alumnos» en Conciertos: turnos con alumno, obra, autor, instrumento y duración, programa de mano, guion para el profesor y pantalla para la sala (pieza común `audicion.js` de musica-comun).
 - «Rider y plano» en cada concierto: se dibuja cómo se coloca el grupo y salen solos los canales, los monitores y el material para el técnico. En PDF, imagen o texto; se puede copiar de otro concierto. Va con el concierto al compartirlo, menos el contacto.
 - Cambio de sonido por MIDI: cada canción puede llevar su número de programa (y canal y banco) en «Solo para mí», y al llegar a ella en el escenario se manda a la pedalera o al teclado conectado. El aparato se elige en «Escenario y pedal».

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Akort aleti",
 "Afinar": "Akort et",
 "Rider y plano": "Rider ve sahne planı",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konseri grupla paylaştığında plan da gider. İletişim bilgisi rider'da görünür ama gruba gönderilmez."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konseri grupla paylaştığında plan da gider. İletişim bilgisi rider'da görünür ama gruba gönderilmez.",
+"Partitura": "Nota",
+"Tamaño": "Boyut",
+"Partitura en oscuro": "Koyu nota",
+"Sin título": "Adsız",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Bu cihazda kalırlar, gruba gönderilmezler. Transpoze edince değişmezler.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notalar bu kopyada yok: onları sayfanın altındaki yedekleme ile kaydet."
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Kilinganishi",
 "Afinar": "Linganisha",
 "Rider y plano": "Rider na mpango",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Mpango huenda pamoja na tamasha unapolishiriki na bendi. Mawasiliano huonekana kwenye rider, lakini hayatumwi kwa bendi."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Mpango huenda pamoja na tamasha unapolishiriki na bendi. Mawasiliano huonekana kwenye rider, lakini hayatumwi kwa bendi.",
+"Partitura": "Nota",
+"Tamaño": "Ukubwa",
+"Partitura en oscuro": "Nota zenye giza",
+"Sin título": "Bila jina",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Zinabaki kwenye kifaa hiki, hazitumwi kwa bendi. Hazibadiliki unapobadilisha ufunguo.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nota hazimo kwenye nakala hii: zihifadhi kwa nakala rudufu iliyo chini ya ukurasa."
 });

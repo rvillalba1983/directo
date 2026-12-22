@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "الموالف",
 "Afinar": "دوزن",
 "Rider y plano": "الرايدر والمخطط",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "يذهب المخطط مع الحفلة عندما تشاركها مع الفرقة. تظهر جهة الاتصال في الرايدر لكنها لا تُرسل إلى الفرقة."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "يذهب المخطط مع الحفلة عندما تشاركها مع الفرقة. تظهر جهة الاتصال في الرايدر لكنها لا تُرسل إلى الفرقة.",
+"Partitura": "النوتة",
+"Tamaño": "الحجم",
+"Partitura en oscuro": "نوتة داكنة",
+"Sin título": "بلا عنوان",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "تبقى على هذا الجهاز ولا تُرسل إلى الفرقة. ولا تتغير عند تغيير الطبقة.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "النوتات ليست في هذه النسخة: احفظها بالنسخة الاحتياطية في أسفل الصفحة."
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Máy lên dây",
 "Afinar": "Lên dây",
 "Rider y plano": "Rider và sơ đồ",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Sơ đồ đi kèm buổi diễn khi bạn chia sẻ với ban nhạc. Thông tin liên hệ có trong rider nhưng không gửi cho ban nhạc."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Sơ đồ đi kèm buổi diễn khi bạn chia sẻ với ban nhạc. Thông tin liên hệ có trong rider nhưng không gửi cho ban nhạc.",
+"Partitura": "Bản nhạc",
+"Tamaño": "Kích thước",
+"Partitura en oscuro": "Bản nhạc nền tối",
+"Sin título": "Không có tên",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Chúng ở lại trên thiết bị này, không gửi cho ban nhạc. Dịch giọng không làm chúng thay đổi.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Bản nhạc không có trong bản sao này: hãy lưu bằng bản sao lưu ở cuối trang."
 });

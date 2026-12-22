@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ട്യൂണർ",
 "Afinar": "ശ്രുതി ചേർക്കൂ",
 "Rider y plano": "റൈഡറും പ്ലാനും",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "കച്ചേരി ബാൻഡുമായി പങ്കിടുമ്പോൾ പ്ലാനും കൂടെ പോകും. കോൺടാക്റ്റ് റൈഡറിൽ കാണാം, പക്ഷേ ബാൻഡിന് അയയ്ക്കില്ല."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "കച്ചേരി ബാൻഡുമായി പങ്കിടുമ്പോൾ പ്ലാനും കൂടെ പോകും. കോൺടാക്റ്റ് റൈഡറിൽ കാണാം, പക്ഷേ ബാൻഡിന് അയയ്ക്കില്ല.",
+"Partitura": "സ്വരലിപി",
+"Tamaño": "വലുപ്പം",
+"Partitura en oscuro": "ഇരുണ്ട സ്വരലിപി",
+"Sin título": "തലക്കെട്ടില്ല",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ഇവ ഈ ഉപകരണത്തിൽത്തന്നെ നിൽക്കും, ബാൻഡിന് അയയ്ക്കില്ല. ശ്രുതി മാറ്റിയാലും മാറില്ല.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "സ്വരലിപി ഈ പകർപ്പിൽ ഇല്ല: പേജിന്റെ താഴെയുള്ള ബാക്കപ്പ് ഉപയോഗിച്ച് സൂക്ഷിക്കുക."
 });

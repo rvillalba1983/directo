@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ٽيونر",
 "Afinar": "سُر ملايو",
 "Rider y plano": "رائيڊر ۽ نقشو",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "جڏهن اوهان ڪنسرٽ بينڊ سان شيئر ڪريو ٿا ته نقشو به گڏ وڃي ٿو. رابطو رائيڊر ۾ اچي ٿو پر بينڊ ڏانهن نٿو موڪليو وڃي."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "جڏهن اوهان ڪنسرٽ بينڊ سان شيئر ڪريو ٿا ته نقشو به گڏ وڃي ٿو. رابطو رائيڊر ۾ اچي ٿو پر بينڊ ڏانهن نٿو موڪليو وڃي.",
+"Partitura": "نوٽيشن",
+"Tamaño": "سائيز",
+"Partitura en oscuro": "ڳوڙهي نوٽيشن",
+"Sin título": "بنا عنوان",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "اهي هن ڊوائيس ۾ رهن ٿيون، بينڊ کي نه موڪليون وينديون. سُر بدلائڻ سان نه بدلجن.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوٽيشن هن ڪاپي ۾ ناهي: ان کي صفحي جي هيٺان واري بيڪ اپ سان محفوظ ڪريو."
 });

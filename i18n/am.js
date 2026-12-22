@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "መቃኛ",
 "Afinar": "ቃኝ",
 "Rider y plano": "ራይደር እና ዕቅድ",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ኮንሰርቱን ለባንዱ ስታጋራ ዕቅዱም አብሮ ይሄዳል። አድራሻው በራይደሩ ላይ ይታያል፣ ግን ለባንዱ አይላክም።"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ኮንሰርቱን ለባንዱ ስታጋራ ዕቅዱም አብሮ ይሄዳል። አድራሻው በራይደሩ ላይ ይታያል፣ ግን ለባንዱ አይላክም።",
+"Partitura": "ኖታ",
+"Tamaño": "መጠን",
+"Partitura en oscuro": "ጨለማ ኖታ",
+"Sin título": "ርዕስ የለውም",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "በዚህ መሣሪያ ላይ ይቀራሉ፤ ለባንዱ አይላኩም። ቁልፍ ሲቀየር አይለወጡም።",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ኖታዎች በዚህ ቅጂ ውስጥ የሉም፦ በገጹ ግርጌ ባለው መጠባበቂያ አስቀምጣቸው።"
 });

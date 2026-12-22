@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Penala",
 "Afinar": "Tala",
 "Rider y plano": "Rider dan pelan",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Pelan dihantar bersama konsert apabila anda berkongsi dengan band. Hubungan ada dalam rider, tetapi tidak dihantar kepada band."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Pelan dihantar bersama konsert apabila anda berkongsi dengan band. Hubungan ada dalam rider, tetapi tidak dihantar kepada band.",
+"Partitura": "Skor muzik",
+"Tamaño": "Saiz",
+"Partitura en oscuro": "Skor muzik gelap",
+"Sin título": "Tanpa tajuk",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Kekal pada peranti ini dan tidak dihantar kepada kumpulan. Tidak berubah apabila ditransposisi.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Skor muzik tiada dalam salinan ini: simpan dengan sandaran di bahagian bawah halaman."
 });

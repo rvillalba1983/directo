@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "ट्युनर",
 "Afinar": "सुर मिलाउनुहोस्",
 "Rider y plano": "राइडर र नक्सा",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "कन्सर्ट ब्यान्डसँग साझा गर्दा नक्सा पनि सँगै जान्छ। सम्पर्क राइडरमा देखिन्छ, तर ब्यान्डलाई पठाइँदैन।"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "कन्सर्ट ब्यान्डसँग साझा गर्दा नक्सा पनि सँगै जान्छ। सम्पर्क राइडरमा देखिन्छ, तर ब्यान्डलाई पठाइँदैन।",
+"Partitura": "स्वरलिपि",
+"Tamaño": "आकार",
+"Partitura en oscuro": "गाढा स्वरलिपि",
+"Sin título": "शीर्षकविहीन",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "यी यही डिभाइसमा रहन्छन्, ब्यान्डलाई पठाइँदैन। सुर सार्दा बदलिँदैनन्।",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि यो प्रतिमा छैन: पृष्ठको तल रहेको ब्याकअपबाट सुरक्षित गर्नुहोस्।"
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Accordatore",
 "Afinar": "Accorda",
 "Rider y plano": "Scheda tecnica e stage plan",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "La pianta va con il concerto quando lo condividi con il gruppo. Il contatto compare nella scheda ma non viene inviato al gruppo."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "La pianta va con il concerto quando lo condividi con il gruppo. Il contatto compare nella scheda ma non viene inviato al gruppo.",
+"Partitura": "Spartito",
+"Tamaño": "Dimensione",
+"Partitura en oscuro": "Spartito scuro",
+"Sin título": "Senza titolo",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Restano su questo dispositivo: non vengono inviati alla band. Trasportando non cambiano.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Gli spartiti non sono in questa copia: salvali con la copia di sicurezza in fondo alla pagina."
 });

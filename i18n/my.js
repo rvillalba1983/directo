@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "အသံညှိကိရိယာ",
 "Afinar": "အသံညှိ",
 "Rider y plano": "ရိုက်ဒါနှင့် ပုံစံ",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ဖျော်ဖြေပွဲကို တီးဝိုင်းနှင့် မျှဝေသည့်အခါ ပုံစံလည်း ပါသွားသည်။ ဆက်သွယ်ရန်သည် ရိုက်ဒါတွင် ပါသော်လည်း တီးဝိုင်းသို့ မပို့ပါ။"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ဖျော်ဖြေပွဲကို တီးဝိုင်းနှင့် မျှဝေသည့်အခါ ပုံစံလည်း ပါသွားသည်။ ဆက်သွယ်ရန်သည် ရိုက်ဒါတွင် ပါသော်လည်း တီးဝိုင်းသို့ မပို့ပါ။",
+"Partitura": "ဂီတသင်္ကေတ",
+"Tamaño": "အရွယ်အစား",
+"Partitura en oscuro": "အမှောင် ဂီတသင်္ကေတ",
+"Sin título": "ခေါင်းစဉ်မဲ့",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ဤစက်ထဲတွင်သာ ရှိနေပြီး တီးဝိုင်းသို့ မပို့ပါ။ ကီးပြောင်းလျှင် မပြောင်းလဲပါ။",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ဂီတသင်္ကေတများ ဤမိတ္တူတွင် မပါပါ။ စာမျက်နှာအောက်ခြေရှိ အရန်သိမ်းခြင်းဖြင့် သိမ်းပါ။"
 });

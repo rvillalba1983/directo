@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Acordor",
 "Afinar": "Acordează",
 "Rider y plano": "Rider și plan",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planul merge odată cu concertul când îl trimiți trupei. Contactul apare în rider, dar nu se trimite trupei."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planul merge odată cu concertul când îl trimiți trupei. Contactul apare în rider, dar nu se trimite trupei.",
+"Partitura": "Partitură",
+"Tamaño": "Mărime",
+"Partitura en oscuro": "Partitură întunecată",
+"Sin título": "Fără titlu",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Rămân pe acest dispozitiv: nu se trimit trupei. La transpunere nu se schimbă.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partiturile nu sunt în această copie: salvează-le cu copia de rezervă din josul paginii."
 });

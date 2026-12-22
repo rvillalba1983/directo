@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Afinagailua",
 "Afinar": "Afinatu",
 "Rider y plano": "Riderra eta planoa",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planoa kontzertuarekin doa taldearekin partekatzen duzunean. Kontaktua riderrean agertzen da, baina ez zaio taldeari bidaltzen."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planoa kontzertuarekin doa taldearekin partekatzen duzunean. Kontaktua riderrean agertzen da, baina ez zaio taldeari bidaltzen.",
+"Partitura": "Partitura",
+"Tamaño": "Tamaina",
+"Partitura en oscuro": "Partitura ilunean",
+"Sin título": "Izenbururik gabe",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Gailu honetan geratzen dira: ez zaizkio taldeari bidaltzen. Transportatzean ez dira aldatzen.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partiturak ez doaz kopia honetan: gorde itzazu orriaren behealdeko segurtasun-kopiarekin."
 });

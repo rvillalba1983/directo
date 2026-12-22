@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "튜너",
 "Afinar": "조율",
 "Rider y plano": "라이더와 배치도",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "공연을 밴드와 공유하면 배치도도 함께 갑니다. 연락처는 라이더에 나오지만 밴드에게 보내지지 않습니다."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "공연을 밴드와 공유하면 배치도도 함께 갑니다. 연락처는 라이더에 나오지만 밴드에게 보내지지 않습니다.",
+"Partitura": "악보",
+"Tamaño": "크기",
+"Partitura en oscuro": "어두운 악보",
+"Sin título": "제목 없음",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "이 기기에만 남고 밴드에게 보내지 않습니다. 조옮김해도 바뀌지 않습니다.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "악보는 이 사본에 들어가지 않습니다. 페이지 아래의 백업으로 저장하세요."
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Mai daidaita sauti",
 "Afinar": "Daidaita",
 "Rider y plano": "Rider da taswira",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Taswira tana tafiya tare da taron kiɗa idan ka raba shi da ƙungiya. Lambar tana fitowa a rider, amma ba a aika ta ga ƙungiya."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Taswira tana tafiya tare da taron kiɗa idan ka raba shi da ƙungiya. Lambar tana fitowa a rider, amma ba a aika ta ga ƙungiya.",
+"Partitura": "Takardar kiɗa",
+"Tamaño": "Girma",
+"Partitura en oscuro": "Takardar kiɗa mai duhu",
+"Sin título": "Babu suna",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Suna zama a wannan na'urar, ba a aika su ga ƙungiyar ba. Ba sa canzawa idan an sauya sauti.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Takardun kiɗa ba sa cikin wannan kwafin: ajiye su da kwafin ajiya da ke ƙasan shafin."
 });

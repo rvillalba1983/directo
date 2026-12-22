@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "調音器",
 "Afinar": "調音",
 "Rider y plano": "技術需求表和舞台圖",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "把演出分享給樂團時，配置圖會一起傳送。聯絡方式會顯示在技術需求表上，但不會傳給樂團。"
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "把演出分享給樂團時，配置圖會一起傳送。聯絡方式會顯示在技術需求表上，但不會傳給樂團。",
+"Partitura": "樂譜",
+"Tamaño": "大小",
+"Partitura en oscuro": "深色樂譜",
+"Sin título": "無標題",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "它們只留在此裝置上，不會傳給樂團。移調時不會改變。",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "此副本不包含樂譜：請用頁面底部的備份來儲存。"
 });

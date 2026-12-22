@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Stroik",
 "Afinar": "Strój",
 "Rider y plano": "Rider i plan sceny",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Plan idzie razem z koncertem, gdy udostępniasz go zespołowi. Kontakt widać w riderze, ale nie jest wysyłany zespołowi."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Plan idzie razem z koncertem, gdy udostępniasz go zespołowi. Kontakt widać w riderze, ale nie jest wysyłany zespołowi.",
+"Partitura": "Nuty",
+"Tamaño": "Rozmiar",
+"Partitura en oscuro": "Ciemne nuty",
+"Sin título": "Bez tytułu",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Zostają na tym urządzeniu i nie są wysyłane do zespołu. Transpozycja ich nie zmienia.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nut nie ma w tej kopii: zapisz je kopią zapasową na dole strony."
 });

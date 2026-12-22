@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Atún-ohùn-ṣe",
 "Afinar": "Tún ohùn ṣe",
 "Rider y plano": "Rider àti àwòrán",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Àwòrán náà ń bá eré lọ nígbà tí o bá pín in pẹ̀lú ẹgbẹ́. Ìkànsí ń hàn nínú rider, ṣùgbọ́n a kì í fi ránṣẹ́ sí ẹgbẹ́."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Àwòrán náà ń bá eré lọ nígbà tí o bá pín in pẹ̀lú ẹgbẹ́. Ìkànsí ń hàn nínú rider, ṣùgbọ́n a kì í fi ránṣẹ́ sí ẹgbẹ́.",
+"Partitura": "Ìwé orin",
+"Tamaño": "Ìwọ̀n",
+"Partitura en oscuro": "Ìwé orin dúdú",
+"Sin título": "Láìní àkọlé",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Wọ́n dúró lórí ẹ̀rọ yìí, a kò fi wọ́n ránṣẹ́ sí ẹgbẹ́. Wọn kì í yí padà nígbà tí o bá yí ohùn padà.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Ìwé orin kò sí nínú ẹ̀dà yìí: fi ẹ̀dà ààbò tó wà nísàlẹ̀ ojú ìwé pa wọ́n mọ́."
 });

@@ -293,5 +293,11 @@ I18N.add({
 "Afinador": "Stemapparaat",
 "Afinar": "Stemmen",
 "Rider y plano": "Rider en podiumplan",
-"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Het plan gaat mee met het concert als je het met de band deelt. Het contact staat op de rider, maar wordt niet naar de band gestuurd."
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Het plan gaat mee met het concert als je het met de band deelt. Het contact staat op de rider, maar wordt niet naar de band gestuurd.",
+"Partitura": "Bladmuziek",
+"Tamaño": "Grootte",
+"Partitura en oscuro": "Donkere bladmuziek",
+"Sin título": "Zonder titel",
+"Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ze blijven op dit apparaat en gaan niet naar de band. Bij transponeren veranderen ze niet.",
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "De bladmuziek zit niet in deze kopie: bewaar die met de reservekopie onderaan de pagina."
 });
