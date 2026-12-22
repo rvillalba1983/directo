@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Audio geus euweuh di Practica: pilih deui.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Éta file teu tiasa dibuka. Coba MP3, M4A, WAV, OGG atanapi FLAC.",
 "No queda sitio en este aparato.": "Geus euweuh rohangan dina alat ieu.",
-"Un momento…": "Sakedap…"
+"Un momento…": "Sakedap…",
+"Grabar el ensayo en vídeo": "Rekam latihan dina vidéo",
+"Vídeos del ensayo": "Vidéo latihan",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Vidéo geus disimpen. Aya dina kaca lagu.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Rekam lagu di panggung ku tombol “Vidéo”. Lamun pindah ka lagu séjén, vidéo kasimpen sorangan."
 });

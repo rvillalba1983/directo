@@ -11,7 +11,7 @@ Web: https://rvillalba1983.github.io/directo/
 Usa el código común de [musica-comun](https://github.com/rvillalba1983/musica-comun)
 (`/musica-comun/v1/base/` y `/musica-comun/v1/utilidades/`, incluido `acordes.js`). Lo propio de Directo:
 `js/config.js` (window.MusicaApp), `js/datos.js` (window.Directo), `js/conciertos.js`,
-`js/repertorio.js`, `js/escena.js`, `js/armonia.js`, `css/estilo.css`, `img/` e `i18n/` (diccionarios:
+`js/repertorio.js`, `js/videos.js`, `js/escena.js`, `js/armonia.js`, `css/estilo.css`, `img/` e `i18n/` (diccionarios:
 clave = texto en español; inglés a mano, el resto traducción automática desde el inglés).
 
 Probar en local: servir la carpeta que contiene este repo y `musica-comun` (`python3 -m http.server 8765`)

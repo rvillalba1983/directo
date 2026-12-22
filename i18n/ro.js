@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Audio nu mai este în Practica: alege-l din nou.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Fișierul respectiv nu poate fi deschis. Încercați MP3, M4A, WAV, OGG sau FLAC.",
 "No queda sitio en este aparato.": "Nu mai este loc pe acest dispozitiv.",
-"Un momento…": "O clipă…"
+"Un momento…": "O clipă…",
+"Grabar el ensayo en vídeo": "Filmează repetiția",
+"Vídeos del ensayo": "Videoclipuri de la repetiție",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Videoclip salvat. Îl găsești în fișa piesei.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Filmează piesa pe scenă cu butonul „Video”. Când treci la altă piesă, se salvează singur."
 });

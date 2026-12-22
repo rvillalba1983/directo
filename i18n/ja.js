@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "この音源はもうPracticaにありません。選び直してください。",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "そのファイルは開けません。 MP3、M4A、WAV、OGG、または FLAC を試してください。",
 "No queda sitio en este aparato.": "この端末には空きがありません。",
-"Un momento…": "少々お待ちください…"
+"Un momento…": "少々お待ちください…",
+"Grabar el ensayo en vídeo": "リハーサルを動画で撮る",
+"Vídeos del ensayo": "リハーサルの動画",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "動画を保存しました。曲のページで見られます。",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "ステージ画面の「動画」ボタンで曲を撮影します。別の曲に移ると自動で保存されます。"
 });

@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Ses artık Practica'da yok: yeniden seç.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "O dosya açılamıyor. MP3, M4A, WAV, OGG veya FLAC'ı deneyin.",
 "No queda sitio en este aparato.": "Bu cihazda yer kalmadı.",
-"Un momento…": "Bir saniye…"
+"Un momento…": "Bir saniye…",
+"Grabar el ensayo en vídeo": "Provayı videoya çek",
+"Vídeos del ensayo": "Prova videoları",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Video kaydedildi. Şarkının sayfasında bulabilirsin.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Şarkıyı sahne modunda “Video” düğmesiyle çek. Başka bir şarkıya geçince kendiliğinden kaydedilir."
 });

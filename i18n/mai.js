@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "ऑडियो आब Practica मे नहि अछि: फेर सँ चुनू।",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ओ फाइल नहि खोलल जा सकैत अछि। एमपी 3, एम 4 ए, डब्ल्यूएवी, ओजीजी या एफएलएसी के ट्राई करू।",
 "No queda sitio en este aparato.": "एहि डिवाइस मे जगह नहि बचल।",
-"Un momento…": "एक क्षण…"
+"Un momento…": "एक क्षण…",
+"Grabar el ensayo en vídeo": "रिहर्सलक वीडियो रिकॉर्ड करू",
+"Vídeos del ensayo": "रिहर्सलक वीडियो",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "वीडियो सहेजल गेल। ई गीतक पन्ना पर भेटत।",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "स्टेज मोड मे «वीडियो» बटन सँ गीत रिकॉर्ड करू। दोसर गीत पर गेला पर ई अपने सहेजल जाइत अछि।"
 });

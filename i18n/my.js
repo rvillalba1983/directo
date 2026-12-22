@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "အသံဖိုင်သည် Practica တွင် မရှိတော့ပါ။ ပြန်ရွေးပါ။",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ထိုဖိုင်ကို ဖွင့်၍မရပါ။ MP3၊ M4A၊ WAV၊ OGG သို့မဟုတ် FLAC စမ်းကြည့်ပါ။",
 "No queda sitio en este aparato.": "ဤစက်တွင် နေရာမကျန်တော့ပါ။",
-"Un momento…": "ခဏစောင့်ပါ…"
+"Un momento…": "ခဏစောင့်ပါ…",
+"Grabar el ensayo en vídeo": "အစမ်းလေ့ကျင့်မှုကို ဗီဒီယိုရိုက်ပါ",
+"Vídeos del ensayo": "အစမ်းလေ့ကျင့်မှု ဗီဒီယိုများ",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "ဗီဒီယို သိမ်းပြီးပါပြီ။ သီချင်းစာမျက်နှာတွင် ကြည့်နိုင်သည်။",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "စင်မြင့်မုဒ်တွင် «ဗီဒီယို» ခလုတ်ဖြင့် သီချင်းကို ရိုက်ပါ။ အခြားသီချင်းသို့ ပြောင်းလျှင် အလိုအလျောက် သိမ်းသည်။"
 });

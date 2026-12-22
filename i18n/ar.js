@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "لم يعد الصوت موجودًا في Practica: اختره من جديد.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "لا يمكن فتح هذا الملف. جرب ملفات MP3 أو M4A أو WAV أو OGG أو FLAC.",
 "No queda sitio en este aparato.": "لا توجد مساحة متبقية على هذا الجهاز.",
-"Un momento…": "لحظة…"
+"Un momento…": "لحظة…",
+"Grabar el ensayo en vídeo": "سجّل البروفة بالفيديو",
+"Vídeos del ensayo": "فيديوهات البروفة",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "حُفظ الفيديو. تجده في بطاقة الأغنية.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "سجّل الأغنية على المسرح بزر «فيديو». عند الانتقال إلى أغنية أخرى يُحفظ وحده."
 });

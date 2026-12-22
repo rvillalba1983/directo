@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Ọdịyo ahụ anọkwaghị na Practica: họrọ ya ọzọ.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Enweghị ike imepe faịlụ ahụ. Gbalịa MP3, M4A, WAV, OGG ma ọ bụ FLAC.",
 "No queda sitio en este aparato.": "Enweghịzi oghere na ngwaọrụ a.",
-"Un momento…": "Chere ntakịrị…"
+"Un momento…": "Chere ntakịrị…",
+"Grabar el ensayo en vídeo": "See vidiyo nke mmega",
+"Vídeos del ensayo": "Vidiyo nke mmega",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Echekwala vidiyo. Ị ga-ahụ ya na peeji nke abụ ahụ.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Jiri bọtịnụ «Vidiyo» see abụ ahụ n’elu ikpo okwu. Mgbe ị gara n’abụ ọzọ, ọ na-echekwa onwe ya."
 });

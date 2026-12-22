@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Âm thanh không còn trong Practica: hãy chọn lại.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Tập tin đó không thể mở được. Hãy thử MP3, M4A, WAV, OGG hoặc FLAC.",
 "No queda sitio en este aparato.": "Thiết bị này đã hết chỗ.",
-"Un momento…": "Chờ một chút…"
+"Un momento…": "Chờ một chút…",
+"Grabar el ensayo en vídeo": "Quay video buổi tập",
+"Vídeos del ensayo": "Video buổi tập",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Đã lưu video. Bạn sẽ thấy nó ở trang của bài hát.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Quay bài hát ở chế độ sân khấu bằng nút “Video”. Khi chuyển sang bài khác, video tự lưu."
 });

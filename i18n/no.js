@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Lyden er ikke lenger i Practica: velg den på nytt.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Den filen kan ikke åpnes. Prøv MP3, M4A, WAV, OGG eller FLAC.",
 "No queda sitio en este aparato.": "Det er ikke mer plass på denne enheten.",
-"Un momento…": "Et øyeblikk…"
+"Un momento…": "Et øyeblikk…",
+"Grabar el ensayo en vídeo": "Ta opp øvingen på video",
+"Vídeos del ensayo": "Videoer fra øvingen",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Videoen er lagret. Du finner den på siden til låten.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Ta opp låten i scenemodus med knappen «Video». Når du går til en annen låt, lagres den av seg selv."
 });

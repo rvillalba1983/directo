@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Sautin ba ya cikin Practica yanzu: sake zaɓe shi.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Ba za a iya buɗe wannan fayil ɗin ba. Gwada MP3, M4A, WAV, OGG ko FLAC.",
 "No queda sitio en este aparato.": "Babu sauran wuri a wannan na'urar.",
-"Un momento…": "Ɗan jira…"
+"Un momento…": "Ɗan jira…",
+"Grabar el ensayo en vídeo": "Ɗauki bidiyon gwaji",
+"Vídeos del ensayo": "Bidiyon gwaji",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "An adana bidiyon. Za ka same shi a shafin waƙar.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Ɗauki waƙar a dandali da maɓallin «Bidiyo». Idan ka koma wata waƙa, zai adana kansa."
 });

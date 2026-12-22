@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Wala na sa Practica ang audio: pilia pag-usab.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Kana nga file dili maablihan. Sulayi ang MP3, M4A, WAV, OGG o FLAC.",
 "No queda sitio en este aparato.": "Wala nay luna niining device.",
-"Un momento…": "Kadiyot lang…"
+"Un momento…": "Kadiyot lang…",
+"Grabar el ensayo en vídeo": "Irekord ang ensayo sa video",
+"Vídeos del ensayo": "Mga video sa ensayo",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Natipigan ang video. Makita nimo kini sa panid sa kanta.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Irekord ang kanta sa entablado gamit ang buton nga «Video». Kon mobalhin ka sa laing kanta, matipigan kini nga awtomatiko."
 });

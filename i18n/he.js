@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "השמע כבר לא נמצא ב-Practica: יש לבחור אותו שוב.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "לא ניתן לפתוח את הקובץ הזה. נסה MP3, M4A, WAV, OGG או FLAC.",
 "No queda sitio en este aparato.": "לא נשאר מקום במכשיר הזה.",
-"Un momento…": "רגע…"
+"Un momento…": "רגע…",
+"Grabar el ensayo en vídeo": "צילום החזרה בווידאו",
+"Vídeos del ensayo": "סרטוני החזרה",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "הסרטון נשמר. הוא נמצא בדף השיר.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "צלמו את השיר במצב במה בעזרת הכפתור ״וידאו״. במעבר לשיר אחר הוא נשמר לבד."
 });

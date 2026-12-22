@@ -147,6 +147,7 @@
         <div class="e-herr">
           <button type="button" class="e-t clic" aria-pressed="false" title="Clic durante la canción"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8l-2.6-15h-2.8z"/><path d="M12 15l5-9"/></svg><span>Clic</span></button>
           <button type="button" class="e-t grabar" aria-pressed="false" title="Grabar el ensayo (micrófono y clic)" hidden><i class="punto" aria-hidden="true"></i><span class="grabar-txt">Grabar</span></button>
+          <button type="button" class="e-t grabar video" aria-pressed="false" title="Grabar el ensayo en vídeo" aria-label="Grabar el ensayo en vídeo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h12v10H3zM15 11l6-3.5v9L15 13z"/></svg><span class="grabar-txt video-txt">Vídeo</span></button>
           <button type="button" class="e-t desplazar" aria-pressed="false" title="Desplazar la letra sola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg><span>Bajar sola</span></button>
           <span class="e-vel" hidden><button type="button" class="e-t lento" aria-label="Más despacio"><b aria-hidden="true">−</b><span>Más lenta</span></button><button type="button" class="e-t rapido" aria-label="Más deprisa"><b aria-hidden="true">＋</b><span>Más rápida</span></button></span>
           <button type="button" class="e-t letra-menos" aria-label="Letra más pequeña"><b aria-hidden="true" translate="no">A−</b><span class="t-letra">Letra</span></button>
@@ -397,7 +398,7 @@
     }
     function ir(i) {
       if (i < 0 || i >= st.ids.length) return;
-      dejar();
+      dejar(); pararVideo();
       Clic.parar();
       desplazar(false);
       st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pararBase(); prepararBase(); pintar(); mandarMidi();
@@ -408,7 +409,7 @@
       if (i === st.i && !st.extra) return;
       const vuelta = st.extra ? st.vuelta : !pausa() && sonoYa() ? siguienteDe(st.i) : st.i;
       if (i != null && i === vuelta) { ir(i); return; }
-      dejar();
+      dejar(); pararVideo();
       Clic.parar(); desplazar(false);
       st.extra = id; st.vuelta = vuelta; st.desde = Date.now(); st.sono = false;
       if (i != null && i > st.i) st.hechas.add(i);
@@ -525,10 +526,11 @@
     function pintarGrabar() {
       const b = $('.grabar');
       b.setAttribute('aria-pressed', gr.rec ? 'true' : 'false');
+      $('.video').disabled = !!gr.rec;   // o sonido o vídeo
       $('.grabar-txt').textContent = gr.rec ? G.mmss(gr.rec.segundos()) + ' / ' + G.mmss(G.MAX_SEG || 600) : trG('Grabar');
     }
     async function grabarEnsayo() {
-      if (gr.ocupado) return;
+      if (gr.ocupado || vi.v) return;
       if (gr.rec) { pararEnsayo(); return; }
       gr.ocupado = true;
       try {
@@ -559,6 +561,38 @@
         texto: 'Directo · ' + location.origin + location.pathname });
     }
     if (G && G.grabar && G.panel) { $('.grabar').hidden = false; $('.grabar').onclick = grabarEnsayo; }
+    // ---------- grabar el ensayo en vídeo (Lito, 22-dic): una canción por vídeo; al empezar, la cámara se queda en un recuadro
+    // y al pasar de canción se guarda solo. Se ven en la ficha de la canción (repertorio.js) ----------
+    const vi = { v: null, reloj: 0, segundos: null, ocupado: false };
+    function pintarVideo() {
+      const b = $('.video');
+      b.setAttribute('aria-pressed', vi.segundos ? 'true' : 'false');
+      b.disabled = vi.ocupado;
+      $('.grabar').disabled = !!vi.v;
+      $('.video-txt').textContent = vi.segundos ? G.mmss(vi.segundos()) : trG('Vídeo');
+    }
+    function pararVideo() { const v = vi.v; if (v) { if (vi.segundos) v.parar(); else v.cerrar(); } }
+    async function grabarVideo() {
+      if (vi.v) { pararVideo(); return; }
+      if (vi.ocupado || gr.rec || gr.ocupado || !cancion() || pausa()) return;
+      vi.ocupado = true; pintarVideo();
+      try {
+        const V = await D.videos.preparar();
+        if (el.hidden) { vi.ocupado = false; pintarVideo(); return; }
+        vi.v = await V.grabar({
+          ctx: M.ctx(), fuente: Pista.mesa(M.ctx()).musica,   // la base sí; el clic no
+          en: el, mini: true, maxSeg: G.MAX_SEG,
+          nombre: () => trG('Ensayo') + ' · ' + cancion().titulo,
+          datos: () => ({ app: 'directo', ensayo: idActual() }),
+          alGrabar(s) { vi.segundos = s; vi.reloj = setInterval(pintarVideo, 250); pintarVideo(); el.focus(); },
+          alGuardar(id, e) { if (e) M.aviso(e.message, 9000); else if (id) M.aviso(trG('Vídeo guardado. Lo tienes en la ficha de la canción.'), 5000); },
+          alCerrar: finVideo
+        });
+      } catch (e) { console.warn(e); M.aviso(trG('No se ha podido encender la cámara. Cierra otras apps que la estén usando y prueba otra vez.'), 5000); }
+      vi.ocupado = false; pintarVideo();
+    }
+    function finVideo() { clearInterval(vi.reloj); vi.v = vi.segundos = null; pintarVideo(); }
+    if (D.videos.puede) { $('.video').hidden = false; $('.video').onclick = grabarVideo; }
     $('.lento').onclick = () => { st.vel = Math.max(0.3, st.vel / 1.2); };
     $('.rapido').onclick = () => { st.vel = Math.min(4, st.vel * 1.2); };
     $('.letra-menos').onclick = () => tamano(1 / 1.12);
@@ -605,6 +639,7 @@
       Clic.parar(); soltarBase(); desplazar(false); quitarHojas();
       clearInterval(st.reloj);
       if (gr.rec) pararEnsayo();
+      pararVideo();
       el.hidden = true;
       document.documentElement.classList.remove('en-escena');
       M.despierto(false);

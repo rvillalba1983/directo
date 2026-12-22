@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "ஆடியோ இப்போது Practica-வில் இல்லை: மீண்டும் தேர்ந்தெடுக்கவும்.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "அந்தக் கோப்பைத் திறக்க முடியாது. MP3, M4A, WAV, OGG அல்லது FLAC ஐ முயற்சிக்கவும்.",
 "No queda sitio en este aparato.": "இந்தச் சாதனத்தில் இடமில்லை.",
-"Un momento…": "ஒரு நொடி…"
+"Un momento…": "ஒரு நொடி…",
+"Grabar el ensayo en vídeo": "ஒத்திகையை வீடியோவாகப் பதிவு செய்",
+"Vídeos del ensayo": "ஒத்திகை வீடியோக்கள்",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "வீடியோ சேமிக்கப்பட்டது. பாடலின் பக்கத்தில் காணலாம்.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "மேடைப் பயன்முறையில் «வீடியோ» பொத்தானால் பாடலைப் பதிவு செய்யுங்கள். வேறு பாடலுக்குச் சென்றால் அது தானாகச் சேமிக்கப்படும்."
 });

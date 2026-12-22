@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "ไฟล์เสียงไม่อยู่ใน Practica แล้ว กรุณาเลือกใหม่",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ไฟล์นั้นไม่สามารถเปิดได้ ลองใช้ MP3, M4A, WAV, OGG หรือ FLAC",
 "No queda sitio en este aparato.": "อุปกรณ์นี้ไม่มีที่ว่างแล้ว",
-"Un momento…": "รอสักครู่…"
+"Un momento…": "รอสักครู่…",
+"Grabar el ensayo en vídeo": "อัดวิดีโอการซ้อม",
+"Vídeos del ensayo": "วิดีโอการซ้อม",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "บันทึกวิดีโอแล้ว ดูได้ในหน้าของเพลง",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "อัดเพลงในโหมดเวทีด้วยปุ่ม “วิดีโอ” เมื่อเปลี่ยนไปเพลงอื่น วิดีโอจะบันทึกเอง"
 });

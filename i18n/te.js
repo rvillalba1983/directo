@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "ఆడియో ఇప్పుడు Practica లో లేదు: మళ్లీ ఎంచుకోండి.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ఆ ఫైల్ తెరవబడదు. MP3, M4A, WAV, OGG లేదా FLACని ప్రయత్నించండి.",
 "No queda sitio en este aparato.": "ఈ పరికరంలో స్థలం లేదు.",
-"Un momento…": "ఒక్క క్షణం…"
+"Un momento…": "ఒక్క క్షణం…",
+"Grabar el ensayo en vídeo": "రిహార్సల్‌ను వీడియో తీయండి",
+"Vídeos del ensayo": "రిహార్సల్ వీడియోలు",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "వీడియో సేవ్ అయింది. పాట పేజీలో ఉంటుంది.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "స్టేజ్ మోడ్‌లో «వీడియో» బటన్‌తో పాటను రికార్డ్ చేయండి. మరో పాటకు వెళ్తే అది దానంతట అదే సేవ్ అవుతుంది."
 });

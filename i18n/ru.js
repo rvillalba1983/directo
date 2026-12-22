@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Этого аудио больше нет в Practica: выберите его снова.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Этот файл невозможно открыть. Попробуйте MP3, M4A, WAV, OGG или FLAC.",
 "No queda sitio en este aparato.": "На этом устройстве больше нет места.",
-"Un momento…": "Секунду…"
+"Un momento…": "Секунду…",
+"Grabar el ensayo en vídeo": "Записать репетицию на видео",
+"Vídeos del ensayo": "Видео репетиций",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Видео сохранено. Оно в карточке песни.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Записывай песню на сцене кнопкой «Видео». При переходе к другой песне видео сохранится само."
 });
