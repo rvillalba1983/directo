@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "ഇരുണ്ട സ്വരലിപി",
 "Sin título": "തലക്കെട്ടില്ല",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ഇവ ഈ ഉപകരണത്തിൽത്തന്നെ നിൽക്കും, ബാൻഡിന് അയയ്ക്കില്ല. ശ്രുതി മാറ്റിയാലും മാറില്ല.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "സ്വരലിപി ഈ പകർപ്പിൽ ഇല്ല: പേജിന്റെ താഴെയുള്ള ബാക്കപ്പ് ഉപയോഗിച്ച് സൂക്ഷിക്കുക."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "സ്വരലിപി ഈ പകർപ്പിൽ ഇല്ല: പേജിന്റെ താഴെയുള്ള ബാക്കപ്പ് ഉപയോഗിച്ച് സൂക്ഷിക്കുക.",
+"Clic en un oído": "ഒരു ചെവിയിൽ ക്ലിക്ക്",
+"Base": "ട്രാക്ക്",
+"Falta el audio": "ഓഡിയോ ഇല്ല",
+"Elegir un archivo": "ഫയൽ തിരഞ്ഞെടുക്കുക",
+"Tocar este audio en el escenario": "ഈ ഓഡിയോ വേദിയിൽ പ്ലേ ചെയ്യുക",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ട്രാക്ക്” ബട്ടൺ അല്ലെങ്കിൽ പെഡൽ കൊണ്ട് തുടങ്ങും, അവസാനം താനേ നിൽക്കും. ട്രാൻസ്പോസ് ചെയ്താലും മാറില്ല.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "ബാക്കിങ് ട്രാക്കുള്ള പാട്ടുകൾക്ക്: പാട്ടിന്റെ കാർഡിൽ ഓഡിയോ ബന്ധിപ്പിച്ച് “ഈ ഓഡിയോ വേദിയിൽ പ്ലേ ചെയ്യുക” അടയാളപ്പെടുത്തുക.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ഓഡിയോ ഇപ്പോൾ Practica-യിൽ ഇല്ല: വീണ്ടും തിരഞ്ഞെടുക്കുക.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ആ ഫയൽ തുറക്കാൻ കഴിയില്ല. MP3, M4A, WAV, OGG അല്ലെങ്കിൽ FLAC പരീക്ഷിക്കുക.",
+"No queda sitio en este aparato.": "ഈ ഉപകരണത്തിൽ ഇടമില്ല.",
+"Un momento…": "ഒരു നിമിഷം…"
 });

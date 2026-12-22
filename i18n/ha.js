@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Takardar kiɗa mai duhu",
 "Sin título": "Babu suna",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Suna zama a wannan na'urar, ba a aika su ga ƙungiyar ba. Ba sa canzawa idan an sauya sauti.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Takardun kiɗa ba sa cikin wannan kwafin: ajiye su da kwafin ajiya da ke ƙasan shafin."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Takardun kiɗa ba sa cikin wannan kwafin: ajiye su da kwafin ajiya da ke ƙasan shafin.",
+"Clic en un oído": "Kilik a kunne ɗaya",
+"Base": "Rakiya",
+"Falta el audio": "Babu sauti",
+"Elegir un archivo": "Zaɓi fayil",
+"Tocar este audio en el escenario": "Kunna wannan sautin a dandali",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Yana farawa da maɓallin “Rakiya” ko feda kuma yana tsayawa da kansa a ƙarshe. Canza maɓalli ba ya canza shi.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Don waƙoƙi masu kiɗan rakiya: haɗa sautin a katin waƙar ka yi alama a “Kunna wannan sautin a dandali”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Sautin ba ya cikin Practica yanzu: sake zaɓe shi.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Ba za a iya buɗe wannan fayil ɗin ba. Gwada MP3, M4A, WAV, OGG ko FLAC.",
+"No queda sitio en este aparato.": "Babu sauran wuri a wannan na'urar.",
+"Un momento…": "Ɗan jira…"
 });

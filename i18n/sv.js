@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Mörka noter",
 "Sin título": "Utan titel",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "De stannar på den här enheten och skickas inte till bandet. De ändras inte när du transponerar.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Noterna är inte med i den här kopian: spara dem med säkerhetskopian längst ned på sidan."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Noterna är inte med i den här kopian: spara dem med säkerhetskopian längst ned på sidan.",
+"Clic en un oído": "Klick i ena örat",
+"Base": "Bakgrund",
+"Falta el audio": "Ljudet saknas",
+"Elegir un archivo": "Välj en fil",
+"Tocar este audio en el escenario": "Spela upp det här ljudet på scenen",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Startas med knappen ”Bakgrund” eller pedalen och stannar själv i slutet. Transponering ändrar den inte.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "För låtar med bakgrund: länka ljudet i låtkortet och kryssa i ”Spela upp det här ljudet på scenen”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Ljudet finns inte längre i Practica: välj det igen.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Den filen kan inte öppnas. Prova MP3, M4A, WAV, OGG eller FLAC.",
+"No queda sitio en este aparato.": "Det finns inget utrymme kvar på enheten.",
+"Un momento…": "Ett ögonblick…"
 });

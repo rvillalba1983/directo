@@ -14,7 +14,7 @@
 
   D.todoListo = function (k) {
     const P = window.PanelKit;
-    const ap = { red: null, pantalla: null, bateria: undefined };       // null: comprobando
+    const ap = { red: null, pantalla: null, bateria: undefined, bases: null };       // null: comprobando
     P.abrir({ hash: '#todo-listo', titulo: window.I18N ? I18N.t('¿Todo listo?') : '¿Todo listo?', pintar(caja) {
       caja.className = 'tl';
       caja.innerHTML = `
@@ -38,6 +38,11 @@
         const faltas = [['Letra o acordes', c => c.cifrado || D.conHojas(c)], ['Tempo', c => c.bpm], ['Duración', c => c.duracion]].map(([t, f]) => [t, cs.filter(c => !f(c))]);
         $('.tl-can').innerHTML = faltas.map(([t, l]) => fila(!l.length, t, l.length
           ? `<span>Falta en:</span><span class="tl-faltan">${l.map(c => `<button type="button" data-id="${esc(c.id)}" translate="no">${esc(c.titulo)}</button>`).join('')}</span>` : '')).join('');
+        if (ap.bases) {        // bases que se lanzan en escena: que su audio siga en el aparato
+          const l = cs.filter(c => c.practica && c.base), falta = l.filter(c => !ap.bases.has(c.practica));
+          if (l.length) $('.tl-can').insertAdjacentHTML('beforeend', fila(!falta.length, 'Base', falta.length
+            ? `<span>Falta en:</span><span class="tl-faltan">${falta.map(c => `<button type="button" data-id="${esc(c.id)}" translate="no">${esc(c.titulo)}</button>`).join('')}</span>` : ''));
+        }
         const b = ap.bateria, malB = b && !b.cargando && b.nivel < BATERIA;
         const espera = '<span>Comprobando…</span>';
         $('.tl-ap').innerHTML = fila(ap.red, 'Funciona sin conexión', ap.red == null ? espera : ap.red ? '' : '<span>Aún falta algo por guardar. Abre la app con internet y mira otra vez.</span>')
@@ -59,6 +64,7 @@
         const C = window.Comprobar;
         await Promise.all([
           C.sinConexion(window.Nylon ? Nylon.archivos : []).then(x => { ap.red = x; pintar(); }),
+          D.audiosPractica().then(l => { ap.bases = new Set(l.map(a => a.id)); pintar(); }),
           C.pantalla().then(x => { ap.pantalla = x; pintar(); }),
           C.bateria().then(x => { ap.bateria = x; pintar(); })
         ]);

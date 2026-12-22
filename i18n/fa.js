@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "نت تیره",
 "Sin título": "بدون عنوان",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "در این دستگاه می‌مانند و برای گروه فرستاده نمی‌شوند. با انتقال گام تغییر نمی‌کنند.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نت‌ها در این نسخه نیستند: با پشتیبان‌گیری پایین صفحه ذخیره‌شان کن."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نت‌ها در این نسخه نیستند: با پشتیبان‌گیری پایین صفحه ذخیره‌شان کن.",
+"Clic en un oído": "کلیک در یک گوش",
+"Base": "پلی‌بک",
+"Falta el audio": "صدا نیست",
+"Elegir un archivo": "انتخاب فایل",
+"Tocar este audio en el escenario": "پخش این صدا روی صحنه",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "با دکمهٔ «پلی‌بک» یا پدال شروع می‌شود و در پایان خودش می‌ایستد. انتقال تُن آن را تغییر نمی‌دهد.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "برای آهنگ‌های دارای پلی‌بک: صدا را در کارت آهنگ پیوند بده و «پخش این صدا روی صحنه» را علامت بزن.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "این صدا دیگر در Practica نیست: دوباره انتخابش کن.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "اون فایل باز نمیشه MP3، M4A، WAV، OGG یا FLAC را امتحان کنید.",
+"No queda sitio en este aparato.": "در این دستگاه جایی نمانده است.",
+"Un momento…": "یک لحظه…"
 });

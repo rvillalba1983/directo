@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Тёмные ноты",
 "Sin título": "Без названия",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Они остаются на этом устройстве и не отправляются группе. При транспонировании не меняются.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Нот в этой копии нет: сохрани их резервной копией внизу страницы."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Нот в этой копии нет: сохрани их резервной копией внизу страницы.",
+"Clic en un oído": "Клик в одном ухе",
+"Base": "Минус",
+"Falta el audio": "Нет аудио",
+"Elegir un archivo": "Выбрать файл",
+"Tocar este audio en el escenario": "Играть это аудио на сцене",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Запускается кнопкой «Минус» или педалью и сама останавливается в конце. Транспонирование её не меняет.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Для песен с минусовкой: привяжите аудио в карточке песни и отметьте «Играть это аудио на сцене».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Этого аудио больше нет в Practica: выберите его снова.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Этот файл невозможно открыть. Попробуйте MP3, M4A, WAV, OGG или FLAC.",
+"No queda sitio en este aparato.": "На этом устройстве больше нет места.",
+"Un momento…": "Секунду…"
 });

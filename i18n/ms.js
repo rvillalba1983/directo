@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Skor muzik gelap",
 "Sin título": "Tanpa tajuk",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Kekal pada peranti ini dan tidak dihantar kepada kumpulan. Tidak berubah apabila ditransposisi.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Skor muzik tiada dalam salinan ini: simpan dengan sandaran di bahagian bawah halaman."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Skor muzik tiada dalam salinan ini: simpan dengan sandaran di bahagian bawah halaman.",
+"Clic en un oído": "Klik di sebelah telinga",
+"Base": "Latar",
+"Falta el audio": "Audio tiada",
+"Elegir un archivo": "Pilih fail",
+"Tocar este audio en el escenario": "Mainkan audio ini di pentas",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Dimulakan dengan butang “Latar” atau pedal dan berhenti sendiri di akhir. Transposisi tidak mengubahnya.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Untuk lagu dengan muzik latar: pautkan audionya dalam kad lagu dan tandakan “Mainkan audio ini di pentas”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Audio sudah tiada dalam Practica: pilih semula.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Fail itu tidak boleh dibuka. Cuba MP3, M4A, WAV, OGG atau FLAC.",
+"No queda sitio en este aparato.": "Tiada ruang lagi pada peranti ini.",
+"Un momento…": "Sebentar…"
 });

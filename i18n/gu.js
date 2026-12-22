@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "ઘેરી સ્વરલિપિ",
 "Sin título": "શીર્ષક વિનાનું",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "તે આ ઉપકરણ પર જ રહે છે, બેન્ડને મોકલાતી નથી. સૂર બદલવાથી બદલાતી નથી.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "સ્વરલિપિ આ નકલમાં નથી: પાનાની નીચેના બેકઅપથી તેને સાચવો."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "સ્વરલિપિ આ નકલમાં નથી: પાનાની નીચેના બેકઅપથી તેને સાચવો.",
+"Clic en un oído": "એક કાનમાં ક્લિક",
+"Base": "ટ્રૅક",
+"Falta el audio": "ઑડિયો નથી",
+"Elegir un archivo": "ફાઇલ પસંદ કરો",
+"Tocar este audio en el escenario": "આ ઑડિયો મંચ પર વગાડો",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ટ્રૅક” બટન અથવા પેડલથી શરૂ થાય છે અને અંતે જાતે અટકે છે. ટ્રાન્સપોઝ કરવાથી બદલાતું નથી.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "બૅકિંગ ટ્રૅકવાળાં ગીતો માટે: ગીતના કાર્ડમાં ઑડિયો જોડો અને “આ ઑડિયો મંચ પર વગાડો” પર નિશાન કરો.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ઑડિયો હવે Practica માં નથી: ફરી પસંદ કરો.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "તે ફાઇલ ખોલી શકાતી નથી. MP3, M4A, WAV, OGG અથવા FLAC અજમાવી જુઓ.",
+"No queda sitio en este aparato.": "આ ઉપકરણમાં જગ્યા બાકી નથી.",
+"Un momento…": "એક ક્ષણ…"
 });

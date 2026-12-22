@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "โน้ตเพลงแบบมืด",
 "Sin título": "ไม่มีชื่อ",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "เก็บไว้ในอุปกรณ์นี้ ไม่ส่งให้วง และไม่เปลี่ยนเมื่อย้ายคีย์",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "โน้ตเพลงไม่อยู่ในสำเนานี้ ให้บันทึกด้วยการสำรองข้อมูลที่ด้านล่างของหน้า"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "โน้ตเพลงไม่อยู่ในสำเนานี้ ให้บันทึกด้วยการสำรองข้อมูลที่ด้านล่างของหน้า",
+"Clic en un oído": "เสียงคลิกหูข้างเดียว",
+"Base": "แทร็ก",
+"Falta el audio": "ไม่มีไฟล์เสียง",
+"Elegir un archivo": "เลือกไฟล์",
+"Tocar este audio en el escenario": "เล่นเสียงนี้บนเวที",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "เริ่มด้วยปุ่ม “แทร็ก” หรือแป้นเหยียบ และหยุดเองเมื่อจบ การเปลี่ยนคีย์ไม่มีผลกับแทร็ก",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "สำหรับเพลงที่มีแบ็กกิ้งแทร็ก เชื่อมไฟล์เสียงในหน้าเพลง แล้วเลือก “เล่นเสียงนี้บนเวที”",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ไฟล์เสียงไม่อยู่ใน Practica แล้ว กรุณาเลือกใหม่",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ไฟล์นั้นไม่สามารถเปิดได้ ลองใช้ MP3, M4A, WAV, OGG หรือ FLAC",
+"No queda sitio en este aparato.": "อุปกรณ์นี้ไม่มีที่ว่างแล้ว",
+"Un momento…": "รอสักครู่…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Ìwé orin dúdú",
 "Sin título": "Láìní àkọlé",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Wọ́n dúró lórí ẹ̀rọ yìí, a kò fi wọ́n ránṣẹ́ sí ẹgbẹ́. Wọn kì í yí padà nígbà tí o bá yí ohùn padà.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Ìwé orin kò sí nínú ẹ̀dà yìí: fi ẹ̀dà ààbò tó wà nísàlẹ̀ ojú ìwé pa wọ́n mọ́."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Ìwé orin kò sí nínú ẹ̀dà yìí: fi ẹ̀dà ààbò tó wà nísàlẹ̀ ojú ìwé pa wọ́n mọ́.",
+"Clic en un oído": "Kíìlì nínú etí kan",
+"Base": "Ìtìlẹ́yìn",
+"Falta el audio": "Kò sí ohùn",
+"Elegir un archivo": "Yan fáìlì",
+"Tocar este audio en el escenario": "Lo ohùn yìí lórí ìtàgé",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Ó ń bẹ̀rẹ̀ pẹ̀lú bọ́tìnnì “Ìtìlẹ́yìn” tàbí pẹ́dàlì, ó sì ń dúró fúnra rẹ̀ ní ìparí. Yíyí kọ́kọ́rọ́ orin padà kò yí i padà.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Fún àwọn orin tó ní ìtìlẹ́yìn: so ohùn rẹ̀ mọ́ káàdì orin náà kí o sì fi àmì sí “Lo ohùn yìí lórí ìtàgé”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Ohùn náà kò sí nínú Practica mọ́: tún un yàn.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Faili yẹn ko le ṣii. Gbiyanju MP3, M4A, WAV, OGG tabi FLAC.",
+"No queda sitio en este aparato.": "Kò sí àyè mọ́ lórí ẹ̀rọ yìí.",
+"Un momento…": "Ìṣẹ́jú kan…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Tünd not",
 "Sin título": "Adsız",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Bu cihazda qalır, qrupa göndərilmir. Transpozisiya edəndə dəyişmir.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notlar bu nüsxədə yoxdur: onları səhifənin altındakı ehtiyat nüsxə ilə saxla."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notlar bu nüsxədə yoxdur: onları səhifənin altındakı ehtiyat nüsxə ilə saxla.",
+"Clic en un oído": "Bir qulaqda klik",
+"Base": "Minus",
+"Falta el audio": "Səs yoxdur",
+"Elegir un archivo": "Fayl seç",
+"Tocar este audio en el escenario": "Bu səsi səhnədə çal",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“Minus” düyməsi və ya pedalla başlayır, sonda özü dayanır. Transpozisiya onu dəyişmir.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Minuslu mahnılar üçün: mahnı kartında səsi bağla və “Bu səsi səhnədə çal” seçimini işarələ.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Səs artıq Practica-da yoxdur: yenidən seç.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Həmin faylı açmaq mümkün deyil. MP3, M4A, WAV, OGG və ya FLAC-ı sınayın.",
+"No queda sitio en este aparato.": "Bu cihazda yer qalmayıb.",
+"Un momento…": "Bir an…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partition en sombre",
 "Sin título": "Sans titre",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Elles restent sur cet appareil et ne sont pas envoyées au groupe. La transposition ne les change pas.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Les partitions ne sont pas dans cette copie : garde-les avec la sauvegarde en bas de la page."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Les partitions ne sont pas dans cette copie : garde-les avec la sauvegarde en bas de la page.",
+"Clic en un oído": "Clic dans une oreille",
+"Base": "Bande-son",
+"Falta el audio": "Audio manquant",
+"Elegir un archivo": "Choisir un fichier",
+"Tocar este audio en el escenario": "Jouer cet audio sur scène",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Elle se lance avec le bouton « Bande-son » ou la pédale et s'arrête seule à la fin. La transposition ne la change pas.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Pour les chansons avec bande-son : liez l'audio dans la fiche de la chanson et cochez « Jouer cet audio sur scène ».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "L'audio n'est plus dans Practica : choisissez-le à nouveau.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Ce fichier ne peut pas être ouvert. Essayez MP3, M4A, WAV, OGG ou FLAC.",
+"No queda sitio en este aparato.": "Il n'y a plus de place sur cet appareil.",
+"Un momento…": "Un instant…"
 });

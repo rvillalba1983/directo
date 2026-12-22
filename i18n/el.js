@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Σκούρα παρτιτούρα",
 "Sin título": "Χωρίς τίτλο",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Μένουν σε αυτή τη συσκευή και δεν στέλνονται στην μπάντα. Με τη μεταφορά τόνου δεν αλλάζουν.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Οι παρτιτούρες δεν είναι σε αυτό το αντίγραφο: φύλαξέ τες με το αντίγραφο ασφαλείας στο κάτω μέρος της σελίδας."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Οι παρτιτούρες δεν είναι σε αυτό το αντίγραφο: φύλαξέ τες με το αντίγραφο ασφαλείας στο κάτω μέρος της σελίδας.",
+"Clic en un oído": "Κλικ στο ένα αυτί",
+"Base": "Playback",
+"Falta el audio": "Λείπει ο ήχος",
+"Elegir un archivo": "Επίλεξε αρχείο",
+"Tocar este audio en el escenario": "Αναπαραγωγή αυτού του ήχου στη σκηνή",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Ξεκινά με το κουμπί «Playback» ή το πεντάλ και σταματά μόνο του στο τέλος. Η μεταφορά τόνου δεν το αλλάζει.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Για τραγούδια με playback: σύνδεσε τον ήχο στην καρτέλα του τραγουδιού και επίλεξε «Αναπαραγωγή αυτού του ήχου στη σκηνή».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Ο ήχος δεν υπάρχει πια στο Practica: επίλεξέ τον ξανά.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Αυτό το αρχείο δεν μπορεί να ανοίξει. Δοκιμάστε MP3, M4A, WAV, OGG ή FLAC.",
+"No queda sitio en este aparato.": "Δεν υπάρχει άλλος χώρος σε αυτή τη συσκευή.",
+"Un momento…": "Μια στιγμή…"
 });

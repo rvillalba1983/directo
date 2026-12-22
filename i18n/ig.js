@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Akwụkwọ egwu gbara ọchịchịrị",
 "Sin título": "Enweghị aha",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ha na-anọ na ngwaọrụ a, anaghị ezigara ha otu egwu. Ha anaghị agbanwe mgbe a gbanwere ụda.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Akwụkwọ egwu adịghị na nnomi a: jiri nnomi nchekwa dị n'ala ibe chekwaa ha."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Akwụkwọ egwu adịghị na nnomi a: jiri nnomi nchekwa dị n'ala ibe chekwaa ha.",
+"Clic en un oído": "Klik n'otu ntị",
+"Base": "Nkwado",
+"Falta el audio": "Ọdịyo adịghị",
+"Elegir un archivo": "Họrọ faịlụ",
+"Tocar este audio en el escenario": "Kpọọ ọdịyo a n'elu ikpo okwu",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "A na-eji bọtịnụ “Nkwado” ma ọ bụ pedal amalite ya, ọ na-akwụsịkwa n'onwe ya na njedebe. Ịgbanwe igodo anaghị agbanwe ya.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Maka abụ nwere egwu nkwado: jikọọ ọdịyo ya na kaadị abụ ahụ ma kaa akara na “Kpọọ ọdịyo a n'elu ikpo okwu”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Ọdịyo ahụ anọkwaghị na Practica: họrọ ya ọzọ.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Enweghị ike imepe faịlụ ahụ. Gbalịa MP3, M4A, WAV, OGG ma ọ bụ FLAC.",
+"No queda sitio en este aparato.": "Enweghịzi oghere na ngwaọrụ a.",
+"Un momento…": "Chere ntakịrị…"
 });

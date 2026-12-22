@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "تیاره نوټ",
 "Sin título": "بې سرلیکه",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "په همدې وسیله کې پاتې کېږي او ډلې ته نه لېږل کېږي. د سُر په بدلولو نه بدلېږي.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوټونه په دې کاپي کې نشته: د مخ په پای کې د بېک اپ په مرسته یې خوندي کړئ."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوټونه په دې کاپي کې نشته: د مخ په پای کې د بېک اپ په مرسته یې خوندي کړئ.",
+"Clic en un oído": "په یوه غوږ کې کلیک",
+"Base": "ټرېک",
+"Falta el audio": "غږ نشته",
+"Elegir un archivo": "فایل وټاکئ",
+"Tocar este audio en el escenario": "دا غږ پر سټېج وغږوئ",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "د «ټرېک» تڼۍ یا پېډل سره پیلېږي او په پای کې پخپله درېږي. ټرانسپوز یې نه بدلوي.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "د ټرېک لرونکو سندرو لپاره: د سندرې په کارت کې غږ ونښلوئ او «دا غږ پر سټېج وغږوئ» په نښه کړئ.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "غږ نور په Practica کې نشته: بیا یې وټاکئ.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "دا فایل نشي خلاصیدلی. د MP3، M4A، WAV، OGG یا FLAC هڅه وکړئ.",
+"No queda sitio en este aparato.": "په دې وسیله کې ځای نه دی پاتې.",
+"Un momento…": "یوه شېبه…"
 });

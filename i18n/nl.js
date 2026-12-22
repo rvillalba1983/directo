@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Donkere bladmuziek",
 "Sin título": "Zonder titel",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ze blijven op dit apparaat en gaan niet naar de band. Bij transponeren veranderen ze niet.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "De bladmuziek zit niet in deze kopie: bewaar die met de reservekopie onderaan de pagina."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "De bladmuziek zit niet in deze kopie: bewaar die met de reservekopie onderaan de pagina.",
+"Clic en un oído": "Klik in één oor",
+"Base": "Track",
+"Falta el audio": "Audio ontbreekt",
+"Elegir un archivo": "Kies een bestand",
+"Tocar este audio en el escenario": "Deze audio op het podium afspelen",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Start met de knop ‘Track’ of het pedaal en stopt vanzelf aan het einde. Transponeren verandert hem niet.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Voor nummers met backingtrack: koppel de audio in de nummerkaart en vink ‘Deze audio op het podium afspelen’ aan.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "De audio staat niet meer in Practica: kies hem opnieuw.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Dat bestand kan niet worden geopend. Probeer MP3, M4A, WAV, OGG of FLAC.",
+"No queda sitio en este aparato.": "Er is geen ruimte meer op dit apparaat.",
+"Un momento…": "Een moment…"
 });

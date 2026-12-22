@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "गाढ़ स्वरलिपि",
 "Sin título": "बिना शीर्षक",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ई एही डिवाइस पर रहैत अछि, बैंड केँ नहि पठाओल जाइत अछि। सुर बदलला पर नहि बदलैत अछि।",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि एहि कॉपी मे नहि अछि: ओकरा पन्नाक नीचाँ देल बैकअप सँ सहेजू।"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि एहि कॉपी मे नहि अछि: ओकरा पन्नाक नीचाँ देल बैकअप सँ सहेजू।",
+"Clic en un oído": "एकटा कान मे क्लिक",
+"Base": "ट्रैक",
+"Falta el audio": "ऑडियो नहि अछि",
+"Elegir un archivo": "फाइल चुनू",
+"Tocar este audio en el escenario": "ई ऑडियो मंच पर चलाउ",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ट्रैक” बटन वा पैडल सँ शुरू होइत अछि आ अंत मे अपने रुकि जाइत अछि। ट्रांसपोज केला सँ नहि बदलैत अछि।",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "बैकिंग ट्रैक बला गीत लेल: गीतक कार्ड मे ऑडियो जोड़ू आ “ई ऑडियो मंच पर चलाउ” पर चिह्न लगाउ।",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ऑडियो आब Practica मे नहि अछि: फेर सँ चुनू।",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ओ फाइल नहि खोलल जा सकैत अछि। एमपी 3, एम 4 ए, डब्ल्यूएवी, ओजीजी या एफएलएसी के ट्राई करू।",
+"No queda sitio en este aparato.": "एहि डिवाइस मे जगह नहि बचल।",
+"Un momento…": "एक क्षण…"
 });

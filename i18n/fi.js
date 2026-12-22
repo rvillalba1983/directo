@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Tummat nuotit",
 "Sin título": "Nimetön",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ne pysyvät tällä laitteella, eikä niitä lähetetä bändille. Transponointi ei muuta niitä.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nuotit eivät ole tässä kopiossa: tallenna ne sivun alareunan varmuuskopiolla."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nuotit eivät ole tässä kopiossa: tallenna ne sivun alareunan varmuuskopiolla.",
+"Clic en un oído": "Klikki toiseen korvaan",
+"Base": "Tausta",
+"Falta el audio": "Ääni puuttuu",
+"Elegir un archivo": "Valitse tiedosto",
+"Tocar este audio en el escenario": "Toista tämä ääni lavalla",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Käynnistyy ”Tausta”-painikkeella tai pedaalilla ja pysähtyy itse lopussa. Transponointi ei muuta sitä.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Taustallisille kappaleille: liitä ääni kappaleen kortissa ja valitse ”Toista tämä ääni lavalla”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Ääni ei ole enää Practicassa: valitse se uudelleen.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Tiedostoa ei voi avata. Kokeile MP3, M4A, WAV, OGG tai FLAC.",
+"No queda sitio en este aparato.": "Tällä laitteella ei ole enää tilaa.",
+"Un momento…": "Hetkinen…"
 });

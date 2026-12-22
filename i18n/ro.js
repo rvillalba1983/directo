@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partitură întunecată",
 "Sin título": "Fără titlu",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Rămân pe acest dispozitiv: nu se trimit trupei. La transpunere nu se schimbă.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partiturile nu sunt în această copie: salvează-le cu copia de rezervă din josul paginii."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partiturile nu sunt în această copie: salvează-le cu copia de rezervă din josul paginii.",
+"Clic en un oído": "Click într-o ureche",
+"Base": "Negativ",
+"Falta el audio": "Lipsește audio",
+"Elegir un archivo": "Alege un fișier",
+"Tocar este audio en el escenario": "Redă acest audio pe scenă",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Pornește cu butonul „Negativ” sau cu pedala și se oprește singur la final. Transpunerea nu îl schimbă.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Pentru cântece cu negativ: leagă audio în fișa cântecului și bifează „Redă acest audio pe scenă”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Audio nu mai este în Practica: alege-l din nou.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Fișierul respectiv nu poate fi deschis. Încercați MP3, M4A, WAV, OGG sau FLAC.",
+"No queda sitio en este aparato.": "Nu mai este loc pe acest dispozitiv.",
+"Un momento…": "O clipă…"
 });

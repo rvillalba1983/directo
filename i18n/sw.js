@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Nota zenye giza",
 "Sin título": "Bila jina",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Zinabaki kwenye kifaa hiki, hazitumwi kwa bendi. Hazibadiliki unapobadilisha ufunguo.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nota hazimo kwenye nakala hii: zihifadhi kwa nakala rudufu iliyo chini ya ukurasa."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nota hazimo kwenye nakala hii: zihifadhi kwa nakala rudufu iliyo chini ya ukurasa.",
+"Clic en un oído": "Kliki katika sikio moja",
+"Base": "Biti",
+"Falta el audio": "Sauti haipo",
+"Elegir un archivo": "Chagua faili",
+"Tocar este audio en el escenario": "Cheza sauti hii jukwaani",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Huanza kwa kitufe cha “Biti” au pedali na husimama yenyewe mwishoni. Kubadilisha ufunguo hakuibadilishi.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Kwa nyimbo zenye muziki wa kuambatana: unganisha sauti kwenye kadi ya wimbo na uweke tiki kwenye “Cheza sauti hii jukwaani”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Sauti haipo tena katika Practica: ichague tena.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Faili hiyo haiwezi kufunguliwa. Jaribu MP3, M4A, WAV, OGG au FLAC.",
+"No queda sitio en este aparato.": "Hakuna nafasi tena kwenye kifaa hiki.",
+"Un momento…": "Subiri kidogo…"
 });

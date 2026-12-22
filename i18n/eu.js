@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partitura ilunean",
 "Sin título": "Izenbururik gabe",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Gailu honetan geratzen dira: ez zaizkio taldeari bidaltzen. Transportatzean ez dira aldatzen.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partiturak ez doaz kopia honetan: gorde itzazu orriaren behealdeko segurtasun-kopiarekin."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partiturak ez doaz kopia honetan: gorde itzazu orriaren behealdeko segurtasun-kopiarekin.",
+"Clic en un oído": "Klik-hotsa belarri batean",
+"Base": "Basea",
+"Falta el audio": "Audioa falta da",
+"Elegir un archivo": "Aukeratu fitxategi bat",
+"Tocar este audio en el escenario": "Jo audio hau eszenatokian",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "«Basea» botoiarekin edo pedalarekin abiarazten da, eta amaitzean bakarrik gelditzen da. Transportatzean ez da aldatzen.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Basedun abestietarako: lotu audioa abestiaren fitxan eta markatu «Jo audio hau eszenatokian».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Audioa ez dago jada Practica aplikazioan: aukeratu berriro.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Fitxategi hori ezin da ireki. Saiatu MP3, M4A, WAV, OGG edo FLAC.",
+"No queda sitio en este aparato.": "Ez dago lekurik gailu honetan.",
+"Un momento…": "Une bat…"
 });

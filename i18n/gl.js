@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partitura en escuro",
 "Sin título": "Sen título",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Quedan neste aparello: non se envían á banda. Ao transportar non cambian.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "As partituras non van nesta copia: gárdaas coa copia de seguranza do pé da páxina."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "As partituras non van nesta copia: gárdaas coa copia de seguranza do pé da páxina.",
+"Clic en un oído": "Clic nun oído",
+"Base": "Base",
+"Falta el audio": "Falta o audio",
+"Elegir un archivo": "Escoller un ficheiro",
+"Tocar este audio en el escenario": "Tocar este audio no escenario",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Lánzase co botón «Base» ou co pedal e párase soa ao acabar. Ao transportar non cambia.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Para cancións con base: vincula o audio na ficha da canción e marca «Tocar este audio no escenario».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "O audio xa non está en Practica: escólleo de novo.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Non se pode abrir ese ficheiro. Proba MP3, M4A, WAV, OGG ou FLAC.",
+"No queda sitio en este aparato.": "Non queda sitio neste aparello.",
+"Un momento…": "Un momento…"
 });

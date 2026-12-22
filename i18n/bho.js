@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "गहिर स्वरलिपि",
 "Sin título": "बिना शीर्षक",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ई एही डिवाइस पर रहेला, बैंड के ना भेजल जाला। सुर बदले पर ना बदले।",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि एह कॉपी में नइखे: ओकरा के पन्ना के नीचे वाला बैकअप से सहेजीं।"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि एह कॉपी में नइखे: ओकरा के पन्ना के नीचे वाला बैकअप से सहेजीं।",
+"Clic en un oído": "एगो कान में क्लिक",
+"Base": "ट्रैक",
+"Falta el audio": "ऑडियो नइखे",
+"Elegir un archivo": "फाइल चुनीं",
+"Tocar este audio en el escenario": "ई ऑडियो मंच पर चलाईं",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ट्रैक” बटन भा पैडल से सुरू होला आ अंत में अपने रुक जाला। ट्रांसपोज कइला से ना बदले।",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "बैकिंग ट्रैक वाला गाना खातिर: गाना के कार्ड में ऑडियो जोड़ीं आ “ई ऑडियो मंच पर चलाईं” पर निशान लगाईं।",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ऑडियो अब Practica में नइखे: फेर से चुनीं।",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ऊ फाइल ना खोलल जा सके. एमपी 3, एम 4 ए, डब्ल्यूएवी, ओजीजी भा एफएलएसी के कोशिश करीं।",
+"No queda sitio en este aparato.": "एह डिवाइस में जगह नइखे बाचल।",
+"Un momento…": "एक छन…"
 });

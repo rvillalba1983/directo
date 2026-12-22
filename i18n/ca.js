@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partitura en fosc",
 "Sin título": "Sense títol",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Es queden en aquest aparell: no s'envien a la banda. En transportar no canvien.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Les partitures no van en aquesta còpia: desa-les amb la còpia de seguretat del peu de la pàgina."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Les partitures no van en aquesta còpia: desa-les amb la còpia de seguretat del peu de la pàgina.",
+"Clic en un oído": "Clic en una orella",
+"Base": "Base",
+"Falta el audio": "Falta l'àudio",
+"Elegir un archivo": "Tria un fitxer",
+"Tocar este audio en el escenario": "Toca aquest àudio a l'escenari",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "S'engega amb el botó «Base» o amb el pedal i s'atura sola en acabar. En transportar no canvia.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Per a cançons amb base: vincula l'àudio a la fitxa de la cançó i marca «Toca aquest àudio a l'escenari».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "L'àudio ja no és a Practica: torna a triar-lo.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Aquest fitxer no es pot obrir. Prova MP3, M4A, WAV, OGG o FLAC.",
+"No queda sitio en este aparato.": "No queda espai en aquest aparell.",
+"Un momento…": "Un moment…"
 });

@@ -16,7 +16,7 @@
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, compositor, arreglador, afinacion, creada, cambiada}
  *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos, midi: {p: programa 1-128, c: canal, b: banco o null}} (lo propio de cada músico),
- *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó),  practica…, vista ('letra' si no quiere ver la partitura en escena)
+ *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó),  practica…, base (true: ese audio de Practica se lanza en el escenario; su clic, en pista.js), vista ('letra' si no quiere ver la partitura en escena)
  *   ver(c)                    la canción tal como la toca este músico: con su cejilla y su transporte encima
  *   Sus partituras y fotos están aparte (partituras.js de musica-comun), con el id idHojas(c); conHojas(c): si tiene.
  * Eventos (Musica.on): 'canciones', 'conciertos'.
@@ -124,7 +124,7 @@ window.Directo = (function () {
   // Lo que viaja en un archivo o en un enlace: un concierto con sus canciones, una canción o todo
   // el audio vinculado de Practica es de este aparato: no viaja en archivos ni enlaces. Lo propio de cada músico
   // solo entra en tu copia de seguridad, no en lo que se comparte.
-  const LOCALES = ['practica', 'practicaNombre', 'recibida', 'anterior', 'miaCambiada', 'vista'];
+  const LOCALES = ['practica', 'practicaNombre', 'base', 'recibida', 'anterior', 'miaCambiada', 'vista'];
   const limpia = (c, todo) => { const o = Object.assign({}, c); LOCALES.forEach(f => delete o[f]); if (!todo) delete o.mio; return o; };
   const apuntarBase = (c, n) => { c.recibida = Object.assign(comunes(n), { cambiada: n.cambiada || 0 }); };
   D.paquete = function (concierto, cancion) {

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "گہری نوٹیشن",
 "Sin título": "بلا عنوان",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "یہ اسی ڈیوائس میں رہتی ہیں، بینڈ کو نہیں بھیجی جاتیں۔ سُر بدلنے پر نہیں بدلتیں۔",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوٹیشن اس کاپی میں شامل نہیں: اسے صفحے کے نیچے موجود بیک اپ سے محفوظ کریں۔"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوٹیشن اس کاپی میں شامل نہیں: اسے صفحے کے نیچے موجود بیک اپ سے محفوظ کریں۔",
+"Clic en un oído": "ایک کان میں کلک",
+"Base": "ٹریک",
+"Falta el audio": "آڈیو نہیں ہے",
+"Elegir un archivo": "فائل چنیں",
+"Tocar este audio en el escenario": "یہ آڈیو اسٹیج پر چلائیں",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "«ٹریک» بٹن یا پیڈل سے شروع ہوتا ہے اور آخر میں خود رک جاتا ہے۔ ٹرانسپوز کرنے سے نہیں بدلتا۔",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "بیکنگ ٹریک والے گانوں کے لیے: گانے کے کارڈ میں آڈیو جوڑیں اور «یہ آڈیو اسٹیج پر چلائیں» پر نشان لگائیں۔",
+"El audio ya no está en Practica: vuelve a elegirlo.": "آڈیو اب Practica میں نہیں ہے: دوبارہ چنیں۔",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "وہ فائل نہیں کھولی جا سکتی۔ MP3، M4A، WAV، OGG یا FLAC آزمائیں۔",
+"No queda sitio en este aparato.": "اس ڈیوائس میں جگہ نہیں بچی۔",
+"Un momento…": "ایک لمحہ…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Qorongʻi nota",
 "Sin título": "Nomsiz",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ular shu qurilmada qoladi, guruhga yuborilmaydi. Transpozitsiyada oʻzgarmaydi.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notalar bu nusxada yoʻq: ularni sahifa pastidagi zaxira nusxa bilan saqlang."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notalar bu nusxada yoʻq: ularni sahifa pastidagi zaxira nusxa bilan saqlang.",
+"Clic en un oído": "Bir quloqda klik",
+"Base": "Minus",
+"Falta el audio": "Audio yoʻq",
+"Elegir un archivo": "Fayl tanlash",
+"Tocar este audio en el escenario": "Bu audioni sahnada ijro etish",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“Minus” tugmasi yoki pedal bilan boshlanadi va oxirida oʻzi toʻxtaydi. Transpozitsiya uni oʻzgartirmaydi.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Minusli qoʻshiqlar uchun: qoʻshiq kartasida audioni bogʻlang va “Bu audioni sahnada ijro etish” ni belgilang.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Audio endi Practica’da yoʻq: qayta tanlang.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Bu faylni ochib boʻlmaydi. MP3, M4A, WAV, OGG yoki FLAC-ni sinab ko'ring.",
+"No queda sitio en este aparato.": "Bu qurilmada joy qolmadi.",
+"Un momento…": "Bir lahza…"
 });

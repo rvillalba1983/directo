@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "ڳوڙهي نوٽيشن",
 "Sin título": "بنا عنوان",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "اهي هن ڊوائيس ۾ رهن ٿيون، بينڊ کي نه موڪليون وينديون. سُر بدلائڻ سان نه بدلجن.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوٽيشن هن ڪاپي ۾ ناهي: ان کي صفحي جي هيٺان واري بيڪ اپ سان محفوظ ڪريو."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "نوٽيشن هن ڪاپي ۾ ناهي: ان کي صفحي جي هيٺان واري بيڪ اپ سان محفوظ ڪريو.",
+"Clic en un oído": "هڪ ڪن ۾ ڪلڪ",
+"Base": "ٽريڪ",
+"Falta el audio": "آڊيو ناهي",
+"Elegir un archivo": "فائل چونڊيو",
+"Tocar este audio en el escenario": "هي آڊيو اسٽيج تي هلايو",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "«ٽريڪ» بٽڻ يا پيڊل سان شروع ٿئي ٿو ۽ آخر ۾ پاڻ بيهي ٿو. ٽرانسپوز سان نٿو بدلجي.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "بيڪنگ ٽريڪ وارن گانن لاءِ: گاني جي ڪارڊ ۾ آڊيو ڳنڍيو ۽ «هي آڊيو اسٽيج تي هلايو» تي نشان لڳايو.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "آڊيو هاڻي Practica ۾ ناهي: ٻيهر چونڊيو.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "اها فائل نه ٿي کولي سگهي. ڪوشش ڪريو MP3، M4A، WAV، OGG يا FLAC.",
+"No queda sitio en este aparato.": "هن ڊوائيس ۾ جاءِ نه بچي آهي.",
+"Un momento…": "هڪ گهڙي…"
 });
