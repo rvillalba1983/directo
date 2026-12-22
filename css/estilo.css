@@ -65,9 +65,9 @@ svg { stroke-linecap: round; stroke-linejoin: round; }
 .instalar-app { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--borde); background: var(--panel2); color: var(--texto); font-weight: 700; }
 .instalar-app img { border-radius: 6px; }
 @media (max-width: 640px) {
-  .indice { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .indice::-webkit-scrollbar { display: none; }
-  .ind { flex: none; }
+  .indice { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }      /* sin deslizar de lado: se ven todas */
+  .ind { padding: 9px 11px; border-radius: 14px; line-height: 1.2; overflow-wrap: anywhere; }
+  .ind > span:last-child { min-width: 0; }
 }
 
 /* ---------- idioma ---------- */
@@ -243,6 +243,7 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .a-cancion[hidden] { display: none; }
 .a-cancion label { display: flex; flex-direction: column; gap: 4px; font-weight: 700; flex: 1 1 260px; min-width: 0; }
 .a-cancion select { width: 100%; }
+.escalas .fila select { max-width: 100%; min-width: 0; }
 .a-cancion .nota { flex-basis: 100%; margin: 0; }
 .rejilla-a { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 @media (max-width: 820px) { .rejilla-a { grid-template-columns: 1fr; } }
