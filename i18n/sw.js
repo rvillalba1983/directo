@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Onyesho la wanafunzi",
 "Acordes de cada grado (toca para oírlos)": "Nyimbo kwa kila daraja (gusa ili kuzisikia)",
 "Al avanzar": "Wakati wa kusonga mbele",
 "Aprendido": "Kujifunza",

@@ -1,5 +1,6 @@
 /* Directo. Inglés revisado a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Student recital",
 "Acordes de cada grado (toca para oírlos)": "Chords on each degree (tap to hear them)",
 "Al avanzar": "When moving on",
 "Aprendido": "Learned",

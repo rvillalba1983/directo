@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "மாணவர் இசை நிகழ்ச்சி",
 "Acordes de cada grado (toca para oírlos)": "ஒவ்வொரு டிகிரியிலும் நாண்கள் (அவற்றைக் கேட்க தட்டவும்)",
 "Al avanzar": "நகரும் போது",
 "Aprendido": "கற்றார்",

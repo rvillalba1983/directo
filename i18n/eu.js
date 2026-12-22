@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Ikasleen entzunaldia",
 "Acordes de cada grado (toca para oírlos)": "Gradu bakoitzeko akordeak (sakatu horiek entzuteko)",
 "Al avanzar": "Aurrera egitean",
 "Aprendido": "Ikasita",

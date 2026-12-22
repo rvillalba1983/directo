@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Audició d’alumnes",
 "Acordes de cada grado (toca para oírlos)": "Acords a cada grau (toqueu-los per escoltar-los)",
 "Al avanzar": "En seguir endavant",
 "Aprendido": "Aprenent",

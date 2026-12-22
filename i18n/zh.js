@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "学生音乐会",
 "Acordes de cada grado (toca para oírlos)": "每个音阶的和弦（点击即可听到它们）",
 "Al avanzar": "当继续前进时",
 "Aprendido": "学到了",

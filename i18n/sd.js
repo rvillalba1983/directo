@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "شاگردن جي محفل",
 "Acordes de cada grado (toca para oírlos)": "هر درجي تي تارون (انهن کي ٻڌڻ لاءِ ٽيپ ڪريو)",
 "Al avanzar": "جڏهن اڳتي هلي",
 "Aprendido": "سکيو",

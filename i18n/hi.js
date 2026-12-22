@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "विद्यार्थियों का संगीत कार्यक्रम",
 "Acordes de cada grado (toca para oírlos)": "प्रत्येक डिग्री पर तार (उन्हें सुनने के लिए टैप करें)",
 "Al avanzar": "आगे बढ़ते समय",
 "Aprendido": "सीखा",

@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "학생 발표회",
 "Acordes de cada grado (toca para oírlos)": "각 도의 화음(탭하여 들어보세요)",
 "Al avanzar": "계속 나아갈 때",
 "Aprendido": "배운",

@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Öğrenci dinletisi",
 "Acordes de cada grado (toca para oírlos)": "Her derecedeki akorlar (duymak için dokunun)",
 "Al avanzar": "Devam ederken",
 "Aprendido": "Öğrenildi",

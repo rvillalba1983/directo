@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Buổi biểu diễn của học viên",
 "Acordes de cada grado (toca para oírlos)": "Hợp âm ở từng mức độ (nhấn để nghe chúng)",
 "Al avanzar": "Khi tiếp tục",
 "Aprendido": "đã học",

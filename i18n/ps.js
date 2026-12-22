@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "د زده‌کوونکو کنسرت",
 "Acordes de cada grado (toca para oírlos)": "په هره درجه کې تارونه (د دوی د اوریدلو لپاره ټایپ کړئ)",
 "Al avanzar": "کله چې حرکت کوي",
 "Aprendido": "زده کړل",

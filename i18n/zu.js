@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Umbukiso wabafundi",
 "Acordes de cada grado (toca para oírlos)": "Amaculo kwidigri ngayinye (thepha ukuze uzwe)",
 "Al avanzar": "Uma uqhubeka",
 "Aprendido": "Ufundile",

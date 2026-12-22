@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Pentas siswa",
 "Acordes de cada grado (toca para oírlos)": "Kord ing saben gelar (tutul kanggo ngrungokake)",
 "Al avanzar": "Nalika pindhah ing",
 "Aprendido": "Sinau",

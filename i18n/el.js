@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Συναυλία μαθητών",
 "Acordes de cada grado (toca para oírlos)": "Συγχορδίες σε κάθε βαθμό (πατήστε για να τις ακούσετε)",
 "Al avanzar": "Όταν προχωράς",
 "Aprendido": "Έμαθε",

@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Oppilaskonsertti",
 "Acordes de cada grado (toca para oírlos)": "Sointuja jokaisessa asteessa (napauta kuullaksesi ne)",
 "Al avanzar": "Kun siirrytään eteenpäin",
 "Aprendido": "Oppinut",

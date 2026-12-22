@@ -1,5 +1,6 @@
 /* Directo. Traducción automática desde el inglés; «mayor/menor» a mano. Clave: texto en español. */
 I18N.add({
+"Audición de alumnos": "Žákovský koncert",
 "Acordes de cada grado (toca para oírlos)": "Akordy na každém stupni (klepnutím je uslyšíte)",
 "Al avanzar": "Při pohybu dál",
 "Aprendido": "Učený",
