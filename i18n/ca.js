@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "L'àudio ja no és a Practica: torna a triar-lo.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Aquest fitxer no es pot obrir. Prova MP3, M4A, WAV, OGG o FLAC.",
 "No queda sitio en este aparato.": "No queda espai en aquest aparell.",
-"Un momento…": "Un moment…"
+"Un momento…": "Un moment…",
+"Grabar el ensayo en vídeo": "Grava l’assaig en vídeo",
+"Vídeos del ensayo": "Vídeos de l’assaig",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Vídeo desat. El tens a la fitxa de la cançó.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Grava la cançó a l’escenari amb el botó «Vídeo». En passar a una altra cançó, es desa sol."
 });

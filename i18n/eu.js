@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Audioa ez dago jada Practica aplikazioan: aukeratu berriro.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Fitxategi hori ezin da ireki. Saiatu MP3, M4A, WAV, OGG edo FLAC.",
 "No queda sitio en este aparato.": "Ez dago lekurik gailu honetan.",
-"Un momento…": "Une bat…"
+"Un momento…": "Une bat…",
+"Grabar el ensayo en vídeo": "Grabatu entsegua bideoan",
+"Vídeos del ensayo": "Entseguko bideoak",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Bideoa gordeta. Abestiaren fitxan duzu.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Grabatu abestia eszenatokian «Bideoa» botoiarekin. Beste abesti batera pasatzean, bakarrik gordetzen da."
 });

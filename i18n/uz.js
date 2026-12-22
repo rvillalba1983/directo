@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Audio endi Practica’da yoʻq: qayta tanlang.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Bu faylni ochib boʻlmaydi. MP3, M4A, WAV, OGG yoki FLAC-ni sinab ko'ring.",
 "No queda sitio en este aparato.": "Bu qurilmada joy qolmadi.",
-"Un momento…": "Bir lahza…"
+"Un momento…": "Bir lahza…",
+"Grabar el ensayo en vídeo": "Repetitsiyani videoga olish",
+"Vídeos del ensayo": "Repetitsiya videolari",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Video saqlandi. Uni qo‘shiq sahifasida topasiz.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Qo‘shiqni sahna rejimida «Video» tugmasi bilan yozib oling. Boshqa qo‘shiqqa o‘tganda u o‘zi saqlanadi."
 });

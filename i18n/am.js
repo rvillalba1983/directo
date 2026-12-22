@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "ድምፁ ከእንግዲህ በPractica ውስጥ የለም፦ እንደገና ምረጠው።",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ያ ፋይል ሊከፈት አይችልም። MP3፣ M4A፣ WAV፣ OGG ወይም FLAC ይሞክሩ።",
 "No queda sitio en este aparato.": "በዚህ መሣሪያ ላይ ቦታ አልቀረም።",
-"Un momento…": "አንድ አፍታ…"
+"Un momento…": "አንድ አፍታ…",
+"Grabar el ensayo en vídeo": "ልምምዱን በቪዲዮ ቅረጽ",
+"Vídeos del ensayo": "የልምምድ ቪዲዮዎች",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "ቪዲዮው ተቀምጧል። በዘፈኑ ካርድ ውስጥ ታገኘዋለህ።",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "በመድረክ ላይ «ቪዲዮ» የሚለውን ቁልፍ ተጠቅመህ ዘፈኑን ቅረጽ። ወደ ሌላ ዘፈን ስትሄድ በራሱ ይቀመጣል።"
 });

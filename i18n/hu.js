@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "A hang már nincs a Practicában: válaszd ki újra.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Ez a fájl nem nyitható meg. Próbáld ki az MP3, M4A, WAV, OGG vagy FLAC fájlokat.",
 "No queda sitio en este aparato.": "Nincs több hely ezen az eszközön.",
-"Un momento…": "Egy pillanat…"
+"Un momento…": "Egy pillanat…",
+"Grabar el ensayo en vídeo": "Próba felvétele videóra",
+"Vídeos del ensayo": "A próba videói",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Videó elmentve. A dal lapján találod.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Vedd fel a dalt színpadi módban a „Videó” gombbal. Ha másik dalra lépsz, magától elmentődik."
 });

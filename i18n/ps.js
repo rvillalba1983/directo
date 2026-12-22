@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "غږ نور په Practica کې نشته: بیا یې وټاکئ.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "دا فایل نشي خلاصیدلی. د MP3، M4A، WAV، OGG یا FLAC هڅه وکړئ.",
 "No queda sitio en este aparato.": "په دې وسیله کې ځای نه دی پاتې.",
-"Un momento…": "یوه شېبه…"
+"Un momento…": "یوه شېبه…",
+"Grabar el ensayo en vídeo": "د تمرین ویډیو ثبت کړئ",
+"Vídeos del ensayo": "د تمرین ویډیوګانې",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "ویډیو خوندي شوه. د سندرې په پاڼه کې یې مومئ.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "سندره د سټېج په حالت کې د «ویډیو» تڼۍ سره ثبت کړئ. کله چې بلې سندرې ته لاړ شئ، پخپله خوندي کېږي."
 });

@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Ääni ei ole enää Practicassa: valitse se uudelleen.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Tiedostoa ei voi avata. Kokeile MP3, M4A, WAV, OGG tai FLAC.",
 "No queda sitio en este aparato.": "Tällä laitteella ei ole enää tilaa.",
-"Un momento…": "Hetkinen…"
+"Un momento…": "Hetkinen…",
+"Grabar el ensayo en vídeo": "Kuvaa harjoitus videolle",
+"Vídeos del ensayo": "Harjoitusvideot",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Video tallennettu. Löydät sen kappaleen sivulta.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Kuvaa kappale lavatilassa painikkeella ”Video”. Kun siirryt toiseen kappaleeseen, se tallentuu itsestään."
 });

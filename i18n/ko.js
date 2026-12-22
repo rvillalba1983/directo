@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "오디오가 더 이상 Practica에 없습니다. 다시 선택하세요.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "해당 파일을 열 수 없습니다. MP3, M4A, WAV, OGG 또는 FLAC를 사용해 보세요.",
 "No queda sitio en este aparato.": "이 기기에 남은 공간이 없습니다.",
-"Un momento…": "잠시만요…"
+"Un momento…": "잠시만요…",
+"Grabar el ensayo en vídeo": "합주를 동영상으로 찍기",
+"Vídeos del ensayo": "합주 동영상",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "동영상을 저장했어요. 곡 페이지에서 볼 수 있어요.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "무대 화면에서 ‘동영상’ 버튼으로 곡을 찍으세요. 다른 곡으로 넘어가면 저절로 저장돼요."
 });

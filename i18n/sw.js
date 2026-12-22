@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Sauti haipo tena katika Practica: ichague tena.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Faili hiyo haiwezi kufunguliwa. Jaribu MP3, M4A, WAV, OGG au FLAC.",
 "No queda sitio en este aparato.": "Hakuna nafasi tena kwenye kifaa hiki.",
-"Un momento…": "Subiri kidogo…"
+"Un momento…": "Subiri kidogo…",
+"Grabar el ensayo en vídeo": "Rekodi mazoezi kwa video",
+"Vídeos del ensayo": "Video za mazoezi",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Video imehifadhiwa. Utaipata kwenye ukurasa wa wimbo.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Rekodi wimbo jukwaani kwa kitufe cha “Video”. Ukihamia wimbo mwingine, inajihifadhi yenyewe."
 });

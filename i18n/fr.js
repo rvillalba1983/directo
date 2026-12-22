@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "L'audio n'est plus dans Practica : choisissez-le à nouveau.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Ce fichier ne peut pas être ouvert. Essayez MP3, M4A, WAV, OGG ou FLAC.",
 "No queda sitio en este aparato.": "Il n'y a plus de place sur cet appareil.",
-"Un momento…": "Un instant…"
+"Un momento…": "Un instant…",
+"Grabar el ensayo en vídeo": "Filmer la répétition",
+"Vídeos del ensayo": "Vidéos de la répétition",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Vidéo enregistrée. Tu la trouveras dans la fiche de la chanson.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Filme la chanson sur scène avec le bouton « Vidéo ». Quand tu passes à une autre chanson, elle s’enregistre toute seule."
 });

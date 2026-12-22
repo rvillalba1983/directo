@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Zvuk už v Practica není: vyber ho znovu.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Tento soubor nelze otevřít. Zkuste MP3, M4A, WAV, OGG nebo FLAC.",
 "No queda sitio en este aparato.": "V tomto zařízení už není místo.",
-"Un momento…": "Okamžik…"
+"Un momento…": "Okamžik…",
+"Grabar el ensayo en vídeo": "Natočit zkoušku na video",
+"Vídeos del ensayo": "Videa ze zkoušek",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Video uloženo. Najdeš ho v kartě písně.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Natoč píseň v režimu pódia tlačítkem „Video“. Při přechodu na jinou píseň se uloží samo."
 });

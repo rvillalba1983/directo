@@ -174,6 +174,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
         </div>
         <footer class="ficha-pie">
           <button type="button" class="boton escena-1">Probar en escena</button>
+          <button type="button" class="boton videos-c" hidden>Vídeos del ensayo</button>
           <a class="boton bordon" href="#" target="_blank" rel="noopener">Bordón en Afina</a>
           <button type="button" class="boton metro" aria-haspopup="menu">Practicar con metrónomo</button>
           <button type="button" class="boton enlace-c">Compartir enlace</button>
@@ -324,6 +325,10 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.ap-quitar').onclick = () => { delete c.practica; delete c.practicaNombre; delete c.base; f.oninput(); };
     hoja.querySelector('.anterior-c').onclick = () => { clearTimeout(tGuardar); D.recuperarAnterior(c); abrir(c); };
     hoja.querySelector('.escena-1').onclick = () => { guardarYa(); hoja.close(); D.escena && D.escena.abrir([c.id], 0, c.titulo); };
+    const btnV = hoja.querySelector('.videos-c');
+    btnV.hidden = true;
+    D.videos.de(c.id).then(l => { if (hoja._c === c) btnV.hidden = !l.length; });
+    btnV.onclick = () => { guardarYa(); hoja.close(); D.videos.ver(c); };   // cerrada: la ficha taparía el vídeo
     hoja.querySelector('.borrar-c').onclick = e => {
       const b = e.currentTarget;
       if (!b.dataset.seguro) { b.dataset.seguro = '1'; b.textContent = '¿Seguro? Pulsa otra vez para borrar.'; return; }

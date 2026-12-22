@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "ಆಡಿಯೋ ಈಗ Practica ದಲ್ಲಿ ಇಲ್ಲ: ಮತ್ತೆ ಆರಿಸಿ.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ಆ ಫೈಲ್ ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. MP3, M4A, WAV, OGG ಅಥವಾ FLAC ಪ್ರಯತ್ನಿಸಿ.",
 "No queda sitio en este aparato.": "ಈ ಸಾಧನದಲ್ಲಿ ಜಾಗ ಉಳಿದಿಲ್ಲ.",
-"Un momento…": "ಒಂದು ಕ್ಷಣ…"
+"Un momento…": "ಒಂದು ಕ್ಷಣ…",
+"Grabar el ensayo en vídeo": "ರಿಹರ್ಸಲ್ ಅನ್ನು ವೀಡಿಯೊ ಮಾಡಿ",
+"Vídeos del ensayo": "ರಿಹರ್ಸಲ್ ವೀಡಿಯೊಗಳು",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "ವೀಡಿಯೊ ಉಳಿಸಲಾಗಿದೆ. ಅದು ಹಾಡಿನ ಪುಟದಲ್ಲಿದೆ.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "ವೇದಿಕೆ ಮೋಡ್‌ನಲ್ಲಿ «ವೀಡಿಯೊ» ಬಟನ್‌ನಿಂದ ಹಾಡನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ. ಬೇರೆ ಹಾಡಿಗೆ ಹೋದಾಗ ಅದು ತಾನಾಗಿ ಉಳಿಯುತ್ತದೆ."
 });

@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Ο ήχος δεν υπάρχει πια στο Practica: επίλεξέ τον ξανά.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Αυτό το αρχείο δεν μπορεί να ανοίξει. Δοκιμάστε MP3, M4A, WAV, OGG ή FLAC.",
 "No queda sitio en este aparato.": "Δεν υπάρχει άλλος χώρος σε αυτή τη συσκευή.",
-"Un momento…": "Μια στιγμή…"
+"Un momento…": "Μια στιγμή…",
+"Grabar el ensayo en vídeo": "Γράψε την πρόβα σε βίντεο",
+"Vídeos del ensayo": "Βίντεο της πρόβας",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Το βίντεο αποθηκεύτηκε. Θα το βρεις στην καρτέλα του τραγουδιού.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Γράψε το τραγούδι στη σκηνή με το κουμπί «Βίντεο». Όταν περάσεις σε άλλο τραγούδι, αποθηκεύεται μόνο του."
 });

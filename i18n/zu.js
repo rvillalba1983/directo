@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Umsindo awusekho ku-Practica: ukhethe futhi.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Lelo fayela alikwazi ukuvulwa. Zama i-MP3, M4A, WAV, OGG noma i-FLAC.",
 "No queda sitio en este aparato.": "Ayisekho indawo kule divayisi.",
-"Un momento…": "Umzuzwana…"
+"Un momento…": "Umzuzwana…",
+"Grabar el ensayo en vídeo": "Qopha ukuzilolonga ngevidiyo",
+"Vídeos del ensayo": "Amavidiyo okuzilolonga",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Ividiyo ilondoloziwe. Uzoyithola ekhasini leculo.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Qopha iculo esiteji ngenkinobho ethi “Ividiyo”. Uma udlulela kwelinye iculo, izilondoloza yona."
 });

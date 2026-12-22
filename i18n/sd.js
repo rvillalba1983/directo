@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "آڊيو هاڻي Practica ۾ ناهي: ٻيهر چونڊيو.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "اها فائل نه ٿي کولي سگهي. ڪوشش ڪريو MP3، M4A، WAV، OGG يا FLAC.",
 "No queda sitio en este aparato.": "هن ڊوائيس ۾ جاءِ نه بچي آهي.",
-"Un momento…": "هڪ گهڙي…"
+"Un momento…": "هڪ گهڙي…",
+"Grabar el ensayo en vídeo": "ريهرسل جي وڊيو رڪارڊ ڪريو",
+"Vídeos del ensayo": "ريهرسل جون وڊيوز",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "وڊيو محفوظ ٿي وئي. اها گيت جي صفحي تي ملندي.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "اسٽيج موڊ ۾ «وڊيو» بٽڻ سان گيت رڪارڊ ڪريو. ٻئي گيت تي وڃڻ سان اها پاڻ محفوظ ٿي ويندي."
 });

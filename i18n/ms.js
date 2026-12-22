@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Audio sudah tiada dalam Practica: pilih semula.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Fail itu tidak boleh dibuka. Cuba MP3, M4A, WAV, OGG atau FLAC.",
 "No queda sitio en este aparato.": "Tiada ruang lagi pada peranti ini.",
-"Un momento…": "Sebentar…"
+"Un momento…": "Sebentar…",
+"Grabar el ensayo en vídeo": "Rakam latihan dalam video",
+"Vídeos del ensayo": "Video latihan",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "Video disimpan. Ia ada di halaman lagu.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Rakam lagu di pentas dengan butang “Video”. Apabila beralih ke lagu lain, video disimpan sendiri."
 });

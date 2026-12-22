@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "Ohùn náà kò sí nínú Practica mọ́: tún un yàn.",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Faili yẹn ko le ṣii. Gbiyanju MP3, M4A, WAV, OGG tabi FLAC.",
 "No queda sitio en este aparato.": "Kò sí àyè mọ́ lórí ẹ̀rọ yìí.",
-"Un momento…": "Ìṣẹ́jú kan…"
+"Un momento…": "Ìṣẹ́jú kan…",
+"Grabar el ensayo en vídeo": "Gba fídíò ìdánrawò sílẹ̀",
+"Vídeos del ensayo": "Àwọn fídíò ìdánrawò",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "A ti fi fídíò pamọ́. Wàá rí i ní ojú ìwé orin náà.",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Fi bọ́tìnnì «Fídíò» gba orin náà sílẹ̀ lórí ìtàgé. Tí o bá lọ sí orin mìíràn, ó máa fi ara rẹ̀ pamọ́."
 });

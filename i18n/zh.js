@@ -310,5 +310,9 @@ I18N.add({
 "El audio ya no está en Practica: vuelve a elegirlo.": "该音频已不在 Practica 中：请重新选择。",
 "No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "该文件无法打开。尝试 MP3、M4A、WAV、OGG 或 FLAC。",
 "No queda sitio en este aparato.": "此设备没有剩余空间了。",
-"Un momento…": "请稍候…"
+"Un momento…": "请稍候…",
+"Grabar el ensayo en vídeo": "录制排练视频",
+"Vídeos del ensayo": "排练视频",
+"Vídeo guardado. Lo tienes en la ficha de la canción.": "视频已保存，可在歌曲页面找到。",
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "在舞台模式用“视频”按钮录制歌曲。切换到另一首歌时会自动保存。"
 });
