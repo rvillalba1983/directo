@@ -489,6 +489,8 @@ input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); b
 
 /* escenario: afinador y reloj del concierto (21-dic) */
 .e-tono[hidden] { display: none; }
+.e-midi { padding-inline: 12px; }
+.e-midi.sin { opacity: .55; text-decoration: line-through; }
 .e-afinar .e-lista-cab { align-items: center; }
 .e-afinar h3 { flex: 1; margin: 0; }
 .af-caja { flex: 1; overflow: auto; display: grid; align-content: center; padding: 0 14px 30px; }

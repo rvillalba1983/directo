@@ -11,6 +11,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Cambio de sonido por MIDI: cada canción puede llevar su número de programa (y canal y banco) en «Solo para mí», y al llegar a ella en el escenario se manda a la pedalera o al teclado conectado. El aparato se elige en «Escenario y pedal».
 - Escenario: afinador con la afinación de cada canción (en una pausa, la de la siguiente). Reconoce sola la cuerda, y al tocarla en pantalla suena. También con el pedal.
 - Escenario: reloj del concierto. Con el tiempo pactado cuenta lo que queda y, con la duración de las canciones, dice a qué hora acabas y si te vas a pasar. Si sales un momento a mitad del concierto, sigue contando.
 - «¿Todo listo?» en cada concierto: antes de salir repasa las canciones sin letra, tempo o duración, si la app está guardada para usarla sin internet, si la pantalla se queda encendida, la batería, el pedal y el sonido; y casillas para lo demás, con el material de la ficha del bolo.

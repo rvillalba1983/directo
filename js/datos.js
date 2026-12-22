@@ -15,7 +15,7 @@
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, compositor, arreglador, afinacion, creada, cambiada}
- *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos} (lo propio de cada músico),
+ *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos, midi: {p: programa 1-128, c: canal, b: banco o null}} (lo propio de cada músico),
  *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó), practica…
  *   ver(c)                    la canción tal como la toca este músico: con su cejilla y su transporte encima
  * Eventos (Musica.on): 'canciones', 'conciertos'.

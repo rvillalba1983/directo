@@ -11,6 +11,8 @@
  * letra más grande o más pequeña, tema de noche o de día. Pantalla siempre encendida.
  * Pedal: cualquier pedal Bluetooth que haga de teclado (pasa páginas: AirTurn, PageFlip, Donner, M-Vave…)
  * o un pedal MIDI. Avanzar baja la letra y, al final, pasa a la siguiente; Volver al revés.
+ * Cambio de sonido por MIDI (midi.js de musica-comun): al llegar a una canción se manda su programa a la pedalera o al
+ * teclado. El botón «MIDI n» lo repite; sale tachado si el aparato elegido no está conectado.
  * La utilidad «escenario» de la página son los ajustes y la prueba del pedal.
  */
 (function () {
@@ -115,6 +117,7 @@
         <span class="e-tempo"><i class="luz" aria-hidden="true"></i><b translate="no"></b></span>
         <span class="e-compas" translate="no"></span>
         <button type="button" class="e-tono e-afin" title="Afinador" aria-label="Afinador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v7a4 4 0 0 0 8 0V3M12 14v7"/></svg><span></span></button>
+        <button type="button" class="e-tono e-midi" title="Cambio de sonido por MIDI" aria-label="Cambio de sonido por MIDI" hidden><span translate="no"></span></button>
       </div>
       <p class="e-notas de-todos" translate="no"></p>
       <p class="e-notas mias" translate="no"></p>
@@ -177,6 +180,27 @@
       const c = pausa() ? null : cancion();
       if (c && c.tonica != null) A.tocar({ raiz: (c.tonica + (c.semitonos || 0) + 120) % 12, calidad: c.menor ? 'm' : '', bajo: null }, { vol: 0.2, dur: 3 });
     }
+    // programa MIDI de la canción (solo si se ha elegido adónde mandarlo)
+    const S = window.MidiSalida;
+    let conMidi = false;
+    function pintarMidi() {
+      const c = pausa() ? null : cancion(), m = c && c.mio && c.mio.midi, s = S && S.elegida(), b = $('.e-midi');
+      b.hidden = !m || !s;
+      if (b.hidden) return;
+      b.classList.toggle('sin', !s.conectada);
+      $('.e-midi span').textContent = 'MIDI ' + m.p;
+    }
+    function mandarMidi() {
+      const c = pausa() ? null : cancion();
+      if (S && c && c.mio && c.mio.midi) S.programa(c.mio.midi);
+    }
+    if (S) S.on(() => {
+      const s = S.elegida(), ahora = !!(s && s.conectada), vuelve = ahora && !conMidi;
+      conMidi = ahora;
+      if (el.hidden) return;
+      pintarMidi();
+      if (vuelve) mandarMidi();      // se enchufa o se vuelve a enchufar a mitad del concierto
+    });
     // la de la canción; en una pausa, la de la siguiente
     function afinacion() {
       const c = pausa() ? D.canciones.get(st.ids.slice(st.i).find(id => !D.esPausa(id))) : cancion();
@@ -240,6 +264,7 @@
       $('.e-tono span').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
       $('.e-capo').innerHTML = c.capo ? `<span>Cejilla</span> <b translate="no">${c.capo}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
       $('.e-afin span').textContent = afinacion()[0] ? afinacion()[1] : 'Afinar';
+      pintarMidi();
       $('.e-tempo').hidden = !c.bpm;
       $('.e-tempo b').textContent = c.bpm ? c.bpm + ' BPM' : '';
       $('.e-compas').textContent = c.compas && c.bpm ? c.compas : '';
@@ -299,7 +324,7 @@
       dejar();
       Clic.parar();
       desplazar(false);
-      st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pintar();
+      st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pintar(); mandarMidi();
     }
     const atras = () => ir(st.extra ? st.i : st.i - 1);
     // tocar ahora otra canción (del concierto, i es su índice, o del repertorio) y volver después
@@ -311,7 +336,7 @@
       Clic.parar(); desplazar(false);
       st.extra = id; st.vuelta = vuelta; st.desde = Date.now(); st.sono = false;
       if (i != null && i > st.i) st.hechas.add(i);
-      pintar();
+      pintar(); mandarMidi();
     }
     function pintarLista() {
       const q = $('.e-buscar').value.trim().toLowerCase(), k = st.k, n = nMain();
@@ -383,6 +408,7 @@
     $('.ant').onclick = atras;
     $('.e-tono').onclick = darTono;
     $('.e-afin').onclick = () => afinador(true);
+    $('.e-midi').onclick = mandarMidi;
     $('.af-x').onclick = () => afinador(false);
     $('.e-reloj').onclick = () => verHoras($('.e-horas').hidden);
     $('.h-x').onclick = () => verHoras(false);
@@ -467,7 +493,8 @@
       st.ids = ids; st.i = i || 0; st.nombre = nombre || ''; st.vel = 1;
       el.hidden = false;
       document.documentElement.classList.add('en-escena');
-      pintar();
+      conMidi = !!(S && (S.elegida() || {}).conectada);
+      pintar(); mandarMidi();
       tic(); st.reloj = setInterval(tic, 1000);
       M.despierto(true);
       try { if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen({ navigationUI: 'hide' })
@@ -590,7 +617,11 @@
             <button type="button" class="boton midi">Usar un pedal MIDI</button>
           </div>
           <p class="nota midi-estado"></p>
-        </div>`;
+        </div>
+        <h3 class="sub">Cambio de sonido por MIDI</h3>
+        <p class="nota">Al llegar a cada canción, tu pedalera o teclado cambia a su sonido. El número se pone en la ficha de la canción.</p>
+        <div class="midi-salida"></div>`;
+      if (window.MidiSalida) MidiSalida.listo.then(() => MidiSalida.ajustes(caja.querySelector('.midi-salida')));
       const f = n => caja.querySelector(`[name="${n}"]`);
       caja.querySelectorAll('[name="modo"]').forEach(r => { r.checked = r.value === AJ.modo; });
       caja.querySelectorAll('[name="tema"]').forEach(r => { r.checked = r.value === AJ.tema; });
