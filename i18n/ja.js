@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "暗い楽譜",
 "Sin título": "無題",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "この端末に残り、バンドには送られません。移調しても変わりません。",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "楽譜はこのコピーに入りません。ページ下部のバックアップで保存してください。"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "楽譜はこのコピーに入りません。ページ下部のバックアップで保存してください。",
+"Clic en un oído": "片耳だけにクリック",
+"Base": "トラック",
+"Falta el audio": "音源なし",
+"Elegir un archivo": "ファイルを選ぶ",
+"Tocar este audio en el escenario": "この音源をステージで流す",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "「トラック」ボタンかペダルで始まり、終わると自動で止まります。移調しても変わりません。",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "バッキングトラックのある曲：曲のカードで音源をリンクし、「この音源をステージで流す」にチェックを入れます。",
+"El audio ya no está en Practica: vuelve a elegirlo.": "この音源はもうPracticaにありません。選び直してください。",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "そのファイルは開けません。 MP3、M4A、WAV、OGG、または FLAC を試してください。",
+"No queda sitio en este aparato.": "この端末には空きがありません。",
+"Un momento…": "少々お待ちください…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "ጨለማ ኖታ",
 "Sin título": "ርዕስ የለውም",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "በዚህ መሣሪያ ላይ ይቀራሉ፤ ለባንዱ አይላኩም። ቁልፍ ሲቀየር አይለወጡም።",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ኖታዎች በዚህ ቅጂ ውስጥ የሉም፦ በገጹ ግርጌ ባለው መጠባበቂያ አስቀምጣቸው።"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ኖታዎች በዚህ ቅጂ ውስጥ የሉም፦ በገጹ ግርጌ ባለው መጠባበቂያ አስቀምጣቸው።",
+"Clic en un oído": "ክሊክ በአንድ ጆሮ",
+"Base": "ማጀቢያ",
+"Falta el audio": "ድምፁ የለም",
+"Elegir un archivo": "ፋይል ምረጥ",
+"Tocar este audio en el escenario": "ይህን ድምፅ በመድረክ ላይ አጫውት",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "በ“ማጀቢያ” አዝራር ወይም በፔዳል ይጀምራል፣ መጨረሻ ላይ ራሱ ይቆማል። ቁልፍ መቀየር አይለውጠውም።",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "ማጀቢያ ላላቸው ዘፈኖች፦ በዘፈኑ ካርድ ውስጥ ድምፁን አገናኝና “ይህን ድምፅ በመድረክ ላይ አጫውት” ላይ ምልክት አድርግ።",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ድምፁ ከእንግዲህ በPractica ውስጥ የለም፦ እንደገና ምረጠው።",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ያ ፋይል ሊከፈት አይችልም። MP3፣ M4A፣ WAV፣ OGG ወይም FLAC ይሞክሩ።",
+"No queda sitio en este aparato.": "በዚህ መሣሪያ ላይ ቦታ አልቀረም።",
+"Un momento…": "አንድ አፍታ…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Ngitngit nga piyesa",
 "Sin título": "Walay titulo",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Magpabilin niining device ug dili ipadala sa banda. Dili mausab kon mag-transpose.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Ang mga piyesa wala niining kopyaha: tipigi gamit ang backup sa ubos sa panid."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Ang mga piyesa wala niining kopyaha: tipigi gamit ang backup sa ubos sa panid.",
+"Clic en un oído": "Click sa usa ka dalunggan",
+"Base": "Track",
+"Falta el audio": "Walay audio",
+"Elegir un archivo": "Pagpili og file",
+"Tocar este audio en el escenario": "I-play kining audio sa entablado",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Magsugod sa button nga “Track” o sa pedal ug mohunong ra sa katapusan. Dili kini mausab sa transpose.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Para sa mga kanta nga naay backing track: i-link ang audio sa card sa kanta ug i-tsek ang “I-play kining audio sa entablado”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Wala na sa Practica ang audio: pilia pag-usab.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Kana nga file dili maablihan. Sulayi ang MP3, M4A, WAV, OGG o FLAC.",
+"No queda sitio en este aparato.": "Wala nay luna niining device.",
+"Un momento…": "Kadiyot lang…"
 });

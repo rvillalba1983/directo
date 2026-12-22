@@ -516,3 +516,7 @@ input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); b
 .e-oscura[aria-pressed="true"] { background: var(--acorde); border-color: var(--acorde); color: #000; }
 .e-pag { font-family: 'DM Mono', monospace; opacity: .7; direction: ltr; }
 .e-hojas { margin: 0 -14px; }
+
+/* base con clic en un oído (22-dic) */
+.base-c { margin: 14px 0; padding-top: 12px; border-top: 1px solid var(--borde); }
+.ap-lista > .boton { margin-top: .4rem; }

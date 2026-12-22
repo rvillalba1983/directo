@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Bản nhạc nền tối",
 "Sin título": "Không có tên",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Chúng ở lại trên thiết bị này, không gửi cho ban nhạc. Dịch giọng không làm chúng thay đổi.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Bản nhạc không có trong bản sao này: hãy lưu bằng bản sao lưu ở cuối trang."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Bản nhạc không có trong bản sao này: hãy lưu bằng bản sao lưu ở cuối trang.",
+"Clic en un oído": "Tiếng click một bên tai",
+"Base": "Nhạc nền",
+"Falta el audio": "Thiếu âm thanh",
+"Elegir un archivo": "Chọn tệp",
+"Tocar este audio en el escenario": "Phát âm thanh này trên sân khấu",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Bắt đầu bằng nút “Nhạc nền” hoặc bàn đạp và tự dừng khi hết. Dịch giọng không làm nó thay đổi.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Với bài có nhạc nền: liên kết âm thanh trong thẻ bài hát và đánh dấu “Phát âm thanh này trên sân khấu”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Âm thanh không còn trong Practica: hãy chọn lại.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Tập tin đó không thể mở được. Hãy thử MP3, M4A, WAV, OGG hoặc FLAC.",
+"No queda sitio en este aparato.": "Thiết bị này đã hết chỗ.",
+"Un momento…": "Chờ một chút…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Sötét kotta",
 "Sin título": "Cím nélkül",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ezen az eszközön maradnak, a zenekarnak nem küldjük el. Transzponáláskor nem változnak.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "A kották nincsenek ebben a másolatban: mentsd el őket az oldal alján lévő biztonsági mentéssel."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "A kották nincsenek ebben a másolatban: mentsd el őket az oldal alján lévő biztonsági mentéssel.",
+"Clic en un oído": "Klikk az egyik fülbe",
+"Base": "Alap",
+"Falta el audio": "Hiányzik a hang",
+"Elegir un archivo": "Fájl választása",
+"Tocar este audio en el escenario": "Hang lejátszása a színpadon",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "A „Alap” gombbal vagy a pedállal indul, és a végén magától megáll. A transzponálás nem változtatja meg.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Zenei alapos dalokhoz: kapcsold hozzá a hangot a dal lapján, és jelöld be: „Hang lejátszása a színpadon”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "A hang már nincs a Practicában: válaszd ki újra.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Ez a fájl nem nyitható meg. Próbáld ki az MP3, M4A, WAV, OGG vagy FLAC fájlokat.",
+"No queda sitio en este aparato.": "Nincs több hely ezen az eszközön.",
+"Un momento…": "Egy pillanat…"
 });

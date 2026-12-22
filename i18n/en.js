@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Dark sheet music",
 "Sin título": "Untitled",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "They stay on this device and are not sent to the band. Transposing doesn't change them.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Sheet music is not in this copy: save it with the backup at the bottom of the page."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Sheet music is not in this copy: save it with the backup at the bottom of the page.",
+"Clic en un oído": "Click in one ear",
+"Base": "Track",
+"Falta el audio": "Audio missing",
+"Elegir un archivo": "Choose a file",
+"Tocar este audio en el escenario": "Play this audio on stage",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Start it with the “Track” button or the pedal; it stops by itself at the end. Transposing doesn't change it.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "For songs with a backing track: link its audio in the song sheet and tick “Play this audio on stage”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "The audio is no longer in Practica: choose it again.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "That file can't be opened. Try MP3, M4A, WAV, OGG or FLAC.",
+"No queda sitio en este aparato.": "There is no space left on this device.",
+"Un momento…": "One moment…"
 });

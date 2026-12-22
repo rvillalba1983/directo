@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partitur peteng",
 "Sin título": "Tanpa judhul",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Tetep ing piranti iki lan ora dikirim menyang band. Ora owah nalika ditransposisi.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partitur ora melu ing salinan iki: simpenen nganggo cadhangan ing sisih ngisor kaca."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partitur ora melu ing salinan iki: simpenen nganggo cadhangan ing sisih ngisor kaca.",
+"Clic en un oído": "Klik ing kuping siji",
+"Base": "Iringan",
+"Falta el audio": "Audio ora ana",
+"Elegir un archivo": "Pilih file",
+"Tocar este audio en el escenario": "Puter audio iki ing panggung",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Diwiwiti nganggo tombol “Iringan” utawa pedal lan mandheg dhewe ing pungkasan. Transposisi ora ngowahi.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Kanggo lagu nganggo iringan: sambungna audione ing kertu lagu lan centhang “Puter audio iki ing panggung”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Audio wis ora ana ing Practica: pilih maneh.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "File kasebut ora bisa dibukak. Coba MP3, M4A, WAV, OGG utawa FLAC.",
+"No queda sitio en este aparato.": "Wis ora ana papan ing piranti iki.",
+"Un momento…": "Sedhela…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "어두운 악보",
 "Sin título": "제목 없음",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "이 기기에만 남고 밴드에게 보내지 않습니다. 조옮김해도 바뀌지 않습니다.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "악보는 이 사본에 들어가지 않습니다. 페이지 아래의 백업으로 저장하세요."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "악보는 이 사본에 들어가지 않습니다. 페이지 아래의 백업으로 저장하세요.",
+"Clic en un oído": "한쪽 귀에만 클릭",
+"Base": "반주",
+"Falta el audio": "오디오 없음",
+"Elegir un archivo": "파일 선택",
+"Tocar este audio en el escenario": "이 오디오를 무대에서 재생",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "‘반주’ 버튼이나 페달로 시작하고 끝나면 저절로 멈춥니다. 조옮김해도 바뀌지 않습니다.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "반주가 있는 곡: 곡 카드에서 오디오를 연결하고 ‘이 오디오를 무대에서 재생’에 체크하세요.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "오디오가 더 이상 Practica에 없습니다. 다시 선택하세요.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "해당 파일을 열 수 없습니다. MP3, M4A, WAV, OGG 또는 FLAC를 사용해 보세요.",
+"No queda sitio en este aparato.": "이 기기에 남은 공간이 없습니다.",
+"Un momento…": "잠시만요…"
 });

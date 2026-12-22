@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "نوتة داكنة",
 "Sin título": "بلا عنوان",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "تبقى على هذا الجهاز ولا تُرسل إلى الفرقة. ولا تتغير عند تغيير الطبقة.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "النوتات ليست في هذه النسخة: احفظها بالنسخة الاحتياطية في أسفل الصفحة."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "النوتات ليست في هذه النسخة: احفظها بالنسخة الاحتياطية في أسفل الصفحة.",
+"Clic en un oído": "النقرة في أذن واحدة",
+"Base": "مرافقة",
+"Falta el audio": "الصوت مفقود",
+"Elegir un archivo": "اختر ملفًا",
+"Tocar este audio en el escenario": "شغّل هذا الصوت على المسرح",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "تبدأ بزر «مرافقة» أو بالدواسة وتتوقف وحدها في النهاية. نقل المقام لا يغيّرها.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "للأغاني ذات المرافقة المسجّلة: اربط صوتها في بطاقة الأغنية وحدّد «شغّل هذا الصوت على المسرح».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "لم يعد الصوت موجودًا في Practica: اختره من جديد.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "لا يمكن فتح هذا الملف. جرب ملفات MP3 أو M4A أو WAV أو OGG أو FLAC.",
+"No queda sitio en este aparato.": "لا توجد مساحة متبقية على هذا الجهاز.",
+"Un momento…": "لحظة…"
 });

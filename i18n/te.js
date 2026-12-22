@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "ముదురు స్వరలిపి",
 "Sin título": "శీర్షిక లేదు",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ఇవి ఈ పరికరంలోనే ఉంటాయి, బ్యాండ్‌కు పంపబడవు. శ్రుతి మార్చినా మారవు.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "స్వరలిపి ఈ కాపీలో లేదు: పేజీ కింద ఉన్న బ్యాకప్‌తో భద్రపరచండి."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "స్వరలిపి ఈ కాపీలో లేదు: పేజీ కింద ఉన్న బ్యాకప్‌తో భద్రపరచండి.",
+"Clic en un oído": "ఒక చెవిలో క్లిక్",
+"Base": "ట్రాక్",
+"Falta el audio": "ఆడియో లేదు",
+"Elegir un archivo": "ఫైల్ ఎంచుకోండి",
+"Tocar este audio en el escenario": "ఈ ఆడియోను వేదికపై ప్లే చేయండి",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ట్రాక్” బటన్ లేదా పెడల్‌తో మొదలై చివర్లో దానంతట అదే ఆగుతుంది. ట్రాన్స్‌పోజ్ చేసినా మారదు.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "బ్యాకింగ్ ట్రాక్ ఉన్న పాటలకు: పాట కార్డులో ఆడియోను లింక్ చేసి “ఈ ఆడియోను వేదికపై ప్లే చేయండి” గుర్తించండి.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ఆడియో ఇప్పుడు Practica లో లేదు: మళ్లీ ఎంచుకోండి.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ఆ ఫైల్ తెరవబడదు. MP3, M4A, WAV, OGG లేదా FLACని ప్రయత్నించండి.",
+"No queda sitio en este aparato.": "ఈ పరికరంలో స్థలం లేదు.",
+"Un momento…": "ఒక్క క్షణం…"
 });

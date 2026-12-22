@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partitura no escuro",
 "Sin título": "Sem título",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ficam neste aparelho: não são enviadas à banda. Ao transpor não mudam.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "As partituras não vão nesta cópia: guarde-as com a cópia de segurança no rodapé da página."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "As partituras não vão nesta cópia: guarde-as com a cópia de segurança no rodapé da página.",
+"Clic en un oído": "Clique num só ouvido",
+"Base": "Base",
+"Falta el audio": "Falta o áudio",
+"Elegir un archivo": "Escolher um arquivo",
+"Tocar este audio en el escenario": "Tocar este áudio no palco",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Começa com o botão «Base» ou com o pedal e para sozinha no final. Transpor não a altera.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Para músicas com base: vincule o áudio na ficha da música e marque «Tocar este áudio no palco».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "O áudio já não está no Practica: escolha-o de novo.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Esse arquivo não pode ser aberto. Experimente MP3, M4A, WAV, OGG ou FLAC.",
+"No queda sitio en este aparato.": "Não há mais espaço neste aparelho.",
+"Un momento…": "Um momento…"
 });

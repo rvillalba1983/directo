@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Spartito scuro",
 "Sin título": "Senza titolo",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Restano su questo dispositivo: non vengono inviati alla band. Trasportando non cambiano.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Gli spartiti non sono in questa copia: salvali con la copia di sicurezza in fondo alla pagina."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Gli spartiti non sono in questa copia: salvali con la copia di sicurezza in fondo alla pagina.",
+"Clic en un oído": "Click in un orecchio",
+"Base": "Base",
+"Falta el audio": "Manca l'audio",
+"Elegir un archivo": "Scegli un file",
+"Tocar este audio en el escenario": "Riproduci questo audio sul palco",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Si avvia con il pulsante «Base» o con il pedale e si ferma da sola alla fine. La trasposizione non la cambia.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Per i brani con base: collega l'audio nella scheda del brano e seleziona «Riproduci questo audio sul palco».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "L'audio non è più in Practica: sceglilo di nuovo.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Impossibile aprire quel file. Prova MP3, M4A, WAV, OGG o FLAC.",
+"No queda sitio en este aparato.": "Non c'è più spazio su questo dispositivo.",
+"Un momento…": "Un momento…"
 });

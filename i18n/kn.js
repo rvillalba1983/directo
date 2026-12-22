@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "ಗಾಢ ಸ್ವರಲಿಪಿ",
 "Sin título": "ಶೀರ್ಷಿಕೆ ಇಲ್ಲ",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ಇವು ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ, ಬ್ಯಾಂಡ್‌ಗೆ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ಶ್ರುತಿ ಬದಲಿಸಿದರೂ ಬದಲಾಗುವುದಿಲ್ಲ.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ಸ್ವರಲಿಪಿ ಈ ಪ್ರತಿಯಲ್ಲಿ ಇಲ್ಲ: ಪುಟದ ಕೆಳಗಿನ ಬ್ಯಾಕಪ್‌ನಿಂದ ಉಳಿಸಿ."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ಸ್ವರಲಿಪಿ ಈ ಪ್ರತಿಯಲ್ಲಿ ಇಲ್ಲ: ಪುಟದ ಕೆಳಗಿನ ಬ್ಯಾಕಪ್‌ನಿಂದ ಉಳಿಸಿ.",
+"Clic en un oído": "ಒಂದು ಕಿವಿಯಲ್ಲಿ ಕ್ಲಿಕ್",
+"Base": "ಟ್ರ್ಯಾಕ್",
+"Falta el audio": "ಆಡಿಯೋ ಇಲ್ಲ",
+"Elegir un archivo": "ಫೈಲ್ ಆರಿಸಿ",
+"Tocar este audio en el escenario": "ಈ ಆಡಿಯೋವನ್ನು ವೇದಿಕೆಯಲ್ಲಿ ನುಡಿಸಿ",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ಟ್ರ್ಯಾಕ್” ಬಟನ್ ಅಥವಾ ಪೆಡಲ್‌ನಿಂದ ಆರಂಭವಾಗಿ ಕೊನೆಯಲ್ಲಿ ತಾನೇ ನಿಲ್ಲುತ್ತದೆ. ಟ್ರಾನ್ಸ್‌ಪೋಸ್ ಮಾಡಿದರೂ ಬದಲಾಗುವುದಿಲ್ಲ.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "ಬ್ಯಾಕಿಂಗ್ ಟ್ರ್ಯಾಕ್ ಇರುವ ಹಾಡುಗಳಿಗೆ: ಹಾಡಿನ ಕಾರ್ಡ್‌ನಲ್ಲಿ ಆಡಿಯೋ ಜೋಡಿಸಿ “ಈ ಆಡಿಯೋವನ್ನು ವೇದಿಕೆಯಲ್ಲಿ ನುಡಿಸಿ” ಗುರುತಿಸಿ.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ಆಡಿಯೋ ಈಗ Practica ದಲ್ಲಿ ಇಲ್ಲ: ಮತ್ತೆ ಆರಿಸಿ.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ಆ ಫೈಲ್ ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. MP3, M4A, WAV, OGG ಅಥವಾ FLAC ಪ್ರಯತ್ನಿಸಿ.",
+"No queda sitio en este aparato.": "ಈ ಸಾಧನದಲ್ಲಿ ಜಾಗ ಉಳಿದಿಲ್ಲ.",
+"Un momento…": "ಒಂದು ಕ್ಷಣ…"
 });

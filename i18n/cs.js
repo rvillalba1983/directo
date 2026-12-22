@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Tmavé noty",
 "Sin título": "Bez názvu",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Zůstávají v tomto zařízení a kapele se neposílají. Transpozice je nemění.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Noty v této kopii nejsou: ulož je zálohou dole na stránce."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Noty v této kopii nejsou: ulož je zálohou dole na stránce.",
+"Clic en un oído": "Klik do jednoho ucha",
+"Base": "Podklad",
+"Falta el audio": "Chybí zvuk",
+"Elegir un archivo": "Vybrat soubor",
+"Tocar este audio en el escenario": "Přehrát tento zvuk na pódiu",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Spouští se tlačítkem „Podklad“ nebo pedálem a na konci se sám zastaví. Transpozice ho nemění.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Pro skladby s podkladem: propoj zvuk na kartě skladby a zaškrtni „Přehrát tento zvuk na pódiu“.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Zvuk už v Practica není: vyber ho znovu.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Tento soubor nelze otevřít. Zkuste MP3, M4A, WAV, OGG nebo FLAC.",
+"No queda sitio en este aparato.": "V tomto zařízení už není místo.",
+"Un momento…": "Okamžik…"
 });

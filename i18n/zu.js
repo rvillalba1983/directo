@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Amanothi amnyama",
 "Sin título": "Ayinasihloko",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Ahlala kule divayisi, awathunyelwa eqenjini. Awashintshi uma ushintsha ukhiye.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Amanothi awekho kule khophi: walondoloze ngekhophi yokulondoloza engezansi kwekhasi."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Amanothi awekho kule khophi: walondoloze ngekhophi yokulondoloza engezansi kwekhasi.",
+"Clic en un oído": "Ukuchofa endlebeni eyodwa",
+"Base": "Isisekelo",
+"Falta el audio": "Umsindo awukho",
+"Elegir un archivo": "Khetha ifayela",
+"Tocar este audio en el escenario": "Dlala lo msindo esiteji",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Uqala ngenkinobho ethi “Isisekelo” noma ngephedali futhi uzimele ekugcineni. Ukushintsha ukhiye akuwuguquli.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Ezingomeni ezinomculo wokusekela: xhuma umsindo ekhadini lengoma bese ukhetha “Dlala lo msindo esiteji”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Umsindo awusekho ku-Practica: ukhethe futhi.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Lelo fayela alikwazi ukuvulwa. Zama i-MP3, M4A, WAV, OGG noma i-FLAC.",
+"No queda sitio en este aparato.": "Ayisekho indawo kule divayisi.",
+"Un momento…": "Umzuzwana…"
 });

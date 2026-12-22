@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Partitur poék",
 "Sin título": "Tanpa judul",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Tetep dina alat ieu sarta teu dikirim ka band. Teu robah nalika ditransposisi.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partitur teu kaasup dina salinan ieu: simpen ku cadangan di handapeun kaca."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Partitur teu kaasup dina salinan ieu: simpen ku cadangan di handapeun kaca.",
+"Clic en un oído": "Klik dina ceuli sabeulah",
+"Base": "Iringan",
+"Falta el audio": "Audio euweuh",
+"Elegir un archivo": "Pilih file",
+"Tocar este audio en el escenario": "Puter audio ieu di panggung",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Dimimitian ku tombol “Iringan” atawa pedal sarta eureun sorangan di tungtung. Transposisi teu ngarobahna.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Pikeun lagu nu aya iringanana: tautkeun audiona dina kartu lagu tuluy centang “Puter audio ieu di panggung”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Audio geus euweuh di Practica: pilih deui.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Éta file teu tiasa dibuka. Coba MP3, M4A, WAV, OGG atanapi FLAC.",
+"No queda sitio en este aparato.": "Geus euweuh rohangan dina alat ieu.",
+"Un momento…": "Sakedap…"
 });

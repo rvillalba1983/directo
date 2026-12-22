@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "အမှောင် ဂီတသင်္ကေတ",
 "Sin título": "ခေါင်းစဉ်မဲ့",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ဤစက်ထဲတွင်သာ ရှိနေပြီး တီးဝိုင်းသို့ မပို့ပါ။ ကီးပြောင်းလျှင် မပြောင်းလဲပါ။",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ဂီတသင်္ကေတများ ဤမိတ္တူတွင် မပါပါ။ စာမျက်နှာအောက်ခြေရှိ အရန်သိမ်းခြင်းဖြင့် သိမ်းပါ။"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ဂီတသင်္ကေတများ ဤမိတ္တူတွင် မပါပါ။ စာမျက်နှာအောက်ခြေရှိ အရန်သိမ်းခြင်းဖြင့် သိမ်းပါ။",
+"Clic en un oído": "နားတစ်ဖက်တည်းမှာ ကလစ်သံ",
+"Base": "နောက်ခံ",
+"Falta el audio": "အသံဖိုင် မရှိ",
+"Elegir un archivo": "ဖိုင် ရွေးရန်",
+"Tocar este audio en el escenario": "ဒီအသံကို စင်ပေါ်တွင် ဖွင့်ရန်",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“နောက်ခံ” ခလုတ် သို့မဟုတ် ခြေနင်းဖြင့် စပြီး အဆုံးတွင် အလိုအလျောက် ရပ်သည်။ ကီးပြောင်းလည်း မပြောင်းလဲပါ။",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "နောက်ခံတေးပါသော သီချင်းများအတွက်၊ သီချင်းကတ်တွင် အသံကို ချိတ်ပြီး “ဒီအသံကို စင်ပေါ်တွင် ဖွင့်ရန်” ကို အမှန်ခြစ်ပါ။",
+"El audio ya no está en Practica: vuelve a elegirlo.": "အသံဖိုင်သည် Practica တွင် မရှိတော့ပါ။ ပြန်ရွေးပါ။",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ထိုဖိုင်ကို ဖွင့်၍မရပါ။ MP3၊ M4A၊ WAV၊ OGG သို့မဟုတ် FLAC စမ်းကြည့်ပါ။",
+"No queda sitio en este aparato.": "ဤစက်တွင် နေရာမကျန်တော့ပါ။",
+"Un momento…": "ခဏစောင့်ပါ…"
 });

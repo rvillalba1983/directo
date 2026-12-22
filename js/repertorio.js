@@ -161,7 +161,16 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
         </div>
         <div class="ap-lista" hidden>
           <p class="etiqueta">Elige el audio de esta canción</p>
+          <label class="boton"><input type="file" class="ap-archivo" accept="audio/*,video/*,.mp3,.m4a,.aac,.wav,.ogg,.oga,.opus,.flac" hidden>Elegir un archivo</label>
           <ul class="lista-ap"></ul>
+        </div>
+        <div class="base-c" hidden>
+          <p class="etiqueta">Base</p>
+          <label class="si"><input type="checkbox" class="base-si"> Tocar este audio en el escenario</label>
+          <div class="base-dentro">
+            <p class="nota">Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.</p>
+            <div class="base-editor"></div>
+          </div>
         </div>
         <footer class="ficha-pie">
           <button type="button" class="boton escena-1">Probar en escena</button>
@@ -179,9 +188,34 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       </form>`;
     document.body.appendChild(hoja);
     hoja.addEventListener('click', e => { if (e.target === hoja) hoja.close(); });
-    hoja.addEventListener('close', () => { if (hoja._c) guardarYa(); });
+    hoja.addEventListener('close', () => { ponerBase(null); if (hoja._c) guardarYa(); });
     hoja.querySelector('.previa').addEventListener('click', e => { const b = e.target.closest('.ac[data-ac]'); if (b) A.tocar(b.dataset.ac); });
     return hoja;
+  }
+
+  // base para el escenario: el editor del clic es común (pista.js) y lo que se elige va con el audio, en Practica
+  let edBase = null, idBase = null;
+  function ponerBase(c) {
+    const id = c && c.practica && c.base ? c.practica : null, caja = hoja.querySelector('.base-c');
+    caja.hidden = !c || !c.practica;
+    hoja.querySelector('.base-si').checked = !!id;
+    hoja.querySelector('.base-dentro').hidden = !id;
+    if (id === idBase) return;
+    if (edBase) edBase.parar();
+    edBase = null; idBase = id;
+    const sitio = hoja.querySelector('.base-editor');
+    sitio.textContent = '';
+    if (!id) return;
+    Pista.canciones.leer(id).catch(() => null).then(r => {
+      if (idBase !== id) return;
+      if (!r) { sitio.innerHTML = '<p class="nota">El audio ya no está en Practica: vuelve a elegirlo.</p>'; return; }
+      let buf = null;
+      edBase = Pista.editor(sitio, {
+        pista: r.pista, bpm: c.bpm || r.bpm, pulsos: D.porCompas(c.compas), nombre: r.nombre, clase: 'boton',
+        buffer: () => buf || (buf = Pista.decodificar(r.archivo).catch(e => { buf = null; throw e; })),
+        guardar: p => Pista.canciones.ponerPista(id, p).catch(e => console.warn(e))
+      });
+    });
   }
 
   let tGuardar = 0;
@@ -258,28 +292,36 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.qr-c').onclick = () => { guardarYa(); D.enlace(null, c, true); };
     const apL = hoja.querySelector('.ap-lista');
     apL.hidden = true;
-    hoja.querySelector('.ap-elegir').hidden = !D.practicaDisponible;
+    const vincular = a => {
+      c.practica = a.id; c.practicaNombre = a.nombre;
+      if (!E.bpm.value && a.bpm >= 20 && a.bpm <= 320) E.bpm.value = Math.round(a.bpm);
+      if (!E.duracion.value && a.dur) E.duracion.value = D.mmss(a.dur);
+      if (E.tonica.value === '' && a.tonica != null) E.tonica.value = String(a.tonica);
+      apL.hidden = true; f.oninput(); M.aviso('Audio vinculado');
+    };
+    hoja.querySelector('.ap-archivo').onchange = async e => {
+      e.stopPropagation();
+      const a = e.target.files[0]; e.target.value = '';
+      if (!a) return;
+      M.aviso('Un momento…', 8000);
+      try { const r = await Pista.canciones.anadir(a); if (hoja._c === c) { c.base = true; vincular(r); } }
+      catch (err) { console.warn(err); M.aviso(err && err.name === 'QuotaExceededError' ? 'No queda sitio en este aparato.' : 'No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.', 6000); }
+    };
+    hoja.querySelector('.base-si').onchange = e => { e.stopPropagation(); if (e.target.checked) c.base = true; else delete c.base; f.oninput(); };
     hoja.querySelector('.ap-elegir').onclick = async () => {
       if (!apL.hidden) { apL.hidden = true; return; }
       const ul = apL.querySelector('ul'); ul.textContent = '';
       const l = await D.audiosPractica();
-      if (!l.length) { M.aviso('Todavía no hay canciones en Practica: ábrelas allí primero.', 6000); return; }
       l.forEach(a => {
         const li = document.createElement('li'), b = document.createElement('button');
         b.type = 'button'; b.className = 'boton'; b.setAttribute('translate', 'no');
         b.textContent = a.nombre + (a.dur ? ' · ' + D.mmss(a.dur) : '') + (a.bpm ? ' · ' + Math.round(a.bpm) + ' BPM' : '');
-        b.onclick = () => {
-          c.practica = a.id; c.practicaNombre = a.nombre;
-          if (!E.bpm.value && a.bpm >= 20 && a.bpm <= 320) E.bpm.value = Math.round(a.bpm);
-          if (!E.duracion.value && a.dur) E.duracion.value = D.mmss(a.dur);
-          if (E.tonica.value === '' && a.tonica != null) E.tonica.value = String(a.tonica);
-          apL.hidden = true; f.oninput(); M.aviso('Audio vinculado');
-        };
+        b.onclick = () => vincular(a);
         li.appendChild(b); ul.appendChild(li);
       });
       apL.hidden = false;
     };
-    hoja.querySelector('.ap-quitar').onclick = () => { delete c.practica; delete c.practicaNombre; f.oninput(); };
+    hoja.querySelector('.ap-quitar').onclick = () => { delete c.practica; delete c.practicaNombre; delete c.base; f.oninput(); };
     hoja.querySelector('.anterior-c').onclick = () => { clearTimeout(tGuardar); D.recuperarAnterior(c); abrir(c); };
     hoja.querySelector('.escena-1').onclick = () => { guardarYa(); hoja.close(); D.escena && D.escena.abrir([c.id], 0, c.titulo); };
     hoja.querySelector('.borrar-c').onclick = e => {
@@ -319,6 +361,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     ap.hidden = !c.practica; hoja.querySelector('.ap-quitar').hidden = !c.practica;
     hoja.querySelector('.ap-elegir').textContent = c.practica ? 'Cambiar audio' : 'Vincular audio de Practica';
     if (c.practica) { ap.href = '/practica/?cancion=' + encodeURIComponent(c.practica); ap.title = c.practicaNombre || ''; }
+    ponerBase(comun);
     const bor = hoja.querySelector('.bordon');
     bor.hidden = c.tonica == null;
     if (c.tonica != null) bor.href = '/afina/?nota=' + ((c.tonica + n + 120) % 12) + '#h-bordon';

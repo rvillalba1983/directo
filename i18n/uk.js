@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Темні ноти",
 "Sin título": "Без назви",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Вони залишаються на цьому пристрої й не надсилаються гурту. Під час транспонування не змінюються.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Нот у цій копії немає: збережи їх резервною копією внизу сторінки."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Нот у цій копії немає: збережи їх резервною копією внизу сторінки.",
+"Clic en un oído": "Клік в одному вусі",
+"Base": "Мінус",
+"Falta el audio": "Немає аудіо",
+"Elegir un archivo": "Вибрати файл",
+"Tocar este audio en el escenario": "Грати це аудіо на сцені",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Запускається кнопкою «Мінус» або педаллю і сама зупиняється в кінці. Транспонування її не змінює.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Для пісень з мінусовкою: прив'яжіть аудіо в картці пісні та позначте «Грати це аудіо на сцені».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Цього аудіо вже немає в Practica: виберіть його знову.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Цей файл не можна відкрити. Спробуйте MP3, M4A, WAV, OGG або FLAC.",
+"No queda sitio en este aparato.": "На цьому пристрої більше немає місця.",
+"Un momento…": "Хвилинку…"
 });

@@ -15,6 +15,8 @@
  * el botón «Letra» / «Partitura» cambia de una a otra y se recuerda en cada canción. De noche se pueden poner en oscuro.
  * Cambio de sonido por MIDI (midi.js de musica-comun): al llegar a una canción se manda su programa a la pedalera o al
  * teclado. El botón «MIDI n» lo repite; sale tachado si el aparato elegido no está conectado.
+ * Bases (pista.js de musica-comun): si la canción tiene su audio marcado para el escenario, «Cuenta» pasa a ser «Base»: la
+ * lanza con su cuenta y su clic en un oído, y se para sola. Se prepara al llegar a la canción para que arranque al momento.
  * La utilidad «escenario» de la página son los ajustes y la prueba del pedal.
  */
 (function () {
@@ -35,6 +37,7 @@
 
   // ---------- clic y cuenta de entrada ----------
   const Clic = (function () {
+    const salida = () => Pista.destinoClic() || M.salida;       // con el cable puesto, solo a tu oído
     let vivo = false, siguiente = 0, pulso = 0, tid = 0, bpm = 100, porCompas = 4, cuentaHasta = 0, seguir = false, alAcabar = null, enCada = null;
     let ruido = null;
     function golpe(t, fuerte) {
@@ -49,11 +52,11 @@
       const n = ctx.createBufferSource(); n.buffer = ruido;
       const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = fuerte ? 2600 : 1900; bp.Q.value = 1.2;
       const gn = ctx.createGain(); gn.gain.value = vol * 1.4;
-      n.connect(bp); bp.connect(gn); gn.connect(M.salida); n.start(t);
+      n.connect(bp); bp.connect(gn); gn.connect(salida()); n.start(t);
       const o = ctx.createOscillator(); o.type = 'triangle';
       o.frequency.setValueAtTime(fuerte ? 1250 : 950, t); o.frequency.exponentialRampToValueAtTime(fuerte ? 600 : 480, t + 0.03);
       const go = ctx.createGain(); go.gain.setValueAtTime(vol * 0.55, t); go.gain.exponentialRampToValueAtTime(0.0008, t + 0.045);
-      o.connect(go); go.connect(M.salida); o.start(t); o.stop(t + 0.06);
+      o.connect(go); go.connect(salida()); o.start(t); o.stop(t + 0.06);
     }
     function programar() {
       const ctx = M.ctx();
@@ -91,13 +94,13 @@
       ajustarBpm(b) { bpm = b; }
     };
   })();
-  M.on('parar-todo', () => { Clic.parar(); if (E) E.pintarBotones(); });
+  M.on('parar-todo', () => { Clic.parar(); if (E) E.pararBase(); if (E) E.pintarBotones(); });
 
-  function porCompasDe(compas) {
+  const porCompasDe = D.porCompas = function (compas) {
     const [n, d] = String(compas || '4/4').split('/').map(Number);
     if (d === 8 && n % 3 === 0) return n / 3;
     return n || 4;
-  }
+  };
 
   // ---------- la pantalla de escenario ----------
   let E = null;
@@ -185,6 +188,38 @@
       const c = pausa() ? null : cancion();
       if (c && c.tonica != null) A.tocar({ raiz: (c.tonica + (c.semitonos || 0) + 120) % 12, calidad: c.menor ? 'm' : '', bajo: null }, { vol: 0.2, dur: 3 });
     }
+    // base de la canción: ba.id, el audio que toca; ba.buf, cuando está listo; ba.rep, mientras suena
+    const ba = { id: null, buf: null, pista: null, rep: null, falta: false };
+    function pararBase() { if (ba.rep) ba.rep.parar(); }
+    function prepararBase(otraVez) {
+      const c = pausa() ? null : cancion(), id = c && c.base && c.practica || null;
+      if (id === ba.id && !otraVez) return;
+      pararBase();
+      ba.id = id; ba.buf = ba.pista = null; ba.falta = false;
+      pintarBotones();
+      if (!id) return;
+      Pista.canciones.leer(id).then(async r => {
+        if (!r) throw new Error('sin audio');
+        const b = await Pista.decodificar(r.archivo);
+        if (ba.id !== id) return;
+        ba.buf = b; ba.pista = r.pista || null; pintarBotones();
+      }).catch(e => { console.warn('base:', e); if (ba.id === id) { ba.falta = true; pintarBotones(); } });
+    }
+    function soltarBase() { pararBase(); ba.id = ba.buf = ba.pista = null; }      // no se queda ocupando memoria
+    const conClicBase = () => Pista.vale(ba.pista) && !!ba.pista.clic;
+    function lanzarBase() {
+      if (ba.rep) { pararBase(); return; }
+      if (!ba.buf) return;
+      const c = cancion();
+      Clic.parar(); st.sono = true;
+      ba.rep = Pista.tocar(M.ctx(), ba.buf, ba.pista, {
+        nombre: c.titulo,
+        alPulso: (n, en, cuenta) => latir(en, cuenta && conClicBase(), en + 1),
+        alEmpezar: () => { if (AJ.desplazar && c.duracion && !st.despl) desplazar(true); },
+        alFin: () => { ba.rep = null; pintarBotones(); }
+      });
+      pintarBotones();
+    }
     // programa MIDI de la canción (solo si se ha elegido adónde mandarlo)
     const S = window.MidiSalida;
     let conMidi = false;
@@ -217,7 +252,7 @@
       $('.e-afinar').hidden = !si;
       if (!si) { el.focus(); return; }
       verHoras(false);
-      Clic.parar(); desplazar(false);
+      Clic.parar(); pararBase(); desplazar(false);
       $('.af-t').textContent = afinacion()[1];
       af = Afinar.crear($('.af-caja'), { cuerdas: afinacion()[2] });
     }
@@ -322,17 +357,18 @@
       $('.ant').disabled = st.i === 0 && !st.extra;
       $('.desplazar').disabled = !!p;
       pintarPausa();
-      $('.cuenta').disabled = !c.bpm;
-      $('.clic').disabled = !c.bpm;
       cuerpo.scrollTop = 0;
       pintarBotones();
     }
     function pintarBotones() {
-      const c = cancion();
-      $('.clic').setAttribute('aria-pressed', AJ.clic ? 'true' : 'false');
-      $('.cuenta').classList.toggle('activo', Clic.sonando);
-      $('.cuenta span').textContent = Clic.sonando ? 'Parar' : 'Cuenta';
-      $('.cuenta svg').innerHTML = Clic.sonando ? '<path d="M7 7h10v10H7z"/>' : '<path d="M8 5l11 7-11 7z"/>';
+      const c = pausa() ? null : cancion(), base = !!ba.id, suena = base ? !!ba.rep : Clic.sonando;
+      $('.clic').setAttribute('aria-pressed', (base ? conClicBase() : AJ.clic) ? 'true' : 'false');
+      $('.clic').disabled = base ? !Pista.vale(ba.pista) : !c || !c.bpm;
+      $('.cuenta').disabled = base ? !ba.buf : !c || !c.bpm;
+      $('.cuenta').title = base ? 'Base' : 'Cuenta de entrada';
+      $('.cuenta').classList.toggle('activo', suena);
+      $('.cuenta span').textContent = suena ? 'Parar' : !base ? 'Cuenta' : ba.falta ? 'Falta el audio' : ba.buf ? 'Base' : 'Un momento…';
+      $('.cuenta svg').innerHTML = suena ? '<path d="M7 7h10v10H7z"/>' : '<path d="M8 5l11 7-11 7z"/>';
       $('.desplazar').setAttribute('aria-pressed', st.despl ? 'true' : 'false');
       $('.e-vel').hidden = !st.despl;
       if (!c || !c.bpm) $('.luz').classList.remove('late', 'fuerte');
@@ -347,6 +383,7 @@
       if (enCuenta) { k.textContent = numero; k.classList.remove('ver'); void k.offsetWidth; k.classList.add('ver'); }
     }
     function empezarCuenta() {
+      if (ba.id) { lanzarBase(); return; }
       const c = cancion(); if (!c || !c.bpm) return;
       if (Clic.sonando) { Clic.parar(); pintarBotones(); return; }
       const pc = porCompasDe(c.compas);
@@ -363,7 +400,7 @@
       dejar();
       Clic.parar();
       desplazar(false);
-      st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pintar(); mandarMidi();
+      st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pararBase(); prepararBase(); pintar(); mandarMidi();
     }
     const atras = () => ir(st.extra ? st.i : st.i - 1);
     // tocar ahora otra canción (del concierto, i es su índice, o del repertorio) y volver después
@@ -375,7 +412,7 @@
       Clic.parar(); desplazar(false);
       st.extra = id; st.vuelta = vuelta; st.desde = Date.now(); st.sono = false;
       if (i != null && i > st.i) st.hechas.add(i);
-      pintar(); mandarMidi();
+      pararBase(); prepararBase(); pintar(); mandarMidi();
     }
     function pintarLista() {
       const q = $('.e-buscar').value.trim().toLowerCase(), k = st.k, n = nMain();
@@ -469,6 +506,12 @@
     };
     $('.cuenta').onclick = empezarCuenta;
     $('.clic').onclick = () => {
+      if (ba.id) {                 // el clic de la base se guarda con ella
+        ba.pista = Object.assign({}, ba.pista, { clic: !ba.pista.clic });
+        if (ba.rep) ba.rep.conClic(ba.pista.clic);
+        Pista.canciones.ponerPista(ba.id, ba.pista).catch(e => console.warn(e));
+        pintarBotones(); return;
+      }
       AJ.clic = !AJ.clic; guardarAj();
       if (Clic.sonando) { Clic.parar(); if (AJ.clic) empezarCuenta(); }
       pintarBotones();
@@ -494,7 +537,10 @@
         const c = cancion();
         gr.nombre = trG('Ensayo') + ' · ' + (st.ids.length > 1 && st.nombre ? st.nombre : (c && c.titulo) || 'Directo');
         gr.datos = { app: 'directo', concierto: st.nombre || null, canciones: st.ids.map(id => (D.canciones.get(id) || {}).titulo).filter(Boolean).slice(0, 40) };
-        gr.rec = await G.grabar({ ctx, fuente: M.salida, flujo, maxSeg: G.MAX_SEG || 600,
+        // el clic de la app y, si hay, la base (sin su clic)
+        gr.fuente = ctx.createGain(); gr.de = [M.salida, Pista.mesa(ctx).musica];
+        gr.de.forEach(n => n.connect(gr.fuente));
+        gr.rec = await G.grabar({ ctx, fuente: gr.fuente, flujo, maxSeg: G.MAX_SEG || 600,
           alLimite: () => { pararEnsayo(); if (G.aviso) G.aviso(trG('Máximo 10 minutos por grabación')); } });
         if (G.consejoAuriculares) G.consejoAuriculares();
         gr.reloj = setInterval(pintarGrabar, 250);
@@ -507,6 +553,7 @@
       gr.ocupado = true; gr.rec = null; clearInterval(gr.reloj); pintarGrabar();
       const ctx = M.ctx();
       const toma = await r.parar((ctx.outputLatency || 0) + (ctx.baseLatency || 0));
+      gr.de.forEach(n => { try { n.disconnect(gr.fuente); } catch (e) {} });
       gr.ocupado = false;
       G.panel(toma, { nombre: gr.nombre, datos: gr.datos, fuenteNombre: 'Clic', clave: M.APP.prefijo || 'musica-directo',
         texto: 'Directo · ' + location.origin + location.pathname });
@@ -542,7 +589,7 @@
       el.hidden = false;
       document.documentElement.classList.add('en-escena');
       conMidi = !!(S && (S.elegida() || {}).conectada);
-      pintar(); mandarMidi();
+      prepararBase(true); pintar(); mandarMidi();
       tic(); st.reloj = setInterval(tic, 1000);
       M.despierto(true);
       try { if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen({ navigationUI: 'hide' })
@@ -555,7 +602,7 @@
       if (el.hidden) return;
       dejar(); st.cierre = Date.now();
       if (af) afinador(false);
-      Clic.parar(); desplazar(false); quitarHojas();
+      Clic.parar(); soltarBase(); desplazar(false); quitarHojas();
       clearInterval(st.reloj);
       if (gr.rec) pararEnsayo();
       el.hidden = true;
@@ -565,9 +612,9 @@
       if (!desdeHistoria && history.state && history.state.escena) history.back();
     }
     window.addEventListener('popstate', () => cerrar(true));
-    M.on('canciones', () => { if (!el.hidden) pintar(); });
+    M.on('canciones', () => { if (!el.hidden) { prepararBase(); pintar(); } });
     el.tabIndex = -1;
-    return { el, abrir, cerrar, darTono, get enLista() { return !$('.e-lista').hidden; }, verLista, get afinando() { return !!af; }, afinador, avanzar, volver, empezarCuenta, pintarBotones, get abierta() { return !el.hidden; },
+    return { el, abrir, cerrar, darTono, get enLista() { return !$('.e-lista').hidden; }, verLista, get afinando() { return !!af; }, afinador, avanzar, volver, empezarCuenta, pararBase, pintarBotones, get abierta() { return !el.hidden; },
       clic() { $('.clic').click(); } };
   }
 
@@ -655,6 +702,9 @@
             <label class="fila">Tamaño de la letra <input type="range" name="letra" min="0.6" max="3" step="0.05"></label>
           </div>
         </div>
+        <h3 class="sub">Clic en un oído</h3>
+        <p class="nota">Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».</p>
+        <div class="oidos"></div>
         <h3 class="sub">Tu pedal</h3>
         <p class="nota">Los pedales Bluetooth para pasar páginas funcionan como un teclado: empareja el pedal con el móvil o el ordenador y ya está. Por defecto, Avanzar = Av Pág, → o ↓ y Volver = Re Pág, ← o ↑. Si el tuyo manda otras teclas, enséñaselas aquí.</p>
         <div class="pedal">
@@ -670,6 +720,7 @@
         <p class="nota">Al llegar a cada canción, tu pedalera o teclado cambia a su sonido. El número se pone en la ficha de la canción.</p>
         <div class="midi-salida"></div>`;
       if (window.MidiSalida) MidiSalida.listo.then(() => MidiSalida.ajustes(caja.querySelector('.midi-salida')));
+      Pista.oidos(caja.querySelector('.oidos'), { clase: 'boton', concierto: true });
       const f = n => caja.querySelector(`[name="${n}"]`);
       caja.querySelectorAll('[name="modo"]').forEach(r => { r.checked = r.value === AJ.modo; });
       caja.querySelectorAll('[name="tema"]').forEach(r => { r.checked = r.value === AJ.tema; });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Ciemne nuty",
 "Sin título": "Bez tytułu",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Zostają na tym urządzeniu i nie są wysyłane do zespołu. Transpozycja ich nie zmienia.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nut nie ma w tej kopii: zapisz je kopią zapasową na dole strony."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Nut nie ma w tej kopii: zapisz je kopią zapasową na dole strony.",
+"Clic en un oído": "Klik w jednym uchu",
+"Base": "Podkład",
+"Falta el audio": "Brak dźwięku",
+"Elegir un archivo": "Wybierz plik",
+"Tocar este audio en el escenario": "Odtwarzaj to nagranie na scenie",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Uruchamia się przyciskiem „Podkład” lub pedałem i sam zatrzymuje się na końcu. Transpozycja go nie zmienia.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Dla utworów z podkładem: połącz nagranie w karcie utworu i zaznacz „Odtwarzaj to nagranie na scenie”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Nagrania nie ma już w Practica: wybierz je ponownie.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Nie można otworzyć tego pliku. Wypróbuj MP3, M4A, WAV, OGG lub FLAC.",
+"No queda sitio en este aparato.": "Na tym urządzeniu nie ma już miejsca.",
+"Un momento…": "Chwileczkę…"
 });

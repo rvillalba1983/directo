@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "गाढा स्वरलिपि",
 "Sin título": "शीर्षकविहीन",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "यी यही डिभाइसमा रहन्छन्, ब्यान्डलाई पठाइँदैन। सुर सार्दा बदलिँदैनन्।",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि यो प्रतिमा छैन: पृष्ठको तल रहेको ब्याकअपबाट सुरक्षित गर्नुहोस्।"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "स्वरलिपि यो प्रतिमा छैन: पृष्ठको तल रहेको ब्याकअपबाट सुरक्षित गर्नुहोस्।",
+"Clic en un oído": "एउटा कानमा क्लिक",
+"Base": "ट्र्याक",
+"Falta el audio": "अडियो छैन",
+"Elegir un archivo": "फाइल छान्नुहोस्",
+"Tocar este audio en el escenario": "यो अडियो मञ्चमा बजाउनुहोस्",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ट्र्याक” बटन वा पेडलले सुरु हुन्छ र अन्त्यमा आफैँ रोकिन्छ। ट्रान्सपोज गर्दा बदलिँदैन।",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "ब्याकिङ ट्र्याक भएका गीतका लागि: गीतको कार्डमा अडियो जोड्नुहोस् र “यो अडियो मञ्चमा बजाउनुहोस्” मा चिन्ह लगाउनुहोस्।",
+"El audio ya no está en Practica: vuelve a elegirlo.": "अडियो अब Practica मा छैन: फेरि छान्नुहोस्।",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "त्यो फाइल खोल्न सकिँदैन। MP3, M4A, WAV, OGG वा FLAC प्रयास गर्नुहोस्।",
+"No queda sitio en este aparato.": "यो डिभाइसमा ठाउँ बाँकी छैन।",
+"Un momento…": "एक छिन…"
 });

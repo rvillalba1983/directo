@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "ਗੂੜ੍ਹੀ ਸੁਰਲਿਪੀ",
 "Sin título": "ਬਿਨਾਂ ਸਿਰਲੇਖ",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "ਇਹ ਇਸੇ ਡਿਵਾਈਸ ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ, ਬੈਂਡ ਨੂੰ ਨਹੀਂ ਭੇਜੀਆਂ ਜਾਂਦੀਆਂ। ਸੁਰ ਬਦਲਣ ਨਾਲ ਨਹੀਂ ਬਦਲਦੀਆਂ।",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ਸੁਰਲਿਪੀ ਇਸ ਕਾਪੀ ਵਿੱਚ ਨਹੀਂ ਹੈ: ਇਸਨੂੰ ਸਫ਼ੇ ਦੇ ਹੇਠਾਂ ਵਾਲੇ ਬੈਕਅੱਪ ਨਾਲ ਸੰਭਾਲੋ।"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "ਸੁਰਲਿਪੀ ਇਸ ਕਾਪੀ ਵਿੱਚ ਨਹੀਂ ਹੈ: ਇਸਨੂੰ ਸਫ਼ੇ ਦੇ ਹੇਠਾਂ ਵਾਲੇ ਬੈਕਅੱਪ ਨਾਲ ਸੰਭਾਲੋ।",
+"Clic en un oído": "ਇੱਕ ਕੰਨ ਵਿੱਚ ਕਲਿੱਕ",
+"Base": "ਟ੍ਰੈਕ",
+"Falta el audio": "ਆਡੀਓ ਨਹੀਂ ਹੈ",
+"Elegir un archivo": "ਫ਼ਾਈਲ ਚੁਣੋ",
+"Tocar este audio en el escenario": "ਇਹ ਆਡੀਓ ਸਟੇਜ ਉੱਤੇ ਚਲਾਓ",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ਟ੍ਰੈਕ” ਬਟਨ ਜਾਂ ਪੈਡਲ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਅੰਤ ਵਿੱਚ ਆਪੇ ਰੁਕ ਜਾਂਦਾ ਹੈ। ਟ੍ਰਾਂਸਪੋਜ਼ ਕਰਨ ਨਾਲ ਨਹੀਂ ਬਦਲਦਾ।",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "ਬੈਕਿੰਗ ਟ੍ਰੈਕ ਵਾਲੇ ਗੀਤਾਂ ਲਈ: ਗੀਤ ਦੇ ਕਾਰਡ ਵਿੱਚ ਆਡੀਓ ਜੋੜੋ ਅਤੇ “ਇਹ ਆਡੀਓ ਸਟੇਜ ਉੱਤੇ ਚਲਾਓ” ਉੱਤੇ ਨਿਸ਼ਾਨ ਲਾਓ।",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ਆਡੀਓ ਹੁਣ Practica ਵਿੱਚ ਨਹੀਂ ਹੈ: ਦੁਬਾਰਾ ਚੁਣੋ।",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "ਉਹ ਫ਼ਾਈਲ ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕਦੀ। MP3, M4A, WAV, OGG ਜਾਂ FLAC ਅਜ਼ਮਾਓ।",
+"No queda sitio en este aparato.": "ਇਸ ਡਿਵਾਈਸ ਵਿੱਚ ਥਾਂ ਨਹੀਂ ਬਚੀ।",
+"Un momento…": "ਇੱਕ ਪਲ…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "深色樂譜",
 "Sin título": "無標題",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "它們只留在此裝置上，不會傳給樂團。移調時不會改變。",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "此副本不包含樂譜：請用頁面底部的備份來儲存。"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "此副本不包含樂譜：請用頁面底部的備份來儲存。",
+"Clic en un oído": "單耳節拍聲",
+"Base": "伴奏",
+"Falta el audio": "缺少音訊",
+"Elegir un archivo": "選擇檔案",
+"Tocar este audio en el escenario": "在舞台上播放此音訊",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "用「伴奏」按鈕或踏板啟動，結束時自動停止。移調不會改變它。",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "有伴奏的歌曲：在歌曲卡片中連結音訊，並勾選「在舞台上播放此音訊」。",
+"El audio ya no está en Practica: vuelve a elegirlo.": "該音訊已不在 Practica 中：請重新選擇。",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "該文件無法開啟。嘗試 MP3、M4A、WAV、OGG 或 FLAC。",
+"No queda sitio en este aparato.": "此裝置沒有剩餘空間了。",
+"Un momento…": "請稍候…"
 });

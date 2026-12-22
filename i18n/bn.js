@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "গাঢ় স্বরলিপি",
 "Sin título": "শিরোনামহীন",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "এগুলো এই ডিভাইসেই থাকে, ব্যান্ডকে পাঠানো হয় না। সুর বদলালে বদলায় না।",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "স্বরলিপি এই কপিতে নেই: পৃষ্ঠার নিচের ব্যাকআপ দিয়ে সংরক্ষণ করুন।"
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "স্বরলিপি এই কপিতে নেই: পৃষ্ঠার নিচের ব্যাকআপ দিয়ে সংরক্ষণ করুন।",
+"Clic en un oído": "এক কানে ক্লিক",
+"Base": "ট্র্যাক",
+"Falta el audio": "অডিও নেই",
+"Elegir un archivo": "ফাইল বাছুন",
+"Tocar este audio en el escenario": "এই অডিও মঞ্চে বাজান",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“ট্র্যাক” বোতাম বা প্যাডেল দিয়ে শুরু হয় এবং শেষে নিজেই থামে। ট্রান্সপোজ করলে বদলায় না।",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "ব্যাকিং ট্র্যাকওয়ালা গানের জন্য: গানের কার্ডে অডিও যুক্ত করুন এবং “এই অডিও মঞ্চে বাজান” চিহ্নিত করুন।",
+"El audio ya no está en Practica: vuelve a elegirlo.": "অডিওটি আর Practica-তে নেই: আবার বাছুন।",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "যে ফাইল খোলা যাবে না. MP3, M4A, WAV, OGG বা FLAC ব্যবহার করে দেখুন।",
+"No queda sitio en este aparato.": "এই ডিভাইসে আর জায়গা নেই।",
+"Un momento…": "এক মুহূর্ত…"
 });

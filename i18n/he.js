@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "תווים כהים",
 "Sin título": "ללא שם",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "הם נשארים במכשיר הזה ולא נשלחים ללהקה. הם לא משתנים בטרנספוזיציה.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "התווים לא נכללים בעותק הזה: שמרו אותם עם הגיבוי שבתחתית העמוד."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "התווים לא נכללים בעותק הזה: שמרו אותם עם הגיבוי שבתחתית העמוד.",
+"Clic en un oído": "קליק באוזן אחת",
+"Base": "פלייבק",
+"Falta el audio": "חסר שמע",
+"Elegir un archivo": "בחירת קובץ",
+"Tocar este audio en el escenario": "להשמיע את השמע הזה על הבמה",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "מתחיל בלחצן «פלייבק» או בדוושה ונעצר לבד בסוף. טרנספוזיציה לא משנה אותו.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "לשירים עם פלייבק: יש לקשר את השמע בכרטיס השיר ולסמן «להשמיע את השמע הזה על הבמה».",
+"El audio ya no está en Practica: vuelve a elegirlo.": "השמע כבר לא נמצא ב-Practica: יש לבחור אותו שוב.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "לא ניתן לפתוח את הקובץ הזה. נסה MP3, M4A, WAV, OGG או FLAC.",
+"No queda sitio en este aparato.": "לא נשאר מקום במכשיר הזה.",
+"Un momento…": "רגע…"
 });

@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Mørke noder",
 "Sin título": "Uden titel",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "De bliver på denne enhed og sendes ikke til bandet. De ændres ikke, når du transponerer.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Noderne er ikke med i denne kopi: gem dem med sikkerhedskopien nederst på siden."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Noderne er ikke med i denne kopi: gem dem med sikkerhedskopien nederst på siden.",
+"Clic en un oído": "Klik i det ene øre",
+"Base": "Track",
+"Falta el audio": "Lyden mangler",
+"Elegir un archivo": "Vælg en fil",
+"Tocar este audio en el escenario": "Afspil denne lyd på scenen",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "Startes med knappen “Track” eller pedalen og stopper selv til sidst. Transponering ændrer det ikke.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Til sange med backingtrack: tilknyt lyden på sangkortet, og sæt flueben ved “Afspil denne lyd på scenen”.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Lyden er ikke længere i Practica: vælg den igen.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "Den fil kan ikke åbnes. Prøv MP3, M4A, WAV, OGG eller FLAC.",
+"No queda sitio en este aparato.": "Der er ikke mere plads på denne enhed.",
+"Un momento…": "Et øjeblik…"
 });

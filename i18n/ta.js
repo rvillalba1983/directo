@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "இருண்ட இசைக் குறிப்பு",
 "Sin título": "தலைப்பு இல்லை",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "இவை இந்தச் சாதனத்திலேயே இருக்கும், குழுவுக்கு அனுப்பப்படாது. சுருதி மாற்றினாலும் மாறாது.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "இசைக் குறிப்புகள் இந்த நகலில் இல்லை: பக்கத்தின் கீழுள்ள காப்புப்பிரதியால் சேமிக்கவும்."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "இசைக் குறிப்புகள் இந்த நகலில் இல்லை: பக்கத்தின் கீழுள்ள காப்புப்பிரதியால் சேமிக்கவும்.",
+"Clic en un oído": "ஒரு காதில் கிளிக்",
+"Base": "டிராக்",
+"Falta el audio": "ஆடியோ இல்லை",
+"Elegir un archivo": "கோப்பைத் தேர்ந்தெடு",
+"Tocar este audio en el escenario": "இந்த ஆடியோவை மேடையில் இயக்கு",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“டிராக்” பொத்தான் அல்லது பெடலால் தொடங்கி, முடிவில் தானே நிற்கும். சுருதி மாற்றினாலும் இது மாறாது.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "பின்னணி டிராக் உள்ள பாடல்களுக்கு: பாடல் அட்டையில் ஆடியோவை இணைத்து “இந்த ஆடியோவை மேடையில் இயக்கு” என்பதைக் குறிக்கவும்.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "ஆடியோ இப்போது Practica-வில் இல்லை: மீண்டும் தேர்ந்தெடுக்கவும்.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "அந்தக் கோப்பைத் திறக்க முடியாது. MP3, M4A, WAV, OGG அல்லது FLAC ஐ முயற்சிக்கவும்.",
+"No queda sitio en este aparato.": "இந்தச் சாதனத்தில் இடமில்லை.",
+"Un momento…": "ஒரு நொடி…"
 });

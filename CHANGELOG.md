@@ -12,6 +12,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Bases en el escenario: una canción puede llevar su audio («Tocar este audio en el escenario») y lanzarlo con el botón «Base» o el pedal, con cuenta de entrada y el clic en un solo oído. Se para sola al acabar. El audio se elige desde la ficha o viene de Practica, se queda en el aparato, y «¿Todo listo?» avisa si falta (piezas comunes `pista.js` y `pulso.js` de musica-comun).
 - Partituras y fotos en cada canción: se añaden desde un PDF o desde la cámara, se ordenan y se giran, y en el escenario salen en grande y se pasan con el pedal, tocando a los lados o solas. Con dos páginas a la vez en pantallas anchas y en oscuro para la noche. Se quedan en el aparato: no viajan al compartir (pieza común `partituras.js` de musica-comun).
 - «Audición de alumnos» en Conciertos: turnos con alumno, obra, autor, instrumento y duración, programa de mano, guion para el profesor y pantalla para la sala (pieza común `audicion.js` de musica-comun).
 - «Rider y plano» en cada concierto: se dibuja cómo se coloca el grupo y salen solos los canales, los monitores y el material para el técnico. En PDF, imagen o texto; se puede copiar de otro concierto. Va con el concierto al compartirlo, menos el contacto.

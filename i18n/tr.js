@@ -299,5 +299,16 @@ I18N.add({
 "Partitura en oscuro": "Koyu nota",
 "Sin título": "Adsız",
 "Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.": "Bu cihazda kalırlar, gruba gönderilmezler. Transpoze edince değişmezler.",
-"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notalar bu kopyada yok: onları sayfanın altındaki yedekleme ile kaydet."
+"Las partituras no van en esta copia: guárdalas con la copia de seguridad del pie de la página.": "Notalar bu kopyada yok: onları sayfanın altındaki yedekleme ile kaydet.",
+"Clic en un oído": "Tek kulakta klik",
+"Base": "Altyapı",
+"Falta el audio": "Ses eksik",
+"Elegir un archivo": "Dosya seç",
+"Tocar este audio en el escenario": "Bu sesi sahnede çal",
+"Se lanza con el botón «Base» o con el pedal y se para sola al acabar. Al transportar no cambia.": "“Altyapı” düğmesiyle veya pedalla başlar, bitince kendiliğinden durur. Transpoze etmek onu değiştirmez.",
+"Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».": "Altyapılı şarkılar için: şarkı kartında sesi bağla ve “Bu sesi sahnede çal” seçeneğini işaretle.",
+"El audio ya no está en Practica: vuelve a elegirlo.": "Ses artık Practica'da yok: yeniden seç.",
+"No se puede abrir ese archivo. Prueba con MP3, M4A, WAV, OGG o FLAC.": "O dosya açılamıyor. MP3, M4A, WAV, OGG veya FLAC'ı deneyin.",
+"No queda sitio en este aparato.": "Bu cihazda yer kalmadı.",
+"Un momento…": "Bir saniye…"
 });
