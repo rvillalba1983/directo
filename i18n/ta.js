@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "பாடல்களின் நீளத்தை எழுதினால் முடியும் நேரம் தெரியும்.",
 "Empezar de cero": "பூஜ்யத்திலிருந்து தொடங்கு",
 "Afinador": "சுருதி கருவி",
-"Afinar": "சுருதி சேர்"
+"Afinar": "சுருதி சேர்",
+"Rider y plano": "ரைடரும் வரைபடமும்",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "கச்சேரியைக் குழுவுடன் பகிரும்போது வரைபடமும் செல்லும். தொடர்பு ரைடரில் இருக்கும், ஆனால் குழுவிற்கு அனுப்பப்படாது."
 });

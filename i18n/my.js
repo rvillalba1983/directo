@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "သီချင်းအရှည်များ ရေးပါက ဘယ်အချိန်ပြီးမည်ကို မြင်ရမည်။",
 "Empezar de cero": "သုညမှ စပါ",
 "Afinador": "အသံညှိကိရိယာ",
-"Afinar": "အသံညှိ"
+"Afinar": "အသံညှိ",
+"Rider y plano": "ရိုက်ဒါနှင့် ပုံစံ",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ဖျော်ဖြေပွဲကို တီးဝိုင်းနှင့် မျှဝေသည့်အခါ ပုံစံလည်း ပါသွားသည်။ ဆက်သွယ်ရန်သည် ရိုက်ဒါတွင် ပါသော်လည်း တီးဝိုင်းသို့ မပို့ပါ။"
 });

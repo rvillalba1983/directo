@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "הזינו את אורך השירים ותראו מתי תסיימו.",
 "Empezar de cero": "להתחיל מאפס",
 "Afinador": "כלי כוונון",
-"Afinar": "כוונון"
+"Afinar": "כוונון",
+"Rider y plano": "ריידר ותרשים במה",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "התרשים הולך עם ההופעה כשמשתפים אותה עם הלהקה. איש הקשר מופיע בריידר אבל לא נשלח ללהקה."
 });

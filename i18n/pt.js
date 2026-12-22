@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Põe a duração das músicas e verás a que horas acabas.",
 "Empezar de cero": "Começar do zero",
 "Afinador": "Afinador",
-"Afinar": "Afinar"
+"Afinar": "Afinar",
+"Rider y plano": "Rider e mapa de palco",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "O mapa vai com o show quando você o compartilha com a banda. O contato aparece no rider, mas não é enviado à banda."
 });

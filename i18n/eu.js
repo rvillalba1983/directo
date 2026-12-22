@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Jarri abestien iraupena, eta zer ordutan amaituko duzun ikusiko duzu.",
 "Empezar de cero": "Zerotik hasi",
 "Afinador": "Afinagailua",
-"Afinar": "Afinatu"
+"Afinar": "Afinatu",
+"Rider y plano": "Riderra eta planoa",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Planoa kontzertuarekin doa taldearekin partekatzen duzunean. Kontaktua riderrean agertzen da, baina ez zaio taldeari bidaltzen."
 });

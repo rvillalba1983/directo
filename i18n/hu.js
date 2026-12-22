@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Írd be a dalok hosszát, és látod, mikor végzel.",
 "Empezar de cero": "Kezdés nulláról",
 "Afinador": "Hangoló",
-"Afinar": "Hangolás"
+"Afinar": "Hangolás",
+"Rider y plano": "Rider és színpadterv",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "A terv a koncerttel együtt megy, amikor megosztod a zenekarral. Az elérhetőség a rideren szerepel, de a zenekarnak nem küldjük el."
 });

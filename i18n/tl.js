@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Ilagay ang haba ng mga kanta para makita kung kailan matatapos.",
 "Empezar de cero": "Magsimula sa zero",
 "Afinador": "Tuner",
-"Afinar": "Itono"
+"Afinar": "Itono",
+"Rider y plano": "Rider at plano",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Kasama ng konsiyerto ang plano kapag ibinahagi mo ito sa banda. Nasa rider ang contact pero hindi ito ipinapadala sa banda."
 });

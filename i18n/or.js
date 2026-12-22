@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "ଗୀତର ଅବଧି ଲେଖନ୍ତୁ ଓ ଦେଖନ୍ତୁ କେବେ ଶେଷ ହେବ।",
 "Empezar de cero": "ଶୂନ୍ୟରୁ ଆରମ୍ଭ",
 "Afinador": "ଟ୍ୟୁନର",
-"Afinar": "ସୁର ମିଳାନ୍ତୁ"
+"Afinar": "ସୁର ମିଳାନ୍ତୁ",
+"Rider y plano": "ରାଇଡର ଓ ନକ୍ସା",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ବ୍ୟାଣ୍ଡ ସହ କନସର୍ଟ ସେୟାର କଲେ ନକ୍ସା ମଧ୍ୟ ସାଙ୍ଗରେ ଯାଏ। ଯୋଗାଯୋଗ ରାଇଡରରେ ଦେଖାଯାଏ, କିନ୍ତୁ ବ୍ୟାଣ୍ଡକୁ ପଠାଯାଏ ନାହିଁ।"
 });

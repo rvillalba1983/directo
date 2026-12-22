@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Isi tempoh lagu untuk melihat bila tamat.",
 "Empezar de cero": "Mula dari sifar",
 "Afinador": "Penala",
-"Afinar": "Tala"
+"Afinar": "Tala",
+"Rider y plano": "Rider dan pelan",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Pelan dihantar bersama konsert apabila anda berkongsi dengan band. Hubungan ada dalam rider, tetapi tidak dihantar kepada band."
 });

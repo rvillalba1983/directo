@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "곡 길이를 적으면 끝나는 시각이 보여요.",
 "Empezar de cero": "처음부터",
 "Afinador": "튜너",
-"Afinar": "조율"
+"Afinar": "조율",
+"Rider y plano": "라이더와 배치도",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "공연을 밴드와 공유하면 배치도도 함께 갑니다. 연락처는 라이더에 나오지만 밴드에게 보내지지 않습니다."
 });

@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Weka urefu wa nyimbo uone utamaliza saa ngapi.",
 "Empezar de cero": "Anza kutoka sifuri",
 "Afinador": "Kilinganishi",
-"Afinar": "Linganisha"
+"Afinar": "Linganisha",
+"Rider y plano": "Rider na mpango",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Mpango huenda pamoja na tamasha unapolishiriki na bendi. Mawasiliano huonekana kwenye rider, lakini hayatumwi kwa bendi."
 });

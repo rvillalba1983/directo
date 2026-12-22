@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Faka ubude bezingoma ubone ukuthi uzoqeda nini.",
 "Empezar de cero": "Qala kuziro",
 "Afinador": "Isishuni",
-"Afinar": "Shuna"
+"Afinar": "Shuna",
+"Rider y plano": "I-rider nepulani",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Ipulani ihamba nekhonsathi uma uyabelana nebhendi. Oxhumana naye uvela ku-rider, kodwa akathunyelwa ebhendini."
 });

@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Eusian panjang lagu sangkan katingali réngsé jam sabaraha.",
 "Empezar de cero": "Mimitian ti nol",
 "Afinador": "Panyetém",
-"Afinar": "Setém"
+"Afinar": "Setém",
+"Rider y plano": "Rider jeung dénah",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Dénah miluan jeung konser nalika dibagikeun ka band. Kontak aya dina rider, tapi teu dikirim ka band."
 });

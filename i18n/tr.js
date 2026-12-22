@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Şarkıların süresini yaz, kaçta biteceğini gör.",
 "Empezar de cero": "Sıfırdan başla",
 "Afinador": "Akort aleti",
-"Afinar": "Akort et"
+"Afinar": "Akort et",
+"Rider y plano": "Rider ve sahne planı",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konseri grupla paylaştığında plan da gider. İletişim bilgisi rider'da görünür ama gruba gönderilmez."
 });

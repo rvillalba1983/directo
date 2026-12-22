@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Kirjoita kappaleiden kestot, niin näet, milloin lopetat.",
 "Empezar de cero": "Aloita nollasta",
 "Afinador": "Viritysmittari",
-"Afinar": "Viritä"
+"Afinar": "Viritä",
+"Rider y plano": "Raideri ja lavakartta",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Lavakartta kulkee keikan mukana, kun jaat sen bändille. Yhteystieto näkyy raiderissa, mutta sitä ei lähetetä bändille."
 });

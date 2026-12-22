@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "گانوں کا دورانیہ لکھیں اور دیکھیں کب ختم ہوگا۔",
 "Empezar de cero": "صفر سے شروع کریں",
 "Afinador": "ٹیونر",
-"Afinar": "سُر ملائیں"
+"Afinar": "سُر ملائیں",
+"Rider y plano": "رائیڈر اور نقشہ",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "جب آپ کنسرٹ بینڈ کے ساتھ شیئر کرتے ہیں تو نقشہ ساتھ جاتا ہے۔ رابطہ رائیڈر میں آتا ہے مگر بینڈ کو نہیں بھیجا جاتا۔"
 });

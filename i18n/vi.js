@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Nhập thời lượng bài hát để xem mấy giờ xong.",
 "Empezar de cero": "Bắt đầu lại từ đầu",
 "Afinador": "Máy lên dây",
-"Afinar": "Lên dây"
+"Afinar": "Lên dây",
+"Rider y plano": "Rider và sơ đồ",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Sơ đồ đi kèm buổi diễn khi bạn chia sẻ với ban nhạc. Thông tin liên hệ có trong rider nhưng không gửi cho ban nhạc."
 });

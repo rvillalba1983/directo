@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "مدت آهنگ‌ها را بنویس تا ببینی کی تمام می‌کنی.",
 "Empezar de cero": "شروع از صفر",
 "Afinador": "کوک‌کننده",
-"Afinar": "کوک کن"
+"Afinar": "کوک کن",
+"Rider y plano": "رایدر و نقشه",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "وقتی کنسرت را با گروه به اشتراک می‌گذاری نقشه هم همراهش می‌رود. تماس در رایدر می‌آید ولی برای گروه فرستاده نمی‌شود."
 });

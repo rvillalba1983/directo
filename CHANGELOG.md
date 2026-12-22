@@ -6,12 +6,14 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 ## [Sin publicar]
 
 ### Corregido
+- Recibir un concierto que ya tienes, enviado desde una versión sin rider, no borra el tuyo.
 - Recibir una versión más nueva de una canción ya no borra lo tuyo: se mezcla campo a campo y, si los dos habéis tocado lo mismo, lo tuyo se guarda.
 - Abrir y cerrar una canción sin cambiarla ya no la marca como más nueva que la de la banda.
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
 - «Audición de alumnos» en Conciertos: turnos con alumno, obra, autor, instrumento y duración, programa de mano, guion para el profesor y pantalla para la sala (pieza común `audicion.js` de musica-comun).
+- «Rider y plano» en cada concierto: se dibuja cómo se coloca el grupo y salen solos los canales, los monitores y el material para el técnico. En PDF, imagen o texto; se puede copiar de otro concierto. Va con el concierto al compartirlo, menos el contacto.
 - Cambio de sonido por MIDI: cada canción puede llevar su número de programa (y canal y banco) en «Solo para mí», y al llegar a ella en el escenario se manda a la pedalera o al teclado conectado. El aparato se elige en «Escenario y pedal».
 - Escenario: afinador con la afinación de cada canción (en una pausa, la de la siguiente). Reconoce sola la cuerda, y al tocarla en pantalla suena. También con el pedal.
 - Escenario: reloj del concierto. Con el tiempo pactado cuenta lo que queda y, con la duración de las canciones, dice a qué hora acabas y si te vas a pasar. Si sales un momento a mitad del concierto, sigue contando.

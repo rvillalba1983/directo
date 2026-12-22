@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "أدخل مدة الأغاني لترى متى ستنتهي.",
 "Empezar de cero": "البدء من الصفر",
 "Afinador": "الموالف",
-"Afinar": "دوزن"
+"Afinar": "دوزن",
+"Rider y plano": "الرايدر والمخطط",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "يذهب المخطط مع الحفلة عندما تشاركها مع الفرقة. تظهر جهة الاتصال في الرايدر لكنها لا تُرسل إلى الفرقة."
 });

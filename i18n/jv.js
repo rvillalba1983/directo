@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Isi dawane lagu supaya katon rampung jam pira.",
 "Empezar de cero": "Miwiti saka nol",
 "Afinador": "Penyetem",
-"Afinar": "Setem"
+"Afinar": "Setem",
+"Rider y plano": "Rider lan denah",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Denah mèlu konser nalika kokbagi karo band. Kontak katon ing rider, nanging ora dikirim menyang band."
 });

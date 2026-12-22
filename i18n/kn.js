@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "ಹಾಡುಗಳ ಅವಧಿ ಬರೆದರೆ ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ ಕಾಣುತ್ತದೆ.",
 "Empezar de cero": "ಸೊನ್ನೆಯಿಂದ ಪ್ರಾರಂಭಿಸಿ",
 "Afinador": "ಟ್ಯೂನರ್",
-"Afinar": "ಶ್ರುತಿ ಮಾಡಿ"
+"Afinar": "ಶ್ರುತಿ ಮಾಡಿ",
+"Rider y plano": "ರೈಡರ್ ಮತ್ತು ನಕ್ಷೆ",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ಕಛೇರಿಯನ್ನು ಬ್ಯಾಂಡ್ ಜೊತೆ ಹಂಚಿಕೊಂಡಾಗ ನಕ್ಷೆಯೂ ಹೋಗುತ್ತದೆ. ಸಂಪರ್ಕ ರೈಡರ್‌ನಲ್ಲಿ ಇರುತ್ತದೆ, ಆದರೆ ಬ್ಯಾಂಡ್‌ಗೆ ಕಳುಹಿಸುವುದಿಲ್ಲ."
 });

@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Enter the length of the songs to see when you will finish.",
 "Empezar de cero": "Start from zero",
 "Afinador": "Tuner",
-"Afinar": "Tune"
+"Afinar": "Tune",
+"Rider y plano": "Rider and stage plot",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "The plot goes with the gig when you share it with the band. The contact appears on the rider but is not sent to the band."
 });

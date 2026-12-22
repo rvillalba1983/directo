@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "പാട്ടുകളുടെ ദൈർഘ്യം എഴുതിയാൽ എപ്പോൾ തീരുമെന്ന് കാണാം.",
 "Empezar de cero": "പൂജ്യത്തിൽ നിന്ന് തുടങ്ങൂ",
 "Afinador": "ട്യൂണർ",
-"Afinar": "ശ്രുതി ചേർക്കൂ"
+"Afinar": "ശ്രുതി ചേർക്കൂ",
+"Rider y plano": "റൈഡറും പ്ലാനും",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "കച്ചേരി ബാൻഡുമായി പങ്കിടുമ്പോൾ പ്ലാനും കൂടെ പോകും. കോൺടാക്റ്റ് റൈഡറിൽ കാണാം, പക്ഷേ ബാൻഡിന് അയയ്ക്കില്ല."
 });

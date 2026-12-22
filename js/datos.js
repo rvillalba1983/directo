@@ -6,7 +6,7 @@
  *   lista(orden)              canciones ordenadas ('titulo' | 'artista' | 'reciente')
  *   guardar(c), borrar(id), nueva(datos)
  *   conciertos                [{id, nombre, fecha, canciones:[ids], bises:[ids], reservas:[ids], pausas:{'p:…': {texto, seg}},
- *                             sala, ciudad, direccion, prueba, salida, tiempo (min), material, privado:{contacto, pago, listo}}]
+ *                             sala, ciudad, direccion, prueba, salida, tiempo (min), material, rider (datos de v1/utilidades/rider.js), privado:{contacto, pago, listo, rider}}]
  *                             (ajustes 'conciertos'). En las listas de ids, 'p:…' es una pausa o un aviso, no una canción.
  *   plano(k) / ponerPlano(k, l)  las tres listas en una sola, con '#bises' y '#reservas' de separadores
  *   guardarConciertos()
@@ -235,7 +235,8 @@ window.Directo = (function () {
         (j.conciertos || []).forEach(k => {
           if (!k || !k.id || !Array.isArray(k.canciones)) return;
           const i = D.conciertos.findIndex(x => x.id === k.id);
-          if (i >= 0) { const p = D.conciertos[i].privado; D.conciertos[i] = p ? Object.assign({}, k, { privado: p }) : k; } else D.conciertos.push(k);
+          // lo privado no viaja, y quien te lo devuelve sin rider (una versión vieja) no te borra el tuyo
+          if (i >= 0) { const v = D.conciertos[i], n = Object.assign({}, k); if (v.privado) n.privado = v.privado; if (v.rider && !n.rider) n.rider = v.rider; D.conciertos[i] = n; } else D.conciertos.push(k);
           idsK.push(k.id); nk++;
         });
       } else {

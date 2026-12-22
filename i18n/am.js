@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "የዘፈኖቹን ርዝመት ጻፍና መቼ እንደምትጨርስ ታያለህ።",
 "Empezar de cero": "ከዜሮ ጀምር",
 "Afinador": "መቃኛ",
-"Afinar": "ቃኝ"
+"Afinar": "ቃኝ",
+"Rider y plano": "ራይደር እና ዕቅድ",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ኮንሰርቱን ለባንዱ ስታጋራ ዕቅዱም አብሮ ይሄዳል። አድራሻው በራይደሩ ላይ ይታያል፣ ግን ለባንዱ አይላክም።"
 });

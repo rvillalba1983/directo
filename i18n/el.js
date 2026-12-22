@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Βάλε τη διάρκεια των τραγουδιών για να δεις πότε θα τελειώσεις.",
 "Empezar de cero": "Από το μηδέν",
 "Afinador": "Κουρδιστήρι",
-"Afinar": "Κούρδισμα"
+"Afinar": "Κούρδισμα",
+"Rider y plano": "Rider και σχέδιο σκηνής",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Το σχέδιο πάει μαζί με τη συναυλία όταν τη μοιράζεσαι με το συγκρότημα. Η επικοινωνία φαίνεται στο rider, αλλά δεν στέλνεται στο συγκρότημα."
 });

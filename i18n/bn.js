@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "কখন শেষ হবে দেখতে গানের দৈর্ঘ্য লেখো।",
 "Empezar de cero": "শূন্য থেকে শুরু",
 "Afinador": "টিউনার",
-"Afinar": "সুর মেলাও"
+"Afinar": "সুর মেলাও",
+"Rider y plano": "রাইডার ও নকশা",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "ব্যান্ডের সঙ্গে কনসার্ট শেয়ার করলে নকশাও সঙ্গে যায়। যোগাযোগ রাইডারে থাকে, কিন্তু ব্যান্ডকে পাঠানো হয় না।"
 });

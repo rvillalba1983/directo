@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Mahnıların müddətini yaz, nə vaxt bitəcəyini gör.",
 "Empezar de cero": "Sıfırdan başla",
 "Afinador": "Kökləyici",
-"Afinar": "Köklə"
+"Afinar": "Köklə",
+"Rider y plano": "Rayder və səhnə planı",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Konserti qrupla paylaşanda plan da gedir. Əlaqə rayderdə görünür, amma qrupa göndərilmir."
 });

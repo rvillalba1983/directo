@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Wpisz długość utworów, a zobaczysz, o której skończysz.",
 "Empezar de cero": "Zacznij od zera",
 "Afinador": "Stroik",
-"Afinar": "Strój"
+"Afinar": "Strój",
+"Rider y plano": "Rider i plan sceny",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "Plan idzie razem z koncertem, gdy udostępniasz go zespołowi. Kontakt widać w riderze, ale nie jest wysyłany zespołowi."
 });

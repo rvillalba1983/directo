@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "Inserisci la durata delle canzoni per vedere a che ora finisci.",
 "Empezar de cero": "Ricomincia da zero",
 "Afinador": "Accordatore",
-"Afinar": "Accorda"
+"Afinar": "Accorda",
+"Rider y plano": "Scheda tecnica e stage plan",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "La pianta va con il concerto quando lo condividi con il gruppo. Il contatto compare nella scheda ma non viene inviato al gruppo."
 });

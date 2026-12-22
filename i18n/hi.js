@@ -291,5 +291,7 @@ I18N.add({
 "Pon la duración de las canciones y verás a qué hora acabas.": "गानों की अवधि लिखें और देखें कब खत्म होगा।",
 "Empezar de cero": "शून्य से शुरू करें",
 "Afinador": "ट्यूनर",
-"Afinar": "सुर मिलाएँ"
+"Afinar": "सुर मिलाएँ",
+"Rider y plano": "राइडर और नक्शा",
+"El plano va con el concierto cuando lo compartes con la banda. El contacto sale en el rider, pero no se envía a la banda.": "बैंड के साथ कॉन्सर्ट साझा करने पर नक्शा भी साथ जाता है। संपर्क राइडर में दिखता है, पर बैंड को नहीं भेजा जाता।"
 });
