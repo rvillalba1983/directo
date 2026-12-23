@@ -9,7 +9,7 @@
   const tr = s => (window.I18N && s ? I18N.t(s) : s);
   const CSS = `<style>
 .hl-suelo{font-family:var(--pk-titulo);line-height:1.14;text-transform:uppercase}
-.hl-suelo .cab{font:400 11pt/1.3 var(--pk-letra);text-transform:none;margin-bottom:2mm}
+.hl-suelo .hl-cab{font:400 11pt/1.3 var(--pk-letra);text-transform:none;margin-bottom:2mm}
 .hl-suelo .f{display:flex;gap:.35em;align-items:baseline}
 .hl-suelo .n{min-width:1.1em;opacity:.55;font-size:.6em}
 .hl-suelo .t{overflow-wrap:anywhere}
@@ -43,7 +43,7 @@
 
   function suelo(k, op) {
     const l = filas(k, op.reservas);
-    return CSS + `<div class="hl-suelo${l.length > 26 ? ' dos' : ''}"><div class="cab">${esc(cabecera(k))}</div>` + l.map(f =>
+    return CSS + `<div class="hl-suelo${l.length > 26 ? ' dos' : ''}"><div class="hl-cab">${esc(cabecera(k))}</div>` + l.map(f =>
       f.tipo === 'grupo' ? `<div class="g">${esc(f.texto)}</div>`
         : f.tipo === 'pausa' ? `<div class="p">${esc(conMin(f))}</div>`
           : `<div class="f"><span class="n">${f.n}</span><span class="t">${esc(f.c.titulo)}</span>${op.tono && f.c.tonica != null ? `<span class="k">${esc(texTono(f.c))}${f.c.capo ? ' · ' + f.c.capo : ''}</span>` : ''}</div>`).join('') + '</div>';
