@@ -715,32 +715,30 @@
     crear(caja) {
       caja.innerHTML = `
         <div class="ajustes-e">
-          <div class="perilla">
-            <p class="etiqueta">Al avanzar</p>
+          <details class="plegado"><summary>Al avanzar</summary>
             <label class="si"><input type="radio" name="modo" value="pagina"> Baja la letra y, al final, pasa a la siguiente canción</label>
             <label class="si"><input type="radio" name="modo" value="cancion"> Pasa directamente a la siguiente canción</label>
             <label class="si"><input type="checkbox" name="tocar"> Tocar a los lados de la letra también avanza o vuelve</label>
-          </div>
-          <div class="perilla">
-            <p class="etiqueta">Cuenta y clic</p>
+          </details>
+          <details class="plegado"><summary>Cuenta y clic</summary>
             <label class="fila">Compases de cuenta <select name="cuenta"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="4">4</option></select></label>
             <label class="si"><input type="checkbox" name="clic"> Clic durante toda la canción (con auriculares)</label>
             <label class="si"><input type="checkbox" name="luz"> Luz que late al tempo</label>
             <label class="si"><input type="checkbox" name="desplazar"> Bajar la letra sola al acabar la cuenta (si la canción tiene duración)</label>
             <label class="fila">Volumen del clic <input type="range" name="vol" min="0.1" max="1" step="0.05"></label>
             <button type="button" class="boton probar-clic">Probar el clic</button>
-          </div>
-          <div class="perilla">
-            <p class="etiqueta">Pantalla</p>
+          </details>
+          <details class="plegado"><summary>Pantalla</summary>
             <label class="si"><input type="radio" name="tema" value="noche"> Noche: letras claras sobre negro</label>
             <label class="si"><input type="radio" name="tema" value="dia"> Día: negro sobre blanco, para tocar al sol</label>
             <label class="fila">Tamaño de la letra <input type="range" name="letra" min="0.6" max="3" step="0.05"></label>
-          </div>
+          </details>
         </div>
-        <h3 class="sub">Clic en un oído</h3>
+        <details class="plegado"><summary>Clic en un oído</summary>
         <p class="nota">Para canciones con base: vincula su audio en la ficha de la canción y marca «Tocar este audio en el escenario».</p>
         <div class="oidos"></div>
-        <h3 class="sub">Tu pedal</h3>
+        </details>
+        <details class="plegado"><summary>Tu pedal</summary>
         <p class="nota">Los pedales Bluetooth para pasar páginas funcionan como un teclado: empareja el pedal con el móvil o el ordenador y ya está. Por defecto, Avanzar = Av Pág, → o ↓ y Volver = Re Pág, ← o ↑. Si el tuyo manda otras teclas, enséñaselas aquí.</p>
         <div class="pedal">
           <div class="pedal-prueba" aria-live="polite"><span class="etiqueta">Pisa el pedal</span><b class="ultima" translate="no">—</b><span class="hace"></span></div>
@@ -751,9 +749,11 @@
           </div>
           <p class="nota midi-estado"></p>
         </div>
-        <h3 class="sub">Cambio de sonido por MIDI</h3>
+        </details>
+        <details class="plegado"><summary>Cambio de sonido por MIDI</summary>
         <p class="nota">Al llegar a cada canción, tu pedalera o teclado cambia a su sonido. El número se pone en la ficha de la canción.</p>
-        <div class="midi-salida"></div>`;
+        <div class="midi-salida"></div>
+        </details>`;
       if (window.MidiSalida) MidiSalida.listo.then(() => MidiSalida.ajustes(caja.querySelector('.midi-salida')));
       Pista.oidos(caja.querySelector('.oidos'), { clase: 'boton', concierto: true });
       const f = n => caja.querySelector(`[name="${n}"]`);

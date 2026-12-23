@@ -221,11 +221,20 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .sin-letra { color: var(--suave); font-style: italic; }
 
 /* ---------- escenario: ajustes y pedal ---------- */
-.ajustes-e { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-@media (max-width: 860px) { .ajustes-e { grid-template-columns: 1fr; } }
+.ajustes-e { display: grid; gap: 10px; }
+.plegado { background: var(--panel2); border: 1px solid var(--borde); border-radius: 12px; padding: 0 14px; margin: 0 0 10px; min-width: 0; }
+.ajustes-e .plegado { margin: 0; }
+.ajustes-e { margin-bottom: 10px; }
+.plegado > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; cursor: pointer; font-weight: 700; list-style: none; }
+.plegado > summary::-webkit-details-marker { display: none; }
+.plegado > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: -4px 4px 0; border: solid currentColor; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); opacity: .7; transition: transform .15s; }
+.plegado[open] > summary::after { transform: rotate(225deg); margin-top: 4px; }
+.plegado > summary:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; border-radius: 10px; }
+.plegado[open] { padding-bottom: 14px; }
+.plegado .acciones li { background: var(--panel); }
 .perilla { background: var(--panel2); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 14px; }
-.perilla .fila { justify-content: space-between; font-size: .95rem; }
-.perilla .fila input[type="range"] { flex: 1 1 120px; }
+.plegado .fila { justify-content: space-between; font-size: .95rem; }
+.plegado .fila input[type="range"] { flex: 1 1 120px; }
 .pedal { display: grid; grid-template-columns: 220px 1fr; gap: 14px; align-items: start; }
 @media (max-width: 700px) { .pedal { grid-template-columns: 1fr; } }
 .pedal-prueba, .acciones { min-width: 0; }
