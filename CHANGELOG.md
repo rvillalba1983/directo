@@ -9,6 +9,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - «Escenario y pedal»: los ajustes van plegados en seis apartados.
 
 ### Corregido
+- Lista del concierto en papel: el nombre y la fecha ya no se montan sobre la primera canción.
 - Recibir un concierto que ya tienes, enviado desde una versión sin rider, no borra el tuyo.
 - Recibir una versión más nueva de una canción ya no borra lo tuyo: se mezcla campo a campo y, si los dos habéis tocado lo mismo, lo tuyo se guarda.
 - Abrir y cerrar una canción sin cambiarla ya no la marca como más nueva que la de la banda.
