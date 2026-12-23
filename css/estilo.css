@@ -215,6 +215,9 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .cifrado .letra .txt { font-family: 'Figtree', sans-serif; }
 /* con acordes encima en líneas propias, la letra va en monoespaciada para que cuadren las columnas */
 .cifrado .acordes + .letra, .cifrado .acordes + .letra .txt { font-family: 'DM Mono', ui-monospace, monospace; }
+.cifrado .tab { white-space: pre; direction: ltr; }
+/* la tablatura entera en el ancho del móvil: unas 36 columnas; los acordes de encima, a la misma letra */
+.cifrado .tab, .cifrado .sobre-tab { font: 500 min(1em, 4.1vw)/1.25 'DM Mono', ui-monospace, monospace; }
 .sin-letra { color: var(--suave); font-style: italic; }
 
 /* ---------- escenario: ajustes y pedal ---------- */
