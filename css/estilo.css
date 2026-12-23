@@ -228,6 +228,7 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .perilla .fila input[type="range"] { flex: 1 1 120px; }
 .pedal { display: grid; grid-template-columns: 220px 1fr; gap: 14px; align-items: start; }
 @media (max-width: 700px) { .pedal { grid-template-columns: 1fr; } }
+.pedal-prueba, .acciones { min-width: 0; }
 .pedal-prueba { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 150px; border-radius: 50% / 40%; background: radial-gradient(circle at 50% 35%, #34302b, #171513); border: 2px solid var(--borde); text-align: center; padding: 14px; }
 .pedal-prueba .ultima { font: 500 1.2rem 'DM Mono', monospace; color: var(--foco); overflow-wrap: anywhere; }
 .pedal-prueba .ultima.pisa { animation: pisa .4s ease-out; }
@@ -235,11 +236,11 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 .pedal-prueba .hace { color: var(--verde); font-weight: 700; }
 .acciones { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .acciones li { display: grid; grid-template-columns: 9em 1fr auto; gap: 8px; align-items: center; padding: 6px 10px; border-radius: 10px; background: var(--panel2); border: 1px solid var(--borde); }
-.acciones li > span:first-child { font-weight: 700; }
+.acciones li > span:first-child { font-weight: 700; min-width: 0; overflow-wrap: anywhere; }
 .ensenar.escucha { background: var(--piloto); border-color: var(--piloto); color: #fff; animation: piloto 1s ease-in-out infinite; }
 .pedal .fila-botones { grid-column: 1 / -1; }
 .midi-estado { grid-column: 1 / -1; }
-@media (max-width: 480px) { .acciones li { grid-template-columns: 1fr auto; } .acciones .teclas-a { grid-column: 1 / -1; grid-row: 2; } }
+@media (max-width: 480px) { .acciones li { grid-template-columns: minmax(0, 1fr) auto; } .acciones .teclas-a { grid-column: 1 / -1; grid-row: 2; } }
 
 /* ---------- armonía ---------- */
 .a-cancion { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 12px; margin-bottom: 14px; padding: 12px 14px; border: 1px dashed var(--borde); border-radius: 12px; }
@@ -527,3 +528,7 @@ input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); b
 /* base con clic en un oído (22-dic) */
 .base-c { margin: 14px 0; padding-top: 12px; border-top: 1px solid var(--borde); }
 .ap-lista > .boton { margin-top: .4rem; }
+
+/* ---------- una utilidad por pantalla (menu-abajo.js) ---------- */
+.con-menu { --mab-fondo: #171412; --mab-tinta: #C9C0B0; --mab-aqui: var(--papel); --mab-aqui-tinta: var(--tinta); --mab-punto: var(--piloto); }
+@media (pointer: coarse), (max-width: 760px) { .con-menu .enlace, .con-menu .ficha { min-height: 42px; } }

@@ -12,6 +12,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Una herramienta por pantalla, con menú fijo abajo en el móvil y cabecera pequeña. Sin conciertos todavía, se abre por las canciones.
 - La letra con acordes admite tablaturas: se ven alineadas y caben en el ancho del móvil. Practica puede enviar aquí un tarareo pasado a notas.
 - Vídeo del ensayo, uno por canción: el botón «Vídeo» del escenario graba con la cámara mientras se ve la letra (la imagen queda en un recuadro pequeño). Al pasar de canción se guarda solo, y en la ficha de la canción están sus vídeos, con «Comparar vídeos».
 - Bases en el escenario: una canción puede llevar su audio («Tocar este audio en el escenario») y lanzarlo con el botón «Base» o el pedal, con cuenta de entrada y el clic en un solo oído. Se para sola al acabar. El audio se elige desde la ficha o viene de Practica, se queda en el aparato, y «¿Todo listo?» avisa si falta (piezas comunes `pista.js` y `pulso.js` de musica-comun).
