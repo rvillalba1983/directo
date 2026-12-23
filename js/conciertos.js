@@ -18,7 +18,7 @@
   // al abrir un enlace con un concierto: queda elegido y se va a Conciertos
   D.verConcierto = id => {
     actualId = id; M.ajustes.set('concierto', id); M.emitir('conciertos');
-    const s = document.getElementById('h-conciertos'); if (s) s.scrollIntoView({ behavior: 'smooth' });
+    if (M.abrirSeccion) M.abrirSeccion('conciertos');
   };
 
   M.registrar({
