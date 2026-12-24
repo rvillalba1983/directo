@@ -24,7 +24,60 @@
 window.Directo = (function () {
   'use strict';
   const M = window.Musica;
-  const D = { canciones: new Map(), conciertos: M.ajustes.get('conciertos', []) };
+  const D = { canciones: new Map(), conciertos: [] };
+
+  // ---------- lo que llega de fuera no es de fiar ----------
+  // Un enlace o un archivo puede traer cualquier cosa donde debería ir un número o un id, y eso acaba en el HTML de la
+  // página. Todo lo que entra (enlace, archivo o lo ya guardado) pasa por aquí: ids sin signos raros, números que son
+  // números y textos que son textos. Un campo nuevo con números o ids se añade aquí.
+  const objeto = x => !!x && typeof x === 'object' && !Array.isArray(x);
+  const idLimpio = x => (typeof x === 'string' || typeof x === 'number' ? String(x).replace(/[^\w:.-]/g, '_').slice(0, 100) : '');
+  const TIPO = { menor: 'si', formas: 'si', tonica: 'n', bpm: 'n', capo: 'n', semitonos: 'n', duracion: 'n', cambiada: 'n', creada: 'n', miaCambiada: 'n', compas: 'compas',
+    titulo: 't', artista: 't', notas: 't', cifrado: 't', compositor: 't', arreglador: 't', afinacion: 't' };
+  const numero = v => { const n = typeof v === 'number' || typeof v === 'string' && v.trim() ? Number(v) : NaN; return isFinite(n) ? n : null; };
+  const texto = v => (typeof v === 'string' ? v : typeof v === 'number' ? String(v) : '');
+  function campos(o) {
+    const r = Object.assign({}, o);
+    Object.keys(TIPO).forEach(f => {
+      if (r[f] == null) return;
+      const t = TIPO[f], v = r[f];
+      r[f] = t === 'n' ? numero(v) : t === 'si' ? !!v : t === 'compas' ? (/^\d{1,2}\/\d{1,2}$/.test(v) ? String(v) : '4/4') : texto(v);
+    });
+    if (r.tonica != null) r.tonica = ((Math.round(r.tonica) % 12) + 12) % 12;
+    return r;
+  }
+  function cancionLimpia(c) {
+    const r = campos(c);
+    r.id = idLimpio(c.id);
+    ['recibida', 'anterior'].forEach(f => { if (f in r) { if (objeto(r[f])) r[f] = campos(r[f]); else delete r[f]; } });
+    if ('mio' in r) {
+      if (!objeto(r.mio)) delete r.mio;
+      else {
+        r.mio = campos(r.mio);
+        const m = r.mio.midi;
+        if (objeto(m)) r.mio.midi = { p: numero(m.p), c: numero(m.c), b: numero(m.b) }; else delete r.mio.midi;
+      }
+    }
+    return r;
+  }
+  function conciertoLimpio(k) {
+    const r = Object.assign({}, k, { id: idLimpio(k.id) });
+    ['canciones', 'bises', 'reservas'].forEach(g => { if (g in r) r[g] = Array.isArray(r[g]) ? r[g].map(idLimpio).filter(Boolean) : []; });
+    ['nombre', 'fecha', 'sala', 'ciudad', 'direccion', 'prueba', 'salida', 'material'].forEach(f => { if (r[f] != null) r[f] = texto(r[f]); });
+    if (r.tiempo != null) r.tiempo = numero(r.tiempo);
+    if ('pausas' in r) {
+      const p = {};
+      if (objeto(r.pausas)) Object.keys(r.pausas).forEach(x => { const v = r.pausas[x]; if (objeto(v)) p[idLimpio(x)] = Object.assign({}, v, { texto: texto(v.texto), seg: numero(v.seg) || 0 }); });
+      r.pausas = p;
+    }
+    if ('rider' in r && !objeto(r.rider)) delete r.rider;            // por dentro lo limpia Plano.normal al abrirlo
+    if ('privado' in r && !objeto(r.privado)) delete r.privado;
+    return r;
+  }
+  {
+    const l = M.ajustes.get('conciertos', []);
+    D.conciertos = (Array.isArray(l) ? l : []).filter(k => objeto(k) && k.id).map(conciertoLimpio);
+  }
 
   D.id = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   D.nueva = function (o) {
@@ -58,7 +111,12 @@ window.Directo = (function () {
   Partituras.listo.then(() => M.emitir('canciones'));
 
   D.listo = M.db.todos('canciones').then(t => {
-    (t || []).forEach(c => { D.canciones.set(c.id, c); huellas.set(c.id, huella(c)); });
+    (t || []).forEach(v => {
+      const c = cancionLimpia(v);
+      // guardada antes de que hubiera limpieza, con un id que no vale: se queda con el limpio
+      if (c.id !== v.id) M.db.guardar('canciones', c).then(() => M.db.borrar('canciones', v.id)).catch(e => console.warn(e));
+      D.canciones.set(c.id, c); huellas.set(c.id, huella(c));
+    });
     M.emitir('canciones');
   }).catch(e => { console.error(e); M.aviso('Este navegador no deja guardar el repertorio.'); });
 
@@ -229,7 +287,8 @@ window.Directo = (function () {
       let j = null;
       if (/\.json$/i.test(f.name) || /^\s*\{\s*"/.test(txt)) { try { j = JSON.parse(txt); } catch (e) { j = null; } }
       if (j && (j.canciones || j.conciertos)) {
-        (j.canciones || []).forEach(c => {
+        (Array.isArray(j.canciones) ? j.canciones : []).forEach(x => {
+          const c = objeto(x) && cancionLimpia(x);
           if (!c || !c.id) return;
           const v = D.canciones.get(c.id);
           const n = Object.assign(D.nueva(), limpia(c, true));
@@ -238,7 +297,8 @@ window.Directo = (function () {
           if (v && !v.mio && n.mio) r.mio = Object.assign({}, n.mio, r.mio);
           meter(r, v ? null : n); nc++;
         });
-        (j.conciertos || []).forEach(k => {
+        (Array.isArray(j.conciertos) ? j.conciertos : []).forEach(x => {
+          const k = objeto(x) && conciertoLimpio(x);
           if (!k || !k.id || !Array.isArray(k.canciones)) return;
           const i = D.conciertos.findIndex(x => x.id === k.id);
           // lo privado no viaja, y quien te lo devuelve sin rider (una versión vieja) no te borra el tuyo
@@ -304,9 +364,9 @@ window.Directo = (function () {
     if (!j || j.app !== 'directo' || !(j.canciones || j.conciertos)) { M.aviso('Este enlace está incompleto o roto.'); return; }
     const r = await D.importar([new File([JSON.stringify(j)], 'enlace.json', { type: 'application/json' })]);
     M.aviso(`Importadas: ${r.canciones} canciones y ${r.conciertos} conciertos`, 4000);
-    const k = (j.conciertos || [])[0], c = (j.canciones || [])[0];
-    if (k && D.verConcierto) D.verConcierto(k.id);
-    else if (c && D.abrirCancion) D.abrirCancion(c.id);
+    const c = Array.isArray(j.canciones) && j.canciones[0];
+    if (r.idsConciertos.length && D.verConcierto) D.verConcierto(r.idsConciertos[0]);
+    else if (c && D.abrirCancion) D.abrirCancion(idLimpio(c.id));
   });
 
   D.esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');

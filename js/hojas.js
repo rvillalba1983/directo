@@ -55,7 +55,7 @@
       <table><thead><tr>${col.map(x => `<th>${esc(tr(x))}</th>`).join('')}</tr></thead><tbody>` + filas(k, op.reservas).map(f =>
       f.tipo === 'grupo' ? `<tr class="g"><td colspan="8">${esc(f.texto)}</td></tr>`
         : f.tipo === 'pausa' ? `<tr class="p"><td colspan="8">${esc(conMin(f))}</td></tr>`
-          : `<tr><td>${f.n}</td><td class="t">${esc(f.c.titulo)}<small>${esc(f.c.artista)}</small></td><td>${esc(texTono(f.c))}</td><td>${f.c.bpm || ''}</td><td>${f.c.bpm ? esc(f.c.compas) : ''}</td><td>${[f.c.capo || '', f.c.afinacion ? esc(tr(D.afinacion(f.c.afinacion)[1])) : ''].filter(Boolean).join('<br>')}</td><td>${D.mmss(f.c.duracion)}</td><td>${esc(f.c.notas)}</td></tr>`).join('') + '</tbody></table></div>';
+          : `<tr><td>${f.n}</td><td class="t">${esc(f.c.titulo)}<small>${esc(f.c.artista)}</small></td><td>${esc(texTono(f.c))}</td><td>${esc(f.c.bpm || '')}</td><td>${f.c.bpm ? esc(f.c.compas) : ''}</td><td>${[esc(f.c.capo || ''), f.c.afinacion ? esc(tr(D.afinacion(f.c.afinacion)[1])) : ''].filter(Boolean).join('<br>')}</td><td>${D.mmss(f.c.duracion)}</td><td>${esc(f.c.notas)}</td></tr>`).join('') + '</tbody></table></div>';
   }
   const texto = (k, op) => [cabecera(k), ''].concat(filas(k, op.reservas).map(f =>
     f.tipo === 'grupo' ? '\n' + f.texto : f.tipo === 'pausa' ? '— ' + conMin(f) : `${f.n}. ${f.c.titulo}${op.tono && f.c.tonica != null ? ' (' + texTono(f.c) + ')' : ''}`)).join('\n');

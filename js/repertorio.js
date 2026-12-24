@@ -52,11 +52,11 @@
         caja.querySelector('.cuenta').textContent = todas.length ? (q ? `${l.length} de ${todas.length} canciones` : (todas.length === 1 ? '1 canción' : `${todas.length} canciones`)) : '';
         const actual = D.conciertoActual && D.conciertoActual();
         ul.innerHTML = l.map(D.ver).map(c => `
-          <li data-id="${c.id}">
+          <li data-id="${esc(c.id)}">
             <button type="button" class="ir">
               <span class="t" translate="no">${esc(c.titulo || '—')}</span>
               <span class="a" translate="no">${esc(c.artista)}</span>
-              <span class="meta">${D.conHojas(c) ? '<span class="chip">Partitura</span>' : ''}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${c.bpm} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${c.capo}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
+              <span class="meta">${D.conHojas(c) ? '<span class="chip">Partitura</span>' : ''}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${esc(c.capo)}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
             </button>
             ${actual ? `<button type="button" class="mas" title="Añadir al concierto" aria-label="Añadir al concierto">＋</button>` : ''}
           </li>`).join('');

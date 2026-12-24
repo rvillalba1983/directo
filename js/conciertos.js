@@ -74,7 +74,7 @@
       const nombre = caja.querySelector('.k-nombre'), fecha = caja.querySelector('.k-fecha');
 
       function pintar() {
-        sel.innerHTML = D.conciertos.length ? D.conciertos.map(k => `<option value="${k.id}" translate="no">${esc(k.nombre || '—')}${k.fecha ? ' · ' + esc(k.fecha) : ''}</option>`).join('') : '';
+        sel.innerHTML = D.conciertos.length ? D.conciertos.map(k => `<option value="${esc(k.id)}" translate="no">${esc(k.nombre || '—')}${k.fecha ? ' · ' + esc(k.fecha) : ''}</option>`).join('') : '';
         sel.hidden = !D.conciertos.length;
         let k = D.conciertoActual();
         if (!k && D.conciertos.length) { k = D.conciertos[D.conciertos.length - 1]; actualId = k.id; }
@@ -104,7 +104,7 @@
           }
           const mover = '<span class="mover"><button type="button" class="sube" aria-label="Subir">▲</button><button type="button" class="baja" aria-label="Bajar">▼</button></span>';
           const p = D.pausa(k, id);
-          if (p) return `<li class="pausa" data-i="${i}" data-id="${id}">
+          if (p) return `<li class="pausa" data-i="${i}" data-id="${esc(id)}">
             <span class="asa" aria-hidden="true">⋮⋮</span>
             <input class="p-texto" value="${esc(p.texto)}" aria-label="Pausa o aviso" autocomplete="off" translate="no">
             <label class="p-min"><input type="number" min="0" max="180" step="any" inputmode="decimal" value="${p.seg ? +(p.seg / 60).toFixed(1) : ''}" placeholder="0"><span translate="no">min</span></label>
@@ -113,11 +113,11 @@
           </li>`;
           num++;
           const c = D.ver(D.canciones.get(id));
-          return `<li data-i="${i}" data-id="${id}">
+          return `<li data-i="${i}" data-id="${esc(id)}">
             <span class="asa" aria-hidden="true">⋮⋮</span>
             <span class="num" translate="no">${num}</span>
             <button type="button" class="ir"><span class="t" translate="no">${esc(c.titulo)}</span>
-              <span class="meta">${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${c.bpm} BPM</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span></button>
+              <span class="meta">${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span></button>
             ${mover}
             <button type="button" class="quitar" aria-label="Quitar del concierto" title="Quitar del concierto">×</button>
           </li>`;
@@ -146,7 +146,7 @@
         const l = D.lista('titulo').filter(c => !q || (c.titulo + ' ' + c.artista).toLowerCase().includes(q));
         caja.querySelector('.k-repertorio').innerHTML = l.length ? l.map(c => {
           const n = D.plano(k).includes(c.id);
-          return `<li><button type="button" class="poner" data-id="${c.id}"><span class="t" translate="no">${esc(c.titulo)}</span><span class="a" translate="no">${esc(c.artista)}</span>${n ? '<span class="ya">✓</span>' : ''}<span class="mas" aria-hidden="true">＋</span></button></li>`;
+          return `<li><button type="button" class="poner" data-id="${esc(c.id)}"><span class="t" translate="no">${esc(c.titulo)}</span><span class="a" translate="no">${esc(c.artista)}</span>${n ? '<span class="ya">✓</span>' : ''}<span class="mas" aria-hidden="true">＋</span></button></li>`;
         }).join('') : '<li class="nota">El repertorio está vacío.</li>';
       }
       M.on('canciones', pintar); M.on('conciertos', pintar); M.on('notacion', pintar);

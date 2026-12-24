@@ -5,6 +5,9 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 
 ## [Sin publicar]
 
+### Seguridad
+- Un enlace o un archivo preparado con mala idea podía ejecutar código al abrirlo. Ahora todo lo que entra (enlaces, archivos y lo ya guardado) se limpia antes de usarlo: ids, números y textos.
+
 ### Cambiado
 - «Escenario y pedal»: los ajustes van plegados en seis apartados.
 
