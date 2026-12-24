@@ -336,7 +336,7 @@
       const n = c.semitonos || 0, formas = c.formas && c.capo > 0;
       $('.e-tono').hidden = c.tonica == null;
       $('.e-tono span').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
-      $('.e-capo').innerHTML = c.capo ? `<span>Cejilla</span> <b translate="no">${c.capo}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
+      $('.e-capo').innerHTML = c.capo ? `<span>Cejilla</span> <b translate="no">${esc(c.capo)}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
       $('.e-afin span').textContent = afinacion()[0] ? afinacion()[1] : 'Afinar';
       pintarMidi();
       $('.e-tempo').hidden = !c.bpm;
