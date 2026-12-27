@@ -418,13 +418,15 @@ window.Directo = (function () {
             idsK.push(k.id); nk++;
           } });
         });
-        const ver = plan.filter(x => x.filas.length);
+        const adj = await D.completa.leer(j, new Set([...D.canciones.keys(), ...nuevas.keys()]), nombre).catch(e => { console.warn('adjuntos:', e); return []; });
+        const ver = [...plan, ...adj].filter(x => x.filas.length);
         if (ver.length && !(o && o.sinPreguntar)) {
           const si = await D.cambios.revisar(ver);
           if (!si) { cancelado = true; continue; }
           ver.forEach((x, i) => { x.no = !si[i]; });
         }
         plan.forEach(x => { if (!x.no) x.hacer(); });
+        for (const x of adj) if (!x.no) await Promise.resolve(x.hacer()).catch(e => { console.warn('adjunto:', e); M.aviso(e && e.name === 'QuotaExceededError' ? 'No queda sitio en este aparato.' : 'No se ha podido guardar una partitura o una base.', 6000); });
       } else {
         const c = deChordPro(txt, f.name);
         if (c.titulo || c.cifrado) { await meter(c); nc++; }
