@@ -328,5 +328,18 @@ I18N.add({
 "En Mi♭ (saxo alto y barítono)": "E♭ (alto and baritone sax)",
 "En Fa (trompa)": "F (French horn)",
 "Si ya habías puesto «Mi transporte» en alguna canción, quítalo para no transportar dos veces.": "If you had already set “My transposition” on a song, remove it so you don’t transpose twice.",
-"Ajustar: la letra llena la pantalla cuando cabe entera": "Fit: the lyrics fill the screen when they fit whole"
+"Ajustar: la letra llena la pantalla cuando cabe entera": "Fit: the lyrics fill the screen when they fit whole",
+"Filtrar por tempo": "Filter by tempo",
+"Cualquier tempo": "Any tempo",
+"Lentas (hasta {0})": "Slow (up to {0})",
+"Medias ({0} a {1})": "Medium ({0} to {1})",
+"Rápidas (más de {0})": "Fast (over {0})",
+"Filtrar por etiqueta": "Filter by tag",
+"Añadir estas al concierto": "Add these to the gig",
+"No están en el concierto": "Not in the gig",
+"Ya están todas en el concierto": "They are all in the gig already",
+"Añadidas al concierto: {0}": "Added to the gig: {0}",
+"Mis etiquetas, separadas por comas": "My tags, separated by commas",
+"Bodas, acústico, para abrir…": "Weddings, acoustic, opener…",
+"Etiquetas que ya usas": "Tags you already use"
 });

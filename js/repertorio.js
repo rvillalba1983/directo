@@ -33,7 +33,12 @@
           <select class="orden" aria-label="Ordenar">
             <option value="titulo">Por título</option><option value="artista">Por artista</option><option value="reciente">Las últimas</option>
           </select>
+          <select class="ritmo" aria-label="Filtrar por tempo">
+            <option value="">Cualquier tempo</option><option value="l">Lentas (hasta 80)</option><option value="m">Medias (81 a 120)</option><option value="r">Rápidas (más de 120)</option>
+          </select>
         </div>
+        <div class="etis" role="group" aria-label="Filtrar por etiqueta" hidden></div>
+        <button type="button" class="boton todas-mas" hidden>Añadir estas al concierto</button>
         <p class="nota cuenta"></p>
         <ul class="canciones"></ul>
         <div class="vacio" hidden>
@@ -41,28 +46,60 @@
           <button type="button" class="enlace ejemplos">Cargar dos canciones de ejemplo</button>
         </div>
         <p class="nota">Importar acepta copias de Directo (.json) y cifrados ChordPro (.cho, .chopro, .pro) o de texto (.txt), varios a la vez.</p>`;
-      const ul = caja.querySelector('.canciones'), buscar = caja.querySelector('.buscar'), orden = caja.querySelector('.orden');
+      const ul = caja.querySelector('.canciones'), buscar = caja.querySelector('.buscar'), orden = caja.querySelector('.orden'),
+        ritmo = caja.querySelector('.ritmo'), etis = caja.querySelector('.etis'), todasMas = caja.querySelector('.todas-mas');
+      let puestas = new Set(), sinUsar = false, vistas = [];       // etiquetas elegidas (todas a la vez) y «No están en el concierto»
       orden.value = M.ajustes.get('orden', 'titulo');
 
       function pintar() {
         const q = buscar.value.trim().toLowerCase();
         const todas = D.lista(orden.value);
-        const l = q ? todas.filter(c => (c.titulo + ' ' + c.artista + ' ' + c.cifrado).toLowerCase().includes(q)) : todas;
-        caja.querySelector('.vacio').hidden = todas.length > 0;
-        caja.querySelector('.cuenta').textContent = todas.length ? (q ? `${l.length} de ${todas.length} canciones` : (todas.length === 1 ? '1 canción' : `${todas.length} canciones`)) : '';
         const actual = D.conciertoActual && D.conciertoActual();
+        const hay = D.etiquetas(), claves = new Set(hay.map(D.claveEtiqueta));
+        puestas = new Set([...puestas].filter(x => claves.has(x)));
+        if (!actual) sinUsar = false;
+        const usadas = new Set(sinUsar ? D.plano(actual) : []);
+        const tempo = b => (!b ? '' : b <= 80 ? 'l' : b <= 120 ? 'm' : 'r');
+        const filtra = !!(q || ritmo.value || puestas.size || sinUsar);
+        const l = !filtra ? todas : todas.filter(c => {
+          const suyas = D.etiquetas(c), cl = suyas.map(D.claveEtiqueta);
+          return (!q || (c.titulo + ' ' + c.artista + ' ' + suyas.join(' ') + ' ' + c.cifrado).toLowerCase().includes(q)) &&
+            (!ritmo.value || tempo(c.bpm) === ritmo.value) && [...puestas].every(x => cl.includes(x)) && !usadas.has(c.id);
+        });
+        vistas = l.map(c => c.id);
+        const foco = etis.contains(document.activeElement) ? document.activeElement.dataset.e : null;
+        etis.hidden = !todas.length || !(hay.length || actual);
+        etis.innerHTML = (actual ? `<button type="button" class="eti" data-e="" aria-pressed="${sinUsar}">No están en el concierto</button>` : '') +
+          hay.map(e => `<button type="button" class="eti" data-e="${esc(D.claveEtiqueta(e))}" aria-pressed="${puestas.has(D.claveEtiqueta(e))}" translate="no">${esc(e)}</button>`).join('');
+        if (foco != null) { const b = [...etis.children].find(x => x.dataset.e === foco); if (b) b.focus(); }
+        todasMas.hidden = !(actual && filtra && l.length > 1);
+        caja.querySelector('.vacio').hidden = todas.length > 0;
+        caja.querySelector('.cuenta').textContent = todas.length ? (filtra ? `${l.length} de ${todas.length} canciones` : (todas.length === 1 ? '1 canción' : `${todas.length} canciones`)) : '';
         ul.innerHTML = l.map(D.ver).map(c => `
           <li data-id="${esc(c.id)}">
             <button type="button" class="ir">
               <span class="t" translate="no">${esc(c.titulo || '—')}</span>
               <span class="a" translate="no">${esc(c.artista)}</span>
-              <span class="meta">${D.conHojas(c) ? '<span class="chip">Partitura</span>' : ''}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${esc(c.capo)}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
+              <span class="meta">${D.etiquetas(c).map(e => `<span class="chip eti-c" translate="no">${esc(e)}</span>`).join('')}${D.conHojas(c) ? '<span class="chip">Partitura</span>' : ''}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${esc(c.capo)}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
             </button>
             ${actual ? `<button type="button" class="mas" title="Añadir al concierto" aria-label="Añadir al concierto">＋</button>` : ''}
           </li>`).join('');
       }
       M.on('canciones', pintar); M.on('conciertos', pintar); M.on('notacion', pintar);
       buscar.addEventListener('input', pintar);
+      ritmo.addEventListener('change', pintar);
+      etis.addEventListener('click', e => {
+        const b = e.target.closest('.eti'); if (!b) return;
+        const x = b.dataset.e;
+        if (!x) sinUsar = !sinUsar; else if (puestas.has(x)) puestas.delete(x); else puestas.add(x);
+        pintar();
+      });
+      todasMas.addEventListener('click', () => {
+        const k = D.conciertoActual(); if (!k) return;
+        const ya = new Set(D.plano(k)), n = vistas.filter(id => !ya.has(id));
+        if (!n.length) { M.aviso('Ya están todas en el concierto'); return; }
+        k.canciones.push(...n); D.guardarConciertos(); M.aviso(`Añadidas al concierto: ${n.length}`);
+      });
       orden.addEventListener('change', () => { M.ajustes.set('orden', orden.value); pintar(); });
       ul.addEventListener('click', e => {
         const li = e.target.closest('li'); if (!li) return;
@@ -125,6 +162,8 @@
           <summary>Solo para mí</summary>
           <p class="nota">Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.</p>
           <label class="bloque-campo">Mis notas<input name="mNotas" autocomplete="off"></label>
+          <label class="bloque-campo">Mis etiquetas, separadas por comas<input name="mEtis" autocomplete="off" placeholder="Bodas, acústico, para abrir…"></label>
+          <div class="etis m-etis" role="group" aria-label="Etiquetas que ya usas"></div>
           <div class="campos">
             <label>Mi cejilla<select name="mCapo"><option value="">Como la banda</option>${Array.from({ length: 13 }, (_, i) => `<option value="${i}" translate="no">${i}</option>`).join('')}</select></label>
             <label>Mi transporte<select name="mSemi"><option value="">Como la banda</option>${Array.from({ length: 23 }, (_, i) => 11 - i).map(i => `<option value="${i}" translate="no">${i > 0 ? '+' : ''}${i}</option>`).join('')}</select></label>
@@ -243,6 +282,22 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     E.formas.checked = !!c.formas;
     const mio = c.mio || {};
     E.mNotas.value = mio.notas || ''; E.mCapo.value = mio.capo == null ? '' : String(mio.capo); E.mSemi.value = mio.semitonos == null ? '' : String(mio.semitonos);
+    E.mEtis.value = D.etiquetas(c).join(', ');
+    // las que ya usas en otras canciones: un toque la pone o la quita
+    const mEtis = hoja.querySelector('.m-etis'), conocidas = D.etiquetas();
+    const pintarEtis = () => {
+      const p = D.etiquetasDe(E.mEtis.value).map(D.claveEtiqueta);
+      mEtis.hidden = !conocidas.length;
+      mEtis.innerHTML = conocidas.map((e, i) => `<button type="button" class="eti" data-i="${i}" aria-pressed="${p.includes(D.claveEtiqueta(e))}" translate="no">${esc(e)}</button>`).join('');
+    };
+    mEtis.onclick = e => {
+      const b = e.target.closest('.eti'); if (!b) return;
+      const x = conocidas[b.dataset.i], l = D.etiquetasDe(E.mEtis.value), k = D.claveEtiqueta(x), q = l.filter(y => D.claveEtiqueta(y) !== k);
+      E.mEtis.value = (q.length < l.length ? q : l.concat(x)).join(', ');
+      f.oninput();
+      mEtis.children[b.dataset.i].focus();
+    };
+    pintarEtis();
     const mi = mio.midi || {};
     E.mPrograma.value = mi.p || ''; E.mCanal.value = mi.c > 1 ? mi.c : ''; E.mBanco.value = mi.b == null ? '' : mi.b;
     hoja.querySelector('.midi-c').hidden = !mio.midi && !(window.MidiSalida && MidiSalida.puede);
@@ -281,6 +336,8 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       const num = (e, min, max) => { const v = parseInt(e.value, 10); return v >= min && v <= max ? v : null; };
       const p = num(E.mPrograma, 1, 128);
       if (p) m.midi = { p, c: num(E.mCanal, 1, 16) || 1, b: num(E.mBanco, 0, 16383) };
+      const et = D.etiquetasDe(E.mEtis.value); if (et.length) m.etiquetas = et;
+      pintarEtis();
       if (Object.keys(m).length) c.mio = m; else delete c.mio;
       if (c.tonica == null) { const a = A.acordesDe(c.cifrado)[0]; if (a) { c.tonica = a.raiz; c.menor = A.esMenor(a.calidad); E.tonica.value = String(a.raiz); E.menor.value = c.menor ? '1' : '0'; } }
       refrescar();
