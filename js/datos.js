@@ -11,7 +11,7 @@
  *   plano(k) / ponerPlano(k, l)  las tres listas en una sola, con '#bises' y '#reservas' de separadores
  *   guardarConciertos()
  *   exportar(soloConcierto?)  -> Blob JSON (copia de seguridad o un concierto con sus canciones)
- *   importar(files)           -> {canciones, conciertos, idsConciertos} añadidos (JSON de Directo, ChordPro .cho/.chopro/.pro, .txt)
+ *   importar(files, {sinPreguntar}) -> {canciones, conciertos, idsConciertos, cancelado} añadidos; si cambia algo tuyo, antes lo enseña (cambios.js) (JSON de Directo, ChordPro .cho/.chopro/.pro, .txt)
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, compositor, arreglador, afinacion, creada, cambiada}
@@ -384,37 +384,47 @@ window.Directo = (function () {
   };
   function meter(c, base) { D.canciones.set(c.id, c); huellas.set(c.id, huella(c)); if (base) apuntarBase(c, base); return M.db.guardar('canciones', c); }
 
-  D.importar = async function (files) {
-    let nc = 0, nk = 0;
+  D.importar = async function (files, o) {
+    let nc = 0, nk = 0, cancelado = false;
     const idsK = [];
     for (const f of files) {
       const txt = await f.text();
       let j = null;
       if (/\.json$/i.test(f.name) || /^\s*\{\s*"/.test(txt)) { try { j = JSON.parse(txt); } catch (e) { j = null; } }
       if (j && (j.canciones || j.conciertos)) {
+        // primero se mira qué trae, sin tocar nada; si cambia algo de lo tuyo, se enseña y tú decides
+        const plan = [], nuevas = new Map();
         (Array.isArray(j.canciones) ? j.canciones : []).forEach(x => {
           const c = objeto(x) && cancionLimpia(x);
           if (!c || !c.id) return;
           const v = D.canciones.get(c.id);
           const n = Object.assign(D.nueva(), limpia(c, true));
           const r = v ? fundir(v, n) : n;
+          nuevas.set(c.id, r || v);
           if (!r) return;
           if (v && !v.mio && n.mio) r.mio = Object.assign({}, n.mio, r.mio);
-          meter(r, v ? null : n); nc++;
+          plan.push({ titulo: v ? v.titulo : n.titulo, filas: v ? D.cambios.cancion(v, r) : [], hacer() { meter(r, v ? null : n); nc++; } });
         });
+        const nombre = id => { const c = nuevas.get(id) || D.canciones.get(id); return c ? c.titulo : '…'; };
         (Array.isArray(j.conciertos) ? j.conciertos : []).forEach(x => {
           const k = objeto(x) && conciertoLimpio(x);
           if (!k || !k.id || !Array.isArray(k.canciones)) return;
-          const i = D.conciertos.findIndex(x => x.id === k.id);
-          if (i < 0) {
-            if (!k.versiones) { if (!k.cambiada) k.cambiada = Date.now(); apuntarVersion(k, k); }
-            D.conciertos.push(k); huellasK.set(k.id, huellaK(k));
-          } else {
-            const r = fundirConcierto(D.conciertos[i], k);
-            if (r) { D.conciertos[i] = r; huellasK.set(r.id, huellaK(r)); }
-          }
-          idsK.push(k.id); nk++;
+          const v = D.conciertos.find(x => x.id === k.id), r = v && fundirConcierto(v, k);
+          plan.push({ titulo: (v || k).nombre || '—', filas: r ? D.cambios.concierto(v, r, nombre) : [], hacer() {
+            if (!v) {
+              if (!k.versiones) { if (!k.cambiada) k.cambiada = Date.now(); apuntarVersion(k, k); }
+              D.conciertos.push(k); huellasK.set(k.id, huellaK(k));
+            } else if (r) { D.conciertos[D.conciertos.findIndex(y => y.id === k.id)] = r; huellasK.set(r.id, huellaK(r)); }
+            idsK.push(k.id); nk++;
+          } });
         });
+        const ver = plan.filter(x => x.filas.length);
+        if (ver.length && !(o && o.sinPreguntar)) {
+          const si = await D.cambios.revisar(ver);
+          if (!si) { cancelado = true; continue; }
+          ver.forEach((x, i) => { x.no = !si[i]; });
+        }
+        plan.forEach(x => { if (!x.no) x.hacer(); });
       } else {
         const c = deChordPro(txt, f.name);
         if (c.titulo || c.cifrado) { await meter(c); nc++; }
@@ -422,7 +432,7 @@ window.Directo = (function () {
     }
     if (nk) D.guardarConciertos();
     M.emitir('canciones');
-    return { canciones: nc, conciertos: nk, idsConciertos: idsK };
+    return { canciones: nc, conciertos: nk, idsConciertos: idsK, cancelado: cancelado && !nc && !nk };
   };
 
   D.compartir = async function (blob, nombre) {
@@ -473,6 +483,7 @@ window.Directo = (function () {
     try { j = await E.desempaquetar(t); } catch (e) {}
     if (!j || j.app !== 'directo' || !(j.canciones || j.conciertos)) { M.aviso('Este enlace está incompleto o roto.'); return; }
     const r = await D.importar([new File([JSON.stringify(j)], 'enlace.json', { type: 'application/json' })]);
+    if (r.cancelado) return;
     M.aviso(`Importadas: ${r.canciones} canciones y ${r.conciertos} conciertos`, 4000);
     const c = Array.isArray(j.canciones) && j.canciones[0];
     if (r.idsConciertos.length && D.verConcierto) D.verConcierto(r.idsConciertos[0]);

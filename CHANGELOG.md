@@ -20,6 +20,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Cambios de la banda: antes de aceptar un archivo o un enlace que cambia algo tuyo se ve qué cambia, y se elige qué aceptar.
 - Compás para el escenario: cada canción puede llevar un marcaje de los cuatro metrónomos, con sus sonidos y su cuenta de entrada; «¿Todo listo?» mira si está guardado para tocar sin conexión.
 - Cuaderno de ensayo de la banda: cómo va cada canción, pendientes que se mezclan entre todos, «Hoy ensayamos…» y las grabaciones de los ensayos.
 - Quién canta cada frase: marcas «@Ana» en la letra, con botones para ponerlas, colores por voz y «Cantas como» para destacar las tuyas en el escenario.

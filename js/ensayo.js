@@ -9,6 +9,7 @@
  * D.ensayo.editor(caja, c, alCambiar)   estado y pendientes de una canción; guarda alCambiar
  * D.ensayo.hoja(c, {en, alApuntar(texto)})   lo mismo en una ventana, para el escenario
  * D.ensayo.hoy(k)             «Hoy tocamos esto»: elegir canciones del concierto y salir a ensayarlas
+ * D.ensayo.ventana(clase, titulo, en)   una ventana como estas, vacía (.en-c); se borra al cerrarse
  */
 (function () {
   'use strict';
@@ -107,5 +108,5 @@
     };
   }
 
-  D.ensayo = { ESTADOS, pendientes, falta, chips, editor, hoja, hoy };
+  D.ensayo = { ESTADOS, pendientes, falta, chips, editor, hoja, hoy, ventana };
 })();
