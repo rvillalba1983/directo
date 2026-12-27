@@ -7,6 +7,7 @@
  * repertorio) y volver después a donde ibas; las que ya han sonado fuera de orden no se repiten.
  * Afinador (afinar.js de musica-comun, con la afinación de la canción) y reloj del concierto: lo que queda del tiempo
  * pactado y, con las duraciones, a qué hora se acaba y si te pasas.
+ * «Mi instrumento»: solo letra o solo acordes, y leer en Si♭, Mi♭ o Fa. «Ajustar»: la letra llena la pantalla, en columnas.
  * Cuenta de entrada y clic (con la pantalla bloqueada sigue sonando), desplazar la letra solo,
  * letra más grande o más pequeña, tema de noche o de día. Pantalla siempre encendida.
  * Pedal: cualquier pedal Bluetooth que haga de teclado (pasa páginas: AirTurn, PageFlip, Donner, M-Vave…)
@@ -27,7 +28,10 @@
   const POR_DEFECTO = { PageDown: 'avanzar', ArrowRight: 'avanzar', ArrowDown: 'avanzar', Space: 'avanzar',
     PageUp: 'volver', ArrowLeft: 'volver', ArrowUp: 'volver' };
   const AJ = Object.assign({ letra: 1, modo: 'pagina', cuenta: 1, clic: false, vol: 0.7, luz: true, tocar: true, tema: 'noche',
-    desplazar: true, hojasZoom: 0, hojasOscuras: false, aprendidas: {} }, M.ajustes.get('escena', {}));
+    desplazar: true, hojasZoom: 0, hojasOscuras: false, aprendidas: {}, ver: 'todo', viento: 0,
+    ajustar: !M.ajustes.get('escena', null) }, M.ajustes.get('escena', {}));      // a quien ya eligió su tamaño no se le cambia
+  // instrumentos que leen en otro tono: [semitonos que se sube lo escrito, nombre]
+  const VIENTOS = [[0, 'Suena como se lee'], [2, 'En Si♭ (trompeta, clarinete, saxo tenor)'], [-3, 'En Mi♭ (saxo alto y barítono)'], [7, 'En Fa (trompa)']];
   const guardarAj = () => M.ajustes.set('escena', AJ);
 
   function accionDe(codigo) {
@@ -150,6 +154,7 @@
           <button type="button" class="e-t grabar video" aria-pressed="false" title="Grabar el ensayo en vídeo" aria-label="Grabar el ensayo en vídeo" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h12v10H3zM15 11l6-3.5v9L15 13z"/></svg><span class="grabar-txt video-txt">Vídeo</span></button>
           <button type="button" class="e-t desplazar" aria-pressed="false" title="Desplazar la letra sola"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg><span>Bajar sola</span></button>
           <span class="e-vel" hidden><button type="button" class="e-t lento" aria-label="Más despacio"><b aria-hidden="true">−</b><span>Más lenta</span></button><button type="button" class="e-t rapido" aria-label="Más deprisa"><b aria-hidden="true">＋</b><span>Más rápida</span></button></span>
+          <button type="button" class="e-t ajustar" aria-pressed="false" title="Llenar la pantalla con la letra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Ajustar</span></button>
           <button type="button" class="e-t letra-menos" aria-label="Letra más pequeña"><b aria-hidden="true" translate="no">A−</b><span class="t-letra">Letra</span></button>
           <button type="button" class="e-t letra-mas" aria-label="Letra más grande"><b aria-hidden="true" translate="no">A＋</b><span class="t-letra">Letra</span></button>
         </div>
@@ -314,9 +319,47 @@
       $('.e-oscura').setAttribute('aria-pressed', si ? 'true' : 'false');
     }
     function tamano(f) {
+      if (!hj.id && AJ.ajustar) { AJ.ajustar = false; AJ.letra = letraVista; $('.cifrado').style.columnCount = ''; $('.e-fin').hidden = false; marcarAjuste(); pintarBotones(); }
       if (hj.id) { if (hj.v) { AJ.hojasZoom = hj.v.zoom(f); guardarAj(); } return; }
       AJ.letra = Math.max(0.6, Math.min(3, +(AJ.letra * f).toFixed(2))); guardarAj(); el.style.setProperty('--letra', AJ.letra);
     }
+    // «Ajustar»: la letra más grande que quepa entera, en una, dos o tres columnas. Si no cabe a un tamaño que se lea,
+    // se queda como siempre (tu tamaño, y se baja)
+    let letraVista = AJ.letra;
+    const ajustada = () => AJ.ajustar && !hj.id && !pausa();
+    function ajustar() {
+      const ci = $('.cifrado'), poner = (v, n) => { el.style.setProperty('--letra', v); ci.style.columnCount = n > 1 ? n : ''; };
+      letraVista = AJ.letra;
+      $('.e-fin').hidden = !!hj.id;
+      poner(AJ.letra, 1);
+      if (!ajustada() || !ci.querySelector('.l')) return;
+      $('.e-fin').hidden = true;
+      const alto = cuerpo.clientHeight - 16, ancho = cuerpo.clientWidth;
+      const cabe = sinPartir => {
+        if (ci.offsetHeight > alto) return false;
+        // los acordes de encima y su letra no se pueden partir: dejarían de cuadrar
+        return [...ci.querySelectorAll(sinPartir ? '.l' : '.acordes, .tab, .acordes + .letra')].every(l => l.scrollWidth <= l.clientWidth + 1);
+      };
+      let mejor = null;
+      for (const sinPartir of [true, false]) {
+        ci.classList.toggle('sin-partir', sinPartir); ci.classList.toggle('cuadrada', !sinPartir);
+        for (let n = 1; n <= (ancho < 640 ? 1 : ancho < 1100 ? 2 : 3); n++) {
+          let a = 0.8, b = 2.6;
+          poner(a, n);
+          if (!cabe(sinPartir)) continue;
+          for (let i = 0; i < 7; i++) { const m = (a + b) / 2; poner(m, n); if (cabe(sinPartir)) a = m; else b = m; }
+          if (!mejor || a > mejor.a * 1.08) mejor = { a, n };       // más columnas solo si se gana algo
+        }
+        if (mejor && mejor.a >= 1) break;                          // sin partir ninguna línea se lee bien
+      }
+      ci.classList.remove('sin-partir', 'cuadrada');
+      if (!mejor) { $('.e-fin').hidden = false; poner(AJ.letra, 1); return; }
+      letraVista = +mejor.a.toFixed(2);
+      poner(Math.floor(mejor.a * 100) / 100, mejor.n);
+    }
+    const marcarAjuste = () => { const x = document.querySelector('.ajustes-e [name="ajustar"]'); if (x) x.checked = AJ.ajustar; };
+    let tAjuste = 0;
+    window.addEventListener('resize', () => { clearTimeout(tAjuste); if (!el.hidden) tAjuste = setTimeout(ajustar, 120); });
     function verHoras(si) { $('.e-horas').hidden = !si; if (si) pintarReloj(); }
     function pintarPausa() {
       const p = pausa(); if (!p || !p.seg) return;
@@ -330,13 +373,13 @@
       const p = pausa(), c = p ? { titulo: nombreDe(st.ids[st.i]) } : cancion();
       if (!c) return;
       el.className = 'escena tema-' + AJ.tema + (p ? ' en-pausa' : '');
-      el.style.setProperty('--letra', AJ.letra);
       $('.e-pos').textContent = posicion();
       $('.e-titulo').textContent = c.titulo;
-      const n = c.semitonos || 0, formas = c.formas && c.capo > 0;
+      // un instrumento transpositor lee en su tono, sin cejilla que valga
+      const n = (c.semitonos || 0) + AJ.viento, formas = c.formas && c.capo > 0 && !AJ.viento;
       $('.e-tono').hidden = c.tonica == null;
       $('.e-tono span').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
-      $('.e-capo').innerHTML = c.capo ? `<span>Cejilla</span> <b translate="no">${esc(c.capo)}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
+      $('.e-capo').innerHTML = AJ.viento ? `<span translate="no">${{ 2: 'Si♭', '-3': 'Mi♭', 7: 'Fa' }[AJ.viento]}</span>` : c.capo ? `<span>Cejilla</span> <b translate="no">${esc(c.capo)}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
       $('.e-afin span').textContent = afinacion()[0] ? afinacion()[1] : 'Afinar';
       pintarMidi();
       $('.e-tempo').hidden = !c.bpm;
@@ -348,7 +391,7 @@
       $('.e-notas.mias').textContent = mias;
       $('.e-notas.mias').hidden = !mias;
       if (p) $('.cifrado').innerHTML = p.seg ? `<p class="p-resta"></p><p class="p-hora"><span>${esc(trG('Seguimos a las'))}</span> <b></b></p>` : '';
-      else $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor }) : `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>`;
+      else $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor, ver: AJ.ver }) || `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>` : `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>`;
       pintarHojas(p ? null : c);
       const j = siguiente(), s = j >= 0;
       $('.sig').classList.toggle('ultima', !s);
@@ -358,6 +401,7 @@
       $('.ant').disabled = st.i === 0 && !st.extra;
       $('.desplazar').disabled = !!p;
       pintarPausa();
+      ajustar();
       cuerpo.scrollTop = 0;
       pintarBotones();
     }
@@ -371,6 +415,8 @@
       $('.cuenta span').textContent = suena ? 'Parar' : !base ? 'Cuenta' : ba.falta ? 'Falta el audio' : ba.buf ? 'Base' : 'Un momento…';
       $('.cuenta svg').innerHTML = suena ? '<path d="M7 7h10v10H7z"/>' : '<path d="M8 5l11 7-11 7z"/>';
       $('.desplazar').setAttribute('aria-pressed', st.despl ? 'true' : 'false');
+      $('.ajustar').setAttribute('aria-pressed', ajustada() ? 'true' : 'false');
+      $('.ajustar').disabled = !!hj.id || !!pausa();
       $('.e-vel').hidden = !st.despl;
       if (!c || !c.bpm) $('.luz').classList.remove('late', 'fuerte');
     }
@@ -595,6 +641,7 @@
     if (D.videos.puede) { $('.video').hidden = false; $('.video').onclick = grabarVideo; }
     $('.lento').onclick = () => { st.vel = Math.max(0.3, st.vel / 1.2); };
     $('.rapido').onclick = () => { st.vel = Math.min(4, st.vel * 1.2); };
+    $('.ajustar').onclick = () => { AJ.ajustar = !AJ.ajustar; guardarAj(); marcarAjuste(); desplazar(false); ajustar(); cuerpo.scrollTop = 0; pintarBotones(); };
     $('.letra-menos').onclick = () => tamano(1 / 1.12);
     $('.letra-mas').onclick = () => tamano(1.12);
     $('.e-oscura').onclick = () => { AJ.hojasOscuras = !AJ.hojasOscuras; guardarAj(); oscurecer(); };
@@ -605,7 +652,7 @@
     };
     cuerpo.addEventListener('click', e => {
       const b = e.target.closest('.ac[data-ac]');
-      if (b) { A.tocar(b.dataset.ac); return; }
+      if (b) { A.tocar(b.dataset.ac, { n: -AJ.viento }); return; }      // suena el de verdad, no el escrito
       if (!AJ.tocar) return;
       const r = cuerpo.getBoundingClientRect(), x = (e.clientX - r.left) / r.width;
       if (x < 0.3) volver(); else if (x > 0.7) avanzar();
@@ -715,6 +762,14 @@
     crear(caja) {
       caja.innerHTML = `
         <div class="ajustes-e">
+          <details class="plegado"><summary>Mi instrumento</summary>
+            <p class="nota">Vale para todas las canciones y solo en este aparato.</p>
+            <label class="si"><input type="radio" name="ver" value="todo"> Ver letra y acordes</label>
+            <label class="si"><input type="radio" name="ver" value="letra"> Solo la letra (para cantar)</label>
+            <label class="si"><input type="radio" name="ver" value="acordes"> Solo las partes y los acordes (bajo, teclas, viento…)</label>
+            <label class="fila">Lees en <select name="viento">${VIENTOS.map(([n, t]) => `<option value="${n}">${t}</option>`).join('')}</select></label>
+            <p class="nota">Si ya habías puesto «Mi transporte» en alguna canción, quítalo para no transportar dos veces.</p>
+          </details>
           <details class="plegado"><summary>Al avanzar</summary>
             <label class="si"><input type="radio" name="modo" value="pagina"> Baja la letra y, al final, pasa a la siguiente canción</label>
             <label class="si"><input type="radio" name="modo" value="cancion"> Pasa directamente a la siguiente canción</label>
@@ -731,6 +786,7 @@
           <details class="plegado"><summary>Pantalla</summary>
             <label class="si"><input type="radio" name="tema" value="noche"> Noche: letras claras sobre negro</label>
             <label class="si"><input type="radio" name="tema" value="dia"> Día: negro sobre blanco, para tocar al sol</label>
+            <label class="si"><input type="checkbox" name="ajustar"> Ajustar: la letra llena la pantalla cuando cabe entera</label>
             <label class="fila">Tamaño de la letra <input type="range" name="letra" min="0.6" max="3" step="0.05"></label>
           </details>
         </div>
@@ -759,7 +815,9 @@
       const f = n => caja.querySelector(`[name="${n}"]`);
       caja.querySelectorAll('[name="modo"]').forEach(r => { r.checked = r.value === AJ.modo; });
       caja.querySelectorAll('[name="tema"]').forEach(r => { r.checked = r.value === AJ.tema; });
-      f('tocar').checked = AJ.tocar; f('clic').checked = AJ.clic; f('luz').checked = AJ.luz; f('desplazar').checked = AJ.desplazar;
+      caja.querySelectorAll('[name="ver"]').forEach(r => { r.checked = r.value === AJ.ver; });
+      f('viento').value = String(AJ.viento);
+      f('tocar').checked = AJ.tocar; f('ajustar').checked = AJ.ajustar; f('clic').checked = AJ.clic; f('luz').checked = AJ.luz; f('desplazar').checked = AJ.desplazar;
       f('cuenta').value = String(AJ.cuenta); f('vol').value = AJ.vol; f('letra').value = AJ.letra;
       caja.querySelector('.ajustes-e').addEventListener('input', e => {
         const t = e.target;

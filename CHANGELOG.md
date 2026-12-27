@@ -20,6 +20,8 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Escenario, «Ajustar»: la letra llena la pantalla, en una, dos o tres columnas, cuando la canción cabe entera.
+- Escenario, «Mi instrumento»: solo letra, solo partes y acordes, y leer en Si♭, Mi♭ o Fa en todas las canciones.
 - Una herramienta por pantalla, con menú fijo abajo en el móvil y cabecera pequeña. Sin conciertos todavía, se abre por las canciones.
 - La letra con acordes admite tablaturas: se ven alineadas y caben en el ancho del móvil. Practica puede enviar aquí un tarareo pasado a notas.
 - Vídeo del ensayo, uno por canción: el botón «Vídeo» del escenario graba con la cámara mientras se ve la letra (la imagen queda en un recuadro pequeño). Al pasar de canción se guarda solo, y en la ficha de la canción están sus vídeos, con «Comparar vídeos».

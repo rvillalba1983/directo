@@ -314,5 +314,19 @@ I18N.add({
 "Grabar el ensayo en vídeo": "Record the rehearsal on video",
 "Vídeos del ensayo": "Rehearsal videos",
 "Vídeo guardado. Lo tienes en la ficha de la canción.": "Video saved. You will find it on the song’s page.",
-"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Record the song on stage with the “Video” button. When you move to another song, it saves by itself."
+"Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.": "Record the song on stage with the “Video” button. When you move to another song, it saves by itself.",
+"Ajustar": "Fit",
+"Llenar la pantalla con la letra": "Fill the screen with the lyrics",
+"Mi instrumento": "My instrument",
+"Vale para todas las canciones y solo en este aparato.": "Applies to every song, only on this device.",
+"Ver letra y acordes": "Show lyrics and chords",
+"Solo la letra (para cantar)": "Lyrics only (for singing)",
+"Solo las partes y los acordes (bajo, teclas, viento…)": "Sections and chords only (bass, keys, winds…)",
+"Lees en": "You read in",
+"Suena como se lee": "Concert pitch",
+"En Si♭ (trompeta, clarinete, saxo tenor)": "B♭ (trumpet, clarinet, tenor sax)",
+"En Mi♭ (saxo alto y barítono)": "E♭ (alto and baritone sax)",
+"En Fa (trompa)": "F (French horn)",
+"Si ya habías puesto «Mi transporte» en alguna canción, quítalo para no transportar dos veces.": "If you had already set “My transposition” on a song, remove it so you don’t transpose twice.",
+"Ajustar: la letra llena la pantalla cuando cabe entera": "Fit: the lyrics fill the screen when they fit whole"
 });
