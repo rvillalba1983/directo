@@ -15,7 +15,8 @@
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, compositor, arreglador, afinacion, creada, cambiada}
- *           estado ('nueva' | 'marcha' | 'lista' | ''), pendientes (uno por línea): ensayo.js. No están en D.nueva: si faltan, es que
+ *           estado ('nueva' | 'marcha' | 'lista' | ''), pendientes (uno por línea): ensayo.js. ritmo (de compases.js: el
+ *           marcaje de un metrónomo que suena de clic en el escenario). No están en D.nueva: si faltan, es que
  *           quien la manda tiene una versión de la app que no los conoce, y no borran los tuyos.
  *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos, etiquetas: [textos], midi: {p: programa 1-128, c: canal, b: banco o null}} (lo propio de cada músico),
  *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó),  practica…, base (true: ese audio de Practica se lanza en el escenario; su clic, en pista.js), vista ('letra' si no quiere ver la partitura en escena)
@@ -64,7 +65,8 @@ window.Directo = (function () {
   function cancionLimpia(c) {
     const r = campos(c);
     r.id = idLimpio(c.id);
-    ['recibida', 'anterior'].forEach(f => { if (f in r) { if (objeto(r[f])) r[f] = campos(r[f]); else delete r[f]; } });
+    if (r.ritmo != null) r.ritmo = Compases.limpio(r.ritmo);
+    ['recibida', 'anterior'].forEach(f => { if (f in r) { if (objeto(r[f])) { r[f] = campos(r[f]); if (r[f].ritmo != null) r[f].ritmo = Compases.limpio(r[f].ritmo); } else delete r[f]; } });
     if ('mio' in r) {
       if (!objeto(r.mio)) delete r.mio;
       else {
@@ -106,7 +108,9 @@ window.Directo = (function () {
 
   // Lo común a toda la banda. «cambiada» solo sube si cambia algo de esto: tocar lo propio, o abrir y cerrar la
   // ficha, no hace que tu copia pase por más nueva que la de los demás.
-  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado', 'compositor', 'arreglador', 'afinacion', 'estado', 'pendientes'];
+  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado', 'compositor', 'arreglador', 'afinacion', 'estado', 'pendientes', 'ritmo'];
+  const NUEVOS = ['estado', 'pendientes', 'ritmo'];      // una versión vieja de la app no los manda: que no los borre
+  const igual = (a, b) => a === b || (!!a && !!b && typeof a === 'object' && JSON.stringify(a) === JSON.stringify(b));
   // cuerdas al aire, de grave a aguda (MIDI). '' = la normal
   D.AFINACIONES = [['', 'Normal', [40, 45, 50, 55, 59, 64]], ['dropd', 'Drop D', [38, 45, 50, 55, 59, 64]], ['medio', 'Medio tono abajo', [39, 44, 49, 54, 58, 63]],
     ['tono', 'Un tono abajo', [38, 43, 48, 53, 57, 62]], ['dadgad', 'DADGAD', [38, 45, 50, 55, 57, 62]], ['opend', 'Open D', [38, 45, 50, 54, 57, 62]],
@@ -292,8 +296,8 @@ window.Directo = (function () {
     let pierdo = false;
     COMUNES.forEach(f => {
       const a = valor(v, f), z = valor(n, f);
-      if (a === z || ((f === 'estado' || f === 'pendientes') && n[f] === undefined)) return;
-      const miaCambia = b ? a !== b[f] : true, suyaCambia = b ? z !== b[f] : true;
+      if (igual(a, z) || (NUEVOS.includes(f) && n[f] === undefined)) return;
+      const de = b ? valor(b, f) : null, miaCambia = b ? !igual(a, de) : true, suyaCambia = b ? !igual(z, de) : true;
       if (f === 'pendientes') { r[f] = mezclarLineas((b && b[f]) || '', a || '', z || ''); return; }
       if (!suyaCambia || (miaCambia && !nueva)) return;       // se queda la mía
       r[f] = n[f] === undefined ? null : n[f];

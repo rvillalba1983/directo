@@ -373,5 +373,8 @@ I18N.add({
 "Lo ve toda la banda al compartir la canción.": "The whole band sees it when you share the song.",
 "Cómo va y qué queda pendiente": "Progress and what’s left",
 "Grabaciones de los ensayos": "Rehearsal recordings",
-"Lo que grabas en el escenario con «Grabar» o «Vídeo». Escúchalo y apunta en qué minuto hay algo que arreglar.": "What you record on stage with “Record” or “Video”. Listen back and note the moment where something needs fixing."
+"Lo que grabas en el escenario con «Grabar» o «Vídeo». Escúchalo y apunta en qué minuto hay algo que arreglar.": "What you record on stage with “Record” or “Video”. Listen back and note the moment where something needs fixing.",
+"Compás para el escenario": "Rhythm on stage",
+"Bulerías, son, rock… con los sonidos de los metrónomos. Suena con el botón «Clic» del escenario.": "Bulerías, son, rock… with the metronomes’ sounds. It plays with the “Click” button on stage.",
+"Elegir un compás": "Choose a rhythm"
 });

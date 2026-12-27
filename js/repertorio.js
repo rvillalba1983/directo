@@ -155,6 +155,9 @@
           <label>Tempo (BPM)<span class="dos"><input name="bpm" type="number" min="20" max="320" inputmode="numeric">
             <button type="button" class="boton toques" title="Toca al ritmo para sacar el tempo">Toques</button></span></label>
           <label>Compás<select name="compas">${COMPASES.map(c => `<option translate="no">${c}</option>`).join('')}</select></label>
+          <div class="ancho ritmo-c"><span class="etiqueta">Compás para el escenario</span>
+            <div class="fila"><button type="button" class="boton ritmo-b"></button><button type="button" class="boton ritmo-x">Quitar</button></div>
+            <p class="nota">Bulerías, son, rock… con los sonidos de los metrónomos. Suena con el botón «Clic» del escenario.</p></div>
           <label>Cejilla<input name="capo" type="number" min="0" max="12" inputmode="numeric"></label>
           <label>Afinación<select name="afinacion">${D.AFINACIONES.map(a => `<option value="${a[0]}">${a[1]}</option>`).join('')}</select></label>
           <label>Compositor<input name="compositor" autocomplete="off"></label>
@@ -370,6 +373,17 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     quienN.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); hoja.querySelector('.quien-mas').click(); } };
     hoja.querySelector('.quien-mas').onclick = () => { if (quienN.value.trim()) { cantar(quienN.value); quienN.value = ''; } };
     pintarVoces();
+    const pintarRitmo = () => {
+      const b = hoja.querySelector('.ritmo-b'), r = c.ritmo;
+      b.textContent = r ? r.nombre + ' · ' + r.marcaje : trH('Elegir un compás'); if (r) b.setAttribute('translate', 'no'); else b.removeAttribute('translate');
+      hoja.querySelector('.ritmo-x').hidden = !r;
+    };
+    hoja.querySelector('.ritmo-b').onclick = () => Compases.elegir({ ritmo: c.ritmo, bpm: c.bpm, alElegir(r, bpm) {
+      c.ritmo = r; if (!E.bpm.value) E.bpm.value = bpm;
+      pintarRitmo(); f.oninput();
+    } });
+    hoja.querySelector('.ritmo-x').onclick = () => { c.ritmo = null; pintarRitmo(); f.oninput(); };
+    pintarRitmo();
     hoja.querySelector('.en-ficha').open = !!(c.estado || c.pendientes);
     D.ensayo.editor(hoja.querySelector('.en-aqui'), c, () => { clearTimeout(tGuardar); tGuardar = setTimeout(guardarYa, 300); });
     const mi = mio.midi || {};

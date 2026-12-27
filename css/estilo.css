@@ -580,3 +580,4 @@ dialog.en-hoja { width: min(560px, 100vw); color: var(--texto); }
 .en-hoja .ficha-cab { padding-inline: 18px; }
 .en-hoja .ficha-cab h2 { min-width: 0; overflow-wrap: anywhere; }
 .en-lista .chip { margin-inline-end: 4px; }
+.ritmo-c .nota { margin-top: 4px; } .ritmo-c .ritmo-b { text-align: start; }
