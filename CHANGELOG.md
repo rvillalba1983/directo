@@ -9,6 +9,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Un enlace o un archivo preparado con mala idea podía ejecutar código al abrirlo. Ahora todo lo que entra (enlaces, archivos y lo ya guardado) se limpia antes de usarlo: ids, números y textos.
 
 ### Cambiado
+- Las funciones nuevas para bandas, traducidas a los 62 idiomas.
 - «Escenario y pedal»: los ajustes van plegados en seis apartados.
 
 ### Corregido
