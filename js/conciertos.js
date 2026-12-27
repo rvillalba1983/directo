@@ -272,6 +272,7 @@
       caja.querySelector('.duplicar').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
         const n = Object.assign(JSON.parse(JSON.stringify(k)), { id: D.id(), nombre: (k.nombre || '') + ' (2)' });
+        ['versiones', 'linaje', 'cambiada'].forEach(f => delete n[f]);      // es otro concierto: no se mezcla con el de partida
         if (n.privado) delete n.privado.listo;         // el repaso de «¿Todo listo?» empieza de cero
         D.conciertos.push(n); actualId = n.id; M.ajustes.set('concierto', actualId); D.guardarConciertos();
       });
