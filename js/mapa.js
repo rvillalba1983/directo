@@ -71,7 +71,7 @@
       const l = c.mapa || [], ps = leer(c);
       caja.innerHTML = `<p class="nota">Con el mapa, el clic sigue los cambios de tempo y de compás, la letra baja a cada parte y se ve cuál viene después. El tono de cada parte solo se anuncia: los acordes se quedan como están escritos.</p>
         <ol class="mp-l">${l.map((x, i) => `<li data-i="${i}"><div class="mp-f">
-          <input class="mp-n" value="${esc(x.n)}" maxlength="40" autocomplete="off" aria-label="Nombre de la parte" translate="no">
+          <input class="mp-n" value="${esc(x.n)}" maxlength="40" autocomplete="off" aria-label="${esc(tr('Nombre de la parte'))}" translate="no">
           <label class="mp-c"><input class="mp-cc" type="number" min="1" max="200" inputmode="numeric" value="${esc(x.c)}" aria-label="Compases"><span>compases</span></label>
           <button type="button" class="paso mp-mas" aria-expanded="${i === abierta}" aria-label="Más de esta parte">⋯</button></div>
           <p class="mp-r" dir="ltr" translate="no">${resumen(x)}</p>
