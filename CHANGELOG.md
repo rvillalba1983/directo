@@ -20,6 +20,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Quién canta cada frase: marcas «@Ana» en la letra, con botones para ponerlas, colores por voz y «Cantas como» para destacar las tuyas en el escenario.
 - Repertorio: etiquetas propias de cada músico, filtros por etiqueta, por tempo y «No están en el concierto», y añadir de una vez las canciones filtradas.
 - Escenario, «Ajustar»: la letra llena la pantalla, en una, dos o tres columnas, cuando la canción cabe entera.
 - Escenario, «Mi instrumento»: solo letra, solo partes y acordes, y leer en Si♭, Mi♭ o Fa en todas las canciones.

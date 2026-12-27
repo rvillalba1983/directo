@@ -28,7 +28,7 @@
   const POR_DEFECTO = { PageDown: 'avanzar', ArrowRight: 'avanzar', ArrowDown: 'avanzar', Space: 'avanzar',
     PageUp: 'volver', ArrowLeft: 'volver', ArrowUp: 'volver' };
   const AJ = Object.assign({ letra: 1, modo: 'pagina', cuenta: 1, clic: false, vol: 0.7, luz: true, tocar: true, tema: 'noche',
-    desplazar: true, hojasZoom: 0, hojasOscuras: false, aprendidas: {}, ver: 'todo', viento: 0,
+    desplazar: true, hojasZoom: 0, hojasOscuras: false, aprendidas: {}, ver: 'todo', viento: 0, yo: '',
     ajustar: !M.ajustes.get('escena', null) }, M.ajustes.get('escena', {}));      // a quien ya eligió su tamaño no se le cambia
   // instrumentos que leen en otro tono: [semitonos que se sube lo escrito, nombre]
   const VIENTOS = [[0, 'Suena como se lee'], [2, 'En Si♭ (trompeta, clarinete, saxo tenor)'], [-3, 'En Mi♭ (saxo alto y barítono)'], [7, 'En Fa (trompa)']];
@@ -391,7 +391,7 @@
       $('.e-notas.mias').textContent = mias;
       $('.e-notas.mias').hidden = !mias;
       if (p) $('.cifrado').innerHTML = p.seg ? `<p class="p-resta"></p><p class="p-hora"><span>${esc(trG('Seguimos a las'))}</span> <b></b></p>` : '';
-      else $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor, ver: AJ.ver }) || `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>` : `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>`;
+      else $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor, ver: AJ.ver, yo: AJ.yo }) || `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>` : `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>`;
       pintarHojas(p ? null : c);
       const j = siguiente(), s = j >= 0;
       $('.sig').classList.toggle('ultima', !s);
@@ -767,6 +767,9 @@
             <label class="si"><input type="radio" name="ver" value="todo"> Ver letra y acordes</label>
             <label class="si"><input type="radio" name="ver" value="letra"> Solo la letra (para cantar)</label>
             <label class="si"><input type="radio" name="ver" value="acordes"> Solo las partes y los acordes (bajo, teclas, viento…)</label>
+            <label class="bloque-campo">Cantas como<input name="yo" list="e-voces" maxlength="30" autocomplete="off" placeholder="Tu nombre en las letras"></label>
+            <datalist id="e-voces"></datalist>
+            <p class="nota">En las letras que dicen quién canta, tus frases destacan y las de los demás se apagan.</p>
             <label class="fila">Lees en <select name="viento">${VIENTOS.map(([n, t]) => `<option value="${n}">${t}</option>`).join('')}</select></label>
             <p class="nota">Si ya habías puesto «Mi transporte» en alguna canción, quítalo para no transportar dos veces.</p>
           </details>
@@ -817,6 +820,8 @@
       caja.querySelectorAll('[name="tema"]').forEach(r => { r.checked = r.value === AJ.tema; });
       caja.querySelectorAll('[name="ver"]').forEach(r => { r.checked = r.value === AJ.ver; });
       f('viento').value = String(AJ.viento);
+      f('yo').value = AJ.yo;
+      f('yo').addEventListener('focus', () => { caja.querySelector('#e-voces').innerHTML = D.voces().map(x => `<option value="${esc(x)}">`).join(''); });
       f('tocar').checked = AJ.tocar; f('ajustar').checked = AJ.ajustar; f('clic').checked = AJ.clic; f('luz').checked = AJ.luz; f('desplazar').checked = AJ.desplazar;
       f('cuenta').value = String(AJ.cuenta); f('vol').value = AJ.vol; f('letra').value = AJ.letra;
       caja.querySelector('.ajustes-e').addEventListener('input', e => {
@@ -824,6 +829,7 @@
         if (t.type === 'radio') AJ[t.name] = t.value;
         else if (t.type === 'checkbox') AJ[t.name] = t.checked;
         else if (t.name === 'cuenta') AJ.cuenta = Number(t.value);
+        else if (t.name === 'yo') AJ.yo = t.value.trim();
         else if (t.name) AJ[t.name] = Number(t.value);
         guardarAj();
       });
