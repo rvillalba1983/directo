@@ -591,3 +591,15 @@ dialog.en-hoja { width: min(560px, 100vw); color: var(--texto); }
 .ca-letra del { color: #ff9c94; } .ca-letra ins { color: #9be29f; text-decoration: none; }
 .ca-letra del::before { content: '− '; } .ca-letra ins::before { content: '+ '; }
 .ca-pie { position: sticky; bottom: 0; padding: 12px 0; background: var(--panel); }
+
+/* ¿la banda corre o se frena? (27-dic): va sobre la tarjeta clara de «Mis grabaciones» */
+.cu { display: grid; gap: 6px; } .cu + .cu { margin-top: 14px; }
+.cu h4, .cu p { margin: 0; }
+.cu-k { display: flex; align-items: center; gap: 8px; margin-top: 4px; color: #555; }
+.cu-k i { width: 22px; border-top: 2px dashed #777; }
+.cu-g svg { display: block; width: 100%; height: auto; touch-action: pan-y; cursor: crosshair; }
+.cu-g text { font: 500 12px 'Figtree', sans-serif; fill: #555; } .cu-g .cu-u { fill: #191715; font-weight: 700; }
+.cu-r { stroke: rgba(0, 0, 0, .1); } .cu-ref { stroke: #777; stroke-width: 1.5; stroke-dasharray: 6 5; }
+.cu-l { fill: none; stroke: #B4231A; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.cu-p, .cu-c circle { fill: #B4231A; stroke: #fff; stroke-width: 2; } .cu-c line { stroke: #191715; stroke-opacity: .5; }
+.cu-g .cu-v { display: flex; align-items: center; gap: 10px; min-height: 40px; font-variant-numeric: tabular-nums; }

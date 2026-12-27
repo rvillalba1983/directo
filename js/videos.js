@@ -28,11 +28,11 @@
     preparar,
     de: id => (G ? G.biblioteca.lista().then(l => l.filter(es(id)), () => []) : Promise.resolve([])),
     ver: c => preparar().then(V => V.lista({ titulo: '🎥 ' + c.titulo, filtro: es(c.id),
-      nota: tr('Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.'), texto: 'Directo · ' + location.origin + location.pathname }))
+      nota: tr('Graba la canción en el escenario con el botón «Vídeo». Al pasar a otra canción, se guarda solo.'), extras: D.curva ? [D.curva] : [], texto: 'Directo · ' + location.origin + location.pathname }))
       .catch(e => console.warn(e)),
     // todo lo grabado en Directo, con sus apuntes por minuto
     ensayos: () => preparar().then(V => V.lista({ titulo: tr('Grabaciones de los ensayos'), filtro: m => !!m.datos && m.datos.app === 'directo',
-      nota: tr('Lo que grabas en el escenario con «Grabar» o «Vídeo». Escúchalo y apunta en qué minuto hay algo que arreglar.'), texto: 'Directo · ' + location.origin + location.pathname }))
+      nota: tr('Lo que grabas en el escenario con «Grabar» o «Vídeo». Escúchalo y apunta en qué minuto hay algo que arreglar.'), extras: D.curva ? [D.curva] : [], texto: 'Directo · ' + location.origin + location.pathname }))
       .catch(e => console.warn(e))
   };
 })();
