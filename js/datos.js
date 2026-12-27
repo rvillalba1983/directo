@@ -19,6 +19,7 @@
  *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó),  practica…, base (true: ese audio de Practica se lanza en el escenario; su clic, en pista.js), vista ('letra' si no quiere ver la partitura en escena)
  *   ver(c)                    la canción tal como la toca este músico: con su cejilla y su transporte encima
  *   Sus partituras y fotos están aparte (partituras.js de musica-comun), con el id idHojas(c); conHojas(c): si tiene.
+ *   Un concierto que vuelve se mezcla con el tuyo (fundirConcierto): cambiada, linaje (viaja) y versiones (se queda en el aparato).
  * Eventos (Musica.on): 'canciones', 'conciertos'.
  */
 window.Directo = (function () {
@@ -30,6 +31,7 @@ window.Directo = (function () {
   // Un enlace o un archivo puede traer cualquier cosa donde debería ir un número o un id, y eso acaba en el HTML de la
   // página. Todo lo que entra (enlace, archivo o lo ya guardado) pasa por aquí: ids sin signos raros, números que son
   // números y textos que son textos. Un campo nuevo con números o ids se añade aquí.
+  const LINAJE = 12;                 // versiones de un concierto que se recuerdan, para mezclar
   const objeto = x => !!x && typeof x === 'object' && !Array.isArray(x);
   const idLimpio = x => (typeof x === 'string' || typeof x === 'number' ? String(x).replace(/[^\w:.-]/g, '_').slice(0, 100) : '');
   const TIPO = { menor: 'si', formas: 'si', tonica: 'n', bpm: 'n', capo: 'n', semitonos: 'n', duracion: 'n', cambiada: 'n', creada: 'n', miaCambiada: 'n', compas: 'compas',
@@ -70,6 +72,9 @@ window.Directo = (function () {
       if (objeto(r.pausas)) Object.keys(r.pausas).forEach(x => { const v = r.pausas[x]; if (objeto(v)) p[idLimpio(x)] = Object.assign({}, v, { texto: texto(v.texto), seg: numero(v.seg) || 0 }); });
       r.pausas = p;
     }
+    if (r.cambiada != null) r.cambiada = numero(r.cambiada) || 0;
+    if ('linaje' in r) r.linaje = Array.isArray(r.linaje) ? r.linaje.map(numero).filter(Boolean).slice(-LINAJE) : [];
+    if ('versiones' in r && !objeto(r.versiones)) delete r.versiones;
     if ('rider' in r && !objeto(r.rider)) delete r.rider;            // por dentro lo limpia Plano.normal al abrirlo
     if ('privado' in r && !objeto(r.privado)) delete r.privado;
     return r;
@@ -147,8 +152,17 @@ window.Directo = (function () {
     else l.sort((a, b) => cmp(a.titulo, b.titulo));
     return l;
   };
-  D.guardarConciertos = function () { M.ajustes.set('conciertos', D.conciertos); M.emitir('conciertos'); };
   const LISTAS = ['canciones', 'bises', 'reservas'];
+  // «cambiada» de un concierto: cuándo cambió por última vez algo de lo que se comparte
+  const huellaK = k => { const o = Object.assign({}, k); ['privado', 'versiones', 'linaje', 'cambiada'].forEach(f => delete o[f]); return JSON.stringify(Object.keys(o).sort().map(f => [f, o[f]])); };
+  const huellasK = new Map(D.conciertos.map(k => [k.id, huellaK(k)]));
+  D.guardarConciertos = function () {
+    D.conciertos.forEach(k => {
+      const h = huellaK(k), v = huellasK.get(k.id);
+      if (v !== h) { k.cambiada = Math.max(Date.now(), (k.cambiada || 0) + 1); huellasK.set(k.id, h); }
+    });
+    M.ajustes.set('conciertos', D.conciertos); M.emitir('conciertos');
+  };
   D.esPausa = x => /^p:/.test(x);
   D.pausa = (k, x) => (k && k.pausas && k.pausas[x]) || null;
   const vale = (k, x) => (D.esPausa(x) ? !!D.pausa(k, x) : D.canciones.has(x));
@@ -197,7 +211,10 @@ window.Directo = (function () {
     const datos = { app: 'directo', version: 1, fecha: new Date().toISOString() };
     if (cancion) { datos.canciones = [cancion]; return datos; }
     if (concierto) {
+      apuntarVersion(concierto, concierto);
+      M.ajustes.set('conciertos', D.conciertos);
       const k = Object.assign({}, concierto);
+      delete k.versiones;
       delete k.privado;                                // contacto y pago no salen de este aparato al compartir
       datos.conciertos = [k];
       datos.canciones = [...new Set(LISTAS.flatMap(g => concierto[g] || []))].map(id => D.canciones.get(id)).filter(Boolean);
@@ -267,6 +284,61 @@ window.Directo = (function () {
     r.cambiada = huella(r) === huella(n) ? n.cambiada : Math.max(v.cambiada || 0, n.cambiada || 0) + 1;
     return r;
   }
+  // ---------- mezclar un concierto que vuelve ----------
+  // Cada versión que se manda o se recibe queda apuntada: «linaje» (sus fechas) viaja con el concierto y «versiones» (cómo era)
+  // se queda en el aparato. Así, al volver, se sabe de qué versión partió el otro y qué ha cambiado cada uno.
+  const retrato = k => { const o = Object.assign({}, k); ['privado', 'versiones', 'linaje', 'cambiada'].forEach(f => delete o[f]); return JSON.parse(JSON.stringify(o)); };
+  function apuntarVersion(k, v) {
+    if (!k.cambiada) k.cambiada = Date.now();
+    const c = v.cambiada || k.cambiada;
+    k.linaje = [...new Set([...(v.linaje || []), ...(k.linaje || []), c])].sort((a, b) => a - b).slice(-LINAJE);
+    k.versiones = Object.assign({}, k.versiones, { [c]: retrato(v) });
+    Object.keys(k.versiones).forEach(x => { if (!k.linaje.includes(Number(x))) delete k.versiones[x]; });
+  }
+  // las listas en una sola, con las repetidas numeradas para distinguirlas
+  const PARTES = ['#bises', '#reservas'];
+  const seguido = k => {
+    const n = {};
+    return [...(k.canciones || []), '#bises', ...(k.bises || []), '#reservas', ...(k.reservas || [])].map(x => { n[x] = (n[x] || 0) + 1; return n[x] > 1 ? x + ' ' + n[x] : x; });
+  };
+  // b: de donde partieron los dos (null si no se sabe: entonces no se quita nada); m: la mía; t: la que llega
+  function mezclarLista(b, m, t) {
+    const comun = (l, o) => l.filter(x => o.includes(x));
+    // manda el orden de quien lo ha cambiado; si lo han cambiado los dos, el que llega
+    const mio = !!b && String(comun(b, t)) === String(comun(t, b));
+    const r = (mio ? m : t).slice(), otra = mio ? t : m;
+    if (b) b.forEach(x => { if (!PARTES.includes(x) && !otra.includes(x) && r.includes(x)) r.splice(r.indexOf(x), 1); });
+    otra.forEach((x, i) => {
+      if (r.includes(x) || (b && b.includes(x))) return;            // ya está, o la quitó el otro
+      let j = i - 1;
+      while (j >= 0 && !r.includes(otra[j])) j--;
+      r.splice(j < 0 ? 0 : r.indexOf(otra[j]) + 1, 0, x);
+    });
+    return r.map(x => x.replace(/ \d+$/, ''));
+  }
+  // v: el tuyo; n: el que llega. Devuelve el concierto mezclado, o null si no trae nada nuevo
+  function fundirConcierto(v, n) {
+    if (huellaK(v) === huellaK(n)) return null;
+    const vs = v.versiones || {}, igual = vs[n.cambiada];
+    if (igual && huellaK(igual) === huellaK(n)) return null;         // ya la tenías: es un envío viejo
+    const c = [...(n.linaje || []), n.cambiada].filter(x => vs[x]).sort((x, y) => y - x)[0], b = c ? vs[c] : null;
+    const j = x => JSON.stringify(x == null || x === '' ? null : x);
+    const elige = (mb, mm, mt) => (j(mt) === j(mb) || (!b && j(mt) === 'null') ? mm : mt);
+    const r = Object.assign({}, v), noCampos = [...LISTAS, 'id', 'pausas', 'privado', 'versiones', 'linaje', 'cambiada'];
+    new Set([...Object.keys(v), ...Object.keys(n)]).forEach(f => {
+      if (noCampos.includes(f)) return;
+      // sin rider puede ser que venga de una versión vieja de la app: no borra el tuyo
+      const x = f === 'rider' && !n.rider ? v.rider : elige(b && b[f], v[f], n[f]);
+      if (x === undefined) delete r[f]; else r[f] = x;
+    });
+    r.pausas = {};
+    const pb = (b && b.pausas) || {}, pv = v.pausas || {}, pn = n.pausas || {};
+    Object.keys(Object.assign({}, pv, pn)).forEach(x => { r.pausas[x] = !pn[x] ? pv[x] : !pv[x] ? pn[x] : elige(pb[x], pv[x], pn[x]); });
+    D.ponerPlano(r, mezclarLista(b && seguido(b), seguido(v), seguido(n)));
+    r.cambiada = huellaK(r) === huellaK(n) ? n.cambiada || Date.now() : Math.max(Date.now(), (n.cambiada || 0) + 1);
+    apuntarVersion(r, n);
+    return r;
+  }
   // Volver a tu versión de antes de recibir la última (y otra vez, para deshacerlo)
   D.recuperarAnterior = function (c) {
     const a = c.anterior;
@@ -301,8 +373,13 @@ window.Directo = (function () {
           const k = objeto(x) && conciertoLimpio(x);
           if (!k || !k.id || !Array.isArray(k.canciones)) return;
           const i = D.conciertos.findIndex(x => x.id === k.id);
-          // lo privado no viaja, y quien te lo devuelve sin rider (una versión vieja) no te borra el tuyo
-          if (i >= 0) { const v = D.conciertos[i], n = Object.assign({}, k); if (v.privado) n.privado = v.privado; if (v.rider && !n.rider) n.rider = v.rider; D.conciertos[i] = n; } else D.conciertos.push(k);
+          if (i < 0) {
+            if (!k.versiones) { if (!k.cambiada) k.cambiada = Date.now(); apuntarVersion(k, k); }
+            D.conciertos.push(k); huellasK.set(k.id, huellaK(k));
+          } else {
+            const r = fundirConcierto(D.conciertos[i], k);
+            if (r) { D.conciertos[i] = r; huellasK.set(r.id, huellaK(r)); }
+          }
           idsK.push(k.id); nk++;
         });
       } else {
