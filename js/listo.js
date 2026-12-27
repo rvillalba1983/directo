@@ -9,6 +9,7 @@
   const M = window.Musica, D = window.Directo, esc = D.esc;
   const MANO = ['Modo avión (con Bluetooth si usas pedal)', 'Notificaciones en silencio', 'Cargador a mano', 'Instrumento afinado'];
   const BATERIA = 50;
+  const ritmosDe = D.ritmosDe = c => [c.ritmo, ...(c.mapa || []).map(p => p.ritmo)].filter(Boolean);      // también los de cada parte del mapa
   let repintar = null;
   M.on('canciones', () => { if (repintar) repintar(); });
 
@@ -44,7 +45,7 @@
             ? `<span>Falta en:</span><span class="tl-faltan">${falta.map(c => `<button type="button" data-id="${esc(c.id)}" translate="no">${esc(c.titulo)}</button>`).join('')}</span>` : ''));
         }
         if (ap.ritmos) {       // sonidos del compás de cada canción, guardados para tocar sin conexión
-          const l = cs.filter(c => c.ritmo), falta = l.filter(c => !ap.ritmos[c.ritmo.web]);
+          const l = cs.filter(c => ritmosDe(c).length), falta = l.filter(c => ritmosDe(c).some(r => !ap.ritmos[r.web]));
           if (l.length) $('.tl-can').insertAdjacentHTML('beforeend', fila(!falta.length, 'Compás para el escenario', falta.length
             ? '<span>Aún falta algo por guardar. Abre la app con internet y mira otra vez.</span>' : ''));
         }
@@ -71,9 +72,9 @@
           C.sinConexion(window.Nylon ? Nylon.archivos : []).then(x => { ap.red = x; pintar(); }),
           D.audiosPractica().then(l => { ap.bases = new Set(l.map(a => a.id)); pintar(); }),
           Promise.all(Compases.WEBS.map(async ([w]) => {
-            const c = D.soloCanciones(['canciones', 'bises', 'reservas'].flatMap(g => D.items(k, g))).map(id => D.canciones.get(id)).find(x => x.ritmo && x.ritmo.web === w);
+            const c = D.soloCanciones(['canciones', 'bises', 'reservas'].flatMap(g => D.items(k, g))).flatMap(id => ritmosDe(D.canciones.get(id))).find(r => r.web === w);
             if (!c) return [w, true];
-            await Compases.preparar(c.ritmo).catch(() => {});
+            await Compases.preparar(c).catch(() => {});
             return [w, await Compases.guardado(w).catch(() => false)];
           })).then(l => { ap.ritmos = Object.fromEntries(l); pintar(); }),
           C.pantalla().then(x => { ap.pantalla = x; pintar(); }),

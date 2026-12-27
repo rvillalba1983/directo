@@ -603,3 +603,22 @@ dialog.en-hoja { width: min(560px, 100vw); color: var(--texto); }
 .cu-l { fill: none; stroke: #B4231A; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .cu-p, .cu-c circle { fill: #B4231A; stroke: #fff; stroke-width: 2; } .cu-c line { stroke: #191715; stroke-opacity: .5; }
 .cu-g .cu-v { display: flex; align-items: center; gap: 10px; min-height: 40px; font-variant-numeric: tabular-nums; }
+
+/* mapa de la canción (27-dic) */
+.mp-ficha { margin: 14px 0; padding: 10px 14px; border: 1px solid var(--borde); border-radius: 12px; }
+.mp-ficha summary { cursor: pointer; font-weight: 700; }
+.mp-l { margin: 10px 0; padding: 0; list-style: none; }
+.mp-l li { padding: 8px 0; border-bottom: 1px solid var(--borde); }
+.mp-f { display: flex; gap: 8px; align-items: center; }
+.mp-f .mp-n { flex: 1; min-width: 0; font-weight: 700; }
+.mp-c { display: flex; align-items: center; gap: 6px; font-size: .85rem; color: var(--suave); } .mp-c input { width: 68px; }
+.mp-r { margin: 4px 0 0; font-size: .85rem; color: var(--foco); } .mp-d { margin-top: 8px; }
+.e-mapa { padding: 0 16px 8px; }
+.e-mapa p { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; margin: 0 0 6px; font-size: clamp(1.05rem, 2.8vw, 1.5rem); }
+.em-a b { color: var(--acorde); } .em-s { opacity: .75; } .em-s.ya { opacity: 1; font-weight: 700; }
+.em-l { display: flex; gap: 3px; }
+.em-l button { flex: 1 1 0; min-width: 0; min-height: 40px; padding: 2px 5px; border: 0; border-radius: 7px; background: rgba(255, 255, 255, .14); color: inherit; font: 600 .78rem/1.1 'Figtree', sans-serif; cursor: pointer; overflow: hidden; }
+.em-l button span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.em-l .hecha { opacity: .5; } .em-l [aria-current] { background: var(--acorde); color: #000; opacity: 1; }
+.tema-dia .em-l button { background: rgba(0, 0, 0, .1); } .tema-dia .em-l [aria-current] { background: var(--acorde); color: #fff; }
+.escena .cifrado .seccion.aqui { color: var(--acorde); opacity: 1; }

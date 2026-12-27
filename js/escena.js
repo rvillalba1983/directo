@@ -28,7 +28,7 @@
   const POR_DEFECTO = { PageDown: 'avanzar', ArrowRight: 'avanzar', ArrowDown: 'avanzar', Space: 'avanzar',
     PageUp: 'volver', ArrowLeft: 'volver', ArrowUp: 'volver' };
   const AJ = Object.assign({ letra: 1, modo: 'pagina', cuenta: 1, clic: false, vol: 0.7, luz: true, tocar: true, tema: 'noche',
-    desplazar: true, hojasZoom: 0, hojasOscuras: false, aprendidas: {}, ver: 'todo', viento: 0, yo: '',
+    desplazar: true, hojasZoom: 0, hojasOscuras: false, aprendidas: {}, ver: 'todo', viento: 0, yo: '', mapa: true,
     ajustar: !M.ajustes.get('escena', null) }, M.ajustes.get('escena', {}));      // a quien ya eligió su tamaño no se le cambia
   // instrumentos que leen en otro tono: [semitonos que se sube lo escrito, nombre]
   const VIENTOS = [[0, 'Suena como se lee'], [2, 'En Si♭ (trompeta, clarinete, saxo tenor)'], [-3, 'En Mi♭ (saxo alto y barítono)'], [7, 'En Fa (trompa)']];
@@ -82,7 +82,8 @@
         }
         const m = marco, enCuenta = compas < cuentas, t = siguiente, en = Math.floor(paso / m.s), pulso = paso % m.s === 0, n = compas - cuentas;
         // la cuenta y las canciones sin marcaje, con el clic de madera; si sus sonidos no están, el marcaje también se marca así
-        const suena = !enCuenta && m.ritmo && Compases.sonar(m.ritmo, paso, t, { destino: salida(), vol: AJ.vol });
+        const callado = !enCuenta && yo.mudo && yo.mudo();
+        const suena = callado || !enCuenta && m.ritmo && Compases.sonar(m.ritmo, paso, t, { destino: salida(), vol: AJ.vol });
         if (pulso && !suena) golpe(t, m.a.includes(en + 1));
         if (pulso && yo.cada) setTimeout(() => { if (o === yo) yo.cada({ n, en, enCuenta, fuerte: m.a.includes(en + 1), numero: m.e ? m.e[en] : en + 1 }); }, cuando(t));
         siguiente += 60 / (m.bpm * m.t) / m.s;
@@ -91,7 +92,7 @@
       if (vivo) tid = setTimeout(programar, 25);
     }
     return {
-      // x: {compas(n) -> marco del compás n (null: se acabó), cuentas: compases de entrada, continuo, cada(info), fin(): acaba la cuenta, alParar()}
+      // x: {compas(n) -> marco del compás n (null: se acabó), cuentas: compases de entrada, continuo, cada(info), fin(): acaba la cuenta, alParar(), mudo(): si el clic está quitado}
       empezar(x) {
         this.parar();
         const ctx = M.ctx();
@@ -141,6 +142,7 @@
         <button type="button" class="e-tono e-oscura" title="Partitura en oscuro" aria-label="Partitura en oscuro" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
         <span class="e-pag" translate="no"></span>
       </div>
+      <div class="e-mapa" hidden><p><span class="em-a"></span> <span class="em-s"></span></p><div class="em-l" role="group" aria-label="Partes de la canción"></div></div>
       <p class="e-notas de-todos" translate="no"></p>
       <p class="e-notas mias" translate="no"></p>
       <div class="e-cuerpo"><div class="cifrado grande" translate="no"></div><div class="e-hojas"></div><div class="e-fin"></div></div>
@@ -230,9 +232,9 @@
       Clic.parar(); st.sono = true;
       ba.rep = Pista.tocar(M.ctx(), ba.buf, ba.pista, {
         nombre: c.titulo,
-        alPulso: (n, en, cuenta) => latir(en === 0, cuenta && conClicBase(), en + 1),
-        alEmpezar: () => { if (AJ.desplazar && c.duracion && !st.despl) desplazar(true); },
-        alFin: () => { ba.rep = null; pintarBotones(); }
+        alPulso: (n, en, cuenta) => { latir(en === 0, cuenta && conClicBase(), en + 1); if (mp.ps && !cuenta && en === 0) enCompas(Math.round(n / (ba.pista && ba.pista.pulsos || 4))); },
+        alEmpezar: () => { if (AJ.desplazar && c.duracion && !st.despl && !(mp.ps && Pista.vale(ba.pista))) desplazar(true); },
+        alFin: () => { ba.rep = null; if (mp.ps) verParte(0, 0, false); pintarBotones(); }
       });
       pintarBotones();
     }
@@ -249,7 +251,7 @@
     // los sonidos del compás de esta canción y de la siguiente, listos antes de dar la entrada
     function prepararRitmos() {
       const j = siguiente();
-      [idActual(), j >= 0 ? st.ids[j] : null].forEach(id => { const c = id && D.canciones.get(id); if (c && c.ritmo) Compases.preparar(c.ritmo).catch(e => console.warn('compás:', e)); });
+      [idActual(), j >= 0 ? st.ids[j] : null].forEach(id => { const c = id && D.canciones.get(id); if (c) D.ritmosDe(c).forEach(r => Compases.preparar(r).catch(e => console.warn('compás:', e))); });
     }
     function mandarMidi() {
       const c = pausa() ? null : cancion();
@@ -420,6 +422,7 @@
       $('.ant').disabled = st.i === 0 && !st.extra;
       $('.desplazar').disabled = !!p;
       pintarPausa();
+      pintarMapa(p ? null : c);
       ajustar();
       cuerpo.scrollTop = 0;
       pintarBotones();
@@ -448,13 +451,73 @@
       const k = $('.e-cuenta');
       if (enCuenta) { k.textContent = numero; k.classList.remove('ver'); void k.offsetWidth; k.classList.add('ver'); }
     }
+    // ---------- mapa de la canción: en qué parte se va, y la letra detrás ----------
+    // ps: partes; i: la de ahora (o desde la que se va a empezar); salto: compás del mapa que suena en el primero tras la cuenta
+    const mp = { ps: null, i: 0, n: null, salto: 0, tit: [], suelta: false };
+    function pintarMapa(c) {
+      const ps = c && AJ.mapa ? D.mapa.leer(c) : null;
+      if (!ps || JSON.stringify(ps) !== JSON.stringify(mp.ps)) { mp.i = 0; if (mp.ps && Clic.sonando) Clic.parar(); }
+      mp.ps = ps;
+      const z = $('.e-mapa'); z.hidden = !ps;
+      if (!ps) return;
+      const tit = [...el.querySelectorAll('.cifrado .seccion')];
+      mp.tit = D.mapa.titulos(ps, tit.map(x => x.textContent)).map(i => tit[i] || null);
+      $('.em-l').innerHTML = ps.map((p, i) => `<button type="button" data-i="${i}" style="flex-grow:${Math.max(2, Math.min(24, Number(p.c)))}" title="${esc(p.n)}"><span>${esc(p.n)}</span></button>`).join('');
+      verParte(mp.i, 0, Clic.sonando || !!ba.rep);
+    }
+    function verParte(i, j, sonando) {
+      const p = mp.ps && mp.ps[i]; if (!p) return;
+      const otra = mp.i !== i; mp.i = i;
+      $('.e-tempo b').textContent = Math.round(D.mapa.compas(mp.ps, p.ini + j).marco.bpm) + ' BPM';
+      $('.e-compas').textContent = p.ritmo ? p.ritmo.nombre : p.compas || '';
+      const c = cancion(), s = mp.ps[i + 1], quedan = p.c - j;
+      const tono = p.semi && c && c.tonica != null ? A.tono(c.tonica, c.menor, (c.semitonos || 0) + p.semi + AJ.viento) : '';
+      $('.em-a').innerHTML = `<b translate="no">${esc(p.n)}</b> <span translate="no">${sonando ? j + 1 + '/' : ''}${p.c}</span>${tono ? ` <span>${tono}</span>` : ''}`;
+      const cerca = sonando && s && quedan <= 2;
+      $('.em-s').classList.toggle('ya', !!cerca);
+      $('.em-s').innerHTML = s ? `<span>${sonando ? (quedan === 1 ? 'En 1 compás:' : `En ${quedan} compases:`) : 'Después:'}</span> <b translate="no">${esc(s.n)}</b>${s.bpm !== p.bpm || s.fin ? ` <small translate="no">${Math.round(s.bpm)}${s.fin ? '→' + s.fin : ''} BPM</small>` : ''}${s.compas !== p.compas || (s.ritmo || {}).nombre !== (p.ritmo || {}).nombre ? ` <small translate="no">${esc(s.ritmo ? s.ritmo.nombre : s.compas)}</small>` : ''}` : `<span>${sonando ? (quedan === 1 ? 'Acaba en 1 compás' : `Acaba en ${quedan} compases`) : ''}</span>`;
+      $('.em-l').querySelectorAll('button').forEach((b, k) => { if (k === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); b.classList.toggle('hecha', k < i); });
+      mp.tit.forEach(t => t && t.classList.remove('aqui')); if (mp.tit[i]) mp.tit[i].classList.add('aqui');
+      if (otra) mp.suelta = false;
+    }
+    // la letra va con la parte: del título hasta el siguiente, según los compases que lleva
+    function seguirLetra(i, j) {
+      const t = mp.tit[i];
+      if (!t || hj.id || mp.suelta || cuerpo.scrollHeight <= cuerpo.clientHeight + 4) return;
+      const arriba = x => x.getBoundingClientRect().top - cuerpo.getBoundingClientRect().top + cuerpo.scrollTop;
+      const y = arriba(t), todos = [...el.querySelectorAll('.cifrado .seccion')], sig = todos[todos.indexOf(t) + 1], ci = $('.cifrado');
+      const alto = (sig ? arriba(sig) : arriba(ci) + ci.offsetHeight) - y, sobra = Math.max(0, alto - cuerpo.clientHeight * 0.6);
+      cuerpo.scrollTo({ top: Math.max(0, y - 12 + sobra * j / Math.max(1, mp.ps[i].c - 1)), behavior: 'smooth' });
+    }
+    function enCompas(n) {
+      const x = mp.ps && D.mapa.compas(mp.ps, n); if (!x) return;
+      verParte(x.i, x.j, true); seguirLetra(x.i, x.j);
+    }
+    ['wheel', 'touchmove'].forEach(t => cuerpo.addEventListener(t, () => { mp.suelta = true; }, { passive: true }));      // si la mueves tú, manda tu dedo hasta la parte siguiente
+    $('.em-l').onclick = e => {
+      const b = e.target.closest('button'); if (!b || !mp.ps) return;
+      const i = Number(b.dataset.i);
+      if (ba.rep) return;                                       // con la base sonando manda la base
+      if (Clic.sonando && mp.n != null) { mp.salto = mp.ps[i].ini - (mp.n + 1); return; }      // entra en el compás siguiente
+      if (Clic.sonando) mp.salto = mp.ps[i].ini;
+      mp.suelta = false; verParte(i, 0, false); seguirLetra(i, 0);
+    };
     function empezarCuenta() {
       if (ba.id) { lanzarBase(); return; }
       const c = cancion(); if (!c || !c.bpm) return;
-      if (Clic.sonando) { Clic.parar(); pintarBotones(); return; }
+      if (Clic.sonando) { Clic.parar(); if (mp.ps) verParte(mp.i, 0, false); pintarBotones(); return; }
       const m = marcoDe(c.bpm, c.compas, c.ritmo);
       st.sono = true;
-      Clic.empezar({
+      if (mp.ps) {       // con mapa: el compás sigue por dentro aunque el clic esté quitado
+        const ps = mp.ps; mp.salto = ps[mp.i] ? ps[mp.i].ini : 0;
+        desplazar(false);
+        Clic.empezar({
+          compas: n => { const x = D.mapa.compas(ps, n + mp.salto); return x && x.marco; }, cuentas: Math.max(1, AJ.cuenta), continuo: true, mudo: () => !AJ.clic,
+          cada: x => { latir(x.fuerte, x.enCuenta, x.numero); if (!x.enCuenta && x.en === 0) enCompas(x.n + mp.salto); mp.n = x.enCuenta ? null : x.n; },
+          fin: pintarBotones,
+          alParar: () => { verParte(0, 0, false); pintarBotones(); }
+        });
+      } else Clic.empezar({
         compas: () => m, cuentas: AJ.cuenta, continuo: AJ.clic,
         cada: x => latir(x.fuerte, x.enCuenta, x.numero),
         fin: () => { pintarBotones(); if (AJ.desplazar && c.duracion && !st.despl) desplazar(true); }
@@ -579,7 +642,7 @@
         pintarBotones(); return;
       }
       AJ.clic = !AJ.clic; guardarAj();
-      if (Clic.sonando) { Clic.parar(); if (AJ.clic) empezarCuenta(); }
+      if (Clic.sonando && !mp.ps) { Clic.parar(); if (AJ.clic) empezarCuenta(); }
       pintarBotones();
     };
     $('.desplazar').onclick = () => desplazar(!st.despl);
@@ -816,6 +879,7 @@
             <label class="fila">Compases de cuenta <select name="cuenta"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="4">4</option></select></label>
             <label class="si"><input type="checkbox" name="clic"> Clic durante toda la canción (con auriculares)</label>
             <label class="si"><input type="checkbox" name="luz"> Luz que late al tempo</label>
+            <label class="si"><input type="checkbox" name="mapa"> Seguir el mapa de la canción, si lo tiene</label>
             <label class="si"><input type="checkbox" name="desplazar"> Bajar la letra sola al acabar la cuenta (si la canción tiene duración)</label>
             <label class="fila">Volumen del clic <input type="range" name="vol" min="0.1" max="1" step="0.05"></label>
             <button type="button" class="boton probar-clic">Probar el clic</button>

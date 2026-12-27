@@ -166,6 +166,7 @@
           <label>Duración (min:seg)<input name="duracion" placeholder="3:30" inputmode="numeric" autocomplete="off"></label>
         </div>
         <label class="bloque-campo">Notas para el escenario<input name="notas" autocomplete="off" placeholder="Empieza la guitarra sola, final con calderón…"></label>
+        <details class="mp-ficha"><summary>Mapa de la canción: partes, tempo y compás</summary><div class="mp-aqui"></div></details>
         <details class="en-ficha"><summary>Ensayo: cómo va y qué queda pendiente</summary><p class="nota">Lo ve toda la banda al compartir la canción.</p><div class="en-aqui"></div></details>
         <details class="mio">
           <summary>Solo para mí</summary>
@@ -274,7 +275,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     });
   }
 
-  let pintarVoces = () => {};
+  let pintarVoces = () => {}, pintarMapa = () => {};
   // Pone «@Nombre» encima de la frase del cursor (o de las seleccionadas) y, detrás, vuelve a quien cantaba antes.
   // Con nombre '' quita las marcas de ese trozo. -> {texto, pos}
   function marcarVoz(txt, desde, hasta, nombre) {
@@ -386,6 +387,11 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     } });
     hoja.querySelector('.ritmo-x').onclick = () => { c.ritmo = null; pintarRitmo(); f.oninput(); };
     pintarRitmo();
+    hoja.querySelector('.mp-ficha').open = !!c.mapa;
+    const mapa = D.mapa.editor(hoja.querySelector('.mp-aqui'), c, dura => { if (dura) { E.duracion.value = D.mmss(c.duracion); f.oninput(); } else { clearTimeout(tGuardar); tGuardar = setTimeout(guardarYa, 300); } });
+    // al abrirlo o cambiar algo de la canción (tempo, tono, letra) se pone al día
+    hoja.querySelector('.mp-ficha').ontoggle = () => mapa.pintar();
+    pintarMapa = () => mapa.pintar();
     hoja.querySelector('.en-ficha').open = !!(c.estado || c.pendientes);
     D.ensayo.editor(hoja.querySelector('.en-aqui'), c, () => { clearTimeout(tGuardar); tGuardar = setTimeout(guardarYa, 300); });
     const mi = mio.midi || {};
@@ -427,7 +433,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       const p = num(E.mPrograma, 1, 128);
       if (p) m.midi = { p, c: num(E.mCanal, 1, 16) || 1, b: num(E.mBanco, 0, 16383) };
       const et = D.etiquetasDe(E.mEtis.value); if (et.length) m.etiquetas = et;
-      pintarEtis(); pintarVoces();
+      pintarEtis(); pintarVoces(); pintarMapa();
       if (Object.keys(m).length) c.mio = m; else delete c.mio;
       if (c.tonica == null) { const a = A.acordesDe(c.cifrado)[0]; if (a) { c.tonica = a.raiz; c.menor = A.esMenor(a.calidad); E.tonica.value = String(a.raiz); E.menor.value = c.menor ? '1' : '0'; } }
       refrescar();
