@@ -5,14 +5,17 @@ La configuración común a todas las apps (Supabase, Google, Redirect URLs, cóm
 
 ## GitHub Pages
 
-- Web: https://rvillalba1983.github.io/directo/ (aún sin publicar: falta fusionar la app y activar Pages)
-- Settings → Pages → Deploy from a branch → `main` / (root). Sin GitHub Actions ni secretos.
+- Web: https://rvillalba1983.github.io/directo/
+- Settings → Pages → Deploy from a branch → `main` / (root): se publica solo al fusionar en `main`, sin secretos. Los GitHub Actions del repo son solo comprobaciones (CI, licencias, seguridad y SBOM).
 - Necesita que `musica-comun` esté publicado en el mismo dominio: carga el código común desde `/musica-comun/v1/…`.
 
 ## Supabase
 
-- No tiene login ni guarda datos en Supabase. Solo envía métricas de uso anónimas (las carga `sello.js` desde musica-comun; SQL en `musica-comun/supabase/metricas.sql`, ya ejecutado). Nada que configurar.
+- No tiene login. Usa Supabase solo a través del código común, con el SQL ya ejecutado y nada que configurar:
+  - métricas de uso anónimas (`metricas.sql`; las carga `sello.js`);
+  - enlaces cortos, solo cuando alguien comparte un enlace o un QR demasiado largo (`enlaces-cortos.sql`);
+  - avisos para practicar, solo si la persona los activa en «Mi práctica» (`avisos.sql`).
 
 ## En el navegador
 
-- Claves de `localStorage` con el prefijo de `MusicaApp.prefijo` en `js/config.js` (no cambiarlo nunca).
+- Claves de `localStorage` con prefijo `musica-directo` (no cambiarlo nunca: se perdería lo guardado).
