@@ -10,6 +10,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 
 ### Cambiado
 - Las funciones nuevas para bandas, traducidas a los 62 idiomas.
+- Documentación al día: README con lo que hace la app y qué hay en cada archivo, y configuración.
 - «Escenario y pedal»: los ajustes van plegados en seis apartados.
 
 ### Corregido
