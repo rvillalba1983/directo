@@ -411,6 +411,7 @@
       if (p) $('.cifrado').innerHTML = p.seg ? `<p class="p-resta"></p><p class="p-hora"><span>${esc(trG('Seguimos a las'))}</span> <b></b></p>` : '';
       else $('.cifrado').innerHTML = c.cifrado ? A.html(c.cifrado, n - (formas ? c.capo : 0), { tonica: c.tonica, menor: c.menor, ver: AJ.ver, yo: AJ.yo }) || `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>` : `<p class="sin-letra">${esc(trG('Sin letra ni acordes'))}</p>`;
       pintarHojas(p ? null : c);
+      apuntarTramo();
       const j = siguiente(), s = j >= 0;
       $('.sig').classList.toggle('ultima', !s);
       $('.sig').style.visibility = st.ids.length < 2 && !st.extra ? 'hidden' : '';
@@ -593,6 +594,13 @@
       $('.video').disabled = !!gr.rec;   // o sonido o vídeo
       $('.grabar-txt').textContent = gr.rec ? G.mmss(gr.rec.segundos()) + ' / ' + G.mmss(G.MAX_SEG || 600) : trG('Grabar');
     }
+    // qué canción suena en cada momento de la grabación (para la curva de tempo)
+    function apuntarTramo() {
+      if (!gr.rec || !gr.datos || !gr.datos.tramos) return;
+      const c = pausa() ? null : cancion(), l = gr.datos.tramos, u = l[l.length - 1], id = c ? c.id : null;
+      if (u ? u.id === id : !c) return;
+      l.push({ t: Math.max(0, Math.round(gr.rec.segundos() * 10) / 10), id, titulo: c ? c.titulo : '', bpm: c && c.bpm || null });
+    }
     async function grabarEnsayo() {
       if (gr.ocupado || vi.v) return;
       if (gr.rec) { pararEnsayo(); return; }
@@ -602,7 +610,7 @@
         const flujo = await G.microfono();
         const c = cancion();
         gr.nombre = trG('Ensayo') + ' · ' + (st.ids.length > 1 && st.nombre ? st.nombre : (c && c.titulo) || 'Directo');
-        gr.datos = { app: 'directo', concierto: st.nombre || null, canciones: st.ids.map(id => (D.canciones.get(id) || {}).titulo).filter(Boolean).slice(0, 40) };
+        gr.datos = { app: 'directo', concierto: st.nombre || null, canciones: st.ids.map(id => (D.canciones.get(id) || {}).titulo).filter(Boolean).slice(0, 40), tramos: [] };
         // el clic de la app y, si hay, la base (sin su clic)
         gr.fuente = ctx.createGain(); gr.de = [M.salida, Pista.mesa(ctx).musica];
         gr.de.forEach(n => n.connect(gr.fuente));
@@ -610,6 +618,7 @@
           alLimite: () => { pararEnsayo(); if (G.aviso) G.aviso(trG('Máximo 10 minutos por grabación')); } });
         if (G.consejoAuriculares) G.consejoAuriculares();
         gr.reloj = setInterval(pintarGrabar, 250);
+        apuntarTramo();
       } catch (e) { M.aviso((e && e.message) || String(e), 5000); gr.rec = null; }
       gr.ocupado = false;
       pintarGrabar();

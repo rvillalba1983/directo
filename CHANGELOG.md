@@ -20,6 +20,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- «¿Corremos?» en las grabaciones de los ensayos: la curva de tempo de cada canción, si la banda corre o se frena y dónde.
 - Mandar canciones o conciertos con sus partituras y bases dentro, en un solo archivo. Al recibirlo, lo tuyo no se sustituye si no lo marcas.
 - Cambios de la banda: antes de aceptar un archivo o un enlace que cambia algo tuyo se ve qué cambia, y se elige qué aceptar.
 - Compás para el escenario: cada canción puede llevar un marcaje de los cuatro metrónomos, con sus sonidos y su cuenta de entrada; «¿Todo listo?» mira si está guardado para tocar sin conexión.

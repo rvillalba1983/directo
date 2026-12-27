@@ -406,5 +406,17 @@ I18N.add({
 "sustituye a la tuya": "replaces yours",
 "No se ha podido guardar una partitura o una base.": "A piece of sheet music or a backing track could not be saved.",
 "Enviar con partituras y bases": "Send with sheet music and backing tracks",
-"Mandar con partitura y base": "Send with sheet music and backing track"
+"Mandar con partitura y base": "Send with sheet music and backing track",
+"Escuchar desde aquí": "Listen from here",
+"Midiendo el tempo…": "Measuring the tempo…",
+"Es muy corta para medir el tempo: hacen falta unos {0} segundos de canción.": "Too short to measure the tempo: it takes about {0} seconds of a song.",
+"No se oye un pulso claro en esta parte.": "No clear beat in this part.",
+"Os mantenéis: de {0} a {1} BPM.": "You hold steady: from {0} to {1} BPM.",
+"Corréis: empezáis a {0} y acabáis a {1} BPM.": "You rush: you start at {0} and end at {1} BPM.",
+"Os frenáis: empezáis a {0} y acabáis a {1} BPM.": "You slow down: you start at {0} and end at {1} BPM.",
+"Donde más se acelera:": "Where it speeds up most:",
+"Donde más se frena:": "Where it slows down most:",
+"Tempo de la canción: {0} BPM": "Song tempo: {0} BPM",
+"No se ha podido medir el tempo.": "The tempo could not be measured.",
+"¿Corremos?": "Do we rush?"
 });
