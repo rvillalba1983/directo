@@ -15,8 +15,9 @@
  *   duracion(ids)             segundos sumados (las que tienen duración)
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, compositor, arreglador, afinacion, creada, cambiada}
- *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos, midi: {p: programa 1-128, c: canal, b: banco o null}} (lo propio de cada músico),
+ *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos, etiquetas: [textos], midi: {p: programa 1-128, c: canal, b: banco o null}} (lo propio de cada músico),
  *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó),  practica…, base (true: ese audio de Practica se lanza en el escenario; su clic, en pista.js), vista ('letra' si no quiere ver la partitura en escena)
+ *   etiquetas(c)              las etiquetas de una canción; sin c, todas las que hay, sin repetir y por orden
  *   ver(c)                    la canción tal como la toca este músico: con su cejilla y su transporte encima
  *   Sus partituras y fotos están aparte (partituras.js de musica-comun), con el id idHojas(c); conHojas(c): si tiene.
  *   Un concierto que vuelve se mezcla con el tuyo (fundirConcierto): cambiada, linaje (viaja) y versiones (se queda en el aparato).
@@ -48,6 +49,16 @@ window.Directo = (function () {
     if (r.tonica != null) r.tonica = ((Math.round(r.tonica) % 12) + 12) % 12;
     return r;
   }
+  // etiquetas: textos cortos, sin repetir (da igual mayúsculas o acentos)
+  const clave = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function etiquetasLimpias(l) {
+    const out = [], vistas = new Set();
+    (Array.isArray(l) ? l : []).forEach(x => {
+      const t = texto(x).replace(/[\s,]+/g, ' ').trim().slice(0, 30).trim();
+      if (t && !vistas.has(clave(t)) && out.length < 12) { vistas.add(clave(t)); out.push(t); }
+    });
+    return out;
+  }
   function cancionLimpia(c) {
     const r = campos(c);
     r.id = idLimpio(c.id);
@@ -56,6 +67,7 @@ window.Directo = (function () {
       if (!objeto(r.mio)) delete r.mio;
       else {
         r.mio = campos(r.mio);
+        if ('etiquetas' in r.mio) { r.mio.etiquetas = etiquetasLimpias(r.mio.etiquetas); if (!r.mio.etiquetas.length) delete r.mio.etiquetas; }
         const m = r.mio.midi;
         if (objeto(m)) r.mio.midi = { p: numero(m.p), c: numero(m.c), b: numero(m.b) }; else delete r.mio.midi;
       }
@@ -109,6 +121,15 @@ window.Directo = (function () {
     if (m.capo != null) o.capo = m.capo;
     if (m.semitonos != null) o.semitonos = m.semitonos;
     return o;
+  };
+
+  D.etiquetasDe = t => etiquetasLimpias(String(t || '').split(','));
+  D.claveEtiqueta = clave;
+  D.etiquetas = function (c) {
+    if (c) return (c.mio && c.mio.etiquetas) || [];
+    const m = new Map();
+    D.canciones.forEach(x => D.etiquetas(x).forEach(e => { if (!m.has(clave(e))) m.set(clave(e), e); }));
+    return [...m.values()].sort(cmp);
   };
 
   D.idHojas = c => 'directo:' + c.id;
