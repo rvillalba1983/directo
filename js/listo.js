@@ -14,7 +14,7 @@
 
   D.todoListo = function (k) {
     const P = window.PanelKit;
-    const ap = { red: null, pantalla: null, bateria: undefined, bases: null };       // null: comprobando
+    const ap = { red: null, pantalla: null, bateria: undefined, bases: null, ritmos: null };       // null: comprobando
     P.abrir({ hash: '#todo-listo', titulo: window.I18N ? I18N.t('¿Todo listo?') : '¿Todo listo?', pintar(caja) {
       caja.className = 'tl';
       caja.innerHTML = `
@@ -43,6 +43,11 @@
           if (l.length) $('.tl-can').insertAdjacentHTML('beforeend', fila(!falta.length, 'Base', falta.length
             ? `<span>Falta en:</span><span class="tl-faltan">${falta.map(c => `<button type="button" data-id="${esc(c.id)}" translate="no">${esc(c.titulo)}</button>`).join('')}</span>` : ''));
         }
+        if (ap.ritmos) {       // sonidos del compás de cada canción, guardados para tocar sin conexión
+          const l = cs.filter(c => c.ritmo), falta = l.filter(c => !ap.ritmos[c.ritmo.web]);
+          if (l.length) $('.tl-can').insertAdjacentHTML('beforeend', fila(!falta.length, 'Compás para el escenario', falta.length
+            ? '<span>Aún falta algo por guardar. Abre la app con internet y mira otra vez.</span>' : ''));
+        }
         const b = ap.bateria, malB = b && !b.cargando && b.nivel < BATERIA;
         const espera = '<span>Comprobando…</span>';
         $('.tl-ap').innerHTML = fila(ap.red, 'Funciona sin conexión', ap.red == null ? espera : ap.red ? '' : '<span>Aún falta algo por guardar. Abre la app con internet y mira otra vez.</span>')
@@ -65,6 +70,12 @@
         await Promise.all([
           C.sinConexion(window.Nylon ? Nylon.archivos : []).then(x => { ap.red = x; pintar(); }),
           D.audiosPractica().then(l => { ap.bases = new Set(l.map(a => a.id)); pintar(); }),
+          Promise.all(Compases.WEBS.map(async ([w]) => {
+            const c = D.soloCanciones(['canciones', 'bises', 'reservas'].flatMap(g => D.items(k, g))).map(id => D.canciones.get(id)).find(x => x.ritmo && x.ritmo.web === w);
+            if (!c) return [w, true];
+            await Compases.preparar(c.ritmo).catch(() => {});
+            return [w, await Compases.guardado(w).catch(() => false)];
+          })).then(l => { ap.ritmos = Object.fromEntries(l); pintar(); }),
           C.pantalla().then(x => { ap.pantalla = x; pintar(); }),
           C.bateria().then(x => { ap.bateria = x; pintar(); })
         ]);

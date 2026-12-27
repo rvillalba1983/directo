@@ -42,7 +42,8 @@
   // ---------- clic y cuenta de entrada ----------
   const Clic = (function () {
     const salida = () => Pista.destinoClic() || M.salida;       // con el cable puesto, solo a tu oído
-    let vivo = false, siguiente = 0, pulso = 0, tid = 0, bpm = 100, porCompas = 4, cuentaHasta = 0, seguir = false, alAcabar = null, enCada = null;
+    // cada compás es un «marco»: {bpm, p: pulsos, s: pasos por pulso, t: pulsos por tiempo, a: acentos, e: cómo se cuenta, ritmo}
+    let vivo = false, siguiente = 0, tid = 0, marco = null, compas = 0, paso = 0, cuentas = 0, o = null, avisado = false;
     let ruido = null;
     function golpe(t, fuerte) {
       const ctx = M.ctx();
@@ -64,43 +65,51 @@
     }
     function programar() {
       const ctx = M.ctx();
-      const cuando = t => Math.max(0, (t - ctx.currentTime) * 1000);
+      const cuando = t => Math.max(0, (t - ctx.currentTime) * 1000), yo = o;
       while (vivo && siguiente < ctx.currentTime + 0.12) {
-        if (!seguir && pulso >= cuentaHasta) {
-          vivo = false;
-          const f = alAcabar; alAcabar = null;
-          setTimeout(() => { if (window.Movil) Movil.sonando(false); if (f) f(); }, cuando(siguiente));
-          break;
+        if (paso === 0) {
+          const n = compas - cuentas;                     // compás de la canción (los de la cuenta, negativos)
+          if (n >= 0 && !avisado) {
+            avisado = true;
+            if (yo.fin) setTimeout(() => { if (o === yo) yo.fin(); }, cuando(siguiente));
+          }
+          marco = n >= 0 && !yo.continuo ? null : yo.compas(Math.max(0, n));
+          if (!marco) {
+            vivo = false;
+            setTimeout(() => { if (o !== yo) return; if (window.Movil) Movil.sonando(false); if (yo.alParar) yo.alParar(); }, cuando(siguiente));
+            break;
+          }
         }
-        if (seguir && pulso === cuentaHasta && alAcabar) { const f = alAcabar; alAcabar = null; setTimeout(f, cuando(siguiente)); }
-        const enCompas = pulso % porCompas, p = pulso, t = siguiente, enCuenta = pulso < cuentaHasta;
-        golpe(t, enCompas === 0);
-        setTimeout(() => { if (enCada) enCada(p, enCompas, enCuenta); }, cuando(t));
-        pulso++;
-        siguiente += 60 / bpm;
+        const m = marco, enCuenta = compas < cuentas, t = siguiente, en = Math.floor(paso / m.s), pulso = paso % m.s === 0, n = compas - cuentas;
+        // la cuenta y las canciones sin marcaje, con el clic de madera; si sus sonidos no están, el marcaje también se marca así
+        const suena = !enCuenta && m.ritmo && Compases.sonar(m.ritmo, paso, t, { destino: salida(), vol: AJ.vol });
+        if (pulso && !suena) golpe(t, m.a.includes(en + 1));
+        if (pulso && yo.cada) setTimeout(() => { if (o === yo) yo.cada({ n, en, enCuenta, fuerte: m.a.includes(en + 1), numero: m.e ? m.e[en] : en + 1 }); }, cuando(t));
+        siguiente += 60 / (m.bpm * m.t) / m.s;
+        if (++paso >= m.p * m.s) { paso = 0; compas++; }
       }
       if (vivo) tid = setTimeout(programar, 25);
     }
     return {
-      // o: {bpm, porCompas, compases (de cuenta), continuo, cada(pulso, enCompas, enCuenta), fin()}
-      empezar(o) {
+      // x: {compas(n) -> marco del compás n (null: se acabó), cuentas: compases de entrada, continuo, cada(info), fin(): acaba la cuenta, alParar()}
+      empezar(x) {
         this.parar();
         const ctx = M.ctx();
-        bpm = o.bpm; porCompas = o.porCompas || 4; cuentaHasta = Math.max(0, o.compases || 0) * porCompas;
-        seguir = !!o.continuo; enCada = o.cada; alAcabar = o.fin || null;
-        if (!seguir && !cuentaHasta) return;
-        pulso = 0; siguiente = ctx.currentTime + 0.08; vivo = true;
+        cuentas = Math.max(0, x.cuentas || 0); o = x;
+        if (!x.continuo && !cuentas) return;
+        compas = paso = 0; avisado = false; siguiente = ctx.currentTime + 0.08; vivo = true;
         if (window.Movil) Movil.sonando(true, 'Directo');
         programar();
       },
-      parar() { vivo = false; clearTimeout(tid); if (window.Movil) Movil.sonando(false); },
-      get sonando() { return vivo; },
-      ajustarBpm(b) { bpm = b; }
+      parar() { vivo = false; o = null; clearTimeout(tid); if (window.Movil) Movil.sonando(false); },
+      get sonando() { return vivo; }
     };
   })();
+  // el compás de una canción: su marcaje si lo tiene; si no, un golpe por tiempo
+  const marcoDe = D.marco = (bpm, compas, ritmo) => (ritmo ? { bpm, p: ritmo.p, s: ritmo.s, t: ritmo.t, a: ritmo.a, e: ritmo.e, ritmo } : { bpm, p: D.porCompas(compas), s: 1, t: 1, a: [1], e: null });
   M.on('parar-todo', () => { Clic.parar(); if (E) E.pararBase(); if (E) E.pintarBotones(); });
 
-  const porCompasDe = D.porCompas = function (compas) {
+  D.porCompas = function (compas) {
     const [n, d] = String(compas || '4/4').split('/').map(Number);
     if (d === 8 && n % 3 === 0) return n / 3;
     return n || 4;
@@ -221,7 +230,7 @@
       Clic.parar(); st.sono = true;
       ba.rep = Pista.tocar(M.ctx(), ba.buf, ba.pista, {
         nombre: c.titulo,
-        alPulso: (n, en, cuenta) => latir(en, cuenta && conClicBase(), en + 1),
+        alPulso: (n, en, cuenta) => latir(en === 0, cuenta && conClicBase(), en + 1),
         alEmpezar: () => { if (AJ.desplazar && c.duracion && !st.despl) desplazar(true); },
         alFin: () => { ba.rep = null; pintarBotones(); }
       });
@@ -236,6 +245,11 @@
       if (b.hidden) return;
       b.classList.toggle('sin', !s.conectada);
       $('.e-midi span').textContent = 'MIDI ' + m.p;
+    }
+    // los sonidos del compás de esta canción y de la siguiente, listos antes de dar la entrada
+    function prepararRitmos() {
+      const j = siguiente();
+      [idActual(), j >= 0 ? st.ids[j] : null].forEach(id => { const c = id && D.canciones.get(id); if (c && c.ritmo) Compases.preparar(c.ritmo).catch(e => console.warn('compás:', e)); });
     }
     function mandarMidi() {
       const c = pausa() ? null : cancion();
@@ -388,7 +402,7 @@
       pintarMidi();
       $('.e-tempo').hidden = !c.bpm;
       $('.e-tempo b').textContent = c.bpm ? c.bpm + ' BPM' : '';
-      $('.e-compas').textContent = c.compas && c.bpm ? c.compas : '';
+      $('.e-compas').textContent = c.ritmo && c.bpm ? c.ritmo.nombre : c.compas && c.bpm ? c.compas : '';
       const mias = (c.mio && c.mio.notas) || '';
       $('.e-notas.de-todos').textContent = c.notas || '';
       $('.e-notas.de-todos').hidden = !c.notas;
@@ -424,11 +438,11 @@
       $('.e-vel').hidden = !st.despl;
       if (!c || !c.bpm) $('.luz').classList.remove('late', 'fuerte');
     }
-    function latir(enCompas, enCuenta, numero) {
+    function latir(fuerte, enCuenta, numero) {
       if (AJ.luz) {
         const l = $('.luz');
         l.classList.remove('late', 'fuerte'); void l.offsetWidth;
-        l.classList.add('late'); if (enCompas === 0) l.classList.add('fuerte');
+        l.classList.add('late'); if (fuerte) l.classList.add('fuerte');
       }
       const k = $('.e-cuenta');
       if (enCuenta) { k.textContent = numero; k.classList.remove('ver'); void k.offsetWidth; k.classList.add('ver'); }
@@ -437,11 +451,11 @@
       if (ba.id) { lanzarBase(); return; }
       const c = cancion(); if (!c || !c.bpm) return;
       if (Clic.sonando) { Clic.parar(); pintarBotones(); return; }
-      const pc = porCompasDe(c.compas);
+      const m = marcoDe(c.bpm, c.compas, c.ritmo);
       st.sono = true;
       Clic.empezar({
-        bpm: c.bpm, porCompas: pc, compases: AJ.cuenta, continuo: AJ.clic,
-        cada: (p, enCompas, enCuenta) => latir(enCompas, enCuenta, enCompas + 1),
+        compas: () => m, cuentas: AJ.cuenta, continuo: AJ.clic,
+        cada: x => latir(x.fuerte, x.enCuenta, x.numero),
         fin: () => { pintarBotones(); if (AJ.desplazar && c.duracion && !st.despl) desplazar(true); }
       });
       pintarBotones();
@@ -451,7 +465,7 @@
       dejar(); pararVideo();
       Clic.parar();
       desplazar(false);
-      st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pararBase(); prepararBase(); pintar(); mandarMidi();
+      st.extra = null; st.i = i; st.desde = Date.now(); st.sono = false; pararBase(); prepararBase(); pintar(); mandarMidi(); prepararRitmos();
     }
     const atras = () => ir(st.extra ? st.i : st.i - 1);
     // tocar ahora otra canción (del concierto, i es su índice, o del repertorio) y volver después
@@ -463,7 +477,7 @@
       Clic.parar(); desplazar(false);
       st.extra = id; st.vuelta = vuelta; st.desde = Date.now(); st.sono = false;
       if (i != null && i > st.i) st.hechas.add(i);
-      pararBase(); prepararBase(); pintar(); mandarMidi();
+      pararBase(); prepararBase(); pintar(); mandarMidi(); prepararRitmos();
     }
     function pintarLista() {
       const q = $('.e-buscar').value.trim().toLowerCase(), k = st.k, n = nMain();
@@ -680,7 +694,7 @@
       el.hidden = false;
       document.documentElement.classList.add('en-escena');
       conMidi = !!(S && (S.elegida() || {}).conectada);
-      prepararBase(true); pintar(); mandarMidi();
+      prepararBase(true); pintar(); mandarMidi(); prepararRitmos();
       tic(); st.reloj = setInterval(tic, 1000);
       M.despierto(true);
       try { if (el.requestFullscreen && !document.fullscreenElement) el.requestFullscreen({ navigationUI: 'hide' })
@@ -712,7 +726,7 @@
 
   D.escena = {
     abrir(ids, i, nombre, k) { if (!E) E = crear(); E.abrir(ids, i, nombre, k); },
-    probarClic: () => Clic.empezar({ bpm: 100, porCompas: 4, compases: 1, continuo: false })
+    probarClic: () => Clic.empezar({ compas: () => marcoDe(100, '4/4'), cuentas: 1 })
   };
 
   // ---------- pedal: teclas y MIDI ----------
