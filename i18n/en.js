@@ -376,5 +376,18 @@ I18N.add({
 "Lo que grabas en el escenario con «Grabar» o «Vídeo». Escúchalo y apunta en qué minuto hay algo que arreglar.": "What you record on stage with “Record” or “Video”. Listen back and note the moment where something needs fixing.",
 "Compás para el escenario": "Rhythm on stage",
 "Bulerías, son, rock… con los sonidos de los metrónomos. Suena con el botón «Clic» del escenario.": "Bulerías, son, rock… with the metronomes’ sounds. It plays with the “Click” button on stage.",
-"Elegir un compás": "Choose a rhythm"
+"Elegir un compás": "Choose a rhythm",
+"Sí": "Yes",
+"No": "No",
+"Pausa": "Break",
+"Nuevo pendiente": "New thing to fix",
+"Pendiente resuelto": "Fixed",
+"Y {0} líneas más": "And {0} more lines",
+"Se quita": "Removed",
+"Se añade": "Added",
+"Cambia de sitio": "Moved",
+"Cambios que te llegan": "Changes for you",
+"Desmarca lo que no quieras. Lo que has cambiado tú y nadie más ha tocado se queda como está.": "Untick anything you don’t want. What you changed and nobody else touched stays as it is.",
+"Aceptar lo marcado": "Accept ticked",
+"Dejarlo como está": "Leave it as it is"
 });

@@ -165,6 +165,7 @@
         if (!fs.length) return;
         try {
           const r = await D.importar(fs);
+          if (r.cancelado) return;
           if (!r.conciertos) { M.aviso('Este archivo no trae ningún concierto.', 3500); return; }
           M.aviso(`Importadas: ${r.canciones} canciones y ${r.conciertos} conciertos`, 3500);
           actualId = r.idsConciertos[r.idsConciertos.length - 1]; M.ajustes.set('concierto', actualId); M.emitir('conciertos');

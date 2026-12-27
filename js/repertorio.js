@@ -123,6 +123,7 @@
         if (!fs.length) return;
         try {
           const r = await D.importar(fs);
+          if (r.cancelado) return;
           M.aviso(`Importadas: ${r.canciones} canciones y ${r.conciertos} conciertos`, 3500);
         } catch (err) { console.error(err); M.aviso('No se pudo leer el archivo.'); }
       });

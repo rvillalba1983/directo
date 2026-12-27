@@ -581,3 +581,13 @@ dialog.en-hoja { width: min(560px, 100vw); color: var(--texto); }
 .en-hoja .ficha-cab h2 { min-width: 0; overflow-wrap: anywhere; }
 .en-lista .chip { margin-inline-end: 4px; }
 .ritmo-c .nota { margin-top: 4px; } .ritmo-c .ritmo-b { text-align: start; }
+
+/* cambios de la banda antes de aceptarlos (27-dic) */
+.ca-uno { border-top: 1px solid var(--borde); padding: 10px 0; }
+.ca-uno ul { margin: 4px 0 0; padding-inline-start: 34px; list-style: none; display: grid; gap: 6px; overflow-wrap: anywhere; }
+.ca-uno:has(input:not(:checked)) ul { opacity: .45; }
+.ca-a { color: var(--suave); } .ca-b { color: var(--foco); }
+.ca-letra { display: grid; font: 500 .85rem/1.4 'DM Mono', ui-monospace, monospace; white-space: pre-wrap; }
+.ca-letra del { color: #ff9c94; } .ca-letra ins { color: #9be29f; text-decoration: none; }
+.ca-letra del::before { content: '− '; } .ca-letra ins::before { content: '+ '; }
+.ca-pie { position: sticky; bottom: 0; padding: 12px 0; background: var(--panel); }
