@@ -341,5 +341,14 @@ I18N.add({
 "Añadidas al concierto: {0}": "Added to the gig: {0}",
 "Mis etiquetas, separadas por comas": "My tags, separated by commas",
 "Bodas, acústico, para abrir…": "Weddings, acoustic, opener…",
-"Etiquetas que ya usas": "Tags you already use"
+"Etiquetas que ya usas": "Tags you already use",
+"Quién canta": "Who sings",
+"Pon el cursor en la frase, o selecciona varias, y toca un nombre.": "Put the cursor on the line, or select several, and tap a name.",
+"Otro nombre": "Another name",
+"Poner aquí": "Put here",
+"Todos": "All",
+"Quitar": "Remove",
+"Cantas como": "You sing as",
+"Tu nombre en las letras": "Your name in the lyrics",
+"En las letras que dicen quién canta, tus frases destacan y las de los demás se apagan.": "In lyrics that say who sings, your lines stand out and everyone else’s fade."
 });

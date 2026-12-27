@@ -198,6 +198,12 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
             <div class="cifrado previa" translate="no"></div>
           </div>
         </div>
+        <div class="quien-c">
+          <p class="etiqueta">Quién canta</p>
+          <p class="nota">Pon el cursor en la frase, o selecciona varias, y toca un nombre.</p>
+          <div class="etis"></div>
+          <div class="fila"><input class="quien-n" maxlength="30" autocomplete="off" placeholder="Otro nombre" aria-label="Otro nombre"><button type="button" class="boton quien-mas">Poner aquí</button></div>
+        </div>
         <div class="ap-lista" hidden>
           <p class="etiqueta">Elige el audio de esta canción</p>
           <label class="boton"><input type="file" class="ap-archivo" accept="audio/*,video/*,.mp3,.m4a,.aac,.wav,.ogg,.oga,.opus,.flac" hidden>Elegir un archivo</label>
@@ -258,6 +264,47 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     });
   }
 
+  let pintarVoces = () => {};
+  // Pone «@Nombre» encima de la frase del cursor (o de las seleccionadas) y, detrás, vuelve a quien cantaba antes.
+  // Con nombre '' quita las marcas de ese trozo. -> {texto, pos}
+  function marcarVoz(txt, desde, hasta, nombre) {
+    const ls = txt.split('\n'), nl = p => txt.slice(0, p).split('\n').length - 1, marca = l => /^\s*@[^:]*$/.test(l || '');
+    const seccion = i => i < ls.length && (A.lineas(ls[i])[0] || {}).tipo === 'seccion', soloAc = i => i >= 0 && A.esLineaDeAcordes(ls[i]);
+    let a = nl(desde), b = nl(hasta > desde && txt[hasta - 1] === '\n' ? hasta - 1 : hasta);
+    while (a < b && (!ls[a].trim() || seccion(a))) a++;
+    while (b > a && !ls[b].trim()) b--;
+    if (marca(ls[a]) && a === b && a + 1 < ls.length) { a++; b++; }        // el cursor estaba en la propia marca
+    if (soloAc(b) && b + 1 < ls.length && ls[b + 1].trim()) b++;           // los acordes van con su letra
+    if (!marca(ls[a]) && soloAc(a - 1)) a--;
+    const vozEn = n => { let v = ''; for (let i = 0; i < n; i++) if (seccion(i)) v = ''; else if (marca(ls[i])) v = ls[i].trim().slice(1).trim(); return v; };
+    const dentro = ls.slice(a, b + 1).filter(l => !marca(l)).map(l => l.replace(/^\s*@[^:]*:\s*/, ''));
+    const luego = vozEn(b + 1);
+    let ini = a; while (ini > 0 && marca(ls[ini - 1])) ini--;              // la marca que había encima se cambia por la nueva
+    const antes = vozEn(ini), out = ls.slice(0, ini);
+    if (nombre !== antes) out.push('@' + nombre);
+    out.push(...dentro);
+    const hechas = out.length;
+    let sig = b + 1; while (sig < ls.length && !ls[sig].trim()) sig++;
+    if (luego !== nombre && sig < ls.length && !marca(ls[sig]) && !seccion(sig)) out.push('@' + luego);
+    // fuera las marcas que no cambian nada
+    let v = '', pos = 0; const fin = [];
+    out.concat(ls.slice(b + 1)).forEach((l, i) => {
+      if (i === hechas) pos = fin.join('\n').length;
+      if (marca(l)) { const x = l.trim().slice(1).trim(); if (x === v) return; v = x; }
+      else if ((A.lineas(l)[0] || {}).tipo === 'seccion') v = '';
+      fin.push(l);
+    });
+    const texto = fin.join('\n');
+    return { texto, pos: pos || texto.length };
+  }
+  D.marcarVoz = marcarVoz;
+  // todos los que cantan en el repertorio
+  D.voces = function () {
+    const m = new Map();
+    D.canciones.forEach(c => { if (c.cifrado && c.cifrado.includes('@')) A.voces(c.cifrado).forEach(x => { const k = D.claveEtiqueta(x); if (!m.has(k)) m.set(k, x); }); });
+    return [...m.values()];
+  };
+
   let tGuardar = 0;
   function guardarYa() {
     clearTimeout(tGuardar);
@@ -280,6 +327,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     E.duracion.value = c.duracion ? D.mmss(c.duracion) : ''; E.notas.value = c.notas || ''; E.cifrado.value = c.cifrado || '';
     E.compositor.value = c.compositor || ''; E.arreglador.value = c.arreglador || ''; E.afinacion.value = D.afinacion(c.afinacion)[0];
     E.formas.checked = !!c.formas;
+    const trH = s => (window.I18N ? I18N.t(s) : s);
     const mio = c.mio || {};
     E.mNotas.value = mio.notas || ''; E.mCapo.value = mio.capo == null ? '' : String(mio.capo); E.mSemi.value = mio.semitonos == null ? '' : String(mio.semitonos);
     E.mEtis.value = D.etiquetas(c).join(', ');
@@ -298,6 +346,25 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       mEtis.children[b.dataset.i].focus();
     };
     pintarEtis();
+    // quién canta: los nombres de esta letra y los del resto del repertorio
+    const otras = D.voces();
+    const quien = hoja.querySelector('.quien-c .etis'), quienN = hoja.querySelector('.quien-n');
+    pintarVoces = () => {
+      const l = [], ya = new Set();
+      [...A.voces(E.cifrado.value), ...otras].forEach(x => { const k = D.claveEtiqueta(x); if (!ya.has(k)) { ya.add(k); l.push(x); } });
+      quien.innerHTML = l.slice(0, 12).map(x => `<button type="button" class="eti" data-q="${esc(x)}" translate="no">${esc(x)}</button>`).join('') +
+        `<button type="button" class="eti" data-q="${esc(trH('Todos'))}">Todos</button><button type="button" class="eti" data-q="">Quitar</button>`;
+    };
+    const cantar = x => {
+      const t = E.cifrado, r = marcarVoz(t.value, t.selectionStart, t.selectionEnd, x.replace(/[:@\n]/g, ' ').trim());
+      t.value = r.texto; f.oninput(); t.focus(); t.setSelectionRange(r.pos, r.pos);
+    };
+    quien.onclick = e => { const b = e.target.closest('.eti'); if (b) cantar(b.dataset.q); };
+    quienN.value = '';
+    quienN.oninput = quienN.onchange = e => e.stopPropagation();
+    quienN.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); hoja.querySelector('.quien-mas').click(); } };
+    hoja.querySelector('.quien-mas').onclick = () => { if (quienN.value.trim()) { cantar(quienN.value); quienN.value = ''; } };
+    pintarVoces();
     const mi = mio.midi || {};
     E.mPrograma.value = mi.p || ''; E.mCanal.value = mi.c > 1 ? mi.c : ''; E.mBanco.value = mi.b == null ? '' : mi.b;
     hoja.querySelector('.midi-c').hidden = !mio.midi && !(window.MidiSalida && MidiSalida.puede);
@@ -306,7 +373,6 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.borrar-c').hidden = !!nueva;
     hoja.querySelector('.borrar-c').textContent = 'Borrar canción';
     hoja.querySelector('.borrar-c').dataset.seguro = '';
-    const trH = s => (window.I18N ? I18N.t(s) : s);
     const hojas = Partituras.editor(hoja.querySelector('.hojas-c'), {
       id: D.idHojas(c), clase: 'boton', nota: trH('Se quedan en este aparato: no se envían a la banda. Al transportar no cambian.'),
       alCambiar(n, nombre) {
@@ -337,7 +403,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
       const p = num(E.mPrograma, 1, 128);
       if (p) m.midi = { p, c: num(E.mCanal, 1, 16) || 1, b: num(E.mBanco, 0, 16383) };
       const et = D.etiquetasDe(E.mEtis.value); if (et.length) m.etiquetas = et;
-      pintarEtis();
+      pintarEtis(); pintarVoces();
       if (Object.keys(m).length) c.mio = m; else delete c.mio;
       if (c.tonica == null) { const a = A.acordesDe(c.cifrado)[0]; if (a) { c.tonica = a.raiz; c.menor = A.esMenor(a.calidad); E.tonica.value = String(a.raiz); E.menor.value = c.menor ? '1' : '0'; } }
       refrescar();

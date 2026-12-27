@@ -221,6 +221,17 @@ dialog.hoja::backdrop { background: rgba(0, 0, 0, .7); }
 /* con acordes encima en líneas propias, la letra va en monoespaciada para que cuadren las columnas */
 .cifrado .acordes + .letra, .cifrado .acordes + .letra .txt { font-family: 'DM Mono', ui-monospace, monospace; }
 .cifrado .tab { white-space: pre; direction: ltr; }
+/* quién canta cada frase: nombre al cambiar, y barra del color de esa voz */
+.cifrado { --v0: #7cc7ff; --v1: #ffa6c9; --v2: #a5e887; --v3: #d3b0ff; --v4: #ffb37a; --v5: #7fe3d4; }
+.tema-dia .cifrado { --v0: #0b5cad; --v1: #a81c62; --v2: #2c6e14; --v3: #6a35b5; --v4: #994a00; --v5: #0b6b5f; }
+.cifrado .voz-0 { --voz: var(--v0); } .cifrado .voz-1 { --voz: var(--v1); } .cifrado .voz-2 { --voz: var(--v2); }
+.cifrado .voz-3 { --voz: var(--v3); } .cifrado .voz-4 { --voz: var(--v4); } .cifrado .voz-5 { --voz: var(--v5); }
+.cifrado .con-voz { border-inline-start: 4px solid var(--voz); padding-inline-start: 10px; }
+.cifrado .quien { min-height: 0; margin-top: .3em; font: 700 .72em/1.5 'Figtree', sans-serif; color: var(--voz); break-after: avoid; }
+.cifrado .letra.ajena:not(.con), .cifrado .letra.ajena .txt, .cifrado .quien.ajena { opacity: .6; }
+.escena .cifrado .letra.mia { font-weight: 800; color: var(--voz); }
+.escena .cifrado .letra.mia .ac { color: var(--acorde); }
+.quien-c { margin: 6px 0 14px; }
 /* la tablatura entera en el ancho del móvil: unas 36 columnas; los acordes de encima, a la misma letra */
 .cifrado .tab, .cifrado .sobre-tab { font: 500 min(1em, 4.1vw)/1.25 'DM Mono', ui-monospace, monospace; }
 .sin-letra { color: var(--suave); font-style: italic; }
