@@ -57,6 +57,8 @@
           ${D.bolo.html}
           <div class="k-botones">
             <button type="button" class="boton primario grande salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg> Salir a escena</button>
+            <button type="button" class="boton hoy-k">Hoy ensayamos…</button>
+            <button type="button" class="boton graba-k">Grabaciones de los ensayos</button>
             <button type="button" class="boton listo-k">¿Todo listo?</button>
             <button type="button" class="boton imprimir-k">Lista en papel</button>
             <button type="button" class="boton rider-k">Rider y plano</button>
@@ -117,7 +119,7 @@
             <span class="asa" aria-hidden="true">⋮⋮</span>
             <span class="num" translate="no">${num}</span>
             <button type="button" class="ir"><span class="t" translate="no">${esc(c.titulo)}</span>
-              <span class="meta">${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span></button>
+              <span class="meta">${D.ensayo.chips(c)}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span></button>
             ${mover}
             <button type="button" class="quitar" aria-label="Quitar del concierto" title="Quitar del concierto">×</button>
           </li>`;
@@ -235,6 +237,8 @@
       caja.querySelector('.salir').addEventListener('click', () => {
         const k = D.conciertoActual(); if (k) D.salirAEscena(k);
       });
+      caja.querySelector('.graba-k').addEventListener('click', () => D.videos.ensayos());
+      caja.querySelector('.hoy-k').addEventListener('click', () => { const k = D.conciertoActual(); if (k) { limpiar(k); D.ensayo.hoy(k); } });
       caja.querySelector('.listo-k').addEventListener('click', () => {
         const k = D.conciertoActual(); if (!k) return;
         limpiar(k);

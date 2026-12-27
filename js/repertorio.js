@@ -36,6 +36,9 @@
           <select class="ritmo" aria-label="Filtrar por tempo">
             <option value="">Cualquier tempo</option><option value="l">Lentas (hasta 80)</option><option value="m">Medias (81 a 120)</option><option value="r">Rápidas (más de 120)</option>
           </select>
+          <select class="como-va" aria-label="Filtrar por cómo va">
+            <option value="">Todas, vayan como vayan</option>${D.ensayo.ESTADOS.map(([id, t]) => `<option value="${id}">${t}</option>`).join('')}<option value="pend">Con algo pendiente</option>
+          </select>
         </div>
         <div class="etis" role="group" aria-label="Filtrar por etiqueta" hidden></div>
         <button type="button" class="boton todas-mas" hidden>Añadir estas al concierto</button>
@@ -47,7 +50,7 @@
         </div>
         <p class="nota">Importar acepta copias de Directo (.json) y cifrados ChordPro (.cho, .chopro, .pro) o de texto (.txt), varios a la vez.</p>`;
       const ul = caja.querySelector('.canciones'), buscar = caja.querySelector('.buscar'), orden = caja.querySelector('.orden'),
-        ritmo = caja.querySelector('.ritmo'), etis = caja.querySelector('.etis'), todasMas = caja.querySelector('.todas-mas');
+        ritmo = caja.querySelector('.ritmo'), va = caja.querySelector('.como-va'), etis = caja.querySelector('.etis'), todasMas = caja.querySelector('.todas-mas');
       let puestas = new Set(), sinUsar = false, vistas = [];       // etiquetas elegidas (todas a la vez) y «No están en el concierto»
       orden.value = M.ajustes.get('orden', 'titulo');
 
@@ -60,11 +63,12 @@
         if (!actual) sinUsar = false;
         const usadas = new Set(sinUsar ? D.plano(actual) : []);
         const tempo = b => (!b ? '' : b <= 80 ? 'l' : b <= 120 ? 'm' : 'r');
-        const filtra = !!(q || ritmo.value || puestas.size || sinUsar);
+        const filtra = !!(q || ritmo.value || va.value || puestas.size || sinUsar);
         const l = !filtra ? todas : todas.filter(c => {
           const suyas = D.etiquetas(c), cl = suyas.map(D.claveEtiqueta);
           return (!q || (c.titulo + ' ' + c.artista + ' ' + suyas.join(' ') + ' ' + c.cifrado).toLowerCase().includes(q)) &&
-            (!ritmo.value || tempo(c.bpm) === ritmo.value) && [...puestas].every(x => cl.includes(x)) && !usadas.has(c.id);
+            (!ritmo.value || tempo(c.bpm) === ritmo.value) &&
+            (!va.value || (va.value === 'pend' ? D.ensayo.pendientes(c).length > 0 : c.estado === va.value)) && [...puestas].every(x => cl.includes(x)) && !usadas.has(c.id);
         });
         vistas = l.map(c => c.id);
         const foco = etis.contains(document.activeElement) ? document.activeElement.dataset.e : null;
@@ -80,14 +84,14 @@
             <button type="button" class="ir">
               <span class="t" translate="no">${esc(c.titulo || '—')}</span>
               <span class="a" translate="no">${esc(c.artista)}</span>
-              <span class="meta">${D.etiquetas(c).map(e => `<span class="chip eti-c" translate="no">${esc(e)}</span>`).join('')}${D.conHojas(c) ? '<span class="chip">Partitura</span>' : ''}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${esc(c.capo)}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
+              <span class="meta">${D.ensayo.chips(c)}${D.etiquetas(c).map(e => `<span class="chip eti-c" translate="no">${esc(e)}</span>`).join('')}${D.conHojas(c) ? '<span class="chip">Partitura</span>' : ''}${c.tonica != null ? `<span class="chip">${A.tono(c.tonica, c.menor, c.semitonos)}</span>` : ''}${c.bpm ? `<span class="chip" translate="no">${esc(c.bpm)} BPM</span>` : ''}${c.capo ? `<span class="chip"><span>Cejilla</span> ${esc(c.capo)}</span>` : ''}${c.duracion ? `<span class="chip" translate="no">${D.mmss(c.duracion)}</span>` : ''}</span>
             </button>
             ${actual ? `<button type="button" class="mas" title="Añadir al concierto" aria-label="Añadir al concierto">＋</button>` : ''}
           </li>`).join('');
       }
       M.on('canciones', pintar); M.on('conciertos', pintar); M.on('notacion', pintar);
       buscar.addEventListener('input', pintar);
-      ritmo.addEventListener('change', pintar);
+      ritmo.addEventListener('change', pintar); va.addEventListener('change', pintar);
       etis.addEventListener('click', e => {
         const b = e.target.closest('.eti'); if (!b) return;
         const x = b.dataset.e;
@@ -158,6 +162,7 @@
           <label>Duración (min:seg)<input name="duracion" placeholder="3:30" inputmode="numeric" autocomplete="off"></label>
         </div>
         <label class="bloque-campo">Notas para el escenario<input name="notas" autocomplete="off" placeholder="Empieza la guitarra sola, final con calderón…"></label>
+        <details class="en-ficha"><summary>Ensayo: cómo va y qué queda pendiente</summary><p class="nota">Lo ve toda la banda al compartir la canción.</p><div class="en-aqui"></div></details>
         <details class="mio">
           <summary>Solo para mí</summary>
           <p class="nota">Esto no se envía a la banda, y se queda aunque te manden otra versión de la canción.</p>
@@ -365,6 +370,8 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     quienN.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); hoja.querySelector('.quien-mas').click(); } };
     hoja.querySelector('.quien-mas').onclick = () => { if (quienN.value.trim()) { cantar(quienN.value); quienN.value = ''; } };
     pintarVoces();
+    hoja.querySelector('.en-ficha').open = !!(c.estado || c.pendientes);
+    D.ensayo.editor(hoja.querySelector('.en-aqui'), c, () => { clearTimeout(tGuardar); tGuardar = setTimeout(guardarYa, 300); });
     const mi = mio.midi || {};
     E.mPrograma.value = mi.p || ''; E.mCanal.value = mi.c > 1 ? mi.c : ''; E.mBanco.value = mi.b == null ? '' : mi.b;
     hoja.querySelector('.midi-c').hidden = !mio.midi && !(window.MidiSalida && MidiSalida.puede);
