@@ -25,12 +25,12 @@
     for (let i = 0, j = 0; i < n && j < m;) if (a[i] === b[j]) { A1.add(i++); B1.add(j++); } else if (T[i + 1][j] >= T[i][j + 1]) i++; else j++;
     return [A1, B1];
   }
-  function letra(a, b) {
+  function letra(a, b, titulo) {
     const x = lineas(a).slice(0, 400), y = lineas(b).slice(0, 400), [X, Y] = comun(x, y);
     const fuera = x.filter((l, i) => !X.has(i)), dentro = y.filter((l, i) => !Y.has(i)), MAX = 5;
     const l = [...fuera.slice(0, MAX).map(t => `<del translate="no">${esc(t)}</del>`), ...dentro.slice(0, MAX).map(t => `<ins translate="no">${esc(t)}</ins>`)];
     const resto = Math.max(0, fuera.length - MAX) + Math.max(0, dentro.length - MAX);
-    return `<b>Letra y acordes</b><span class="ca-letra">${l.join('')}${resto ? `<small>Y ${resto} líneas más</small>` : ''}</span>`;
+    return `<b>${titulo || 'Letra y acordes'}</b><span class="ca-letra">${l.join('')}${resto ? `<small>Y ${resto} líneas más</small>` : ''}</span>`;
   }
 
   function cancion(a, b) {
@@ -43,6 +43,8 @@
       else if (f === 'formas') out.push(fila(CAMPOS[f], a[f] ? 'Sí' : 'No', b[f] ? 'Sí' : 'No'));
       else out.push(fila(CAMPOS[f], txt(ver[f] ? ver[f](a[f]) : a[f]), txt(ver[f] ? ver[f](b[f]) : b[f])));
     });
+    const mp = c => (c.mapa || []).map(x => `${x.n} ${x.c}` + (x.bpm ? ` · ${x.bpm} BPM` : '') + (x.fin ? ` → ${x.fin}` : '') + (x.ritmo ? ' · ' + x.ritmo.nombre : x.compas ? ' · ' + x.compas : '') + (x.semi ? ` · ${x.semi > 0 ? '+' : ''}${x.semi}` : '')).join('\n');
+    if (JSON.stringify(a.mapa || null) !== JSON.stringify(b.mapa || null)) out.push(letra(mp(a), mp(b), 'Mapa de la canción'));
     const p = D.ensayo.pendientes(a), q = D.ensayo.pendientes(b);
     q.filter(x => !p.includes(x)).forEach(x => out.push(mas('Nuevo pendiente', x)));
     p.filter(x => !q.includes(x)).forEach(x => out.push(mas('Pendiente resuelto', x)));

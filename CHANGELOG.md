@@ -20,6 +20,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y
 - Los textos traducidos se guardan bien para usarlos sin conexión.
 
 ### Añadido
+- Mapa de la canción por secciones: compases, tempo (también gradual), compás y tono de cada parte. En el escenario el clic lo sigue, la letra baja a cada parte y se anuncia la siguiente.
 - «¿Corremos?» en las grabaciones de los ensayos: la curva de tempo de cada canción, si la banda corre o se frena y dónde.
 - Mandar canciones o conciertos con sus partituras y bases dentro, en un solo archivo. Al recibirlo, lo tuyo no se sustituye si no lo marcas.
 - Cambios de la banda: antes de aceptar un archivo o un enlace que cambia algo tuyo se ve qué cambia, y se elige qué aceptar.

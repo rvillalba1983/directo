@@ -16,7 +16,7 @@
  * Canción: {id, titulo, artista, tonica (0-11 o null), menor, bpm, compas, capo, semitonos, formas,
  *           duracion (s), notas, cifrado, compositor, arreglador, afinacion, creada, cambiada}
  *           estado ('nueva' | 'marcha' | 'lista' | ''), pendientes (uno por línea): ensayo.js. ritmo (de compases.js: el
- *           marcaje de un metrónomo que suena de clic en el escenario). No están en D.nueva: si faltan, es que
+ *           marcaje de un metrónomo que suena de clic en el escenario), mapa (partes de la canción: mapa.js). No están en D.nueva: si faltan, es que
  *           quien la manda tiene una versión de la app que no los conoce, y no borran los tuyos.
  *   Solo de este aparato (no viajan al compartir): mio {notas, capo, semitonos, etiquetas: [textos], midi: {p: programa 1-128, c: canal, b: banco o null}} (lo propio de cada músico),
  *   recibida (la última versión compartida, para mezclar), anterior (tu versión si otra la sustituyó),  practica…, base (true: ese audio de Practica se lanza en el escenario; su clic, en pista.js), vista ('letra' si no quiere ver la partitura en escena)
@@ -62,11 +62,26 @@ window.Directo = (function () {
     });
     return out;
   }
+  // las partes del mapa (mapa.js)
+  function mapaLimpio(l) {
+    const n = (v, a, b) => { const x = numero(v); return x != null && x >= a && x <= b ? Math.round(x) : null; };
+    const r = (Array.isArray(l) ? l : []).filter(objeto).slice(0, 60).map(x => {
+      const p = { n: texto(x.n).slice(0, 40), c: n(x.c, 1, 200) || 8 }, bpm = n(x.bpm, 20, 320), fin = n(x.fin, 20, 320), semi = n(x.semi, -11, 11), ritmo = x.ritmo && Compases.limpio(x.ritmo);
+      if (bpm) p.bpm = bpm; if (fin) p.fin = fin; if (semi) p.semi = semi;
+      if (ritmo) p.ritmo = ritmo; else if (/^\d{1,2}\/\d{1,2}$/.test(x.compas)) p.compas = x.compas;
+      return p;
+    });
+    return r.length ? r : null;
+  }
+  function objetosLimpios(r) {
+    if (r.ritmo != null) r.ritmo = Compases.limpio(r.ritmo);
+    if (r.mapa != null) r.mapa = mapaLimpio(r.mapa);
+  }
   function cancionLimpia(c) {
     const r = campos(c);
     r.id = idLimpio(c.id);
-    if (r.ritmo != null) r.ritmo = Compases.limpio(r.ritmo);
-    ['recibida', 'anterior'].forEach(f => { if (f in r) { if (objeto(r[f])) { r[f] = campos(r[f]); if (r[f].ritmo != null) r[f].ritmo = Compases.limpio(r[f].ritmo); } else delete r[f]; } });
+    objetosLimpios(r);
+    ['recibida', 'anterior'].forEach(f => { if (f in r) { if (objeto(r[f])) { r[f] = campos(r[f]); objetosLimpios(r[f]); } else delete r[f]; } });
     if ('mio' in r) {
       if (!objeto(r.mio)) delete r.mio;
       else {
@@ -108,8 +123,8 @@ window.Directo = (function () {
 
   // Lo común a toda la banda. «cambiada» solo sube si cambia algo de esto: tocar lo propio, o abrir y cerrar la
   // ficha, no hace que tu copia pase por más nueva que la de los demás.
-  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado', 'compositor', 'arreglador', 'afinacion', 'estado', 'pendientes', 'ritmo'];
-  const NUEVOS = ['estado', 'pendientes', 'ritmo'];      // una versión vieja de la app no los manda: que no los borre
+  const COMUNES = ['titulo', 'artista', 'tonica', 'menor', 'bpm', 'compas', 'capo', 'semitonos', 'formas', 'duracion', 'notas', 'cifrado', 'compositor', 'arreglador', 'afinacion', 'estado', 'pendientes', 'ritmo', 'mapa'];
+  const NUEVOS = ['estado', 'pendientes', 'ritmo', 'mapa'];      // una versión vieja de la app no los manda: que no los borre
   const igual = (a, b) => a === b || (!!a && !!b && typeof a === 'object' && JSON.stringify(a) === JSON.stringify(b));
   // cuerdas al aire, de grave a aguda (MIDI). '' = la normal
   D.AFINACIONES = [['', 'Normal', [40, 45, 50, 55, 59, 64]], ['dropd', 'Drop D', [38, 45, 50, 55, 59, 64]], ['medio', 'Medio tono abajo', [39, 44, 49, 54, 58, 63]],
@@ -478,6 +493,8 @@ window.Directo = (function () {
     E.compartirEnlace(E.url('directo', {}, 'd=' + await E.empaquetar(D.paquete(concierto, cancion))), nombre ? nombre + ' · Directo' : 'Directo');
   };
   D.listo.then(async () => {
+    // hacen falta los demás archivos de la app (cambios.js, completa.js…), que van después de este
+    if (document.readyState === 'loading') await new Promise(ok => document.addEventListener('DOMContentLoaded', ok));
     const E = window.Enlaces;
     const t = E && E.leerAncla ? E.leerAncla('d') : null;
     if (!t) return;
