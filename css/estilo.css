@@ -562,3 +562,21 @@ input[type="time"] { background: var(--suelo); border: 1px solid var(--borde); b
 /* ---------- una utilidad por pantalla (menu-abajo.js) ---------- */
 .con-menu { --mab-fondo: #171412; --mab-tinta: #C9C0B0; --mab-aqui: var(--papel); --mab-aqui-tinta: var(--tinta); --mab-punto: var(--piloto); }
 @media (pointer: coarse), (max-width: 760px) { .con-menu .enlace, .con-menu .ficha { min-height: 42px; } }
+
+/* cuaderno de ensayo (27-dic) */
+.chip.en-lista { border-color: #6fbf73; color: #9be29f; }
+.chip.en-marcha { border-color: var(--foco); color: var(--foco); }
+.chip.en-pend { border-color: var(--piloto); color: var(--texto); }
+.setlist .chip.en-lista { color: #226b26; } .setlist .chip.en-marcha { color: #7a5200; } .setlist .chip.en-pend { color: var(--tinta); }
+.en-ficha { margin: 14px 0; padding: 10px 14px; border: 1px solid var(--borde); border-radius: 12px; }
+.en-ficha summary { cursor: pointer; font-weight: 700; }
+ul.en-lista { list-style: none; margin: 10px 0; padding: 0; }
+.en-lista li { border-bottom: 1px solid var(--borde); overflow-wrap: anywhere; }
+.en-lista small { display: block; color: var(--suave); }
+.en-ed input:checked + span { text-decoration: line-through; opacity: .6; }
+.en-nuevo { flex-wrap: nowrap; } .en-nuevo .en-txt { flex: 1; min-width: 0; width: 100%; }
+dialog.en-hoja { width: min(560px, 100vw); color: var(--texto); }
+.en-c { padding: 6px 18px 20px; }
+.en-hoja .ficha-cab { padding-inline: 18px; }
+.en-hoja .ficha-cab h2 { min-width: 0; overflow-wrap: anywhere; }
+.en-lista .chip { margin-inline-end: 4px; }

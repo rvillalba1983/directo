@@ -127,6 +127,7 @@
         <span class="e-compas" translate="no"></span>
         <button type="button" class="e-tono e-afin" title="Afinador" aria-label="Afinador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v7a4 4 0 0 0 8 0V3M12 14v7"/></svg><span></span></button>
         <button type="button" class="e-tono e-midi" title="Cambio de sonido por MIDI" aria-label="Cambio de sonido por MIDI" hidden><span translate="no"></span></button>
+        <button type="button" class="e-tono e-ensayo" title="Cómo va y qué queda pendiente" aria-label="Cómo va y qué queda pendiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.5 9h7M8.5 13h7M8.5 17h4"/></svg><span></span></button>
         <button type="button" class="e-tono e-vista" hidden><span></span></button>
         <button type="button" class="e-tono e-oscura" title="Partitura en oscuro" aria-label="Partitura en oscuro" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
         <span class="e-pag" translate="no"></span>
@@ -381,6 +382,9 @@
       $('.e-tono span').innerHTML = c.tonica != null ? A.tono(c.tonica, c.menor, n) : '';
       $('.e-capo').innerHTML = AJ.viento ? `<span translate="no">${{ 2: 'Si♭', '-3': 'Mi♭', 7: 'Fa' }[AJ.viento]}</span>` : c.capo ? `<span>Cejilla</span> <b translate="no">${esc(c.capo)}</b>${formas && c.tonica != null ? ` · <span>formas de</span> ${A.tono(c.tonica, c.menor, n - c.capo)}` : ''}` : '';
       $('.e-afin span').textContent = afinacion()[0] ? afinacion()[1] : 'Afinar';
+      const pend = p ? 0 : D.ensayo.pendientes(c).length;
+      $('.e-ensayo').hidden = !!p;
+      $('.e-ensayo span').innerHTML = p ? '' : pend ? `<span>${pend === 1 ? '1 pendiente' : pend + ' pendientes'}</span>` : `<span>${(D.ensayo.ESTADOS.find(x => x[0] === c.estado) || ['', 'Apuntar'])[1]}</span>`;
       pintarMidi();
       $('.e-tempo').hidden = !c.bpm;
       $('.e-tempo b').textContent = c.bpm ? c.bpm + ' BPM' : '';
@@ -645,6 +649,12 @@
     $('.letra-menos').onclick = () => tamano(1 / 1.12);
     $('.letra-mas').onclick = () => tamano(1.12);
     $('.e-oscura').onclick = () => { AJ.hojasOscuras = !AJ.hojasOscuras; guardarAj(); oscurecer(); };
+    $('.e-ensayo').onclick = () => {
+      const c = D.canciones.get(idActual()); if (!c) return;
+      // si se está grabando el ensayo, lo apuntado queda también en su minuto de la grabación
+      const t = gr.rec ? gr.rec.segundos() : null;
+      D.ensayo.hoja(c, { en: el, alApuntar: x => { if (gr.rec && gr.datos) (gr.datos.apuntes = gr.datos.apuntes || []).push({ t: Math.max(0, Math.round(t == null ? gr.rec.segundos() : t)), texto: c.titulo + ': ' + x }); } });
+    };
     $('.e-vista').onclick = () => {
       const c = D.canciones.get(idActual()); if (!c) return;
       if (c.vista === 'letra') delete c.vista; else c.vista = 'letra';
@@ -694,7 +704,7 @@
       if (!desdeHistoria && history.state && history.state.escena) history.back();
     }
     window.addEventListener('popstate', () => cerrar(true));
-    M.on('canciones', () => { if (!el.hidden) { prepararBase(); pintar(); } });
+    M.on('canciones', () => { if (!el.hidden) { const y = cuerpo.scrollTop; prepararBase(); pintar(); cuerpo.scrollTop = y; } });
     el.tabIndex = -1;
     return { el, abrir, cerrar, darTono, get enLista() { return !$('.e-lista').hidden; }, verLista, get afinando() { return !!af; }, afinador, avanzar, volver, empezarCuenta, pararBase, pintarBotones, get abierta() { return !el.hidden; },
       clic() { $('.clic').click(); } };
@@ -731,6 +741,7 @@
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const enCampo = e.target.closest && e.target.closest('input, textarea, select, [contenteditable]');
     if (enCampo && !aprendiendo) return;
+    if (e.target.closest && e.target.closest('dialog') && !aprendiendo) return;      // una ventana encima del escenario se lleva sus teclas
     // en escena, la barra espaciadora no pulsa el botón que tenga el foco
     const codigo = e.code || e.key;
     if (!E || !E.abierta) { if (!aprendiendo && !alPedal && !D.pruebaPedal) return; }
