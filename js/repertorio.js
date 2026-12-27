@@ -232,6 +232,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
           <a class="boton bordon" href="#" target="_blank" rel="noopener">Bordón en Afina</a>
           <button type="button" class="boton metro" aria-haspopup="menu">Practicar con metrónomo</button>
           <button type="button" class="boton enlace-c">Compartir enlace</button>
+          <button type="button" class="boton completa-c">Mandar con partitura y base</button>
           <button type="button" class="boton qr-c">Código QR</button>
           <a class="boton por-que" href="#" target="_blank" rel="noopener">¿Por qué suena así?</a>
           <button type="button" class="boton ap-elegir">Vincular audio de Practica</button>
@@ -404,6 +405,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
           if (hoja._c === c) E.titulo.value = c.titulo;
         }
         if (c.titulo.trim()) D.guardar(c);
+        refrescar();
       }
     });
     refrescar();
@@ -435,6 +437,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     hoja.querySelector('.mas').onclick = () => { c.semitonos = (c.semitonos || 0) + 1; if (c.semitonos > 11) c.semitonos = 0; f.oninput(); };
     hoja.querySelector('.metro').onclick = e => { if (window.Enlaces) Enlaces.menuMetronomos(e.currentTarget, () => c.bpm); };
     hoja.querySelector('.enlace-c').onclick = () => { guardarYa(); D.enlace(null, c); };
+    hoja.querySelector('.completa-c').onclick = () => { guardarYa(); D.completa.mandar({ cancion: c }); };
     hoja.querySelector('.qr-c').onclick = () => { guardarYa(); D.enlace(null, c, true); };
     const apL = hoja.querySelector('.ap-lista');
     apL.hidden = true;
@@ -511,6 +514,7 @@ o entre corchetes: [Am]Tiene la [G]Tarara"></textarea></label>
     ap.hidden = !c.practica; hoja.querySelector('.ap-quitar').hidden = !c.practica;
     hoja.querySelector('.ap-elegir').textContent = c.practica ? 'Cambiar audio' : 'Vincular audio de Practica';
     if (c.practica) { ap.href = '/practica/?cancion=' + encodeURIComponent(c.practica); ap.title = c.practicaNombre || ''; }
+    hoja.querySelector('.completa-c').hidden = !c.practica && !D.conHojas(comun);
     ponerBase(comun);
     const bor = hoja.querySelector('.bordon');
     bor.hidden = c.tonica == null;

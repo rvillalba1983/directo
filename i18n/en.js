@@ -389,5 +389,22 @@ I18N.add({
 "Cambios que te llegan": "Changes for you",
 "Desmarca lo que no quieras. Lo que has cambiado tú y nadie más ha tocado se queda como está.": "Untick anything you don’t want. What you changed and nobody else touched stays as it is.",
 "Aceptar lo marcado": "Accept ticked",
-"Dejarlo como está": "Leave it as it is"
+"Dejarlo como está": "Leave it as it is",
+"Mandar con partituras y bases": "Send with sheet music and backing tracks",
+"Cancelar": "Cancel",
+"Un solo archivo con todo dentro. Quien lo reciba lo abre en Directo con Importar.": "A single file with everything in it. Whoever gets it opens it in Directo with Import.",
+"Partituras y fotos": "Sheet music and photos",
+"Bases y audios": "Backing tracks and audio",
+"Preparar el archivo": "Prepare the file",
+"Mandar": "Send",
+"Preparando…": "Preparing…",
+"No se ha podido preparar el archivo.": "The file could not be prepared.",
+"No hay partituras ni bases que mandar: usa Compartir enlace.": "There is no sheet music or backing track to send: use Share link.",
+"Son {0} MB: demasiado para un solo archivo. Quita las bases o manda las canciones de una en una.": "That is {0} MB: too much for a single file. Leave out the backing tracks or send the songs one by one.",
+"Ocupará unos {0} MB.": "It will be about {0} MB.",
+"Listo: {0} MB.": "Ready: {0} MB.",
+"sustituye a la tuya": "replaces yours",
+"No se ha podido guardar una partitura o una base.": "A piece of sheet music or a backing track could not be saved.",
+"Enviar con partituras y bases": "Send with sheet music and backing tracks",
+"Mandar con partitura y base": "Send with sheet music and backing track"
 });

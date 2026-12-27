@@ -64,6 +64,7 @@
             <button type="button" class="boton rider-k">Rider y plano</button>
             <button type="button" class="boton sgae-k">Obras tocadas (SGAE)</button>
             <button type="button" class="boton enviar">Enviar a la banda</button>
+            <button type="button" class="boton completa-k">Enviar con partituras y bases</button>
             <button type="button" class="boton enlace-k">Compartir enlace</button>
             <button type="button" class="boton qr-k">Código QR</button>
             <button type="button" class="boton duplicar">Duplicar</button>
@@ -238,6 +239,7 @@
       caja.querySelector('.salir').addEventListener('click', () => {
         const k = D.conciertoActual(); if (k) D.salirAEscena(k);
       });
+      caja.querySelector('.completa-k').addEventListener('click', () => { const k = D.conciertoActual(); if (k) { limpiar(k); D.completa.mandar({ concierto: k }); } });
       caja.querySelector('.graba-k').addEventListener('click', () => D.videos.ensayos());
       caja.querySelector('.hoy-k').addEventListener('click', () => { const k = D.conciertoActual(); if (k) { limpiar(k); D.ensayo.hoy(k); } });
       caja.querySelector('.listo-k').addEventListener('click', () => {

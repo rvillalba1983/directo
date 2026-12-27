@@ -3,7 +3,7 @@
  *
  * D.cambios.cancion(a, b)              -> [HTML]  en qué se diferencian dos versiones de una canción
  * D.cambios.concierto(a, b, nombre)    -> [HTML]  lo mismo con un concierto; nombre(id) da el título de una canción
- * D.cambios.revisar([{titulo, filas}]) -> Promise: null si se deja todo como está, o [bool] con lo que se acepta
+ * D.cambios.revisar([{titulo, filas, no}]) -> Promise: null si se deja todo como está, o [bool] con lo que se acepta. no: sale sin marcar
  */
 (function () {
   'use strict';
@@ -77,7 +77,7 @@
       let r = null;
       d.querySelector('.en-x').remove();
       c.innerHTML = `<p class="nota">Desmarca lo que no quieras. Lo que has cambiado tú y nadie más ha tocado se queda como está.</p>
-        ${l.map((x, i) => `<section class="ca-uno"><label class="si"><input type="checkbox" checked data-i="${i}"><b translate="no">${esc(x.titulo)}</b></label><ul>${x.filas.map(f => `<li>${f}</li>`).join('')}</ul></section>`).join('')}
+        ${l.map((x, i) => `<section class="ca-uno"><label class="si"><input type="checkbox" ${x.no ? '' : 'checked'} data-i="${i}"><b translate="no">${esc(x.titulo)}</b></label><ul>${x.filas.map(f => `<li>${f}</li>`).join('')}</ul></section>`).join('')}
         <div class="fila-botones ca-pie"><button type="button" class="boton primario ca-si">Aceptar lo marcado</button><button type="button" class="boton ca-no">Dejarlo como está</button></div>`;
       c.querySelector('.ca-si').onclick = () => { r = [...c.querySelectorAll('[data-i]')].map(i => i.checked); d.close(); };
       c.querySelector('.ca-no').onclick = () => d.close();
